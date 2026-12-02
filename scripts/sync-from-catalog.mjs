@@ -1,18 +1,32 @@
 #!/usr/bin/env node
 /**
  * Sync the metadata-only exercise database from https://movekit.com/catalog.json
- * into data/exercises.json, data/exercises.csv, data/taxonomies.json,
- * data/muscles/<slug>.json, and data/equipment/<slug>.json.
+ * (or a local --input <path> JSON file for testing) into data/exercises.json,
+ * data/exercises.csv, data/taxonomies.json, data/muscles/<slug>.json,
+ * data/equipment/<slug>.json, and marked count/table blocks in README.md.
  * Zero external dependencies (Node 20+).
  */
 
-import { mkdir, rm, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const CATALOG_URL = process.env.MOVEKIT_CATALOG_URL ?? "https://movekit.com/catalog.json";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_DIR = path.join(ROOT, "data");
+
+function parseArgs(argv) {
+  let inputPath = null;
+  for (let i = 0; i < argv.length; i += 1) {
+    if (argv[i] === "--input" && argv[i + 1]) {
+      inputPath = argv[i + 1];
+      i += 1;
+    } else if (argv[i].startsWith("--input=")) {
+      inputPath = argv[i].slice("--input=".length);
+    }
+  }
+  return { inputPath };
+}
 
 function slugify(label) {
   return String(label)
@@ -29,14 +43,43 @@ function csvEscape(value) {
   return str;
 }
 
-async function main() {
+function replaceInlineMarker(text, key, value) {
+  const re = new RegExp(`(<!-- movekit:${key} -->)[\\s\\S]*?(<!-- /movekit:${key} -->)`, "g");
+  let count = 0;
+  const updated = text.replace(re, (_m, open, close) => {
+    count += 1;
+    return `${open}${value}${close}`;
+  });
+  if (count === 0) {
+    throw new Error(`README.md is missing inline sync marker <!-- movekit:${key} -->`);
+  }
+  return updated;
+}
+
+function replaceBlockMarker(text, key, body) {
+  const re = new RegExp(`(<!-- movekit:${key}:start -->\\n)[\\s\\S]*?(\\n<!-- movekit:${key}:end -->)`);
+  if (!re.test(text)) {
+    throw new Error(`README.md is missing block sync marker <!-- movekit:${key}:start -->`);
+  }
+  return text.replace(re, `$1${body}$2`);
+}
+
+async function loadCatalog(inputPath) {
+  if (inputPath) {
+    return JSON.parse(await readFile(path.resolve(inputPath), "utf8"));
+  }
   const response = await fetch(CATALOG_URL, {
     headers: { Accept: "application/json", "User-Agent": "movekit-exercise-database-sync/1" },
   });
   if (!response.ok) {
     throw new Error(`Failed to fetch ${CATALOG_URL}: HTTP ${response.status}`);
   }
-  const catalog = await response.json();
+  return response.json();
+}
+
+async function main() {
+  const { inputPath } = parseArgs(process.argv.slice(2));
+  const catalog = await loadCatalog(inputPath);
   if (!Array.isArray(catalog.exercises) || catalog.exercises.length === 0) {
     throw new Error("Catalog returned no exercises");
   }
@@ -127,14 +170,17 @@ async function main() {
   };
   await writeFile(path.join(DATA_DIR, "exercises.json"), `${JSON.stringify(exercisesDoc, null, 2)}\n`);
 
+  const difficulties = [...difficultyCounts.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([name, count]) => ({ name, count }));
+  const patterns = [...patternCounts.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([name, count]) => ({ name, count }));
+
   const taxonomiesDoc = {
     count: exercises.length,
     source: CATALOG_URL,
     license,
     muscles: muscleEntries.map(({ name, slug, count, path: filePath }) => ({ name, slug, count, path: filePath })),
     equipment: equipmentEntries.map(({ name, slug, count, path: filePath }) => ({ name, slug, count, path: filePath })),
-    difficulties: [...difficultyCounts.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([name, count]) => ({ name, count })),
-    patterns: [...patternCounts.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([name, count]) => ({ name, count })),
+    difficulties,
+    patterns,
   };
   await writeFile(path.join(DATA_DIR, "taxonomies.json"), `${JSON.stringify(taxonomiesDoc, null, 2)}\n`);
 
@@ -178,8 +224,44 @@ async function main() {
   }
   await writeFile(path.join(DATA_DIR, "exercises.csv"), `${csvLines.join("\n")}\n`);
 
+  // Update dynamic counts and taxonomy tables inside README.md without touching prose
+  const readmePath = path.join(ROOT, "README.md");
+  let readme = await readFile(readmePath, "utf8");
+  readme = replaceInlineMarker(readme, "count", String(exercises.length));
+  readme = replaceInlineMarker(readme, "muscles", String(muscleEntries.length));
+  readme = replaceInlineMarker(readme, "equipment", String(equipmentEntries.length));
+  readme = replaceInlineMarker(readme, "difficulties", String(difficulties.length));
+  readme = replaceInlineMarker(readme, "patterns", String(patterns.length));
+
+  const diffOrder = ["beginner", "intermediate", "advanced"];
+  const diffParts = diffOrder
+    .filter((d) => difficultyCounts.has(d))
+    .map((d) => `${d} (${difficultyCounts.get(d)})`);
+  const diffInline = diffParts.length > 1
+    ? `${diffParts.slice(0, -1).join(", ")}, or ${diffParts[diffParts.length - 1]}`
+    : diffParts.join(", ");
+  readme = replaceInlineMarker(readme, "difficulties-inline", diffInline);
+
+  const musclesSorted = [...muscleEntries].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+  const muscleRows = [
+    "| Muscle | Exercises | Static JSON |",
+    "| --- | ---: | --- |",
+    ...musclesSorted.map((m) => `| ${m.name} | ${m.count} | [\`${m.path}\`](./${m.path}) |`),
+  ].join("\n");
+  readme = replaceBlockMarker(readme, "muscles-table", muscleRows);
+
+  const topEquipment = [...equipmentEntries]
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+    .slice(0, 9);
+  const equipmentRows = topEquipment
+    .map((e) => `- ${e.name} (${e.count}): [\`${e.path}\`](./${e.path})`)
+    .join("\n");
+  readme = replaceBlockMarker(readme, "equipment-list", equipmentRows);
+
+  await writeFile(readmePath, readme);
+
   console.log(
-    `Synced ${exercises.length} exercises (${muscleEntries.length} muscles, ${equipmentEntries.length} equipment types) from ${CATALOG_URL}`,
+    `Synced ${exercises.length} exercises (${muscleEntries.length} muscles, ${equipmentEntries.length} equipment types) from ${inputPath ?? CATALOG_URL}`,
   );
 }
 

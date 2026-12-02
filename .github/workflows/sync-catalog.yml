@@ -1,0 +1,47 @@
+name: sync-catalog
+
+on:
+  schedule:
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-catalog
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Sync live MoveKit catalogue
+        run: node scripts/sync-from-catalog.mjs
+      - name: Validate dataset and license boundaries
+        run: node scripts/validate.mjs
+      - name: Commit, push, and tag when data changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Catalog unchanged. Nothing to commit."
+            exit 0
+          fi
+          COUNT="$(node -e 'console.log(JSON.parse(require("fs").readFileSync("data/exercises.json","utf8")).count)')"
+          TAG="v1.0.$(date -u +%Y%m%d)"
+          if git rev-parse "$TAG" >/dev/null 2>&1; then
+            TAG="${TAG}-$(date -u +%H%M)"
+          fi
+          git config user.name "MoveKit"
+          git config user.email "hello@movekit.com"
+          git add data/ README.md
+          git commit -m "Sync exercise database: ${COUNT} exercises"
+          git push origin main
+          git tag -a "$TAG" -m "Sync ${COUNT} exercises (${TAG})"
+          git push origin "$TAG"
+          echo "Published ${COUNT} exercises under tag ${TAG}"
