@@ -1,0 +1,218 @@
+{
+  "equipment": "Bicycle",
+  "slug": "bicycle",
+  "count": 6,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "251",
+      "slug": "cycling-cooldown",
+      "name": "Cycling Cooldown",
+      "aliases": [
+        "Recovery Ride",
+        "Bike Cooldown",
+        "Easy Pedal Cooldown"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/cycling-cooldown",
+      "poster": "https://movekit.com/media/exercises/cycling-cooldown/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cycling-cooldown/video.mp4"
+    },
+    {
+      "id": "252",
+      "slug": "cycling-intervals",
+      "name": "Cycling Intervals",
+      "aliases": [
+        "Bike Intervals",
+        "Cycling Interval Training",
+        "Interval Ride"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cycling-intervals",
+      "poster": "https://movekit.com/media/exercises/cycling-intervals/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cycling-intervals/video.mp4"
+    },
+    {
+      "id": "253",
+      "slug": "cycling-sprint",
+      "name": "Cycling Sprint",
+      "aliases": [
+        "Bike Sprint",
+        "Cycling Sprints",
+        "Sprint Ride"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cycling-sprint",
+      "poster": "https://movekit.com/media/exercises/cycling-sprint/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cycling-sprint/video.mp4"
+    },
+    {
+      "id": "254",
+      "slug": "cycling-warmup",
+      "name": "Cycling Warmup",
+      "aliases": [
+        "Easy Spin Warm-Up",
+        "Bike Warmup",
+        "Warm-Up Ride"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.23,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/cycling-warmup",
+      "poster": "https://movekit.com/media/exercises/cycling-warmup/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cycling-warmup/video.mp4"
+    },
+    {
+      "id": "289",
+      "slug": "hill-climb-repeats",
+      "name": "Hill Climb Repeats",
+      "aliases": [
+        "Cycling Hill Repeats",
+        "Cycling Hill Climbs",
+        "Bike Hill Repeats"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/hill-climb-repeats",
+      "poster": "https://movekit.com/media/exercises/hill-climb-repeats/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hill-climb-repeats/video.mp4"
+    },
+    {
+      "id": "384",
+      "slug": "steady-state-ride",
+      "name": "Steady State Ride",
+      "aliases": [
+        "Steady State Cycling",
+        "Zone 2 Ride",
+        "Endurance Ride"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/steady-state-ride",
+      "poster": "https://movekit.com/media/exercises/steady-state-ride/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/steady-state-ride/video.mp4"
+    }
+  ]
+}

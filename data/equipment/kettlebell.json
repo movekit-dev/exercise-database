@@ -1,0 +1,1301 @@
+{
+  "equipment": "Kettlebell",
+  "slug": "kettlebell",
+  "count": 37,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "455",
+      "slug": "double-kettlebell-clean-and-press",
+      "name": "Kettlebell Clean & Press (Double)",
+      "aliases": [
+        "Double Kettlebell Clean and Press",
+        "Double KB Clean and Press",
+        "Two-Kettlebell Clean and Press",
+        "Bilateral Kettlebell Clean and Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 14.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/double-kettlebell-clean-and-press",
+      "poster": "https://movekit.com/media/exercises/double-kettlebell-clean-and-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/double-kettlebell-clean-and-press/video.mp4"
+    },
+    {
+      "id": "571",
+      "slug": "goblet-squat-prying-hold",
+      "name": "Goblet Squat Prying Hold",
+      "aliases": [
+        "Kettlebell Goblet Squat Hold with Hip Pry",
+        "Kettlebell Hip-Opener Squat Hold",
+        "Goblet Squat Pry Hold"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Squat",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/goblet-squat-prying-hold",
+      "poster": "https://movekit.com/media/exercises/goblet-squat-prying-hold/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/goblet-squat-prying-hold/video.mp4"
+    },
+    {
+      "id": "154",
+      "slug": "kettlebell-alternating-curtsy-lunge",
+      "name": "Kettlebell Alternating Curtsy Lunge",
+      "aliases": [
+        "Alternating Curtsy Lunge with Kettlebell",
+        "KB Curtsy Lunge",
+        "Kettlebell Crossover Lunge"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-alternating-curtsy-lunge",
+      "poster": "https://movekit.com/media/exercises/kettlebell-alternating-curtsy-lunge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-alternating-curtsy-lunge/video.mp4"
+    },
+    {
+      "id": "155",
+      "slug": "kettlebell-assisted-bulgarian-split-squat",
+      "name": "Kettlebell Assisted Bulgarian Split Squat",
+      "aliases": [
+        "KB Assisted Bulgarian Split Squat",
+        "Pole-Assisted Kettlebell Bulgarian Split Squat",
+        "Supported Kettlebell Bulgarian Split Squat",
+        "Assisted Bulgarian Split Squat with Kettlebell"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell",
+        "Bench",
+        "Pole"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat",
+      "poster": "https://movekit.com/media/exercises/kettlebell-assisted-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-assisted-bulgarian-split-squat/video.mp4"
+    },
+    {
+      "id": "156",
+      "slug": "kettlebell-bench-press",
+      "name": "Kettlebell Bench Press",
+      "aliases": [
+        "KB Bench Press",
+        "Double Kettlebell Bench Press",
+        "Two-Kettlebell Bench Press",
+        "Kettlebell Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-bench-press",
+      "poster": "https://movekit.com/media/exercises/kettlebell-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-bench-press/video.mp4"
+    },
+    {
+      "id": "157",
+      "slug": "kettlebell-calf-raise",
+      "name": "Kettlebell Calf Raise",
+      "aliases": [
+        "KB Calf Raise",
+        "Standing Kettlebell Calf Raise",
+        "Kettlebell Loaded Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-calf-raise",
+      "poster": "https://movekit.com/media/exercises/kettlebell-calf-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-calf-raise/video.mp4"
+    },
+    {
+      "id": "158",
+      "slug": "kettlebell-curl",
+      "name": "Kettlebell Curl",
+      "aliases": [
+        "KB Curl",
+        "Standing Kettlebell Curl",
+        "Double Kettlebell Curl",
+        "Kettlebell Bicep Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-curl",
+      "poster": "https://movekit.com/media/exercises/kettlebell-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-curl/video.mp4"
+    },
+    {
+      "id": "159",
+      "slug": "kettlebell-farmers-carry",
+      "name": "Kettlebell Farmers Carry",
+      "aliases": [
+        "KB Farmers Carry",
+        "Double Kettlebell Carry",
+        "Two-Kettlebell Farmer Carry"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-farmers-carry",
+      "poster": "https://movekit.com/media/exercises/kettlebell-farmers-carry/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-farmers-carry/video.mp4"
+    },
+    {
+      "id": "160",
+      "slug": "kettlebell-front-raise",
+      "name": "Kettlebell Front Raise",
+      "aliases": [
+        "KB Front Raise",
+        "Kettlebell Front Delt Raise",
+        "Two-Hand Kettlebell Front Raise",
+        "Kettlebell Front Shoulder Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-front-raise",
+      "poster": "https://movekit.com/media/exercises/kettlebell-front-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-front-raise/video.mp4"
+    },
+    {
+      "id": "161",
+      "slug": "kettlebell-goblet-curl",
+      "name": "Kettlebell Goblet Curl",
+      "aliases": [
+        "KB Goblet Curl",
+        "Two-Handed Kettlebell Curl",
+        "Goblet Bicep Curl",
+        "Double-Grip Kettlebell Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-goblet-curl",
+      "poster": "https://movekit.com/media/exercises/kettlebell-goblet-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-goblet-curl/video.mp4"
+    },
+    {
+      "id": "298",
+      "slug": "kettlebell-goblet-squat",
+      "name": "Kettlebell Goblet Squat",
+      "aliases": [
+        "KB Goblet Squat",
+        "Kettlebell Chest-Height Squat",
+        "Goblet Squat with Kettlebell",
+        "Kettlebell Front-Loaded Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves",
+        "Adductors"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-goblet-squat",
+      "poster": "https://movekit.com/media/exercises/kettlebell-goblet-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-goblet-squat/video.mp4"
+    },
+    {
+      "id": "162",
+      "slug": "kettlebell-gorilla-row",
+      "name": "Kettlebell Gorilla Row",
+      "aliases": [
+        "KB Gorilla Row",
+        "Alternating Kettlebell Row Wide Stance",
+        "Double Kettlebell Gorilla Row",
+        "Gorilla Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-gorilla-row",
+      "poster": "https://movekit.com/media/exercises/kettlebell-gorilla-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-gorilla-row/video.mp4"
+    },
+    {
+      "id": "489",
+      "slug": "kettlebell-halo",
+      "name": "Kettlebell Halo",
+      "aliases": [
+        "KB Halo",
+        "Kettlebell Head Halo",
+        "Halo with Kettlebell"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-halo",
+      "poster": "https://movekit.com/media/exercises/kettlebell-halo/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-halo/video.mp4"
+    },
+    {
+      "id": "163",
+      "slug": "kettlebell-hip-thrust",
+      "name": "Kettlebell Hip Thrust",
+      "aliases": [
+        "KB Hip Thrust",
+        "Weighted Kettlebell Hip Thrust",
+        "Bench-Supported Kettlebell Hip Thrust"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-hip-thrust",
+      "poster": "https://movekit.com/media/exercises/kettlebell-hip-thrust/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-hip-thrust/video.mp4"
+    },
+    {
+      "id": "164",
+      "slug": "kettlebell-incline-bench-press",
+      "name": "Kettlebell Incline Bench Press",
+      "aliases": [
+        "KB Incline Bench Press",
+        "Incline Kettlebell Press",
+        "Kettlebell Incline Press",
+        "Double Kettlebell Incline Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-incline-bench-press",
+      "poster": "https://movekit.com/media/exercises/kettlebell-incline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "165",
+      "slug": "kettlebell-push-press",
+      "name": "Kettlebell Push Press",
+      "aliases": [
+        "KB Push Press",
+        "Leg-Driven Kettlebell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Chest",
+        "Forearms",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-push-press",
+      "poster": "https://movekit.com/media/exercises/kettlebell-push-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-push-press/video.mp4"
+    },
+    {
+      "id": "490",
+      "slug": "kettlebell-renegade-rows",
+      "name": "Kettlebell Renegade Rows",
+      "aliases": [
+        "Kettlebell Renegade Row",
+        "KB Renegade Row",
+        "Plank Row with Kettlebells"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Biceps",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-renegade-rows",
+      "poster": "https://movekit.com/media/exercises/kettlebell-renegade-rows/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-renegade-rows/video.mp4"
+    },
+    {
+      "id": "166",
+      "slug": "kettlebell-romanian-deadlift",
+      "name": "Kettlebell Romanian Deadlift",
+      "aliases": [
+        "KB RDL",
+        "Kettlebell RDL",
+        "Single Kettlebell Romanian Deadlift",
+        "Double-Handed Kettlebell RDL"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-romanian-deadlift",
+      "poster": "https://movekit.com/media/exercises/kettlebell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-romanian-deadlift/video.mp4"
+    },
+    {
+      "id": "167",
+      "slug": "kettlebell-row",
+      "name": "Kettlebell Row",
+      "aliases": [
+        "KB Row",
+        "Bent-Over Kettlebell Row",
+        "Double Kettlebell Row",
+        "Two-Kettlebell Bent-Over Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-row",
+      "poster": "https://movekit.com/media/exercises/kettlebell-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-row/video.mp4"
+    },
+    {
+      "id": "168",
+      "slug": "kettlebell-row-single",
+      "name": "Kettlebell Row (Single)",
+      "aliases": [
+        "Staggered-Stance Kettlebell Row",
+        "Single Kettlebell Row Standing",
+        "Split-Stance Single-Arm Kettlebell Row",
+        "One-Arm Standing Kettlebell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Triceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-row-single",
+      "poster": "https://movekit.com/media/exercises/kettlebell-row-single/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-row-single/video.mp4"
+    },
+    {
+      "id": "169",
+      "slug": "kettlebell-seated-overhead-press",
+      "name": "Kettlebell Seated Overhead Press",
+      "aliases": [
+        "Seated KB Press",
+        "KB Seated Shoulder Press",
+        "Seated Kettlebell Shoulder Press",
+        "Seated Double Kettlebell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Back"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-seated-overhead-press",
+      "poster": "https://movekit.com/media/exercises/kettlebell-seated-overhead-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-seated-overhead-press/video.mp4"
+    },
+    {
+      "id": "170",
+      "slug": "kettlebell-shrug",
+      "name": "Kettlebell Shrug",
+      "aliases": [
+        "KB Shrug",
+        "Standing Kettlebell Shrug",
+        "Kettlebell Trap Shrug",
+        "Double Kettlebell Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-shrug",
+      "poster": "https://movekit.com/media/exercises/kettlebell-shrug/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-shrug/video.mp4"
+    },
+    {
+      "id": "171",
+      "slug": "kettlebell-single-arm-row",
+      "name": "Kettlebell Single Arm Row",
+      "aliases": [
+        "Thigh-Supported Kettlebell Row",
+        "KB Single-Arm Row",
+        "Kettlebell Wide-Stance Single-Arm Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-single-arm-row",
+      "poster": "https://movekit.com/media/exercises/kettlebell-single-arm-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-single-arm-row/video.mp4"
+    },
+    {
+      "id": "172",
+      "slug": "kettlebell-spinal-jefferson-curl",
+      "name": "Kettlebell Spinal Jefferson Curl",
+      "aliases": [
+        "Kettlebell Jefferson Curl",
+        "KB Jefferson Curl",
+        "Jefferson Curl with Kettlebell"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-spinal-jefferson-curl",
+      "poster": "https://movekit.com/media/exercises/kettlebell-spinal-jefferson-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-spinal-jefferson-curl/video.mp4"
+    },
+    {
+      "id": "491",
+      "slug": "kettlebell-suitcase-carry",
+      "name": "Kettlebell Suitcase Carry",
+      "aliases": [
+        "KB Suitcase Carry",
+        "Kettlebell Suitcase Walk",
+        "Single-Arm Kettlebell Carry"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-suitcase-carry",
+      "poster": "https://movekit.com/media/exercises/kettlebell-suitcase-carry/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-suitcase-carry/video.mp4"
+    },
+    {
+      "id": "173",
+      "slug": "kettlebell-sumo-deadlift",
+      "name": "Kettlebell Sumo Deadlift",
+      "aliases": [
+        "KB Sumo Deadlift",
+        "Kettlebell Sumo DL",
+        "Wide-Stance Kettlebell Deadlift",
+        "Single Kettlebell Sumo Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Quadriceps",
+        "Adductors"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-sumo-deadlift",
+      "poster": "https://movekit.com/media/exercises/kettlebell-sumo-deadlift/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-sumo-deadlift/video.mp4"
+    },
+    {
+      "id": "174",
+      "slug": "kettlebell-swing",
+      "name": "Kettlebell Swing",
+      "aliases": [
+        "KB Swing",
+        "Two-Hand Kettlebell Swing",
+        "Russian Kettlebell Swing"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-swing",
+      "poster": "https://movekit.com/media/exercises/kettlebell-swing/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-swing/video.mp4"
+    },
+    {
+      "id": "175",
+      "slug": "kettlebell-thruster",
+      "name": "Kettlebell Thruster",
+      "aliases": [
+        "KB Thruster",
+        "Double Kettlebell Thruster",
+        "Kettlebell Squat to Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-thruster",
+      "poster": "https://movekit.com/media/exercises/kettlebell-thruster/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-thruster/video.mp4"
+    },
+    {
+      "id": "299",
+      "slug": "kettlebell-turkish-get-up",
+      "name": "Kettlebell Turkish Get-Up",
+      "aliases": [
+        "KB Turkish Get-Up",
+        "Kettlebell Get-Up",
+        "Turkish Get-Up with Kettlebell",
+        "TGU"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core",
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-turkish-get-up",
+      "poster": "https://movekit.com/media/exercises/kettlebell-turkish-get-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-turkish-get-up/video.mp4"
+    },
+    {
+      "id": "492",
+      "slug": "kettlebell-walking-lunges",
+      "name": "Kettlebell Walking Lunges",
+      "aliases": [
+        "KB Walking Lunges",
+        "Kettlebell Walking Lunge",
+        "Double Kettlebell Walking Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-walking-lunges",
+      "poster": "https://movekit.com/media/exercises/kettlebell-walking-lunges/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-walking-lunges/video.mp4"
+    },
+    {
+      "id": "176",
+      "slug": "kettlebell-windmill",
+      "name": "Kettlebell Windmill",
+      "aliases": [
+        "KB Windmill",
+        "Single-Arm Kettlebell Windmill",
+        "Overhead Kettlebell Windmill"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Rotation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-windmill",
+      "poster": "https://movekit.com/media/exercises/kettlebell-windmill/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-windmill/video.mp4"
+    },
+    {
+      "id": "508",
+      "slug": "plyometric-kettlebell-push-up",
+      "name": "Plyo Kettlebell Pushups",
+      "aliases": [
+        "Plyometric Kettlebell Push-Up",
+        "KB Plyo Push-Up",
+        "Alternating Kettlebell Push-Up",
+        "Explosive Kettlebell Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/plyometric-kettlebell-push-up",
+      "poster": "https://movekit.com/media/exercises/plyometric-kettlebell-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/plyometric-kettlebell-push-up/video.mp4"
+    },
+    {
+      "id": "513",
+      "slug": "prying-goblet-squat",
+      "name": "Prying Goblet Squat",
+      "aliases": [
+        "Prying Goblet Squat Pulses",
+        "Paused Prying Goblet Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Squat",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/prying-goblet-squat",
+      "poster": "https://movekit.com/media/exercises/prying-goblet-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/prying-goblet-squat/video.mp4"
+    },
+    {
+      "id": "531",
+      "slug": "single-arm-kettlebell-military-press-to-side",
+      "name": "One-Arm Kettlebell Military Press To Side",
+      "aliases": [
+        "Single Arm Kettlebell Military Press To Side",
+        "Single-Arm Kettlebell Press",
+        "KB Single-Arm Military Press",
+        "One-Arm Kettlebell Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-kettlebell-military-press-to-side",
+      "poster": "https://movekit.com/media/exercises/single-arm-kettlebell-military-press-to-side/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-arm-kettlebell-military-press-to-side/video.mp4"
+    },
+    {
+      "id": "360",
+      "slug": "single-leg-kettlebell-romanian-deadlift-deficit",
+      "name": "Single-Leg Kettlebell Romanian Deadlift (Deficit)",
+      "aliases": [
+        "Deficit Single-Leg RDL",
+        "Single-Leg RDL from a Low Platform",
+        "Elevated Single-Leg Kettlebell RDL",
+        "Deficit Two-Kettlebell Single-Leg RDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit",
+      "poster": "https://movekit.com/media/exercises/single-leg-kettlebell-romanian-deadlift-deficit/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4"
+    },
+    {
+      "id": "577",
+      "slug": "turkish-get-up",
+      "name": "Turkish Get-Up",
+      "aliases": [
+        "The Get-Up"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/turkish-get-up",
+      "poster": "https://movekit.com/media/exercises/turkish-get-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/turkish-get-up/video.mp4"
+    },
+    {
+      "id": "558",
+      "slug": "two-arm-kettlebell-military-press",
+      "name": "Two-Arm Kettlebell Military Press",
+      "aliases": [
+        "Double Kettlebell Military Press",
+        "Double Kettlebell Press",
+        "Two Kettlebell Overhead Press",
+        "Bilateral Kettlebell Strict Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/two-arm-kettlebell-military-press",
+      "poster": "https://movekit.com/media/exercises/two-arm-kettlebell-military-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/two-arm-kettlebell-military-press/video.mp4"
+    }
+  ]
+}

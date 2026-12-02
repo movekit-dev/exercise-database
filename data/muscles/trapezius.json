@@ -1,0 +1,1148 @@
+{
+  "muscle": "Trapezius",
+  "slug": "trapezius",
+  "count": 33,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "14",
+      "slug": "band-shrug",
+      "name": "Band Shrug",
+      "aliases": [
+        "Banded Shrug",
+        "Resistance Band Shrug",
+        "Band Trap Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-shrug",
+      "poster": "https://movekit.com/media/exercises/band-shrug/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/band-shrug/video.mp4"
+    },
+    {
+      "id": "18",
+      "slug": "barbell-behind-the-back-30-degree-shrug",
+      "name": "Barbell Behind The Back 30 Degree Shrug",
+      "aliases": [
+        "Behind-the-Back Barbell Shrug",
+        "30-Degree Behind-the-Back Shrug",
+        "Barbell Behind-Back Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-behind-the-back-30-degree-shrug",
+      "poster": "https://movekit.com/media/exercises/barbell-behind-the-back-30-degree-shrug/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-behind-the-back-30-degree-shrug/video.mp4"
+    },
+    {
+      "id": "219",
+      "slug": "barbell-bent-over-row-overhand",
+      "name": "Barbell Bent Over Row - Overhand",
+      "aliases": [
+        "Barbell Bent Over Row (Overhand Grip)",
+        "Pronated Grip Barbell Row",
+        "Overhand-Grip Bent-Over Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bent-over-row-overhand",
+      "poster": "https://movekit.com/media/exercises/barbell-bent-over-row-overhand/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-bent-over-row-overhand/video.mp4"
+    },
+    {
+      "id": "33",
+      "slug": "barbell-rack-pull",
+      "name": "Barbell Rack Pull",
+      "aliases": [
+        "Rack Pull",
+        "Rack Pulls",
+        "Barbell Rack Pulls"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-rack-pull",
+      "poster": "https://movekit.com/media/exercises/barbell-rack-pull/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-rack-pull/video.mp4"
+    },
+    {
+      "id": "34",
+      "slug": "barbell-shrug",
+      "name": "Barbell Shrug",
+      "aliases": [
+        "BB Shrug",
+        "Standing Barbell Shrug",
+        "Barbell Trap Shrug",
+        "Barbell Shoulder Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 11.83,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-shrug",
+      "poster": "https://movekit.com/media/exercises/barbell-shrug/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-shrug/video.mp4"
+    },
+    {
+      "id": "60",
+      "slug": "cable-30-degree-shrug",
+      "name": "Cable 30 Degree Shrug",
+      "aliases": [
+        "Cable Shrug",
+        "Angled Cable Shrug",
+        "Low Pulley Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-30-degree-shrug",
+      "poster": "https://movekit.com/media/exercises/cable-30-degree-shrug/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-30-degree-shrug/video.mp4"
+    },
+    {
+      "id": "245",
+      "slug": "chest-supported-dumbbell-row",
+      "name": "Chest-Supported Dumbbell Row",
+      "aliases": [
+        "Chest-Supported DB Row",
+        "Prone Incline Dumbbell Row",
+        "Prone Dumbbell Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/chest-supported-dumbbell-row",
+      "poster": "https://movekit.com/media/exercises/chest-supported-dumbbell-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/chest-supported-dumbbell-row/video.mp4"
+    },
+    {
+      "id": "246",
+      "slug": "chest-supported-t-bar-row",
+      "name": "Chest-Supported T-Bar Row",
+      "aliases": [
+        "Prone T-Bar Row",
+        "Lying T-Bar Row",
+        "Chest-Supported T-Bar Row Machine"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/chest-supported-t-bar-row",
+      "poster": "https://movekit.com/media/exercises/chest-supported-t-bar-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/chest-supported-t-bar-row/video.mp4"
+    },
+    {
+      "id": "568",
+      "slug": "dumbbell-farmer-carry",
+      "name": "Dumbbell Farmer Carry",
+      "aliases": [
+        "DB Farmer's Carry",
+        "Farmer's Walk with Dumbbells",
+        "Dumbbell Farmer's Walk",
+        "Two-Dumbbell Farmer Carry"
+      ],
+      "primaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-farmer-carry",
+      "poster": "https://movekit.com/media/exercises/dumbbell-farmer-carry/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-farmer-carry/video.mp4"
+    },
+    {
+      "id": "461",
+      "slug": "dumbbell-neutral-grip-bent-over-row",
+      "name": "Bent Over Two-Dumbbell Row Palms In",
+      "aliases": [
+        "Bent-Over Dumbbell Row Neutral Grip",
+        "Bilateral Neutral-Grip Dumbbell Row",
+        "Two-Dumbbell Neutral-Grip Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-neutral-grip-bent-over-row",
+      "poster": "https://movekit.com/media/exercises/dumbbell-neutral-grip-bent-over-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-neutral-grip-bent-over-row/video.mp4"
+    },
+    {
+      "id": "119",
+      "slug": "dumbbell-row-bilateral",
+      "name": "Dumbbell Row Bilateral",
+      "aliases": [
+        "Dumbbell Bent-Over Row",
+        "Two-Arm Dumbbell Row",
+        "DB Bent-Over Row",
+        "Double Dumbbell Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-row-bilateral",
+      "poster": "https://movekit.com/media/exercises/dumbbell-row-bilateral/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-row-bilateral/video.mp4"
+    },
+    {
+      "id": "120",
+      "slug": "dumbbell-row-unilateral",
+      "name": "Dumbbell Row Unilateral",
+      "aliases": [
+        "Unilateral Bench Dumbbell Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-row-unilateral",
+      "poster": "https://movekit.com/media/exercises/dumbbell-row-unilateral/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-row-unilateral/video.mp4"
+    },
+    {
+      "id": "125",
+      "slug": "dumbbell-seated-shrug",
+      "name": "Dumbbell Seated Shrug",
+      "aliases": [
+        "Seated Dumbbell Shrug",
+        "Seated DB Shrug",
+        "Seated Trap Shrug",
+        "Dumbbell Shrug Seated"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-seated-shrug",
+      "poster": "https://movekit.com/media/exercises/dumbbell-seated-shrug/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-seated-shrug/video.mp4"
+    },
+    {
+      "id": "126",
+      "slug": "dumbbell-shrug",
+      "name": "Dumbbell Shrug",
+      "aliases": [
+        "DB Shrug",
+        "Standing Dumbbell Shrug",
+        "Dumbbell Trap Shrug",
+        "Two-Dumbbell Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-shrug",
+      "poster": "https://movekit.com/media/exercises/dumbbell-shrug/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-shrug/video.mp4"
+    },
+    {
+      "id": "469",
+      "slug": "dumbbell-single-arm-upright-row",
+      "name": "Dumbbell Single Arm Upright Row",
+      "aliases": [
+        "Dumbbell One-Arm Upright Row",
+        "One-Arm Dumbbell Upright Row",
+        "Single-Arm DB Upright Row",
+        "Unilateral Dumbbell Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-single-arm-upright-row",
+      "poster": "https://movekit.com/media/exercises/dumbbell-single-arm-upright-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-single-arm-upright-row/video.mp4"
+    },
+    {
+      "id": "141",
+      "slug": "dumbbell-upright-row",
+      "name": "Dumbbell Upright Row",
+      "aliases": [
+        "DB Upright Row",
+        "Two-Arm Dumbbell Upright Row",
+        "Standing Dumbbell Upright Row",
+        "Bilateral Dumbbell Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-upright-row",
+      "poster": "https://movekit.com/media/exercises/dumbbell-upright-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-upright-row/video.mp4"
+    },
+    {
+      "id": "283",
+      "slug": "hammer-strength-iso-lateral-row",
+      "name": "Hammer Strength Iso-Lateral Row",
+      "aliases": [
+        "HS Iso-Lateral Row",
+        "Iso-Lateral Row Machine",
+        "Plate-Loaded Iso-Lateral Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-row",
+      "poster": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-row/video.mp4"
+    },
+    {
+      "id": "285",
+      "slug": "hang-clean",
+      "name": "Hang Clean",
+      "aliases": [
+        "Hang Squat Clean",
+        "Full Hang Clean",
+        "Barbell Hang Clean"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/hang-clean",
+      "poster": "https://movekit.com/media/exercises/hang-clean/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hang-clean/video.mp4"
+    },
+    {
+      "id": "286",
+      "slug": "hang-power-clean",
+      "name": "Hang Power Clean",
+      "aliases": [
+        "Power Clean from the Hang",
+        "Hang Clean Power",
+        "HPC"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Shoulders",
+        "Core",
+        "Calves",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/hang-power-clean",
+      "poster": "https://movekit.com/media/exercises/hang-power-clean/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hang-power-clean/video.mp4"
+    },
+    {
+      "id": "287",
+      "slug": "hang-snatch",
+      "name": "Hang Snatch",
+      "aliases": [
+        "Snatch from the Hang",
+        "Hang Power Snatch",
+        "Barbell Hang Power Snatch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/hang-snatch",
+      "poster": "https://movekit.com/media/exercises/hang-snatch/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hang-snatch/video.mp4"
+    },
+    {
+      "id": "152",
+      "slug": "inverted-row",
+      "name": "Inverted Row",
+      "aliases": [
+        "Inverted Rows",
+        "Fixed-Bar Inverted Row",
+        "Bar Inverted Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/inverted-row",
+      "poster": "https://movekit.com/media/exercises/inverted-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/inverted-row/video.mp4"
+    },
+    {
+      "id": "170",
+      "slug": "kettlebell-shrug",
+      "name": "Kettlebell Shrug",
+      "aliases": [
+        "KB Shrug",
+        "Standing Kettlebell Shrug",
+        "Kettlebell Trap Shrug",
+        "Double Kettlebell Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-shrug",
+      "poster": "https://movekit.com/media/exercises/kettlebell-shrug/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-shrug/video.mp4"
+    },
+    {
+      "id": "327",
+      "slug": "pendlay-row",
+      "name": "Pendlay Row",
+      "aliases": [
+        "Dead-Stop Barbell Row",
+        "Explosive Barbell Row",
+        "Pendlay-Style Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/pendlay-row",
+      "poster": "https://movekit.com/media/exercises/pendlay-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/pendlay-row/video.mp4"
+    },
+    {
+      "id": "512",
+      "slug": "prone-y-t-raises",
+      "name": "Prone Y-T Raises",
+      "aliases": [
+        "Prone YT Raise",
+        "YT Raise",
+        "Scapular Y-T Raise"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 11.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-y-t-raises",
+      "poster": "https://movekit.com/media/exercises/prone-y-t-raises/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/prone-y-t-raises/video.mp4"
+    },
+    {
+      "id": "345",
+      "slug": "seal-row",
+      "name": "Seal Row",
+      "aliases": [
+        "Chest-Supported Barbell Row",
+        "Prone Barbell Row",
+        "Bench Seal Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/seal-row",
+      "poster": "https://movekit.com/media/exercises/seal-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/seal-row/video.mp4"
+    },
+    {
+      "id": "523",
+      "slug": "seated-shoulder-rolls-scapular-retraction",
+      "name": "Seated Scapular Retraction",
+      "aliases": [
+        "Scapular Retraction",
+        "Scapular Squeeze"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-shoulder-rolls-scapular-retraction",
+      "poster": "https://movekit.com/media/exercises/seated-shoulder-rolls-scapular-retraction/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/seated-shoulder-rolls-scapular-retraction/video.mp4"
+    },
+    {
+      "id": "369",
+      "slug": "smith-machine-bent-over-row",
+      "name": "Smith Machine Bent-Over Row",
+      "aliases": [
+        "Smith Bent-Over Row",
+        "Smith Machine Row",
+        "Guided Bent-Over Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-bent-over-row",
+      "poster": "https://movekit.com/media/exercises/smith-machine-bent-over-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-bent-over-row/video.mp4"
+    },
+    {
+      "id": "202",
+      "slug": "smith-machine-standing-shrugs",
+      "name": "Smith Machine Standing Shrugs",
+      "aliases": [
+        "Smith Machine Shrugs",
+        "Smith Shrug",
+        "Guided Barbell Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-standing-shrugs",
+      "poster": "https://movekit.com/media/exercises/smith-machine-standing-shrugs/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-standing-shrugs/video.mp4"
+    },
+    {
+      "id": "375",
+      "slug": "snatch-grip-high-pull",
+      "name": "Snatch-Grip High Pull",
+      "aliases": [
+        "High Pull",
+        "Snatch High Pull",
+        "Wide-Grip High Pull"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps",
+        "Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/snatch-grip-high-pull",
+      "poster": "https://movekit.com/media/exercises/snatch-grip-high-pull/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/snatch-grip-high-pull/video.mp4"
+    },
+    {
+      "id": "376",
+      "slug": "snatch-pull",
+      "name": "Snatch Pull",
+      "aliases": [
+        "Snatch Pulls",
+        "Barbell Snatch Pull",
+        "Oly Snatch Pull"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/snatch-pull",
+      "poster": "https://movekit.com/media/exercises/snatch-pull/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/snatch-pull/video.mp4"
+    },
+    {
+      "id": "554",
+      "slug": "trap-bar-carry",
+      "name": "Trap Bar Carry",
+      "aliases": [
+        "Hex Bar Carry",
+        "Hex Bar Walk",
+        "Trap Bar Farmer Walk"
+      ],
+      "primaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.42,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trap-bar-carry",
+      "poster": "https://movekit.com/media/exercises/trap-bar-carry/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trap-bar-carry/video.mp4"
+    },
+    {
+      "id": "396",
+      "slug": "trap-bar-shrug",
+      "name": "Trap Bar Shrug",
+      "aliases": [
+        "Hex Bar Shrug",
+        "Trap Bar Shrugs",
+        "Neutral-Grip Trap Bar Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trap-bar-shrug",
+      "poster": "https://movekit.com/media/exercises/trap-bar-shrug/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trap-bar-shrug/video.mp4"
+    },
+    {
+      "id": "407",
+      "slug": "wide-grip-seated-cable-row",
+      "name": "Wide-Grip Seated Cable Row",
+      "aliases": [
+        "Wide-Grip Cable Row",
+        "Wide Bar Seated Row",
+        "Wide-Grip Seated Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-seated-cable-row",
+      "poster": "https://movekit.com/media/exercises/wide-grip-seated-cable-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/wide-grip-seated-cable-row/video.mp4"
+    }
+  ]
+}

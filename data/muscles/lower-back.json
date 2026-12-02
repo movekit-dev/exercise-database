@@ -1,0 +1,492 @@
+{
+  "muscle": "Lower Back",
+  "slug": "lower-back",
+  "count": 14,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "211",
+      "slug": "back-extension",
+      "name": "Back Extension",
+      "aliases": [
+        "Hyperextension",
+        "Bodyweight Back Extension",
+        "45-Degree Back Extension",
+        "45-Degree Hyperextension"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/back-extension",
+      "poster": "https://movekit.com/media/exercises/back-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/back-extension/video.mp4"
+    },
+    {
+      "id": "24",
+      "slug": "barbell-deadlift",
+      "name": "Barbell Deadlift",
+      "aliases": [
+        "Deadlift",
+        "Conventional Deadlift",
+        "BB Deadlift",
+        "Conventional Barbell Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-deadlift",
+      "poster": "https://movekit.com/media/exercises/barbell-deadlift/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-deadlift/video.mp4"
+    },
+    {
+      "id": "36",
+      "slug": "barbell-spinal-jefferson-curl",
+      "name": "Barbell Spinal Jefferson Curl",
+      "aliases": [
+        "Barbell Jefferson Curl",
+        "BB Spinal Jefferson Curl",
+        "Jefferson Curl with Barbell"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-spinal-jefferson-curl",
+      "poster": "https://movekit.com/media/exercises/barbell-spinal-jefferson-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-spinal-jefferson-curl/video.mp4"
+    },
+    {
+      "id": "228",
+      "slug": "bird-dog",
+      "name": "Bird Dog",
+      "aliases": [
+        "Bird Dogs",
+        "Quadruped Bird Dog",
+        "Bird Dog Reach and Tuck"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bird-dog",
+      "poster": "https://movekit.com/media/exercises/bird-dog/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bird-dog/video.mp4"
+    },
+    {
+      "id": "55",
+      "slug": "bodyweight-spinal-jefferson-curl",
+      "name": "Bodyweight Spinal Jefferson Curl",
+      "aliases": [
+        "Bodyweight Jefferson Curl",
+        "Standing Roll-Down",
+        "Unweighted Jefferson Curl"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-spinal-jefferson-curl",
+      "poster": "https://movekit.com/media/exercises/bodyweight-spinal-jefferson-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bodyweight-spinal-jefferson-curl/video.mp4"
+    },
+    {
+      "id": "580",
+      "slug": "cat-camel",
+      "name": "Cat-Camel",
+      "aliases": [
+        "Cat Cow",
+        "Cat-Cow Stretch",
+        "Cat Camel Stretch"
+      ],
+      "primaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/cat-camel",
+      "poster": "https://movekit.com/media/exercises/cat-camel/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cat-camel/video.mp4"
+    },
+    {
+      "id": "263",
+      "slug": "dumbbell-back-extension",
+      "name": "Dumbbell Back Extension",
+      "aliases": [
+        "Weighted Back Extension",
+        "DB Back Extension",
+        "45-Degree Dumbbell Back Extension",
+        "Loaded Hyperextension"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-back-extension",
+      "poster": "https://movekit.com/media/exercises/dumbbell-back-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-back-extension/video.mp4"
+    },
+    {
+      "id": "134",
+      "slug": "dumbbell-spinal-jefferson-curl",
+      "name": "Dumbbell Spinal Jefferson Curl",
+      "aliases": [
+        "Dumbbell Jefferson Curl",
+        "DB Jefferson Curl",
+        "Jefferson Curl with Dumbbell",
+        "DB Spinal Jefferson Curl"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-spinal-jefferson-curl",
+      "poster": "https://movekit.com/media/exercises/dumbbell-spinal-jefferson-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-spinal-jefferson-curl/video.mp4"
+    },
+    {
+      "id": "138",
+      "slug": "dumbbell-superman",
+      "name": "Dumbbell Superman",
+      "aliases": [
+        "Weighted Superman",
+        "Loaded Superman",
+        "DB Superman",
+        "Weighted Superman Extension"
+      ],
+      "primaryMuscles": [
+        "Lower Back",
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Wall"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-superman",
+      "poster": "https://movekit.com/media/exercises/dumbbell-superman/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-superman/video.mp4"
+    },
+    {
+      "id": "172",
+      "slug": "kettlebell-spinal-jefferson-curl",
+      "name": "Kettlebell Spinal Jefferson Curl",
+      "aliases": [
+        "Kettlebell Jefferson Curl",
+        "KB Jefferson Curl",
+        "Jefferson Curl with Kettlebell"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-spinal-jefferson-curl",
+      "poster": "https://movekit.com/media/exercises/kettlebell-spinal-jefferson-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-spinal-jefferson-curl/video.mp4"
+    },
+    {
+      "id": "178",
+      "slug": "machine-45-degree-back-extension",
+      "name": "Machine 45 Degree Back Extension",
+      "aliases": [
+        "Angled Back Extension Machine",
+        "45-Degree Back Extension Machine"
+      ],
+      "primaryMuscles": [
+        "Lower Back",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-45-degree-back-extension",
+      "poster": "https://movekit.com/media/exercises/machine-45-degree-back-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-45-degree-back-extension/video.mp4"
+    },
+    {
+      "id": "502",
+      "slug": "machine-back-extension",
+      "name": "Machine Back Extension",
+      "aliases": [
+        "Selectorized Seated Back Extension",
+        "Seated Back Extension Machine",
+        "Selectorized Back Extension",
+        "Back Extension Machine"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-back-extension",
+      "poster": "https://movekit.com/media/exercises/machine-back-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-back-extension/video.mp4"
+    },
+    {
+      "id": "356",
+      "slug": "single-leg-back-extension",
+      "name": "Single-Leg Back Extension",
+      "aliases": [
+        "Single-Leg 45-Degree Back Extension",
+        "Single-Leg Roman Chair Back Extension",
+        "One-Leg Back Extension"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-back-extension",
+      "poster": "https://movekit.com/media/exercises/single-leg-back-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-leg-back-extension/video.mp4"
+    },
+    {
+      "id": "204",
+      "slug": "supermans",
+      "name": "Supermans",
+      "aliases": [
+        "Superman",
+        "Superman Raise",
+        "Superman Extension"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/supermans",
+      "poster": "https://movekit.com/media/exercises/supermans/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/supermans/video.mp4"
+    }
+  ]
+}

@@ -1,0 +1,1034 @@
+{
+  "equipment": "Box",
+  "slug": "box",
+  "count": 29,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "426",
+      "slug": "banded-ankle-dorsiflexion-mobilization",
+      "name": "Banded Ankle Dorsiflexion Mobilization",
+      "aliases": [
+        "Band Ankle Dorsiflexion Mobilization",
+        "Banded Ankle Mobilization",
+        "Ankle Dorsiflexion Band Stretch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Shoulders",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/banded-ankle-dorsiflexion-mobilization",
+      "poster": "https://movekit.com/media/exercises/banded-ankle-dorsiflexion-mobilization/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/banded-ankle-dorsiflexion-mobilization/video.mp4"
+    },
+    {
+      "id": "584",
+      "slug": "barbell-box-squats",
+      "name": "Box Squats",
+      "aliases": [
+        "Barbell Box Squat",
+        "Box Squat",
+        "Back Squat to Box",
+        "BB Box Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Lower Back",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-box-squats",
+      "poster": "https://movekit.com/media/exercises/barbell-box-squats/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-box-squats/video.mp4"
+    },
+    {
+      "id": "26",
+      "slug": "barbell-front-rack-step-up-knee-drive",
+      "name": "Barbell Front Rack Step Up Knee Drive",
+      "aliases": [
+        "Front-Rack Step-Up with Knee Drive",
+        "Front Rack Barbell Step-Up",
+        "Barbell Front-Rack Step-Up with Knee Drive"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-front-rack-step-up-knee-drive",
+      "poster": "https://movekit.com/media/exercises/barbell-front-rack-step-up-knee-drive/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-front-rack-step-up-knee-drive/video.mp4"
+    },
+    {
+      "id": "39",
+      "slug": "barbell-step-up-knee-drive",
+      "name": "Barbell Step Up Knee Drive",
+      "aliases": [
+        "Back-Rack Step-Up with Knee Drive",
+        "Barbell Back-Rack Step-Up Knee Drive",
+        "Back Rack Barbell Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-step-up-knee-drive",
+      "poster": "https://movekit.com/media/exercises/barbell-step-up-knee-drive/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-step-up-knee-drive/video.mp4"
+    },
+    {
+      "id": "437",
+      "slug": "bent-knee-soleus-raise",
+      "name": "Bent-Knee Soleus Raise",
+      "aliases": [
+        "Standing Bent-Knee Soleus Raise",
+        "Knee-Bent Calf Raise",
+        "Standing Soleus Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/bent-knee-soleus-raise",
+      "poster": "https://movekit.com/media/exercises/bent-knee-soleus-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bent-knee-soleus-raise/video.mp4"
+    },
+    {
+      "id": "47",
+      "slug": "bodyweight-box-squat",
+      "name": "Bodyweight Box Squat",
+      "aliases": [
+        "Bodyweight Squat to Box",
+        "Beginner Box Squat"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-box-squat",
+      "poster": "https://movekit.com/media/exercises/bodyweight-box-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bodyweight-box-squat/video.mp4"
+    },
+    {
+      "id": "439",
+      "slug": "bodyweight-deficit-reverse-lunge",
+      "name": "Bodyweight Deficit Reverse Lunge",
+      "aliases": [
+        "Elevated Back Lunge",
+        "Deficit Reverse Lunge",
+        "Elevated Reverse Lunge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-deficit-reverse-lunge",
+      "poster": "https://movekit.com/media/exercises/bodyweight-deficit-reverse-lunge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bodyweight-deficit-reverse-lunge/video.mp4"
+    },
+    {
+      "id": "49",
+      "slug": "bodyweight-donkey-calf-raise",
+      "name": "Bodyweight Donkey Calf Raise",
+      "aliases": [
+        "Donkey Calf Raise",
+        "Donkey Calf Raises",
+        "Bent-Over Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-donkey-calf-raise",
+      "poster": "https://movekit.com/media/exercises/bodyweight-donkey-calf-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bodyweight-donkey-calf-raise/video.mp4"
+    },
+    {
+      "id": "50",
+      "slug": "bodyweight-elevated-push-up",
+      "name": "Bodyweight Elevated Push Up",
+      "aliases": [
+        "Hands-Elevated Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-elevated-push-up",
+      "poster": "https://movekit.com/media/exercises/bodyweight-elevated-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bodyweight-elevated-push-up/video.mp4"
+    },
+    {
+      "id": "57",
+      "slug": "box-jump",
+      "name": "Box Jump",
+      "aliases": [
+        "Box Jumps",
+        "Jump to Box",
+        "Box Jump-Up"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/box-jump",
+      "poster": "https://movekit.com/media/exercises/box-jump/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/box-jump/video.mp4"
+    },
+    {
+      "id": "86",
+      "slug": "decline-push-up",
+      "name": "Decline Push Up",
+      "aliases": [
+        "Feet-Elevated Push-Up",
+        "Feet-Up Push-Up",
+        "Decline Pushups"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/decline-push-up",
+      "poster": "https://movekit.com/media/exercises/decline-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/decline-push-up/video.mp4"
+    },
+    {
+      "id": "261",
+      "slug": "deficit-deadlift",
+      "name": "Deficit Deadlift",
+      "aliases": [
+        "Deadlift from a Deficit",
+        "Deficit Barbell Deadlift",
+        "Conventional Deficit Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Back",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/deficit-deadlift",
+      "poster": "https://movekit.com/media/exercises/deficit-deadlift/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/deficit-deadlift/video.mp4"
+    },
+    {
+      "id": "262",
+      "slug": "deficit-dumbbell-romanian-deadlift",
+      "name": "Deficit Dumbbell Romanian Deadlift",
+      "aliases": [
+        "Deficit Dumbbell RDL",
+        "Dumbbell RDL from a Deficit",
+        "Elevated Deficit Dumbbell RDL",
+        "Deficit DB Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius",
+        "Calves",
+        "Adductors"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/deficit-dumbbell-romanian-deadlift",
+      "poster": "https://movekit.com/media/exercises/deficit-dumbbell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/deficit-dumbbell-romanian-deadlift/video.mp4"
+    },
+    {
+      "id": "90",
+      "slug": "dumbbell-bulgarian-split-squat",
+      "name": "Dumbbell Bulgarian Split Squat",
+      "aliases": [
+        "DB Bulgarian Split Squat",
+        "Rear-Foot-Elevated Split Squat with Dumbbells",
+        "Dumbbell RFESS",
+        "Bulgarian Split Squat with Dumbbells"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-bulgarian-split-squat",
+      "poster": "https://movekit.com/media/exercises/dumbbell-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-bulgarian-split-squat/video.mp4"
+    },
+    {
+      "id": "98",
+      "slug": "dumbbell-feet-elevated-glute-bridge",
+      "name": "Dumbbell Feet Elevated Glute Bridge",
+      "aliases": [
+        "Feet-Elevated Glute Bridge",
+        "Weighted Feet-Elevated Glute Bridge",
+        "Dumbbell Feet-Elevated Hip Bridge"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-feet-elevated-glute-bridge",
+      "poster": "https://movekit.com/media/exercises/dumbbell-feet-elevated-glute-bridge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-feet-elevated-glute-bridge/video.mp4"
+    },
+    {
+      "id": "124",
+      "slug": "dumbbell-seated-rear-delt-fly",
+      "name": "Dumbbell Seated Rear Delt Fly",
+      "aliases": [
+        "Seated Rear Delt Fly",
+        "Seated Dumbbell Reverse Fly",
+        "Seated Rear Deltoid Fly",
+        "Seated Reverse Flye"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-seated-rear-delt-fly",
+      "poster": "https://movekit.com/media/exercises/dumbbell-seated-rear-delt-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-seated-rear-delt-fly/video.mp4"
+    },
+    {
+      "id": "586",
+      "slug": "dumbbell-step-up-high",
+      "name": "Dumbbell Step-Up (High)",
+      "aliases": [
+        "Dumbbell High Step-Up",
+        "DB High Step-Up",
+        "High Box Dumbbell Step-Up",
+        "Knee-Height Dumbbell Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.43,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-step-up-high",
+      "poster": "https://movekit.com/media/exercises/dumbbell-step-up-high/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-step-up-high/video.mp4"
+    },
+    {
+      "id": "272",
+      "slug": "dumbbell-step-up-low",
+      "name": "Dumbbell Step-Up (Low)",
+      "aliases": [
+        "Dumbbell Step-Up",
+        "Dumbbell Step Ups",
+        "DB Step-Up",
+        "Low Box Dumbbell Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-step-up-low",
+      "poster": "https://movekit.com/media/exercises/dumbbell-step-up-low/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-step-up-low/video.mp4"
+    },
+    {
+      "id": "477",
+      "slug": "eccentric-calf-lowers",
+      "name": "Eccentric Calf Lowers",
+      "aliases": [
+        "Eccentric Calf Raise",
+        "Negative Calf Raise",
+        "Slow Eccentric Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/eccentric-calf-lowers",
+      "poster": "https://movekit.com/media/exercises/eccentric-calf-lowers/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/eccentric-calf-lowers/video.mp4"
+    },
+    {
+      "id": "277",
+      "slug": "front-foot-elevated-split-squat",
+      "name": "Front-Foot-Elevated Split Squat",
+      "aliases": [
+        "FFE Split Squat",
+        "Dumbbell Front-Foot-Elevated Split Squat",
+        "Reverse Bulgarian Split Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/front-foot-elevated-split-squat",
+      "poster": "https://movekit.com/media/exercises/front-foot-elevated-split-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/front-foot-elevated-split-squat/video.mp4"
+    },
+    {
+      "id": "151",
+      "slug": "incline-push-up",
+      "name": "Incline Push Up",
+      "aliases": [
+        "Incline Pushups",
+        "Elevated-Hands Push-Up",
+        "Push-Up on a Box"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/incline-push-up",
+      "poster": "https://movekit.com/media/exercises/incline-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/incline-push-up/video.mp4"
+    },
+    {
+      "id": "488",
+      "slug": "incline-push-up-depth-jump",
+      "name": "Decline Push-Up Depth Jump",
+      "aliases": [
+        "Depth-Jump Push-Up",
+        "Plyo Depth-Jump Push-Up",
+        "Box Depth-Jump Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/incline-push-up-depth-jump",
+      "poster": "https://movekit.com/media/exercises/incline-push-up-depth-jump/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/incline-push-up-depth-jump/video.mp4"
+    },
+    {
+      "id": "516",
+      "slug": "reverse-grip-incline-push-up",
+      "name": "Incline Push-Up Reverse Grip",
+      "aliases": [
+        "Reverse-Grip Incline Pushup",
+        "Fingers-Back Incline Push-Up",
+        "Reverse-Hand Incline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
+      "poster": "https://movekit.com/media/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/reverse-grip-incline-push-up/video.mp4"
+    },
+    {
+      "id": "346",
+      "slug": "seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "aliases": [
+        "DB Seated Calf Raise",
+        "Seated Dumbbell Calf Raise",
+        "Seated Soleus Raise",
+        "Weighted Seated Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-calf-raise",
+      "poster": "https://movekit.com/media/exercises/seated-calf-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/seated-calf-raise/video.mp4"
+    },
+    {
+      "id": "575",
+      "slug": "single-leg-barbell-squat",
+      "name": "One Leg Barbell Squat",
+      "aliases": [
+        "Single-Leg Barbell Squat",
+        "One-Leg Squat with Barbell",
+        "Barbell Single-Leg Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Adductors",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-barbell-squat",
+      "poster": "https://movekit.com/media/exercises/single-leg-barbell-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-leg-barbell-squat/video.mp4"
+    },
+    {
+      "id": "360",
+      "slug": "single-leg-kettlebell-romanian-deadlift-deficit",
+      "name": "Single-Leg Kettlebell Romanian Deadlift (Deficit)",
+      "aliases": [
+        "Deficit Single-Leg RDL",
+        "Single-Leg RDL from a Low Platform",
+        "Elevated Single-Leg Kettlebell RDL",
+        "Deficit Two-Kettlebell Single-Leg RDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit",
+      "poster": "https://movekit.com/media/exercises/single-leg-kettlebell-romanian-deadlift-deficit/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4"
+    },
+    {
+      "id": "363",
+      "slug": "single-leg-step-down",
+      "name": "Single-Leg Step-Down",
+      "aliases": [
+        "Step-Down to Floor Tap",
+        "Box Step-Down with Floor Tap",
+        "Floor-Tap Step-Down"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-step-down",
+      "poster": "https://movekit.com/media/exercises/single-leg-step-down/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-leg-step-down/video.mp4"
+    },
+    {
+      "id": "370",
+      "slug": "smith-machine-calf-raise",
+      "name": "Smith Machine Calf Raise",
+      "aliases": [
+        "Smith Calf Raise",
+        "Calf Raise Under Smith Bar",
+        "Smith Machine Toe Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-calf-raise",
+      "poster": "https://movekit.com/media/exercises/smith-machine-calf-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-calf-raise/video.mp4"
+    },
+    {
+      "id": "548",
+      "slug": "step-down-to-balance",
+      "name": "Step-Down to Balance",
+      "aliases": [
+        "Balance Step-Down",
+        "Single-Leg Step-Down to Balance",
+        "Hovering Heel Step-Down"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/step-down-to-balance",
+      "poster": "https://movekit.com/media/exercises/step-down-to-balance/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/step-down-to-balance/video.mp4"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "equipment": "TRX",
+  "slug": "trx",
+  "count": 2,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "555",
+      "slug": "trx-row",
+      "name": "TRX Row",
+      "aliases": [
+        "Suspension Row",
+        "Suspension Trainer Row",
+        "Inverted TRX Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-row",
+      "poster": "https://movekit.com/media/exercises/trx-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-row/video.mp4"
+    },
+    {
+      "id": "556",
+      "slug": "trx-squat",
+      "name": "TRX Squat",
+      "aliases": [
+        "Suspension Squat",
+        "Suspension Trainer Squat",
+        "TRX Assisted Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-squat",
+      "poster": "https://movekit.com/media/exercises/trx-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-squat/video.mp4"
+    }
+  ]
+}

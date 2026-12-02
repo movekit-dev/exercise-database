@@ -1,0 +1,2328 @@
+{
+  "equipment": "Machine",
+  "slug": "machine",
+  "count": 70,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "207",
+      "slug": "arc-trainer",
+      "name": "Arc Trainer",
+      "aliases": [
+        "Arc Machine",
+        "Cybex Arc Trainer",
+        "Standing Arc Trainer",
+        "Arc Trainer Machine"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/arc-trainer",
+      "poster": "https://movekit.com/media/exercises/arc-trainer/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/arc-trainer/video.mp4"
+    },
+    {
+      "id": "209",
+      "slug": "assault-bike",
+      "name": "Assault Bike",
+      "aliases": [
+        "Air Bike",
+        "Fan Bike",
+        "Echo Bike",
+        "Air Assault Bike"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/assault-bike",
+      "poster": "https://movekit.com/media/exercises/assault-bike/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/assault-bike/video.mp4"
+    },
+    {
+      "id": "227",
+      "slug": "belt-squat",
+      "name": "Belt Squat",
+      "aliases": [
+        "Hip Belt Squat",
+        "Belt Squat Machine"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/belt-squat",
+      "poster": "https://movekit.com/media/exercises/belt-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/belt-squat/video.mp4"
+    },
+    {
+      "id": "242",
+      "slug": "cable-single-leg-laying-leg-curl",
+      "name": "Machine Single Leg Lying Leg Curl",
+      "aliases": [
+        "Single-Leg Lying Machine Leg Curl",
+        "Single-Leg Machine Leg Curl",
+        "Unilateral Lying Machine Leg Curl",
+        "Prone Single-Leg Machine Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 11.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-single-leg-laying-leg-curl",
+      "poster": "https://movekit.com/media/exercises/cable-single-leg-laying-leg-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-single-leg-laying-leg-curl/video.mp4"
+    },
+    {
+      "id": "246",
+      "slug": "chest-supported-t-bar-row",
+      "name": "Chest-Supported T-Bar Row",
+      "aliases": [
+        "Prone T-Bar Row",
+        "Lying T-Bar Row",
+        "Chest-Supported T-Bar Row Machine"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/chest-supported-t-bar-row",
+      "poster": "https://movekit.com/media/exercises/chest-supported-t-bar-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/chest-supported-t-bar-row/video.mp4"
+    },
+    {
+      "id": "259",
+      "slug": "decline-machine-chest-press",
+      "name": "Decline Machine Chest Press",
+      "aliases": [
+        "Decline Chest Press Machine",
+        "Machine Decline Press",
+        "Decline Chest Machine",
+        "Seated Decline Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/decline-machine-chest-press",
+      "poster": "https://movekit.com/media/exercises/decline-machine-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/decline-machine-chest-press/video.mp4"
+    },
+    {
+      "id": "273",
+      "slug": "elliptical",
+      "name": "Elliptical",
+      "aliases": [
+        "Elliptical Trainer",
+        "Elliptical Machine",
+        "Stationary Elliptical"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.97,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/elliptical",
+      "poster": "https://movekit.com/media/exercises/elliptical/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/elliptical/video.mp4"
+    },
+    {
+      "id": "281",
+      "slug": "glute-kickback-machine",
+      "name": "Glute Kickback Machine",
+      "aliases": [
+        "Kneeling Machine Glute Kickback",
+        "Machine Glute Kickback",
+        "Kneeling Glute Kickback Machine",
+        "Glute Kickback Station"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/glute-kickback-machine",
+      "poster": "https://movekit.com/media/exercises/glute-kickback-machine/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/glute-kickback-machine/video.mp4"
+    },
+    {
+      "id": "282",
+      "slug": "hammer-strength-high-row",
+      "name": "Hammer Strength High Row",
+      "aliases": [
+        "HS High Row",
+        "High Row Machine",
+        "Plate-Loaded High Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/hammer-strength-high-row",
+      "poster": "https://movekit.com/media/exercises/hammer-strength-high-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hammer-strength-high-row/video.mp4"
+    },
+    {
+      "id": "283",
+      "slug": "hammer-strength-iso-lateral-row",
+      "name": "Hammer Strength Iso-Lateral Row",
+      "aliases": [
+        "HS Iso-Lateral Row",
+        "Iso-Lateral Row Machine",
+        "Plate-Loaded Iso-Lateral Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-row",
+      "poster": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-row/video.mp4"
+    },
+    {
+      "id": "291",
+      "slug": "horizontal-leg-press-calf-press",
+      "name": "Calf Press",
+      "aliases": [
+        "Horizontal Leg Press Calf Press",
+        "Horizontal Calf Press",
+        "Leg Press Toe Press"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.14,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/horizontal-leg-press-calf-press",
+      "poster": "https://movekit.com/media/exercises/horizontal-leg-press-calf-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/horizontal-leg-press-calf-press/video.mp4"
+    },
+    {
+      "id": "292",
+      "slug": "incline-machine-chest-press",
+      "name": "Incline Machine Chest Press",
+      "aliases": [
+        "Incline Chest Press Machine",
+        "Machine Incline Press",
+        "Incline Chest Machine",
+        "Seated Incline Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/incline-machine-chest-press",
+      "poster": "https://movekit.com/media/exercises/incline-machine-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/incline-machine-chest-press/video.mp4"
+    },
+    {
+      "id": "293",
+      "slug": "incline-treadmill-walk",
+      "name": "Incline Treadmill Walk",
+      "aliases": [
+        "Treadmill Incline Walk",
+        "Uphill Treadmill Walk",
+        "Incline Walking"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/incline-treadmill-walk",
+      "poster": "https://movekit.com/media/exercises/incline-treadmill-walk/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/incline-treadmill-walk/video.mp4"
+    },
+    {
+      "id": "294",
+      "slug": "indoor-cycling-spin",
+      "name": "Indoor Cycling (Spin Bike)",
+      "aliases": [
+        "Spin Bike",
+        "Spin Class",
+        "Indoor Cycling",
+        "Stationary Spin Bike"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/indoor-cycling-spin",
+      "poster": "https://movekit.com/media/exercises/indoor-cycling-spin/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/indoor-cycling-spin/video.mp4"
+    },
+    {
+      "id": "581",
+      "slug": "leg-press-calf-raise",
+      "name": "Leg Press Calf Raise",
+      "aliases": [
+        "Leg Press Calf Raises",
+        "Calf Raise in the Leg Press"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/leg-press-calf-raise",
+      "poster": "https://movekit.com/media/exercises/leg-press-calf-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/leg-press-calf-raise/video.mp4"
+    },
+    {
+      "id": "496",
+      "slug": "lever-lateral-wide-pulldown",
+      "name": "Lever Lateral Wide Pulldown",
+      "aliases": [
+        "Lever Wide Pulldown",
+        "Plate-Loaded Wide Pulldown",
+        "Iso-Lateral Wide Pulldown",
+        "Wide Grip Lever Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 2.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/lever-lateral-wide-pulldown",
+      "poster": "https://movekit.com/media/exercises/lever-lateral-wide-pulldown/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/lever-lateral-wide-pulldown/video.mp4"
+    },
+    {
+      "id": "305",
+      "slug": "long-run",
+      "name": "Long Run",
+      "aliases": [
+        "Long Slow Run",
+        "LSD Run",
+        "Endurance Run",
+        "Base Run"
+      ],
+      "primaryMuscles": [
+        "Calves",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/long-run",
+      "poster": "https://movekit.com/media/exercises/long-run/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/long-run/video.mp4"
+    },
+    {
+      "id": "306",
+      "slug": "lying-leg-curl",
+      "name": "Lying Leg Curl",
+      "aliases": [
+        "Prone Leg Curl",
+        "Lying Hamstring Curl",
+        "Prone Leg Curl Machine"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/lying-leg-curl",
+      "poster": "https://movekit.com/media/exercises/lying-leg-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/lying-leg-curl/video.mp4"
+    },
+    {
+      "id": "307",
+      "slug": "machine-assisted-pull-up",
+      "name": "Machine Assisted Pull Up",
+      "aliases": [
+        "Assisted Pull-Up Machine",
+        "Gravitron",
+        "Counterweight Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-assisted-pull-up",
+      "poster": "https://movekit.com/media/exercises/machine-assisted-pull-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-assisted-pull-up/video.mp4"
+    },
+    {
+      "id": "502",
+      "slug": "machine-back-extension",
+      "name": "Machine Back Extension",
+      "aliases": [
+        "Selectorized Seated Back Extension",
+        "Seated Back Extension Machine",
+        "Selectorized Back Extension",
+        "Back Extension Machine"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-back-extension",
+      "poster": "https://movekit.com/media/exercises/machine-back-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-back-extension/video.mp4"
+    },
+    {
+      "id": "180",
+      "slug": "machine-chest-press",
+      "name": "Machine Chest Press",
+      "aliases": [
+        "Chest Press Machine",
+        "Selectorized Chest Press",
+        "Flat Machine Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-chest-press",
+      "poster": "https://movekit.com/media/exercises/machine-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-chest-press/video.mp4"
+    },
+    {
+      "id": "181",
+      "slug": "machine-crunch",
+      "name": "Machine Crunch",
+      "aliases": [
+        "Ab Crunch Machine",
+        "Seated Crunch Machine",
+        "Abdominal Crunch Machine",
+        "Crunch Machine"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-crunch",
+      "poster": "https://movekit.com/media/exercises/machine-crunch/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-crunch/video.mp4"
+    },
+    {
+      "id": "182",
+      "slug": "machine-dips",
+      "name": "Machine Dips",
+      "aliases": [
+        "Seated Dip Press Machine",
+        "Seated Dip Machine",
+        "Dip Machine",
+        "Selectorized Seated Dip Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-dips",
+      "poster": "https://movekit.com/media/exercises/machine-dips/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-dips/video.mp4"
+    },
+    {
+      "id": "187",
+      "slug": "machine-front-military-press",
+      "name": "Machine Plate Loaded Front Military Press",
+      "aliases": [
+        "Machine Front Military Press",
+        "Plate-Loaded Shoulder Press Machine",
+        "Plate-Loaded Machine Military Press",
+        "Plate-Loaded Overhead Press Machine"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-front-military-press",
+      "poster": "https://movekit.com/media/exercises/machine-front-military-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-front-military-press/video.mp4"
+    },
+    {
+      "id": "503",
+      "slug": "machine-goblet-sissy-squat",
+      "name": "Machine Goblet Sissy Squat",
+      "aliases": [
+        "Weighted Sissy Squat",
+        "Loaded Sissy Squat",
+        "Dumbbell Sissy Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Machine",
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-goblet-sissy-squat",
+      "poster": "https://movekit.com/media/exercises/machine-goblet-sissy-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-goblet-sissy-squat/video.mp4"
+    },
+    {
+      "id": "308",
+      "slug": "machine-hack-squat",
+      "name": "Machine Hack Squat",
+      "aliases": [
+        "Hack Squat",
+        "Hack Squat Machine",
+        "Sled Hack Squat",
+        "45-Degree Hack Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core",
+        "Adductors"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-hack-squat",
+      "poster": "https://movekit.com/media/exercises/machine-hack-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-hack-squat/video.mp4"
+    },
+    {
+      "id": "309",
+      "slug": "machine-hip-abduction",
+      "name": "Machine Hip Abduction",
+      "aliases": [
+        "Hip Abduction Machine",
+        "Abductor Machine",
+        "Seated Hip Abduction",
+        "Outer Thigh Machine"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-hip-abduction",
+      "poster": "https://movekit.com/media/exercises/machine-hip-abduction/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-hip-abduction/video.mp4"
+    },
+    {
+      "id": "310",
+      "slug": "machine-hip-adduction",
+      "name": "Machine Hip Adduction",
+      "aliases": [
+        "Hip Adduction",
+        "Leg Adduction Machine",
+        "Adductor Machine",
+        "Inner Thigh Machine"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-hip-adduction",
+      "poster": "https://movekit.com/media/exercises/machine-hip-adduction/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-hip-adduction/video.mp4"
+    },
+    {
+      "id": "311",
+      "slug": "machine-hip-thrust",
+      "name": "Machine Hip Thrust",
+      "aliases": [
+        "Hip Thrust Machine",
+        "Seated Hip Thrust Machine",
+        "Glute Bridge Machine"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Adductors",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-hip-thrust",
+      "poster": "https://movekit.com/media/exercises/machine-hip-thrust/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-hip-thrust/video.mp4"
+    },
+    {
+      "id": "312",
+      "slug": "machine-horizontal-leg-press",
+      "name": "Machine Horizontal Leg Press",
+      "aliases": [
+        "Horizontal Leg Press",
+        "Seated Horizontal Leg Press",
+        "Horizontal Leg Press Machine"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-horizontal-leg-press",
+      "poster": "https://movekit.com/media/exercises/machine-horizontal-leg-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-horizontal-leg-press/video.mp4"
+    },
+    {
+      "id": "313",
+      "slug": "machine-lat-pullover",
+      "name": "Machine Lat Pullover",
+      "aliases": [
+        "Pullover Machine",
+        "Nautilus Pullover",
+        "Machine Pullover"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Biceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-lat-pullover",
+      "poster": "https://movekit.com/media/exercises/machine-lat-pullover/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-lat-pullover/video.mp4"
+    },
+    {
+      "id": "314",
+      "slug": "machine-lateral-raise",
+      "name": "Machine Lateral Raise",
+      "aliases": [
+        "Lateral Machine Raise",
+        "Lateral Raise Machine",
+        "Standing Lateral Raise Machine",
+        "Side Delt Machine"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-lateral-raise",
+      "poster": "https://movekit.com/media/exercises/machine-lateral-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-lateral-raise/video.mp4"
+    },
+    {
+      "id": "183",
+      "slug": "machine-leg-extension",
+      "name": "Machine Leg Extension",
+      "aliases": [
+        "Leg Extension Machine",
+        "Quad Extension Machine",
+        "Knee Extension Machine",
+        "Selectorized Leg Extension"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-leg-extension",
+      "poster": "https://movekit.com/media/exercises/machine-leg-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-leg-extension/video.mp4"
+    },
+    {
+      "id": "184",
+      "slug": "machine-leg-press",
+      "name": "Machine Leg Press",
+      "aliases": [
+        "45-Degree Leg Press",
+        "45-Degree Leg Press Machine",
+        "Angled Leg Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-leg-press",
+      "poster": "https://movekit.com/media/exercises/machine-leg-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-leg-press/video.mp4"
+    },
+    {
+      "id": "185",
+      "slug": "machine-neutral-row",
+      "name": "Machine Neutral Row",
+      "aliases": [
+        "Neutral Grip Row Machine",
+        "Hammer Grip Row Machine",
+        "Machine Row Neutral Grip"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-neutral-row",
+      "poster": "https://movekit.com/media/exercises/machine-neutral-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-neutral-row/video.mp4"
+    },
+    {
+      "id": "186",
+      "slug": "machine-pec-fly",
+      "name": "Machine Pec Fly",
+      "aliases": [
+        "Pec Deck",
+        "Pec Deck Machine",
+        "Chest Fly Machine",
+        "Machine Chest Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-pec-fly",
+      "poster": "https://movekit.com/media/exercises/machine-pec-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-pec-fly/video.mp4"
+    },
+    {
+      "id": "188",
+      "slug": "machine-plate-loaded-leg-extension",
+      "name": "Machine Plate Loaded Leg Extension",
+      "aliases": [
+        "Plate-Loaded Leg Extension",
+        "Plate Loaded Quad Extension",
+        "Free Weight Leg Extension Machine"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-plate-loaded-leg-extension",
+      "poster": "https://movekit.com/media/exercises/machine-plate-loaded-leg-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-plate-loaded-leg-extension/video.mp4"
+    },
+    {
+      "id": "189",
+      "slug": "machine-plate-loaded-t-bar-row",
+      "name": "Machine Plate Loaded T Bar Row",
+      "aliases": [
+        "Standing T-Bar Row",
+        "Free-Standing T-Bar Row",
+        "Standing Plate-Loaded T-Bar Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-plate-loaded-t-bar-row",
+      "poster": "https://movekit.com/media/exercises/machine-plate-loaded-t-bar-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-plate-loaded-t-bar-row/video.mp4"
+    },
+    {
+      "id": "315",
+      "slug": "machine-preacher-curl",
+      "name": "Machine Preacher Curl",
+      "aliases": [
+        "Machine Seated Plate Loaded Preacher Curl",
+        "Preacher Curl Machine",
+        "Plate-Loaded Preacher Curl",
+        "Seated Machine Preacher Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-preacher-curl",
+      "poster": "https://movekit.com/media/exercises/machine-preacher-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-preacher-curl/video.mp4"
+    },
+    {
+      "id": "316",
+      "slug": "machine-tricep-extension",
+      "name": "Machine Tricep Extension",
+      "aliases": [
+        "Tricep Extension Machine",
+        "Triceps Extension Machine",
+        "Seated Tricep Machine"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-tricep-extension",
+      "poster": "https://movekit.com/media/exercises/machine-tricep-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-tricep-extension/video.mp4"
+    },
+    {
+      "id": "192",
+      "slug": "machine-underhand-row",
+      "name": "Machine Underhand Row",
+      "aliases": [
+        "Underhand Grip Row Machine",
+        "Supinated Row Machine",
+        "Reverse Grip Row Machine"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-underhand-row",
+      "poster": "https://movekit.com/media/exercises/machine-underhand-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-underhand-row/video.mp4"
+    },
+    {
+      "id": "328",
+      "slug": "pendulum-squat-v-squat",
+      "name": "Pendulum Squat",
+      "aliases": [
+        "Pendulum Squat Machine",
+        "Plate-Loaded Pendulum Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/pendulum-squat-v-squat",
+      "poster": "https://movekit.com/media/exercises/pendulum-squat-v-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/pendulum-squat-v-squat/video.mp4"
+    },
+    {
+      "id": "336",
+      "slug": "reverse-hack-squat",
+      "name": "Reverse Hack Squat",
+      "aliases": [
+        "Reverse Hack",
+        "Facing Hack Squat Machine",
+        "Glute-Focused Hack Squat"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-hack-squat",
+      "poster": "https://movekit.com/media/exercises/reverse-hack-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/reverse-hack-squat/video.mp4"
+    },
+    {
+      "id": "338",
+      "slug": "reverse-pec-deck",
+      "name": "Reverse Pec Deck",
+      "aliases": [
+        "Rear Delt Fly Machine",
+        "Reverse Fly Machine",
+        "Rear Delt Machine",
+        "Pec Deck Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-pec-deck",
+      "poster": "https://movekit.com/media/exercises/reverse-pec-deck/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/reverse-pec-deck/video.mp4"
+    },
+    {
+      "id": "340",
+      "slug": "rowing-intervals",
+      "name": "Rowing Intervals",
+      "aliases": [
+        "Erg Intervals",
+        "Row Intervals",
+        "Interval Rowing",
+        "Rowing HIIT"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Biceps",
+        "Shoulders",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/rowing-intervals",
+      "poster": "https://movekit.com/media/exercises/rowing-intervals/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/rowing-intervals/video.mp4"
+    },
+    {
+      "id": "341",
+      "slug": "rowing-machine-steady-state",
+      "name": "Steady-State Rowing Machine",
+      "aliases": [
+        "Steady State Row",
+        "Steady State Rowing",
+        "Base Pace Row",
+        "Aerobic Row"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/rowing-machine-steady-state",
+      "poster": "https://movekit.com/media/exercises/rowing-machine-steady-state/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/rowing-machine-steady-state/video.mp4"
+    },
+    {
+      "id": "342",
+      "slug": "rowing-sprint",
+      "name": "Rowing Sprint",
+      "aliases": [
+        "Erg Sprint",
+        "Sprint Row",
+        "All-Out Row",
+        "Max Effort Row"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/rowing-sprint",
+      "poster": "https://movekit.com/media/exercises/rowing-sprint/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/rowing-sprint/video.mp4"
+    },
+    {
+      "id": "348",
+      "slug": "seated-leg-curl",
+      "name": "Seated Leg Curl",
+      "aliases": [
+        "Seated Hamstring Curl",
+        "Seated Leg Curl Machine",
+        "Seated Knee Flexion Machine"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-leg-curl",
+      "poster": "https://movekit.com/media/exercises/seated-leg-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/seated-leg-curl/video.mp4"
+    },
+    {
+      "id": "526",
+      "slug": "selectorized-overhead-press-machine",
+      "name": "Selectorized Overhead Press Machine",
+      "aliases": [
+        "Selectorized Shoulder Press",
+        "Pin-Loaded Shoulder Press",
+        "Selectorized Shoulder Press Machine"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.96,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/selectorized-overhead-press-machine",
+      "poster": "https://movekit.com/media/exercises/selectorized-overhead-press-machine/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/selectorized-overhead-press-machine/video.mp4"
+    },
+    {
+      "id": "527",
+      "slug": "selectorized-torso-rotation-machine",
+      "name": "Selectorized Torso Rotation Machine",
+      "aliases": [
+        "Rotary Torso Machine",
+        "Torso Rotation Machine",
+        "Oblique Rotation Machine",
+        "Twist Machine"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/selectorized-torso-rotation-machine",
+      "poster": "https://movekit.com/media/exercises/selectorized-torso-rotation-machine/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/selectorized-torso-rotation-machine/video.mp4"
+    },
+    {
+      "id": "361",
+      "slug": "single-leg-press",
+      "name": "Single-Leg Press",
+      "aliases": [
+        "Single Leg Leg Press",
+        "Unilateral Leg Press",
+        "One-Leg Press Machine",
+        "Single-Leg Machine Press"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-press",
+      "poster": "https://movekit.com/media/exercises/single-leg-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-leg-press/video.mp4"
+    },
+    {
+      "id": "364",
+      "slug": "sissy-squat",
+      "name": "Sissy Squat",
+      "aliases": [
+        "Sissy Squats",
+        "Bodyweight Sissy Squat",
+        "Machine Sissy Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/sissy-squat",
+      "poster": "https://movekit.com/media/exercises/sissy-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/sissy-squat/video.mp4"
+    },
+    {
+      "id": "365",
+      "slug": "ski-erg",
+      "name": "Ski Erg",
+      "aliases": [
+        "SkiErg",
+        "Ski Ergometer",
+        "Nordic Ski Machine"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Chest",
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ski-erg",
+      "poster": "https://movekit.com/media/exercises/ski-erg/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/ski-erg/video.mp4"
+    },
+    {
+      "id": "368",
+      "slug": "smith-machine-bench-press",
+      "name": "Smith Machine Bench Press",
+      "aliases": [
+        "Smith Bench Press",
+        "Smith Machine Flat Bench",
+        "Guided Barbell Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-bench-press",
+      "poster": "https://movekit.com/media/exercises/smith-machine-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-bench-press/video.mp4"
+    },
+    {
+      "id": "369",
+      "slug": "smith-machine-bent-over-row",
+      "name": "Smith Machine Bent-Over Row",
+      "aliases": [
+        "Smith Bent-Over Row",
+        "Smith Machine Row",
+        "Guided Bent-Over Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-bent-over-row",
+      "poster": "https://movekit.com/media/exercises/smith-machine-bent-over-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-bent-over-row/video.mp4"
+    },
+    {
+      "id": "370",
+      "slug": "smith-machine-calf-raise",
+      "name": "Smith Machine Calf Raise",
+      "aliases": [
+        "Smith Calf Raise",
+        "Calf Raise Under Smith Bar",
+        "Smith Machine Toe Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-calf-raise",
+      "poster": "https://movekit.com/media/exercises/smith-machine-calf-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-calf-raise/video.mp4"
+    },
+    {
+      "id": "200",
+      "slug": "smith-machine-close-grip-bench-press",
+      "name": "Smith Machine Close Grip Bench Press",
+      "aliases": [
+        "Smith Close-Grip Bench",
+        "Smith Machine Narrow Grip Press",
+        "Guided Close-Grip Bench Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-close-grip-bench-press",
+      "poster": "https://movekit.com/media/exercises/smith-machine-close-grip-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-close-grip-bench-press/video.mp4"
+    },
+    {
+      "id": "539",
+      "slug": "smith-machine-decline-bench-press",
+      "name": "Smith Machine Decline Bench Press",
+      "aliases": [
+        "Smith Decline Bench",
+        "Smith Machine Decline Press",
+        "Guided Decline Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-decline-bench-press",
+      "poster": "https://movekit.com/media/exercises/smith-machine-decline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-decline-bench-press/video.mp4"
+    },
+    {
+      "id": "371",
+      "slug": "smith-machine-front-squat",
+      "name": "Smith Machine Front Squat",
+      "aliases": [
+        "Smith Front Squat",
+        "Smith Machine Front Rack Squat",
+        "Guided Front Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves",
+        "Adductors"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-front-squat",
+      "poster": "https://movekit.com/media/exercises/smith-machine-front-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-front-squat/video.mp4"
+    },
+    {
+      "id": "201",
+      "slug": "smith-machine-incline-bench-press",
+      "name": "Smith Machine Incline Bench Press",
+      "aliases": [
+        "Smith Incline Bench Press",
+        "Smith Machine Incline Press",
+        "Guided Incline Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-incline-bench-press",
+      "poster": "https://movekit.com/media/exercises/smith-machine-incline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "540",
+      "slug": "smith-machine-overhead-press",
+      "name": "Smith Machine Overhead Press",
+      "aliases": [
+        "Smith Machine Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-overhead-press",
+      "poster": "https://movekit.com/media/exercises/smith-machine-overhead-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-overhead-press/video.mp4"
+    },
+    {
+      "id": "372",
+      "slug": "smith-machine-seated-overhead-press",
+      "name": "Smith Machine Seated Overhead Press",
+      "aliases": [
+        "Seated Smith OHP",
+        "Smith Machine Seated Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-seated-overhead-press",
+      "poster": "https://movekit.com/media/exercises/smith-machine-seated-overhead-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-seated-overhead-press/video.mp4"
+    },
+    {
+      "id": "373",
+      "slug": "smith-machine-squat",
+      "name": "Smith Machine Squat",
+      "aliases": [
+        "Smith Squat",
+        "Guided Back Squat",
+        "Smith Machine Back Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-squat",
+      "poster": "https://movekit.com/media/exercises/smith-machine-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-squat/video.mp4"
+    },
+    {
+      "id": "202",
+      "slug": "smith-machine-standing-shrugs",
+      "name": "Smith Machine Standing Shrugs",
+      "aliases": [
+        "Smith Machine Shrugs",
+        "Smith Shrug",
+        "Guided Barbell Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-standing-shrugs",
+      "poster": "https://movekit.com/media/exercises/smith-machine-standing-shrugs/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-standing-shrugs/video.mp4"
+    },
+    {
+      "id": "203",
+      "slug": "smith-machine-sumo-romanian-deadlift",
+      "name": "Smith Machine Sumo Romanian Deadlift",
+      "aliases": [
+        "Smith Sumo RDL",
+        "Smith Machine Sumo RDL",
+        "Guided Sumo Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-sumo-romanian-deadlift",
+      "poster": "https://movekit.com/media/exercises/smith-machine-sumo-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-sumo-romanian-deadlift/video.mp4"
+    },
+    {
+      "id": "381",
+      "slug": "stair-climber",
+      "name": "Stair Climber",
+      "aliases": [
+        "Stepmill",
+        "StairMaster",
+        "Stair Machine",
+        "Stair Mill"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/stair-climber",
+      "poster": "https://movekit.com/media/exercises/stair-climber/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/stair-climber/video.mp4"
+    },
+    {
+      "id": "383",
+      "slug": "standing-calf-raise-machine",
+      "name": "Standing Calf Raise (Machine)",
+      "aliases": [
+        "Machine Standing Calf Raise",
+        "Machine Standing Calf Raises",
+        "Standing Calf Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-calf-raise-machine",
+      "poster": "https://movekit.com/media/exercises/standing-calf-raise-machine/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/standing-calf-raise-machine/video.mp4"
+    },
+    {
+      "id": "390",
+      "slug": "tempo-run",
+      "name": "Tempo Run",
+      "aliases": [
+        "Threshold Run",
+        "Lactate Threshold Run",
+        "Tempo Pace Run"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/tempo-run",
+      "poster": "https://movekit.com/media/exercises/tempo-run/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/tempo-run/video.mp4"
+    },
+    {
+      "id": "397",
+      "slug": "treadmill-run",
+      "name": "Treadmill Run",
+      "aliases": [
+        "Treadmill Running",
+        "Indoor Run",
+        "Treadmill Jog"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/treadmill-run",
+      "poster": "https://movekit.com/media/exercises/treadmill-run/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/treadmill-run/video.mp4"
+    },
+    {
+      "id": "400",
+      "slug": "versaclimber",
+      "name": "VersaClimber",
+      "aliases": [
+        "Vertical Climber",
+        "Versa Climber",
+        "VersaClimber Machine"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Calves",
+        "Biceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/versaclimber",
+      "poster": "https://movekit.com/media/exercises/versaclimber/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/versaclimber/video.mp4"
+    }
+  ]
+}

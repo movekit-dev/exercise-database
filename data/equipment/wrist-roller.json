@@ -1,0 +1,44 @@
+{
+  "equipment": "Wrist Roller",
+  "slug": "wrist-roller",
+  "count": 1,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "408",
+      "slug": "wrist-roller",
+      "name": "Wrist Roller",
+      "aliases": [
+        "Forearm Roller",
+        "Rope and Plate Roller",
+        "Wrist Roller Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Wrist Roller",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.68,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/wrist-roller",
+      "poster": "https://movekit.com/media/exercises/wrist-roller/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/wrist-roller/video.mp4"
+    }
+  ]
+}

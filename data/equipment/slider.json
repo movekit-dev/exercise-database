@@ -1,0 +1,47 @@
+{
+  "equipment": "Slider",
+  "slug": "slider",
+  "count": 1,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "538",
+      "slug": "slider-leg-curl",
+      "name": "Slider Leg Curl",
+      "aliases": [
+        "Single-Leg Slider Leg Curl",
+        "Single-Leg Slider Hamstring Curl",
+        "Single-Leg Slider Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/slider-leg-curl",
+      "poster": "https://movekit.com/media/exercises/slider-leg-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/slider-leg-curl/video.mp4"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "equipment": "Medicine Ball",
+  "slug": "medicine-ball",
+  "count": 2,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "572",
+      "slug": "medicine-ball-throw",
+      "name": "MB Throw",
+      "aliases": [
+        "Medicine Ball Throw",
+        "Overhead Medicine Ball Throw",
+        "Med Ball Throw",
+        "Overhead MB Throw"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/medicine-ball-throw",
+      "poster": "https://movekit.com/media/exercises/medicine-ball-throw/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/medicine-ball-throw/video.mp4"
+    },
+    {
+      "id": "401",
+      "slug": "wall-ball",
+      "name": "Wall Ball",
+      "aliases": [
+        "Wall Ball Shot",
+        "Wall Ball Shots",
+        "WB Shot"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Triceps",
+        "Calves"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-ball",
+      "poster": "https://movekit.com/media/exercises/wall-ball/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/wall-ball/video.mp4"
+    }
+  ]
+}

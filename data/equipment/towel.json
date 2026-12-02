@@ -1,0 +1,185 @@
+{
+  "equipment": "Towel",
+  "slug": "towel",
+  "count": 5,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "505",
+      "slug": "open-book-rotation",
+      "name": "Open Book Rotation",
+      "aliases": [
+        "Side-Lying Thoracic Rotation",
+        "Open Book Stretch",
+        "Open Book Rotation Stretch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/open-book-rotation",
+      "poster": "https://movekit.com/media/exercises/open-book-rotation/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/open-book-rotation/video.mp4"
+    },
+    {
+      "id": "506",
+      "slug": "open-book-rotations",
+      "name": "Open Book Rotations",
+      "aliases": [
+        "Open Book Thoracic Rotation",
+        "Towel-Supported Open Book Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/open-book-rotations",
+      "poster": "https://movekit.com/media/exercises/open-book-rotations/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/open-book-rotations/video.mp4"
+    },
+    {
+      "id": "552",
+      "slug": "towel-doorframe-row",
+      "name": "Towel Doorframe Row",
+      "aliases": [
+        "Doorway Row",
+        "Towel Row",
+        "Door Row",
+        "Towel Door Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Towel",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/towel-doorframe-row",
+      "poster": "https://movekit.com/media/exercises/towel-doorframe-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/towel-doorframe-row/video.mp4"
+    },
+    {
+      "id": "553",
+      "slug": "towel-isometric-curls",
+      "name": "Towel Isometric Curls",
+      "aliases": [
+        "Isometric Towel Curl",
+        "Towel Bicep Curl",
+        "Seated Towel Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/towel-isometric-curls",
+      "poster": "https://movekit.com/media/exercises/towel-isometric-curls/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/towel-isometric-curls/video.mp4"
+    },
+    {
+      "id": "393",
+      "slug": "towel-slide-leg-curl",
+      "name": "Towel Slide Leg Curl",
+      "aliases": [
+        "Towel Hamstring Curl",
+        "Supine Towel Leg Curl",
+        "Heel Slide Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/towel-slide-leg-curl",
+      "poster": "https://movekit.com/media/exercises/towel-slide-leg-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/towel-slide-leg-curl/video.mp4"
+    }
+  ]
+}

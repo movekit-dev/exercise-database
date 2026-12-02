@@ -1,0 +1,45 @@
+{
+  "equipment": "Dowel",
+  "slug": "dowel",
+  "count": 1,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "443",
+      "slug": "broomstick-pass-throughs",
+      "name": "Broomstick Pass-Throughs",
+      "aliases": [
+        "PVC Pass-Throughs",
+        "Dowel Shoulder Pass-Throughs",
+        "Dowel Pass-Throughs"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Dowel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/broomstick-pass-throughs",
+      "poster": "https://movekit.com/media/exercises/broomstick-pass-throughs/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/broomstick-pass-throughs/video.mp4"
+    }
+  ]
+}

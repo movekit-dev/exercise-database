@@ -1,0 +1,2248 @@
+{
+  "muscle": "Chest",
+  "slug": "chest",
+  "count": 64,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "416",
+      "slug": "archer-push-up",
+      "name": "Archer Push-Up",
+      "aliases": [
+        "Archer Push-Ups",
+        "Archer-Style Push-Up",
+        "Archer Press-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/archer-push-up",
+      "poster": "https://movekit.com/media/exercises/archer-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/archer-push-up/video.mp4"
+    },
+    {
+      "id": "19",
+      "slug": "barbell-bench-press",
+      "name": "Barbell Bench Press",
+      "aliases": [
+        "Bench Press",
+        "BB Bench Press",
+        "Flat Barbell Bench Press",
+        "Flat Barbell Chest Press",
+        "Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bench-press",
+      "poster": "https://movekit.com/media/exercises/barbell-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-bench-press/video.mp4"
+    },
+    {
+      "id": "220",
+      "slug": "barbell-floor-press",
+      "name": "Barbell Floor Press",
+      "aliases": [
+        "BB Floor Press",
+        "Barbell Floor Bench Press",
+        "Floor Barbell Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.83,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-floor-press",
+      "poster": "https://movekit.com/media/exercises/barbell-floor-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-floor-press/video.mp4"
+    },
+    {
+      "id": "27",
+      "slug": "barbell-high-incline-bench-press",
+      "name": "Barbell High Incline Bench Press",
+      "aliases": [
+        "Steep Incline Barbell Bench Press",
+        "High-Incline Barbell Press",
+        "60-Degree Incline Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-high-incline-bench-press",
+      "poster": "https://movekit.com/media/exercises/barbell-high-incline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-high-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "28",
+      "slug": "barbell-incline-bench-press",
+      "name": "Barbell Incline Bench Press",
+      "aliases": [
+        "Incline Bench Press",
+        "Incline Barbell Press",
+        "Incline BB Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-incline-bench-press",
+      "poster": "https://movekit.com/media/exercises/barbell-incline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "50",
+      "slug": "bodyweight-elevated-push-up",
+      "name": "Bodyweight Elevated Push Up",
+      "aliases": [
+        "Hands-Elevated Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-elevated-push-up",
+      "poster": "https://movekit.com/media/exercises/bodyweight-elevated-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bodyweight-elevated-push-up/video.mp4"
+    },
+    {
+      "id": "52",
+      "slug": "bodyweight-knee-push-ups",
+      "name": "Bodyweight Knee Push Ups",
+      "aliases": [
+        "Knee Push-Up",
+        "Knee Pushups",
+        "Modified Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-knee-push-ups",
+      "poster": "https://movekit.com/media/exercises/bodyweight-knee-push-ups/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bodyweight-knee-push-ups/video.mp4"
+    },
+    {
+      "id": "229",
+      "slug": "breaststroke-swim",
+      "name": "Breaststroke Swim",
+      "aliases": [
+        "Breaststroke",
+        "Breast Stroke",
+        "Swimming Breaststroke"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Hamstrings",
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/breaststroke-swim",
+      "poster": "https://movekit.com/media/exercises/breaststroke-swim/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/breaststroke-swim/video.mp4"
+    },
+    {
+      "id": "59",
+      "slug": "burpee",
+      "name": "Burpee",
+      "aliases": [
+        "Burpees",
+        "No-Jump Burpee",
+        "Squat Thrust Burpee"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/burpee",
+      "poster": "https://movekit.com/media/exercises/burpee/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/burpee/video.mp4"
+    },
+    {
+      "id": "230",
+      "slug": "butterfly-swim",
+      "name": "Butterfly Swim",
+      "aliases": [
+        "Butterfly",
+        "Butterfly Stroke",
+        "Swimming Butterfly"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/butterfly-swim",
+      "poster": "https://movekit.com/media/exercises/butterfly-swim/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/butterfly-swim/video.mp4"
+    },
+    {
+      "id": "64",
+      "slug": "cable-bench-chest-fly",
+      "name": "Cable Bench Chest Fly",
+      "aliases": [
+        "Bench Cable Fly",
+        "Flat Bench Cable Fly",
+        "Seated Cable Chest Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bench-chest-fly",
+      "poster": "https://movekit.com/media/exercises/cable-bench-chest-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-bench-chest-fly/video.mp4"
+    },
+    {
+      "id": "65",
+      "slug": "cable-bench-press",
+      "name": "Cable Bench Press",
+      "aliases": [
+        "Bench Cable Press",
+        "Seated Cable Chest Press",
+        "Seated Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bench-press",
+      "poster": "https://movekit.com/media/exercises/cable-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-bench-press/video.mp4"
+    },
+    {
+      "id": "67",
+      "slug": "cable-chest-press",
+      "name": "Cable Chest Press",
+      "aliases": [
+        "Standing Cable Chest Press",
+        "Standing Cable Press",
+        "Upright Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-chest-press",
+      "poster": "https://movekit.com/media/exercises/cable-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-chest-press/video.mp4"
+    },
+    {
+      "id": "68",
+      "slug": "cable-decline-bench-press",
+      "name": "Seated Cable Decline Press",
+      "aliases": [
+        "Decline Cable Press",
+        "Cable Decline Press",
+        "Decline Cable Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-decline-bench-press",
+      "poster": "https://movekit.com/media/exercises/cable-decline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-decline-bench-press/video.mp4"
+    },
+    {
+      "id": "233",
+      "slug": "cable-high-to-low-fly",
+      "name": "Cable High-to-Low Fly",
+      "aliases": [
+        "High-to-Low Cable Fly",
+        "High Cable Crossover",
+        "Downward Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.23,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-high-to-low-fly",
+      "poster": "https://movekit.com/media/exercises/cable-high-to-low-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-high-to-low-fly/video.mp4"
+    },
+    {
+      "id": "69",
+      "slug": "cable-incline-bench-press",
+      "name": "Cable Incline Bench Press",
+      "aliases": [
+        "Incline Cable Press",
+        "Cable Incline Press",
+        "Upper Chest Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-incline-bench-press",
+      "poster": "https://movekit.com/media/exercises/cable-incline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "237",
+      "slug": "cable-low-to-high-fly",
+      "name": "Cable Low-to-High Fly",
+      "aliases": [
+        "Cable Fly Low-to-High",
+        "Low-to-High Cable Fly",
+        "Upward Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-low-to-high-fly",
+      "poster": "https://movekit.com/media/exercises/cable-low-to-high-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-low-to-high-fly/video.mp4"
+    },
+    {
+      "id": "71",
+      "slug": "cable-pec-fly",
+      "name": "Cable Pec Fly",
+      "aliases": [
+        "Standing Cable Crossover",
+        "Standing Cable Fly",
+        "Standing Cable Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-pec-fly",
+      "poster": "https://movekit.com/media/exercises/cable-pec-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-pec-fly/video.mp4"
+    },
+    {
+      "id": "82",
+      "slug": "cable-standing-single-arm-chest-press",
+      "name": "Cable Standing Single Arm Chest Press",
+      "aliases": [
+        "Single-Arm Cable Chest Press",
+        "One-Arm Cable Press",
+        "Unilateral Cable Chest Press",
+        "Single-Arm Standing Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-standing-single-arm-chest-press",
+      "poster": "https://movekit.com/media/exercises/cable-standing-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-standing-single-arm-chest-press/video.mp4"
+    },
+    {
+      "id": "449",
+      "slug": "close-grip-incline-push-up",
+      "name": "Incline Push-Up Close-Grip",
+      "aliases": [
+        "Close-Grip Incline Pushup",
+        "Narrow-Grip Incline Push-Up",
+        "Triceps Incline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/close-grip-incline-push-up",
+      "poster": "https://movekit.com/media/exercises/close-grip-incline-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/close-grip-incline-push-up/video.mp4"
+    },
+    {
+      "id": "257",
+      "slug": "decline-barbell-bench-press",
+      "name": "Decline Barbell Bench Press",
+      "aliases": [
+        "Decline Bench Press",
+        "Decline BB Bench Press",
+        "Decline Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/decline-barbell-bench-press",
+      "poster": "https://movekit.com/media/exercises/decline-barbell-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/decline-barbell-bench-press/video.mp4"
+    },
+    {
+      "id": "259",
+      "slug": "decline-machine-chest-press",
+      "name": "Decline Machine Chest Press",
+      "aliases": [
+        "Decline Chest Press Machine",
+        "Machine Decline Press",
+        "Decline Chest Machine",
+        "Seated Decline Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/decline-machine-chest-press",
+      "poster": "https://movekit.com/media/exercises/decline-machine-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/decline-machine-chest-press/video.mp4"
+    },
+    {
+      "id": "86",
+      "slug": "decline-push-up",
+      "name": "Decline Push Up",
+      "aliases": [
+        "Feet-Elevated Push-Up",
+        "Feet-Up Push-Up",
+        "Decline Pushups"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/decline-push-up",
+      "poster": "https://movekit.com/media/exercises/decline-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/decline-push-up/video.mp4"
+    },
+    {
+      "id": "89",
+      "slug": "dumbbell-bench-press",
+      "name": "Dumbbell Bench Press",
+      "aliases": [
+        "DB Bench Press",
+        "Flat Dumbbell Bench Press",
+        "Flat DB Press",
+        "Dumbbell Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-bench-press",
+      "poster": "https://movekit.com/media/exercises/dumbbell-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-bench-press/video.mp4"
+    },
+    {
+      "id": "91",
+      "slug": "dumbbell-chest-fly",
+      "name": "Dumbbell Chest Fly",
+      "aliases": [
+        "Flat Dumbbell Fly",
+        "DB Chest Fly",
+        "Flat Bench Dumbbell Fly",
+        "Dumbbell Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.43,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-chest-fly",
+      "poster": "https://movekit.com/media/exercises/dumbbell-chest-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-chest-fly/video.mp4"
+    },
+    {
+      "id": "456",
+      "slug": "dumbbell-close-grip-push-up",
+      "name": "Close-Grip Push-Up off a Dumbbell",
+      "aliases": [
+        "Dumbbell Close-Grip Push-Up",
+        "Close-Grip Push-Up on a Dumbbell",
+        "DB Close-Grip Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-close-grip-push-up",
+      "poster": "https://movekit.com/media/exercises/dumbbell-close-grip-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-close-grip-push-up/video.mp4"
+    },
+    {
+      "id": "95",
+      "slug": "dumbbell-decline-bench-press",
+      "name": "Dumbbell Decline Bench Press",
+      "aliases": [
+        "DB Decline Bench Press",
+        "Decline Dumbbell Press",
+        "Decline DB Bench Press",
+        "Decline Dumbbell Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-decline-bench-press",
+      "poster": "https://movekit.com/media/exercises/dumbbell-decline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-decline-bench-press/video.mp4"
+    },
+    {
+      "id": "96",
+      "slug": "dumbbell-decline-chest-fly",
+      "name": "Dumbbell Decline Chest Fly",
+      "aliases": [
+        "Decline Dumbbell Fly",
+        "DB Decline Fly",
+        "Decline Dumbbell Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-decline-chest-fly",
+      "poster": "https://movekit.com/media/exercises/dumbbell-decline-chest-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-decline-chest-fly/video.mp4"
+    },
+    {
+      "id": "109",
+      "slug": "dumbbell-incline-bench-press",
+      "name": "Dumbbell Incline Bench Press",
+      "aliases": [
+        "DB Incline Bench Press",
+        "Incline Dumbbell Press",
+        "Incline DB Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-incline-bench-press",
+      "poster": "https://movekit.com/media/exercises/dumbbell-incline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "110",
+      "slug": "dumbbell-incline-chest-fly",
+      "name": "Dumbbell Incline Chest Fly",
+      "aliases": [
+        "Incline Dumbbell Fly",
+        "DB Incline Fly",
+        "Incline Dumbbell Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-incline-chest-fly",
+      "poster": "https://movekit.com/media/exercises/dumbbell-incline-chest-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-incline-chest-fly/video.mp4"
+    },
+    {
+      "id": "462",
+      "slug": "dumbbell-neutral-high-incline-bench-press",
+      "name": "Dumbbell Neutral High Incline Bench Press",
+      "aliases": [
+        "Neutral-Grip High Incline Press",
+        "Palms-In High Incline Dumbbell Press",
+        "DB Neutral-Grip High Incline Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-neutral-high-incline-bench-press",
+      "poster": "https://movekit.com/media/exercises/dumbbell-neutral-high-incline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-neutral-high-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "128",
+      "slug": "dumbbell-single-arm-chest-press",
+      "name": "Dumbbell Single Arm Chest Press",
+      "aliases": [
+        "One-Arm Dumbbell Chest Press",
+        "Single-Arm DB Chest Press",
+        "DB Single-Arm Chest Press",
+        "Unilateral Dumbbell Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-single-arm-chest-press",
+      "poster": "https://movekit.com/media/exercises/dumbbell-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-single-arm-chest-press/video.mp4"
+    },
+    {
+      "id": "274",
+      "slug": "floor-press",
+      "name": "Floor Press",
+      "aliases": [
+        "Dumbbell Floor Press",
+        "DB Floor Press",
+        "Dumbbell Floor Chest Press",
+        "Two-Dumbbell Floor Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/floor-press",
+      "poster": "https://movekit.com/media/exercises/floor-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/floor-press/video.mp4"
+    },
+    {
+      "id": "275",
+      "slug": "freestyle-swim",
+      "name": "Freestyle Swim",
+      "aliases": [
+        "Freestyle",
+        "Front Crawl",
+        "Crawl Stroke"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core",
+        "Biceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/freestyle-swim",
+      "poster": "https://movekit.com/media/exercises/freestyle-swim/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/freestyle-swim/video.mp4"
+    },
+    {
+      "id": "481",
+      "slug": "front-raise-and-pullover",
+      "name": "Front Raise And Pullover",
+      "aliases": [
+        "Dumbbell Front Raise and Pullover",
+        "Pullover and Front Raise",
+        "Front Raise to Pullover",
+        "Lying Dumbbell Pullover with Front Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/front-raise-and-pullover",
+      "poster": "https://movekit.com/media/exercises/front-raise-and-pullover/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/front-raise-and-pullover/video.mp4"
+    },
+    {
+      "id": "487",
+      "slug": "incline-dumbbell-fly-with-twist",
+      "name": "Incline Dumbbell Flyes With A Twist",
+      "aliases": [
+        "Incline Dumbbell Fly with Rotation",
+        "Twisting Incline Dumbbell Fly",
+        "Incline DB Fly with Twist",
+        "Rotational Incline Dumbbell Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/incline-dumbbell-fly-with-twist",
+      "poster": "https://movekit.com/media/exercises/incline-dumbbell-fly-with-twist/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/incline-dumbbell-fly-with-twist/video.mp4"
+    },
+    {
+      "id": "292",
+      "slug": "incline-machine-chest-press",
+      "name": "Incline Machine Chest Press",
+      "aliases": [
+        "Incline Chest Press Machine",
+        "Machine Incline Press",
+        "Incline Chest Machine",
+        "Seated Incline Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/incline-machine-chest-press",
+      "poster": "https://movekit.com/media/exercises/incline-machine-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/incline-machine-chest-press/video.mp4"
+    },
+    {
+      "id": "151",
+      "slug": "incline-push-up",
+      "name": "Incline Push Up",
+      "aliases": [
+        "Incline Pushups",
+        "Elevated-Hands Push-Up",
+        "Push-Up on a Box"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/incline-push-up",
+      "poster": "https://movekit.com/media/exercises/incline-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/incline-push-up/video.mp4"
+    },
+    {
+      "id": "488",
+      "slug": "incline-push-up-depth-jump",
+      "name": "Decline Push-Up Depth Jump",
+      "aliases": [
+        "Depth-Jump Push-Up",
+        "Plyo Depth-Jump Push-Up",
+        "Box Depth-Jump Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/incline-push-up-depth-jump",
+      "poster": "https://movekit.com/media/exercises/incline-push-up-depth-jump/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/incline-push-up-depth-jump/video.mp4"
+    },
+    {
+      "id": "156",
+      "slug": "kettlebell-bench-press",
+      "name": "Kettlebell Bench Press",
+      "aliases": [
+        "KB Bench Press",
+        "Double Kettlebell Bench Press",
+        "Two-Kettlebell Bench Press",
+        "Kettlebell Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-bench-press",
+      "poster": "https://movekit.com/media/exercises/kettlebell-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-bench-press/video.mp4"
+    },
+    {
+      "id": "164",
+      "slug": "kettlebell-incline-bench-press",
+      "name": "Kettlebell Incline Bench Press",
+      "aliases": [
+        "KB Incline Bench Press",
+        "Incline Kettlebell Press",
+        "Kettlebell Incline Press",
+        "Double Kettlebell Incline Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-incline-bench-press",
+      "poster": "https://movekit.com/media/exercises/kettlebell-incline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "180",
+      "slug": "machine-chest-press",
+      "name": "Machine Chest Press",
+      "aliases": [
+        "Chest Press Machine",
+        "Selectorized Chest Press",
+        "Flat Machine Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-chest-press",
+      "poster": "https://movekit.com/media/exercises/machine-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-chest-press/video.mp4"
+    },
+    {
+      "id": "182",
+      "slug": "machine-dips",
+      "name": "Machine Dips",
+      "aliases": [
+        "Seated Dip Press Machine",
+        "Seated Dip Machine",
+        "Dip Machine",
+        "Selectorized Seated Dip Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-dips",
+      "poster": "https://movekit.com/media/exercises/machine-dips/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-dips/video.mp4"
+    },
+    {
+      "id": "186",
+      "slug": "machine-pec-fly",
+      "name": "Machine Pec Fly",
+      "aliases": [
+        "Pec Deck",
+        "Pec Deck Machine",
+        "Chest Fly Machine",
+        "Machine Chest Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-pec-fly",
+      "poster": "https://movekit.com/media/exercises/machine-pec-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-pec-fly/video.mp4"
+    },
+    {
+      "id": "572",
+      "slug": "medicine-ball-throw",
+      "name": "MB Throw",
+      "aliases": [
+        "Medicine Ball Throw",
+        "Overhead Medicine Ball Throw",
+        "Med Ball Throw",
+        "Overhead MB Throw"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/medicine-ball-throw",
+      "poster": "https://movekit.com/media/exercises/medicine-ball-throw/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/medicine-ball-throw/video.mp4"
+    },
+    {
+      "id": "504",
+      "slug": "muscle-up",
+      "name": "Muscle-up",
+      "aliases": [
+        "Bar Muscle-Up",
+        "Pullup to Dip",
+        "Muscle-Ups"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/muscle-up",
+      "poster": "https://movekit.com/media/exercises/muscle-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/muscle-up/video.mp4"
+    },
+    {
+      "id": "321",
+      "slug": "neutral-grip-dumbbell-bench-press",
+      "name": "Neutral-Grip Dumbbell Bench Press",
+      "aliases": [
+        "Hammer Grip Dumbbell Bench Press",
+        "Palms-In Dumbbell Bench Press",
+        "DB Neutral-Grip Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/neutral-grip-dumbbell-bench-press",
+      "poster": "https://movekit.com/media/exercises/neutral-grip-dumbbell-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/neutral-grip-dumbbell-bench-press/video.mp4"
+    },
+    {
+      "id": "195",
+      "slug": "parralel-bar-dips",
+      "name": "Parallel Bar Dips",
+      "aliases": [
+        "Parallel Dips",
+        "Bar Dips",
+        "Parallel Bar Dip"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/parralel-bar-dips",
+      "poster": "https://movekit.com/media/exercises/parralel-bar-dips/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/parralel-bar-dips/video.mp4"
+    },
+    {
+      "id": "508",
+      "slug": "plyometric-kettlebell-push-up",
+      "name": "Plyo Kettlebell Pushups",
+      "aliases": [
+        "Plyometric Kettlebell Push-Up",
+        "KB Plyo Push-Up",
+        "Alternating Kettlebell Push-Up",
+        "Explosive Kettlebell Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/plyometric-kettlebell-push-up",
+      "poster": "https://movekit.com/media/exercises/plyometric-kettlebell-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/plyometric-kettlebell-push-up/video.mp4"
+    },
+    {
+      "id": "198",
+      "slug": "push-up",
+      "name": "Push Up",
+      "aliases": [
+        "Pushup",
+        "Press-Up",
+        "Full Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/push-up",
+      "poster": "https://movekit.com/media/exercises/push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/push-up/video.mp4"
+    },
+    {
+      "id": "333",
+      "slug": "reverse-grip-barbell-bench-press",
+      "name": "Reverse-Grip Barbell Bench Press",
+      "aliases": [
+        "Reverse Grip Bench Press",
+        "Underhand-Grip Bench Press",
+        "Reverse-Grip Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-barbell-bench-press",
+      "poster": "https://movekit.com/media/exercises/reverse-grip-barbell-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/reverse-grip-barbell-bench-press/video.mp4"
+    },
+    {
+      "id": "516",
+      "slug": "reverse-grip-incline-push-up",
+      "name": "Incline Push-Up Reverse Grip",
+      "aliases": [
+        "Reverse-Grip Incline Pushup",
+        "Fingers-Back Incline Push-Up",
+        "Reverse-Hand Incline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
+      "poster": "https://movekit.com/media/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/reverse-grip-incline-push-up/video.mp4"
+    },
+    {
+      "id": "350",
+      "slug": "single-arm-cable-fly",
+      "name": "Single-Arm Cable Fly",
+      "aliases": [
+        "One-Arm Cable Fly",
+        "Single-Arm Cable Chest Fly",
+        "Unilateral Cable Fly",
+        "One-Arm Standing Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-cable-fly",
+      "poster": "https://movekit.com/media/exercises/single-arm-cable-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-arm-cable-fly/video.mp4"
+    },
+    {
+      "id": "529",
+      "slug": "single-arm-dumbbell-bench-press",
+      "name": "One Arm Dumbbell Bench Press",
+      "aliases": [
+        "One-Arm DB Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-dumbbell-bench-press",
+      "poster": "https://movekit.com/media/exercises/single-arm-dumbbell-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-arm-dumbbell-bench-press/video.mp4"
+    },
+    {
+      "id": "368",
+      "slug": "smith-machine-bench-press",
+      "name": "Smith Machine Bench Press",
+      "aliases": [
+        "Smith Bench Press",
+        "Smith Machine Flat Bench",
+        "Guided Barbell Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-bench-press",
+      "poster": "https://movekit.com/media/exercises/smith-machine-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-bench-press/video.mp4"
+    },
+    {
+      "id": "539",
+      "slug": "smith-machine-decline-bench-press",
+      "name": "Smith Machine Decline Bench Press",
+      "aliases": [
+        "Smith Decline Bench",
+        "Smith Machine Decline Press",
+        "Guided Decline Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-decline-bench-press",
+      "poster": "https://movekit.com/media/exercises/smith-machine-decline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-decline-bench-press/video.mp4"
+    },
+    {
+      "id": "201",
+      "slug": "smith-machine-incline-bench-press",
+      "name": "Smith Machine Incline Bench Press",
+      "aliases": [
+        "Smith Incline Bench Press",
+        "Smith Machine Incline Press",
+        "Guided Incline Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-incline-bench-press",
+      "poster": "https://movekit.com/media/exercises/smith-machine-incline-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "547",
+      "slug": "standing-wall-shoulder-opening-stretch",
+      "name": "Standing Wall Shoulder Opening Stretch",
+      "aliases": [
+        "Wall Shoulder Stretch",
+        "Pec Wall Stretch",
+        "Wall Chest Opener Stretch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-wall-shoulder-opening-stretch",
+      "poster": "https://movekit.com/media/exercises/standing-wall-shoulder-opening-stretch/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/standing-wall-shoulder-opening-stretch/video.mp4"
+    },
+    {
+      "id": "387",
+      "slug": "swim-pull-drill",
+      "name": "Swim Pull Drill",
+      "aliases": [
+        "Freestyle Pull Drill",
+        "Pull Buoy Drill",
+        "Catch Drill"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core",
+        "Biceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/swim-pull-drill",
+      "poster": "https://movekit.com/media/exercises/swim-pull-drill/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/swim-pull-drill/video.mp4"
+    },
+    {
+      "id": "388",
+      "slug": "swim-sprint-intervals",
+      "name": "Swim Sprint Intervals",
+      "aliases": [
+        "Freestyle Sprint Intervals",
+        "Swim Sprints",
+        "Sprint Swim Intervals"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 10.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/swim-sprint-intervals",
+      "poster": "https://movekit.com/media/exercises/swim-sprint-intervals/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/swim-sprint-intervals/video.mp4"
+    },
+    {
+      "id": "403",
+      "slug": "wide-grip-barbell-bench-press",
+      "name": "Wide-Grip Barbell Bench Press",
+      "aliases": [
+        "Wide Grip Bench Press",
+        "Wide-Grip Bench",
+        "Wide Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.46,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-barbell-bench-press",
+      "poster": "https://movekit.com/media/exercises/wide-grip-barbell-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/wide-grip-barbell-bench-press/video.mp4"
+    },
+    {
+      "id": "562",
+      "slug": "wide-incline-push-up",
+      "name": "Incline Push-Up Wide",
+      "aliases": [
+        "Wide-Grip Incline Push-Up",
+        "Wide Incline Pushup",
+        "Incline Wide Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wide-incline-push-up",
+      "poster": "https://movekit.com/media/exercises/wide-incline-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/wide-incline-push-up/video.mp4"
+    },
+    {
+      "id": "563",
+      "slug": "wide-push-up",
+      "name": "Push-Up Wide",
+      "aliases": [
+        "Wide-Hand Push-Up",
+        "Hands-Wide Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wide-push-up",
+      "poster": "https://movekit.com/media/exercises/wide-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/wide-push-up/video.mp4"
+    },
+    {
+      "id": "564",
+      "slug": "wide-push-ups",
+      "name": "Wide Push-Ups",
+      "aliases": [
+        "Extra-Wide Push-Up",
+        "Super Wide Push-Up",
+        "Wide-Grip Push-Ups"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wide-push-ups",
+      "poster": "https://movekit.com/media/exercises/wide-push-ups/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/wide-push-ups/video.mp4"
+    }
+  ]
+}

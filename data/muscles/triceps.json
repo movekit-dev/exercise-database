@@ -1,0 +1,1032 @@
+{
+  "muscle": "Triceps",
+  "slug": "triceps",
+  "count": 31,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+  },
+  "exercises": [
+    {
+      "id": "425",
+      "slug": "band-tricep-kickbacks",
+      "name": "Band Tricep Kickbacks",
+      "aliases": [
+        "Banded Tricep Kickback",
+        "Band Triceps Kickbacks",
+        "Resistance Band Triceps Kickback"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-tricep-kickbacks",
+      "poster": "https://movekit.com/media/exercises/band-tricep-kickbacks/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/band-tricep-kickbacks/video.mp4"
+    },
+    {
+      "id": "22",
+      "slug": "barbell-close-grip-bench-press",
+      "name": "Barbell Close Grip Bench Press",
+      "aliases": [
+        "Close-Grip Bench Press",
+        "CGBP",
+        "Narrow-Grip Barbell Bench Press",
+        "Close Grip Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-close-grip-bench-press",
+      "poster": "https://movekit.com/media/exercises/barbell-close-grip-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-close-grip-bench-press/video.mp4"
+    },
+    {
+      "id": "435",
+      "slug": "barbell-skullcrusher",
+      "name": "Barbell Skullcrusher",
+      "aliases": [
+        "Barbell Skullcrusher on a Flat Bench",
+        "Barbell Skull Crusher",
+        "Flat Bench Barbell Skullcrusher",
+        "Barbell Lying Triceps Extension",
+        "Barbell Lying Triceps Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.83,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-skullcrusher",
+      "poster": "https://movekit.com/media/exercises/barbell-skullcrusher/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-skullcrusher/video.mp4"
+    },
+    {
+      "id": "44",
+      "slug": "bench-dips",
+      "name": "Bench Dips",
+      "aliases": [
+        "Bench Dip",
+        "Tricep Bench Dips"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bench-dips",
+      "poster": "https://movekit.com/media/exercises/bench-dips/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bench-dips/video.mp4"
+    },
+    {
+      "id": "63",
+      "slug": "cable-bar-pushdown",
+      "name": "Cable Bar Pushdown",
+      "aliases": [
+        "Straight Bar Pushdown",
+        "Straight Bar Tricep Pushdown",
+        "Bar Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bar-pushdown",
+      "poster": "https://movekit.com/media/exercises/cable-bar-pushdown/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-bar-pushdown/video.mp4"
+    },
+    {
+      "id": "445",
+      "slug": "cable-overhead-straight-bar-extensions",
+      "name": "Cable Overhead Straight Bar Extensions",
+      "aliases": [
+        "Straight Bar Overhead Extension",
+        "Straight-Bar Overhead Tricep Extension",
+        "Overhead Straight Bar Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.83,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-overhead-straight-bar-extensions",
+      "poster": "https://movekit.com/media/exercises/cable-overhead-straight-bar-extensions/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-overhead-straight-bar-extensions/video.mp4"
+    },
+    {
+      "id": "240",
+      "slug": "cable-rope-overhead-tricep-extension",
+      "name": "Cable Rope Overhead Tricep Extension",
+      "aliases": [
+        "Overhead Rope Extension",
+        "Rope Overhead Triceps Extension",
+        "High-Pulley Rope Overhead Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-overhead-tricep-extension",
+      "poster": "https://movekit.com/media/exercises/cable-rope-overhead-tricep-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-rope-overhead-tricep-extension/video.mp4"
+    },
+    {
+      "id": "74",
+      "slug": "cable-rope-pushdown",
+      "name": "Cable Rope Pushdown",
+      "aliases": [
+        "Cable Rope Tricep Pushdown",
+        "Rope Pushdown",
+        "Rope Tricep Pushdown",
+        "Tricep Rope Pushdown",
+        "Cable Rope Triceps Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-pushdown",
+      "poster": "https://movekit.com/media/exercises/cable-rope-pushdown/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-rope-pushdown/video.mp4"
+    },
+    {
+      "id": "79",
+      "slug": "cable-single-arm-rope-pushdown",
+      "name": "Cable Single Arm Rope Pushdown",
+      "aliases": [
+        "Single-Arm Rope Pushdown",
+        "One-Arm Tricep Pushdown",
+        "Single-Arm Cable Tricep Pushdown",
+        "Single-Arm Cable Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-single-arm-rope-pushdown",
+      "poster": "https://movekit.com/media/exercises/cable-single-arm-rope-pushdown/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-single-arm-rope-pushdown/video.mp4"
+    },
+    {
+      "id": "448",
+      "slug": "cable-tricep-kickback",
+      "name": "Cable Tricep Kickback",
+      "aliases": [
+        "Single-Arm Bent-Over Cable Triceps Kickback",
+        "Cable Triceps Kickback",
+        "Standing Cable Tricep Kickback",
+        "Bent-Over Cable Tricep Kickback"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-tricep-kickback",
+      "poster": "https://movekit.com/media/exercises/cable-tricep-kickback/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-tricep-kickback/video.mp4"
+    },
+    {
+      "id": "452",
+      "slug": "cross-body-cable-tricep-extension",
+      "name": "Cross-Body Cable Tricep Extension",
+      "aliases": [
+        "Cross-Body Triceps Extension",
+        "High Pulley Cross-Body Extension",
+        "Cross-Body Cable Triceps Extension",
+        "Across-Body Cable Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.1,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cross-body-cable-tricep-extension",
+      "poster": "https://movekit.com/media/exercises/cross-body-cable-tricep-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cross-body-cable-tricep-extension/video.mp4"
+    },
+    {
+      "id": "87",
+      "slug": "diamond-push-ups",
+      "name": "Close-Grip Push-Up",
+      "aliases": [
+        "Close-Hand Push-Up",
+        "Tricep Push-Up"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/diamond-push-ups",
+      "poster": "https://movekit.com/media/exercises/diamond-push-ups/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/diamond-push-ups/video.mp4"
+    },
+    {
+      "id": "456",
+      "slug": "dumbbell-close-grip-push-up",
+      "name": "Close-Grip Push-Up off a Dumbbell",
+      "aliases": [
+        "Dumbbell Close-Grip Push-Up",
+        "Close-Grip Push-Up on a Dumbbell",
+        "DB Close-Grip Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-close-grip-push-up",
+      "poster": "https://movekit.com/media/exercises/dumbbell-close-grip-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-close-grip-push-up/video.mp4"
+    },
+    {
+      "id": "97",
+      "slug": "dumbbell-decline-skullcrusher",
+      "name": "Dumbbell Decline Skullcrusher",
+      "aliases": [
+        "Decline Dumbbell Skull Crusher",
+        "Decline DB Triceps Extension",
+        "Decline Dumbbell Lying Extension",
+        "Decline Skullcrusher with Dumbbells"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 13.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-decline-skullcrusher",
+      "poster": "https://movekit.com/media/exercises/dumbbell-decline-skullcrusher/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-decline-skullcrusher/video.mp4"
+    },
+    {
+      "id": "123",
+      "slug": "dumbbell-seated-overhead-tricep-extension",
+      "name": "Dumbbell Seated Overhead Tricep Extension",
+      "aliases": [
+        "Single-Dumbbell Overhead Tricep Extension",
+        "Double-Grip Overhead Tricep Extension",
+        "Two-Handed Dumbbell Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-seated-overhead-tricep-extension",
+      "poster": "https://movekit.com/media/exercises/dumbbell-seated-overhead-tricep-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-seated-overhead-tricep-extension/video.mp4"
+    },
+    {
+      "id": "133",
+      "slug": "dumbbell-skullcrusher",
+      "name": "Dumbbell Skullcrusher",
+      "aliases": [
+        "Dumbbell Skull Crusher",
+        "Lying Dumbbell Tricep Extension",
+        "Lying Dumbbell Triceps Extension",
+        "DB Skullcrusher"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 11.43,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-skullcrusher",
+      "poster": "https://movekit.com/media/exercises/dumbbell-skullcrusher/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-skullcrusher/video.mp4"
+    },
+    {
+      "id": "140",
+      "slug": "dumbbell-tricep-kickback",
+      "name": "Dumbbell Tricep Kickback",
+      "aliases": [
+        "Dumbbell Triceps Kickback",
+        "Bent-Over Dumbbell Triceps Kickback",
+        "Two-Arm Dumbbell Tricep Kickback",
+        "DB Kickback"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-tricep-kickback",
+      "poster": "https://movekit.com/media/exercises/dumbbell-tricep-kickback/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dumbbell-tricep-kickback/video.mp4"
+    },
+    {
+      "id": "478",
+      "slug": "ez-bar-skullcrusher",
+      "name": "EZ Bar Skullcrusher",
+      "aliases": [
+        "EZ-Bar Lying Triceps Extension",
+        "EZ Curl Bar Skullcrusher",
+        "Skull Crusher EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-skullcrusher",
+      "poster": "https://movekit.com/media/exercises/ez-bar-skullcrusher/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/ez-bar-skullcrusher/video.mp4"
+    },
+    {
+      "id": "274",
+      "slug": "floor-press",
+      "name": "Floor Press",
+      "aliases": [
+        "Dumbbell Floor Press",
+        "DB Floor Press",
+        "Dumbbell Floor Chest Press",
+        "Two-Dumbbell Floor Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/floor-press",
+      "poster": "https://movekit.com/media/exercises/floor-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/floor-press/video.mp4"
+    },
+    {
+      "id": "295",
+      "slug": "jm-press",
+      "name": "JM Press",
+      "aliases": [
+        "Barbell JM Press",
+        "JM Triceps Press",
+        "Close-Grip JM Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Isolation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/jm-press",
+      "poster": "https://movekit.com/media/exercises/jm-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/jm-press/video.mp4"
+    },
+    {
+      "id": "179",
+      "slug": "machine-cable-v-bar-push-downs",
+      "name": "Machine Cable V Bar Push Downs",
+      "aliases": [
+        "Parallel-Grip Pushdown",
+        "Cable Neutral-Grip Pushdown",
+        "Parallel-Grip Tricep Pushdown",
+        "Close-Grip Cable Pushdown",
+        "Machine Cable Parallel-Grip Pushdowns"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-cable-v-bar-push-downs",
+      "poster": "https://movekit.com/media/exercises/machine-cable-v-bar-push-downs/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-cable-v-bar-push-downs/video.mp4"
+    },
+    {
+      "id": "316",
+      "slug": "machine-tricep-extension",
+      "name": "Machine Tricep Extension",
+      "aliases": [
+        "Tricep Extension Machine",
+        "Triceps Extension Machine",
+        "Seated Tricep Machine"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-tricep-extension",
+      "poster": "https://movekit.com/media/exercises/machine-tricep-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-tricep-extension/video.mp4"
+    },
+    {
+      "id": "572",
+      "slug": "medicine-ball-throw",
+      "name": "MB Throw",
+      "aliases": [
+        "Medicine Ball Throw",
+        "Overhead Medicine Ball Throw",
+        "Med Ball Throw",
+        "Overhead MB Throw"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/medicine-ball-throw",
+      "poster": "https://movekit.com/media/exercises/medicine-ball-throw/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/medicine-ball-throw/video.mp4"
+    },
+    {
+      "id": "504",
+      "slug": "muscle-up",
+      "name": "Muscle-up",
+      "aliases": [
+        "Bar Muscle-Up",
+        "Pullup to Dip",
+        "Muscle-Ups"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/muscle-up",
+      "poster": "https://movekit.com/media/exercises/muscle-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/muscle-up/video.mp4"
+    },
+    {
+      "id": "335",
+      "slug": "reverse-grip-tricep-pushdown",
+      "name": "Reverse-Grip Tricep Pushdown",
+      "aliases": [
+        "Underhand Tricep Pushdown",
+        "Reverse-Grip Cable Pushdown",
+        "Supinated-Grip Pushdown",
+        "Underhand-Grip Triceps Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-tricep-pushdown",
+      "poster": "https://movekit.com/media/exercises/reverse-grip-tricep-pushdown/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/reverse-grip-tricep-pushdown/video.mp4"
+    },
+    {
+      "id": "349",
+      "slug": "shadow-boxing",
+      "name": "Shadow Boxing",
+      "aliases": [
+        "Shadowboxing",
+        "Air Boxing",
+        "Boxing Combos"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Chest",
+        "Biceps",
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/shadow-boxing",
+      "poster": "https://movekit.com/media/exercises/shadow-boxing/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/shadow-boxing/video.mp4"
+    },
+    {
+      "id": "354",
+      "slug": "single-arm-overhead-cable-extension",
+      "name": "Single-Arm Overhead Cable Extension",
+      "aliases": [
+        "One-Arm Overhead Cable Extension",
+        "Unilateral Overhead Cable Extension",
+        "One-Arm Overhead Tricep Cable Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-overhead-cable-extension",
+      "poster": "https://movekit.com/media/exercises/single-arm-overhead-cable-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-arm-overhead-cable-extension/video.mp4"
+    },
+    {
+      "id": "355",
+      "slug": "single-arm-tricep-extension",
+      "name": "Single-Arm Tricep Extension",
+      "aliases": [
+        "Seated Single-Arm Dumbbell Extension",
+        "One-Arm Dumbbell Overhead Extension",
+        "Single-Arm Dumbbell Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-tricep-extension",
+      "poster": "https://movekit.com/media/exercises/single-arm-tricep-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-arm-tricep-extension/video.mp4"
+    },
+    {
+      "id": "365",
+      "slug": "ski-erg",
+      "name": "Ski Erg",
+      "aliases": [
+        "SkiErg",
+        "Ski Ergometer",
+        "Nordic Ski Machine"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Chest",
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ski-erg",
+      "poster": "https://movekit.com/media/exercises/ski-erg/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/ski-erg/video.mp4"
+    },
+    {
+      "id": "200",
+      "slug": "smith-machine-close-grip-bench-press",
+      "name": "Smith Machine Close Grip Bench Press",
+      "aliases": [
+        "Smith Close-Grip Bench",
+        "Smith Machine Narrow Grip Press",
+        "Guided Close-Grip Bench Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-close-grip-bench-press",
+      "poster": "https://movekit.com/media/exercises/smith-machine-close-grip-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-close-grip-bench-press/video.mp4"
+    },
+    {
+      "id": "389",
+      "slug": "tate-press",
+      "name": "Tate Press",
+      "aliases": [
+        "Dumbbell Tate Press",
+        "Elbows-Out Tricep Press",
+        "Tate Presses",
+        "DB Tate Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/tate-press",
+      "poster": "https://movekit.com/media/exercises/tate-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/tate-press/video.mp4"
+    }
+  ]
+}
