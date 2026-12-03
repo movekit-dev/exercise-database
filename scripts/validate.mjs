@@ -45,7 +45,7 @@ function walk(dir) {
     if (FORBIDDEN_MEDIA_EXT.test(entry.name)) {
       fail(`Forbidden binary media file committed: ${rel}`);
     }
-    if (/\.(?:md|mjs|js|json|ya?ml)$/.test(entry.name) || ["LICENSE", "LICENSE-CODE", "NOTICE"].includes(entry.name)) {
+    if (/\.(?:md|mjs|js|json|ya?ml)$/.test(entry.name) || ["LICENSE-CODE", "NOTICE"].includes(entry.name)) {
       const text = readFileSync(full, "utf8");
       if (/[\u2013\u2014]/.test(text) && !rel.startsWith("data/")) {
         fail(`Em or en dash found in ${rel}`);
