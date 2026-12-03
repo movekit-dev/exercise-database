@@ -1,7 +1,7 @@
 {
   "equipment": "Dumbbell",
   "slug": "dumbbell",
-  "count": 135,
+  "count": 136,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -4130,6 +4130,41 @@
       "url": "https://movekit.com/exercises/neutral-grip-dumbbell-bench-press",
       "poster": "https://movekit.com/media/exercises/neutral-grip-dumbbell-bench-press/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/neutral-grip-dumbbell-bench-press/video.mp4"
+    },
+    {
+      "id": "618",
+      "slug": "overhead-hold-with-load",
+      "name": "Overhead Hold with Load",
+      "aliases": [
+        "Loaded Overhead Hold",
+        "Double Dumbbell Overhead Hold"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/overhead-hold-with-load",
+      "poster": "https://movekit.com/media/exercises/overhead-hold-with-load/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/overhead-hold-with-load/video.mp4"
     },
     {
       "id": "511",

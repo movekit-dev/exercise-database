@@ -1,7 +1,7 @@
 {
   "muscle": "Chest",
   "slug": "chest",
-  "count": 64,
+  "count": 77,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -1217,6 +1217,38 @@
       "preview": "https://movekit.com/media/exercises/front-raise-and-pullover/video.mp4"
     },
     {
+      "id": "607",
+      "slug": "hammer-strength-iso-lateral-bench-press",
+      "name": "Iso-Lateral Bench Press (Hammer Strength)",
+      "aliases": [
+        "Hammer Strength Flat Chest Press",
+        "Plate-Loaded Iso-Lateral Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-bench-press",
+      "poster": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-bench-press/video.mp4"
+    },
+    {
       "id": "487",
       "slug": "incline-dumbbell-fly-with-twist",
       "name": "Incline Dumbbell Flyes With A Twist",
@@ -1430,6 +1462,70 @@
       "url": "https://movekit.com/exercises/kettlebell-incline-bench-press",
       "poster": "https://movekit.com/media/exercises/kettlebell-incline-bench-press/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/kettlebell-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "613",
+      "slug": "lever-incline-single-arm-chest-press",
+      "name": "Lever Incline Single Arm Chest Press",
+      "aliases": [
+        "Single-Arm Plate-Loaded Incline Chest Press",
+        "One-Arm Lever Incline Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/lever-incline-single-arm-chest-press",
+      "poster": "https://movekit.com/media/exercises/lever-incline-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/lever-incline-single-arm-chest-press/video.mp4"
+    },
+    {
+      "id": "614",
+      "slug": "lever-lying-chest-press-plate-loaded",
+      "name": "Lever Lying Chest Press (plate loaded)",
+      "aliases": [
+        "Plate-Loaded Lying Chest Press",
+        "Flat Plate-Loaded Lever Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/lever-lying-chest-press-plate-loaded",
+      "poster": "https://movekit.com/media/exercises/lever-lying-chest-press-plate-loaded/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/lever-lying-chest-press-plate-loaded/video.mp4"
     },
     {
       "id": "180",
@@ -1718,6 +1814,42 @@
       "preview": "https://movekit.com/media/exercises/plyometric-kettlebell-push-up/video.mp4"
     },
     {
+      "id": "620",
+      "slug": "plyometric-push-up-test",
+      "name": "Plyometric Push-Up Test (hands off the floor)",
+      "aliases": [
+        "Explosive Plyo Push-Up Test",
+        "Airborne Hand-Release Plyo Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/plyometric-push-up-test",
+      "poster": "https://movekit.com/media/exercises/plyometric-push-up-test/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/plyometric-push-up-test/video.mp4"
+    },
+    {
       "id": "198",
       "slug": "push-up",
       "name": "Push Up",
@@ -1751,6 +1883,41 @@
       "url": "https://movekit.com/exercises/push-up",
       "poster": "https://movekit.com/media/exercises/push-up/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/push-up/video.mp4"
+    },
+    {
+      "id": "622",
+      "slug": "push-up-plus",
+      "name": "Push-Up Plus on the Floor: Repetitions",
+      "aliases": [
+        "Scapular Push-Up Plus",
+        "Floor Push-Up Plus"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/push-up-plus",
+      "poster": "https://movekit.com/media/exercises/push-up-plus/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/push-up-plus/video.mp4"
     },
     {
       "id": "333",
@@ -2102,6 +2269,262 @@
       "url": "https://movekit.com/exercises/swim-sprint-intervals",
       "poster": "https://movekit.com/media/exercises/swim-sprint-intervals/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/swim-sprint-intervals/video.mp4"
+    },
+    {
+      "id": "637",
+      "slug": "trx-atomic-push-up",
+      "name": "TRX Atomic Push-Up",
+      "aliases": [
+        "Suspension Trainer Atomic Push-Up",
+        "TRX Push-Up to Knee Tuck"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-atomic-push-up",
+      "poster": "https://movekit.com/media/exercises/trx-atomic-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-atomic-push-up/video.mp4"
+    },
+    {
+      "id": "640",
+      "slug": "trx-chest-fly",
+      "name": "TRX Chest Fly",
+      "aliases": [
+        "Suspension Trainer Chest Fly",
+        "TRX Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-chest-fly",
+      "poster": "https://movekit.com/media/exercises/trx-chest-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-chest-fly/video.mp4"
+    },
+    {
+      "id": "641",
+      "slug": "trx-chest-press",
+      "name": "TRX Chest Press",
+      "aliases": [
+        "Suspension Trainer Chest Press",
+        "TRX Suspension Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-chest-press",
+      "poster": "https://movekit.com/media/exercises/trx-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-chest-press/video.mp4"
+    },
+    {
+      "id": "642",
+      "slug": "trx-chest-stretch",
+      "name": "TRX Chest Stretch",
+      "aliases": [
+        "Suspension Trainer Chest Stretch",
+        "TRX Pec Opener Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-chest-stretch",
+      "poster": "https://movekit.com/media/exercises/trx-chest-stretch/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-chest-stretch/video.mp4"
+    },
+    {
+      "id": "643",
+      "slug": "trx-clock-press",
+      "name": "TRX Clock Press",
+      "aliases": [
+        "Suspension Trainer Clock Press",
+        "TRX Single-Arm Assisted Archer Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-clock-press",
+      "poster": "https://movekit.com/media/exercises/trx-clock-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-clock-press/video.mp4"
+    },
+    {
+      "id": "646",
+      "slug": "trx-feet-suspended-push-up",
+      "name": "TRX Feet-Suspended Push-Up",
+      "aliases": [
+        "Suspension Trainer Push-Up",
+        "TRX Suspended Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-feet-suspended-push-up",
+      "poster": "https://movekit.com/media/exercises/trx-feet-suspended-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-feet-suspended-push-up/video.mp4"
+    },
+    {
+      "id": "662",
+      "slug": "trx-single-arm-chest-press",
+      "name": "TRX Single-Arm Chest Press",
+      "aliases": [
+        "Suspension Trainer Single-Arm Chest Press",
+        "TRX One-Arm Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-single-arm-chest-press",
+      "poster": "https://movekit.com/media/exercises/trx-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-single-arm-chest-press/video.mp4"
+    },
+    {
+      "id": "664",
+      "slug": "trx-single-leg-chest-press",
+      "name": "TRX Single-Leg Chest Press",
+      "aliases": [
+        "Suspension Trainer Single-Leg Chest Press",
+        "TRX One-Leg Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-single-leg-chest-press",
+      "poster": "https://movekit.com/media/exercises/trx-single-leg-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-single-leg-chest-press/video.mp4"
     },
     {
       "id": "403",

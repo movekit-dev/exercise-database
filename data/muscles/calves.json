@@ -1,7 +1,7 @@
 {
   "muscle": "Calves",
   "slug": "calves",
-  "count": 22,
+  "count": 26,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -172,6 +172,42 @@
       "url": "https://movekit.com/exercises/heel-and-toe-walks",
       "poster": "https://movekit.com/media/exercises/heel-and-toe-walks/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/heel-and-toe-walks/video.mp4"
+    },
+    {
+      "id": "610",
+      "slug": "high-knees-running",
+      "name": "High-Knees Running",
+      "aliases": [
+        "High Knees Sprint in Place",
+        "Running High Knees"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/high-knees-running",
+      "poster": "https://movekit.com/media/exercises/high-knees-running/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/high-knees-running/video.mp4"
     },
     {
       "id": "288",
@@ -373,6 +409,34 @@
       "url": "https://movekit.com/exercises/long-run",
       "poster": "https://movekit.com/media/exercises/long-run/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/long-run/video.mp4"
+    },
+    {
+      "id": "617",
+      "slug": "machine-seated-calf-raises",
+      "name": "Machine Seated Calf Raises",
+      "aliases": [
+        "Plate-Loaded Seated Calf Raise Machine",
+        "Seated Machine Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-seated-calf-raises",
+      "poster": "https://movekit.com/media/exercises/machine-seated-calf-raises/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-seated-calf-raises/video.mp4"
     },
     {
       "id": "509",
@@ -606,6 +670,41 @@
       "preview": "https://movekit.com/media/exercises/smith-machine-calf-raise/video.mp4"
     },
     {
+      "id": "628",
+      "slug": "squat-to-calf-raise",
+      "name": "Squat to Calf Raise",
+      "aliases": [
+        "Bodyweight Squat to Calf Raise",
+        "Squat into Heel Raise"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/squat-to-calf-raise",
+      "poster": "https://movekit.com/media/exercises/squat-to-calf-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/squat-to-calf-raise/video.mp4"
+    },
+    {
       "id": "383",
       "slug": "standing-calf-raise-machine",
       "name": "Standing Calf Raise (Machine)",
@@ -668,6 +767,36 @@
       "url": "https://movekit.com/exercises/tempo-run",
       "poster": "https://movekit.com/media/exercises/tempo-run/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/tempo-run/video.mp4"
+    },
+    {
+      "id": "630",
+      "slug": "timed-side-hop-test",
+      "name": "Timed Side Hop Test",
+      "aliases": [
+        "Lateral Side-Hop Test",
+        "Timed Lateral Hop Test"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/timed-side-hop-test",
+      "poster": "https://movekit.com/media/exercises/timed-side-hop-test/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/timed-side-hop-test/video.mp4"
     },
     {
       "id": "394",

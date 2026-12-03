@@ -1,7 +1,7 @@
 {
   "equipment": "Band",
   "slug": "band",
-  "count": 29,
+  "count": 30,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -249,6 +249,39 @@
       "url": "https://movekit.com/exercises/band-hip-abduction",
       "poster": "https://movekit.com/media/exercises/band-hip-abduction/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/band-hip-abduction/video.mp4"
+    },
+    {
+      "id": "590",
+      "slug": "band-internal-rotation-endurance-test",
+      "name": "Rotator Cuff Endurance Test (internal rotation, resistance band)",
+      "aliases": [
+        "Banded Shoulder Internal Rotation Endurance Test",
+        "Resistance Band Internal Rotation Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Back"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-internal-rotation-endurance-test",
+      "poster": "https://movekit.com/media/exercises/band-internal-rotation-endurance-test/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/band-internal-rotation-endurance-test/video.mp4"
     },
     {
       "id": "8",

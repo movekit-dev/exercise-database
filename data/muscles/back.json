@@ -1,7 +1,7 @@
 {
   "muscle": "Back",
   "slug": "back",
-  "count": 84,
+  "count": 94,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -596,6 +596,73 @@
       "preview": "https://movekit.com/media/exercises/cable-row-bar-standing-row/video.mp4"
     },
     {
+      "id": "601",
+      "slug": "cable-seated-single-arm-row",
+      "name": "Seated Single-Arm Cable Row",
+      "aliases": [
+        "One-Arm Seated Cable Row",
+        "Unilateral Seated Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-seated-single-arm-row",
+      "poster": "https://movekit.com/media/exercises/cable-seated-single-arm-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-seated-single-arm-row/video.mp4"
+    },
+    {
+      "id": "602",
+      "slug": "cable-single-arm-high-row-bench-supported",
+      "name": "Single-Arm High Cable Row, Seated on a Bench (chest-supported)",
+      "aliases": [
+        "Chest-Supported Single-Arm High Cable Row",
+        "Bench-Supported One-Arm High Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-single-arm-high-row-bench-supported",
+      "poster": "https://movekit.com/media/exercises/cable-single-arm-high-row-bench-supported/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-single-arm-high-row-bench-supported/video.mp4"
+    },
+    {
       "id": "78",
       "slug": "cable-single-arm-neutral-grip-row",
       "name": "Cable Single Arm Neutral Grip Row",
@@ -1123,6 +1190,72 @@
       "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-row",
       "poster": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-row/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-row/video.mp4"
+    },
+    {
+      "id": "608",
+      "slug": "hammer-strength-single-arm-high-row",
+      "name": "Single-Arm Hammer Strength High Row",
+      "aliases": [
+        "One-Arm Hammer Strength High Row",
+        "Unilateral Plate-Loaded High Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.25,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/hammer-strength-single-arm-high-row",
+      "poster": "https://movekit.com/media/exercises/hammer-strength-single-arm-high-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hammer-strength-single-arm-high-row/video.mp4"
+    },
+    {
+      "id": "609",
+      "slug": "hammer-strength-single-arm-iso-lateral-row",
+      "name": "Single-Arm Hammer Strength Iso-Lateral Row",
+      "aliases": [
+        "One-Arm Hammer Strength Iso-Lateral Row",
+        "Unilateral Iso-Lateral Machine Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/hammer-strength-single-arm-iso-lateral-row",
+      "poster": "https://movekit.com/media/exercises/hammer-strength-single-arm-iso-lateral-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hammer-strength-single-arm-iso-lateral-row/video.mp4"
     },
     {
       "id": "152",
@@ -2669,6 +2802,107 @@
       "preview": "https://movekit.com/media/exercises/towel-doorframe-row/video.mp4"
     },
     {
+      "id": "645",
+      "slug": "trx-face-pull",
+      "name": "TRX Face Pull",
+      "aliases": [
+        "Suspension Trainer Face Pull",
+        "TRX High Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-face-pull",
+      "poster": "https://movekit.com/media/exercises/trx-face-pull/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-face-pull/video.mp4"
+    },
+    {
+      "id": "652",
+      "slug": "trx-inverted-row",
+      "name": "TRX Inverted Row",
+      "aliases": [
+        "Suspension Trainer Inverted Row",
+        "TRX Supine Body Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-inverted-row",
+      "poster": "https://movekit.com/media/exercises/trx-inverted-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-inverted-row/video.mp4"
+    },
+    {
+      "id": "657",
+      "slug": "trx-power-pull",
+      "name": "TRX Power Pull",
+      "aliases": [
+        "Suspension Trainer Power Pull",
+        "TRX Rotational Single-Arm Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Core",
+        "Shoulders"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-power-pull",
+      "poster": "https://movekit.com/media/exercises/trx-power-pull/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-power-pull/video.mp4"
+    },
+    {
       "id": "555",
       "slug": "trx-row",
       "name": "TRX Row",
@@ -2700,6 +2934,107 @@
       "url": "https://movekit.com/exercises/trx-row",
       "poster": "https://movekit.com/media/exercises/trx-row/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/trx-row/video.mp4"
+    },
+    {
+      "id": "663",
+      "slug": "trx-single-arm-row",
+      "name": "TRX Single Arm row",
+      "aliases": [
+        "Suspension Trainer Single-Arm Row",
+        "TRX One-Arm Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-single-arm-row",
+      "poster": "https://movekit.com/media/exercises/trx-single-arm-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-single-arm-row/video.mp4"
+    },
+    {
+      "id": "665",
+      "slug": "trx-split-fly",
+      "name": "TRX Split Fly",
+      "aliases": [
+        "Suspension Trainer Split Fly",
+        "TRX Alternating Vertical Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-split-fly",
+      "poster": "https://movekit.com/media/exercises/trx-split-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-split-fly/video.mp4"
+    },
+    {
+      "id": "667",
+      "slug": "trx-squat-row",
+      "name": "TRX Squat Row",
+      "aliases": [
+        "Suspension Trainer Squat to Row",
+        "TRX Squat and Row"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Biceps",
+        "Shoulders",
+        "Trapezius"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-squat-row",
+      "poster": "https://movekit.com/media/exercises/trx-squat-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-squat-row/video.mp4"
     },
     {
       "id": "398",

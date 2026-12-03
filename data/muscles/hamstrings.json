@@ -1,7 +1,7 @@
 {
   "muscle": "Hamstrings",
   "slug": "hamstrings",
-  "count": 43,
+  "count": 50,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -658,6 +658,40 @@
       "preview": "https://movekit.com/media/exercises/dumbbell-stiff-leg-deadlift/video.mp4"
     },
     {
+      "id": "605",
+      "slug": "eccentric-nordic-assisted",
+      "name": "Eccentric Nordic (Assisted)",
+      "aliases": [
+        "Assisted Eccentric Nordic Curl",
+        "Assisted Nordic Hamstring Lowering"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/eccentric-nordic-assisted",
+      "poster": "https://movekit.com/media/exercises/eccentric-nordic-assisted/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/eccentric-nordic-assisted/video.mp4"
+    },
+    {
       "id": "148",
       "slug": "good-mornings",
       "name": "Good Mornings",
@@ -940,6 +974,40 @@
       "url": "https://movekit.com/exercises/leg-swings-front-to-back",
       "poster": "https://movekit.com/media/exercises/leg-swings-front-to-back/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/leg-swings-front-to-back/video.mp4"
+    },
+    {
+      "id": "615",
+      "slug": "lever-romanian-deadlift-plate-loaded",
+      "name": "Machine Romanian Deadlift (plate-loaded lever)",
+      "aliases": [
+        "Plate-Loaded Lever RDL",
+        "Standing Machine Lever Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Adductors",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/lever-romanian-deadlift-plate-loaded",
+      "poster": "https://movekit.com/media/exercises/lever-romanian-deadlift-plate-loaded/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/lever-romanian-deadlift-plate-loaded/video.mp4"
     },
     {
       "id": "306",
@@ -1511,6 +1579,162 @@
       "url": "https://movekit.com/exercises/trap-bar-deadlift",
       "poster": "https://movekit.com/media/exercises/trap-bar-deadlift/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/trap-bar-deadlift/video.mp4"
+    },
+    {
+      "id": "631",
+      "slug": "trx-assisted-hip-hinge",
+      "name": "TRX Assisted Hip Hinge",
+      "aliases": [
+        "Suspension Trainer Assisted Hip Hinge",
+        "TRX Supported Hip Hinge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-hip-hinge",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-hip-hinge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-hip-hinge/video.mp4"
+    },
+    {
+      "id": "635",
+      "slug": "trx-assisted-single-leg-hinge",
+      "name": "TRX Assisted Single-Leg Hinge",
+      "aliases": [
+        "Suspension Trainer Single-Leg RDL",
+        "TRX Assisted Single-Leg Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-single-leg-hinge",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-single-leg-hinge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-single-leg-hinge/video.mp4"
+    },
+    {
+      "id": "648",
+      "slug": "trx-hamstring-curl",
+      "name": "TRX Hamstring Curl",
+      "aliases": [
+        "Suspension Trainer Hamstring Curl",
+        "TRX Supine Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-hamstring-curl",
+      "poster": "https://movekit.com/media/exercises/trx-hamstring-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-hamstring-curl/video.mp4"
+    },
+    {
+      "id": "649",
+      "slug": "trx-hamstring-stretch",
+      "name": "TRX Hamstring Stretch",
+      "aliases": [
+        "Suspension Trainer Hamstring Stretch",
+        "TRX Standing Hamstring Stretch"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.75,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-hamstring-stretch",
+      "poster": "https://movekit.com/media/exercises/trx-hamstring-stretch/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-hamstring-stretch/video.mp4"
+    },
+    {
+      "id": "671",
+      "slug": "trx-suspended-hip-press",
+      "name": "TRX Suspended Hip Press",
+      "aliases": [
+        "Suspension Trainer Glute Bridge",
+        "TRX Suspended Hip Bridge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-suspended-hip-press",
+      "poster": "https://movekit.com/media/exercises/trx-suspended-hip-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-suspended-hip-press/video.mp4"
     },
     {
       "id": "557",

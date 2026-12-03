@@ -1,7 +1,7 @@
 {
   "equipment": "Dip Bars",
   "slug": "dip-bars",
-  "count": 3,
+  "count": 5,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -42,6 +42,77 @@
       "url": "https://movekit.com/exercises/captains-chair-knee-raise",
       "poster": "https://movekit.com/media/exercises/captains-chair-knee-raise/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/captains-chair-knee-raise/video.mp4"
+    },
+    {
+      "id": "604",
+      "slug": "dip-bar-knee-raise",
+      "name": "Dip-Bar Knee Raise",
+      "aliases": [
+        "Parallel Bar Knee Raise",
+        "Parallel Dip Bar Knee Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dip-bar-knee-raise",
+      "poster": "https://movekit.com/media/exercises/dip-bar-knee-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dip-bar-knee-raise/video.mp4"
+    },
+    {
+      "id": "619",
+      "slug": "parallel-bar-support-hold",
+      "name": "Parallel Support Hold (chairs or parallel bars)",
+      "aliases": [
+        "Dip Bar Support Hold",
+        "Straight-Arm Parallel Bar Hold"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/parallel-bar-support-hold",
+      "poster": "https://movekit.com/media/exercises/parallel-bar-support-hold/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/parallel-bar-support-hold/video.mp4"
     },
     {
       "id": "195",

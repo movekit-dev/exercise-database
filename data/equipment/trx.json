@@ -1,7 +1,7 @@
 {
   "equipment": "TRX",
   "slug": "trx",
-  "count": 2,
+  "count": 50,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,934 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
   },
   "exercises": [
+    {
+      "id": "631",
+      "slug": "trx-assisted-hip-hinge",
+      "name": "TRX Assisted Hip Hinge",
+      "aliases": [
+        "Suspension Trainer Assisted Hip Hinge",
+        "TRX Supported Hip Hinge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-hip-hinge",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-hip-hinge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-hip-hinge/video.mp4"
+    },
+    {
+      "id": "632",
+      "slug": "trx-assisted-jump-squat",
+      "name": "TRX Assisted Jump Squat",
+      "aliases": [
+        "Suspension Trainer Jump Squat",
+        "TRX Squat Jump"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-jump-squat",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-jump-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-jump-squat/video.mp4"
+    },
+    {
+      "id": "633",
+      "slug": "trx-assisted-lateral-lunge",
+      "name": "TRX Assisted Lateral Lunge",
+      "aliases": [
+        "Suspension Trainer Lateral Lunge",
+        "TRX Side Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Adductors",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-lateral-lunge",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-lateral-lunge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-lateral-lunge/video.mp4"
+    },
+    {
+      "id": "634",
+      "slug": "trx-assisted-reverse-lunge",
+      "name": "TRX Assisted Reverse Lunge",
+      "aliases": [
+        "Suspension Trainer Reverse Lunge",
+        "TRX Supported Step-Back Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-reverse-lunge",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-reverse-lunge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-reverse-lunge/video.mp4"
+    },
+    {
+      "id": "635",
+      "slug": "trx-assisted-single-leg-hinge",
+      "name": "TRX Assisted Single-Leg Hinge",
+      "aliases": [
+        "Suspension Trainer Single-Leg RDL",
+        "TRX Assisted Single-Leg Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-single-leg-hinge",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-single-leg-hinge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-single-leg-hinge/video.mp4"
+    },
+    {
+      "id": "636",
+      "slug": "trx-assisted-single-leg-squat",
+      "name": "TRX Assisted Single-Leg Squat",
+      "aliases": [
+        "Suspension Trainer Pistol Squat",
+        "TRX Assisted Pistol Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-single-leg-squat",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-single-leg-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-single-leg-squat/video.mp4"
+    },
+    {
+      "id": "637",
+      "slug": "trx-atomic-push-up",
+      "name": "TRX Atomic Push-Up",
+      "aliases": [
+        "Suspension Trainer Atomic Push-Up",
+        "TRX Push-Up to Knee Tuck"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-atomic-push-up",
+      "poster": "https://movekit.com/media/exercises/trx-atomic-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-atomic-push-up/video.mp4"
+    },
+    {
+      "id": "638",
+      "slug": "trx-biceps-curl",
+      "name": "TRX Biceps Curl",
+      "aliases": [
+        "Suspension Trainer Biceps Curl",
+        "TRX Suspension Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-biceps-curl",
+      "poster": "https://movekit.com/media/exercises/trx-biceps-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-biceps-curl/video.mp4"
+    },
+    {
+      "id": "639",
+      "slug": "trx-body-saw",
+      "name": "TRX Body Saw",
+      "aliases": [
+        "Suspension Trainer Body Saw",
+        "TRX Suspended Plank Saw"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-body-saw",
+      "poster": "https://movekit.com/media/exercises/trx-body-saw/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-body-saw/video.mp4"
+    },
+    {
+      "id": "640",
+      "slug": "trx-chest-fly",
+      "name": "TRX Chest Fly",
+      "aliases": [
+        "Suspension Trainer Chest Fly",
+        "TRX Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-chest-fly",
+      "poster": "https://movekit.com/media/exercises/trx-chest-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-chest-fly/video.mp4"
+    },
+    {
+      "id": "641",
+      "slug": "trx-chest-press",
+      "name": "TRX Chest Press",
+      "aliases": [
+        "Suspension Trainer Chest Press",
+        "TRX Suspension Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-chest-press",
+      "poster": "https://movekit.com/media/exercises/trx-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-chest-press/video.mp4"
+    },
+    {
+      "id": "642",
+      "slug": "trx-chest-stretch",
+      "name": "TRX Chest Stretch",
+      "aliases": [
+        "Suspension Trainer Chest Stretch",
+        "TRX Pec Opener Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-chest-stretch",
+      "poster": "https://movekit.com/media/exercises/trx-chest-stretch/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-chest-stretch/video.mp4"
+    },
+    {
+      "id": "643",
+      "slug": "trx-clock-press",
+      "name": "TRX Clock Press",
+      "aliases": [
+        "Suspension Trainer Clock Press",
+        "TRX Single-Arm Assisted Archer Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-clock-press",
+      "poster": "https://movekit.com/media/exercises/trx-clock-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-clock-press/video.mp4"
+    },
+    {
+      "id": "644",
+      "slug": "trx-crossing-balance-lunge",
+      "name": "TRX Crossing Balance Lunge",
+      "aliases": [
+        "Suspension Trainer Curtsy Lunge",
+        "TRX Crossover Balance Lunge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-crossing-balance-lunge",
+      "poster": "https://movekit.com/media/exercises/trx-crossing-balance-lunge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-crossing-balance-lunge/video.mp4"
+    },
+    {
+      "id": "645",
+      "slug": "trx-face-pull",
+      "name": "TRX Face Pull",
+      "aliases": [
+        "Suspension Trainer Face Pull",
+        "TRX High Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-face-pull",
+      "poster": "https://movekit.com/media/exercises/trx-face-pull/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-face-pull/video.mp4"
+    },
+    {
+      "id": "646",
+      "slug": "trx-feet-suspended-push-up",
+      "name": "TRX Feet-Suspended Push-Up",
+      "aliases": [
+        "Suspension Trainer Push-Up",
+        "TRX Suspended Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-feet-suspended-push-up",
+      "poster": "https://movekit.com/media/exercises/trx-feet-suspended-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-feet-suspended-push-up/video.mp4"
+    },
+    {
+      "id": "647",
+      "slug": "trx-half-kneeling-hip-flexor-stretch",
+      "name": "TRX Half-Kneeling Hip Flexor Stretch",
+      "aliases": [
+        "Suspension Trainer Hip Flexor Stretch",
+        "TRX Kneeling Hip Flexor Stretch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-half-kneeling-hip-flexor-stretch",
+      "poster": "https://movekit.com/media/exercises/trx-half-kneeling-hip-flexor-stretch/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-half-kneeling-hip-flexor-stretch/video.mp4"
+    },
+    {
+      "id": "648",
+      "slug": "trx-hamstring-curl",
+      "name": "TRX Hamstring Curl",
+      "aliases": [
+        "Suspension Trainer Hamstring Curl",
+        "TRX Supine Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-hamstring-curl",
+      "poster": "https://movekit.com/media/exercises/trx-hamstring-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-hamstring-curl/video.mp4"
+    },
+    {
+      "id": "649",
+      "slug": "trx-hamstring-stretch",
+      "name": "TRX Hamstring Stretch",
+      "aliases": [
+        "Suspension Trainer Hamstring Stretch",
+        "TRX Standing Hamstring Stretch"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.75,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-hamstring-stretch",
+      "poster": "https://movekit.com/media/exercises/trx-hamstring-stretch/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-hamstring-stretch/video.mp4"
+    },
+    {
+      "id": "650",
+      "slug": "trx-i-raise",
+      "name": "TRX I Raise",
+      "aliases": [
+        "Suspension Trainer I Raise",
+        "TRX Overhead I-Deltoid Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-i-raise",
+      "poster": "https://movekit.com/media/exercises/trx-i-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-i-raise/video.mp4"
+    },
+    {
+      "id": "651",
+      "slug": "trx-inverted-biceps-curl",
+      "name": "TRX Inverted Biceps Curl",
+      "aliases": [
+        "Suspension Trainer Inverted Curl",
+        "TRX Supine Underhand Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-inverted-biceps-curl",
+      "poster": "https://movekit.com/media/exercises/trx-inverted-biceps-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-inverted-biceps-curl/video.mp4"
+    },
+    {
+      "id": "652",
+      "slug": "trx-inverted-row",
+      "name": "TRX Inverted Row",
+      "aliases": [
+        "Suspension Trainer Inverted Row",
+        "TRX Supine Body Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-inverted-row",
+      "poster": "https://movekit.com/media/exercises/trx-inverted-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-inverted-row/video.mp4"
+    },
+    {
+      "id": "653",
+      "slug": "trx-inverted-shoulder-press",
+      "name": "TRX Inverted Shoulder Press",
+      "aliases": [
+        "Suspension Trainer Pike Push-Up",
+        "TRX Inverted Pike Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-inverted-shoulder-press",
+      "poster": "https://movekit.com/media/exercises/trx-inverted-shoulder-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-inverted-shoulder-press/video.mp4"
+    },
+    {
+      "id": "654",
+      "slug": "trx-kneeling-rollout",
+      "name": "TRX Kneeling Rollout",
+      "aliases": [
+        "Suspension Trainer Kneeling Ab Rollout",
+        "TRX Kneeling Fallout"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-kneeling-rollout",
+      "poster": "https://movekit.com/media/exercises/trx-kneeling-rollout/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-kneeling-rollout/video.mp4"
+    },
+    {
+      "id": "655",
+      "slug": "trx-kneeling-triceps-extension",
+      "name": "TRX Kneeling Triceps Extension",
+      "aliases": [
+        "Suspension Trainer Kneeling Triceps Press",
+        "TRX Kneeling Skullcrusher"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-kneeling-triceps-extension",
+      "poster": "https://movekit.com/media/exercises/trx-kneeling-triceps-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-kneeling-triceps-extension/video.mp4"
+    },
+    {
+      "id": "656",
+      "slug": "trx-pike",
+      "name": "TRX Pike",
+      "aliases": [
+        "Suspension Trainer Pike",
+        "TRX Suspended Plank Pike"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-pike",
+      "poster": "https://movekit.com/media/exercises/trx-pike/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-pike/video.mp4"
+    },
+    {
+      "id": "657",
+      "slug": "trx-power-pull",
+      "name": "TRX Power Pull",
+      "aliases": [
+        "Suspension Trainer Power Pull",
+        "TRX Rotational Single-Arm Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Core",
+        "Shoulders"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-power-pull",
+      "poster": "https://movekit.com/media/exercises/trx-power-pull/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-power-pull/video.mp4"
+    },
+    {
+      "id": "658",
+      "slug": "trx-resisted-rotation",
+      "name": "TRX Resisted Rotation",
+      "aliases": [
+        "Suspension Trainer Anti-Rotation",
+        "TRX Standing Pallof Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-resisted-rotation",
+      "poster": "https://movekit.com/media/exercises/trx-resisted-rotation/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-resisted-rotation/video.mp4"
+    },
+    {
+      "id": "659",
+      "slug": "trx-reverse-biceps-curl",
+      "name": "TRX Reverse Biceps Curl",
+      "aliases": [
+        "Suspension Trainer Reverse Curl",
+        "TRX Pronated-Grip Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.5,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-reverse-biceps-curl",
+      "poster": "https://movekit.com/media/exercises/trx-reverse-biceps-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-reverse-biceps-curl/video.mp4"
+    },
     {
       "id": "555",
       "slug": "trx-row",
@@ -44,6 +972,234 @@
       "preview": "https://movekit.com/media/exercises/trx-row/video.mp4"
     },
     {
+      "id": "660",
+      "slug": "trx-shoulder-scarecrow",
+      "name": "TRX Shoulder Scarecrow",
+      "aliases": [
+        "Suspension Trainer Scarecrow",
+        "TRX External Rotation Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-shoulder-scarecrow",
+      "poster": "https://movekit.com/media/exercises/trx-shoulder-scarecrow/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-shoulder-scarecrow/video.mp4"
+    },
+    {
+      "id": "661",
+      "slug": "trx-single-arm-biceps-curl",
+      "name": "TRX Single-Arm Biceps Curl",
+      "aliases": [
+        "Suspension Trainer Single-Arm Curl",
+        "TRX One-Arm Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-single-arm-biceps-curl",
+      "poster": "https://movekit.com/media/exercises/trx-single-arm-biceps-curl/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-single-arm-biceps-curl/video.mp4"
+    },
+    {
+      "id": "662",
+      "slug": "trx-single-arm-chest-press",
+      "name": "TRX Single-Arm Chest Press",
+      "aliases": [
+        "Suspension Trainer Single-Arm Chest Press",
+        "TRX One-Arm Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-single-arm-chest-press",
+      "poster": "https://movekit.com/media/exercises/trx-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-single-arm-chest-press/video.mp4"
+    },
+    {
+      "id": "663",
+      "slug": "trx-single-arm-row",
+      "name": "TRX Single Arm row",
+      "aliases": [
+        "Suspension Trainer Single-Arm Row",
+        "TRX One-Arm Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-single-arm-row",
+      "poster": "https://movekit.com/media/exercises/trx-single-arm-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-single-arm-row/video.mp4"
+    },
+    {
+      "id": "664",
+      "slug": "trx-single-leg-chest-press",
+      "name": "TRX Single-Leg Chest Press",
+      "aliases": [
+        "Suspension Trainer Single-Leg Chest Press",
+        "TRX One-Leg Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-single-leg-chest-press",
+      "poster": "https://movekit.com/media/exercises/trx-single-leg-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-single-leg-chest-press/video.mp4"
+    },
+    {
+      "id": "665",
+      "slug": "trx-split-fly",
+      "name": "TRX Split Fly",
+      "aliases": [
+        "Suspension Trainer Split Fly",
+        "TRX Alternating Vertical Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-split-fly",
+      "poster": "https://movekit.com/media/exercises/trx-split-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-split-fly/video.mp4"
+    },
+    {
+      "id": "666",
+      "slug": "trx-sprinter-start",
+      "name": "TRX Sprinter Start",
+      "aliases": [
+        "Suspension Trainer Sprinter Start",
+        "TRX Leaning Sprinter Drive"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-sprinter-start",
+      "poster": "https://movekit.com/media/exercises/trx-sprinter-start/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-sprinter-start/video.mp4"
+    },
+    {
       "id": "556",
       "slug": "trx-squat",
       "name": "TRX Squat",
@@ -74,6 +1230,390 @@
       "url": "https://movekit.com/exercises/trx-squat",
       "poster": "https://movekit.com/media/exercises/trx-squat/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/trx-squat/video.mp4"
+    },
+    {
+      "id": "667",
+      "slug": "trx-squat-row",
+      "name": "TRX Squat Row",
+      "aliases": [
+        "Suspension Trainer Squat to Row",
+        "TRX Squat and Row"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Biceps",
+        "Shoulders",
+        "Trapezius"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-squat-row",
+      "poster": "https://movekit.com/media/exercises/trx-squat-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-squat-row/video.mp4"
+    },
+    {
+      "id": "668",
+      "slug": "trx-standing-triceps-extension",
+      "name": "TRX Standing Triceps Extension",
+      "aliases": [
+        "Suspension Trainer Triceps Extension",
+        "TRX Standing Skullcrusher"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Chest",
+        "Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-standing-triceps-extension",
+      "poster": "https://movekit.com/media/exercises/trx-standing-triceps-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-standing-triceps-extension/video.mp4"
+    },
+    {
+      "id": "669",
+      "slug": "trx-suspended-burpee",
+      "name": "TRX Suspended Burpee",
+      "aliases": [
+        "Suspension Trainer Single-Leg Burpee",
+        "TRX One-Leg Suspended Burpee"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric",
+        "Cardio"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.03,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-suspended-burpee",
+      "poster": "https://movekit.com/media/exercises/trx-suspended-burpee/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-suspended-burpee/video.mp4"
+    },
+    {
+      "id": "670",
+      "slug": "trx-suspended-high-plank",
+      "name": "TRX Suspended High Plank",
+      "aliases": [
+        "Suspension Trainer High Plank",
+        "TRX Feet-in-Straps Plank"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-suspended-high-plank",
+      "poster": "https://movekit.com/media/exercises/trx-suspended-high-plank/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-suspended-high-plank/video.mp4"
+    },
+    {
+      "id": "671",
+      "slug": "trx-suspended-hip-press",
+      "name": "TRX Suspended Hip Press",
+      "aliases": [
+        "Suspension Trainer Glute Bridge",
+        "TRX Suspended Hip Bridge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-suspended-hip-press",
+      "poster": "https://movekit.com/media/exercises/trx-suspended-hip-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-suspended-hip-press/video.mp4"
+    },
+    {
+      "id": "672",
+      "slug": "trx-suspended-knee-tuck",
+      "name": "TRX Suspended Knee Tuck",
+      "aliases": [
+        "Suspension Trainer Knee Tuck",
+        "TRX Suspended Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-suspended-knee-tuck",
+      "poster": "https://movekit.com/media/exercises/trx-suspended-knee-tuck/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-suspended-knee-tuck/video.mp4"
+    },
+    {
+      "id": "673",
+      "slug": "trx-suspended-lunge",
+      "name": "TRX Suspended Lunge",
+      "aliases": [
+        "Suspension Trainer Bulgarian Split Squat",
+        "TRX Rear-Foot-Suspended Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-suspended-lunge",
+      "poster": "https://movekit.com/media/exercises/trx-suspended-lunge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-suspended-lunge/video.mp4"
+    },
+    {
+      "id": "674",
+      "slug": "trx-suspended-mountain-climber",
+      "name": "TRX Suspended Mountain Climber",
+      "aliases": [
+        "Suspension Trainer Mountain Climber",
+        "TRX Feet-in-Straps Mountain Climber"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-suspended-mountain-climber",
+      "poster": "https://movekit.com/media/exercises/trx-suspended-mountain-climber/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-suspended-mountain-climber/video.mp4"
+    },
+    {
+      "id": "675",
+      "slug": "trx-suspended-side-plank",
+      "name": "TRX Suspended Side Plank",
+      "aliases": [
+        "Suspension Trainer Side Plank",
+        "TRX Feet-in-Straps Side Plank"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Lower Back",
+        "Glutes"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-suspended-side-plank",
+      "poster": "https://movekit.com/media/exercises/trx-suspended-side-plank/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-suspended-side-plank/video.mp4"
+    },
+    {
+      "id": "676",
+      "slug": "trx-t-fly",
+      "name": "TRX T Fly",
+      "aliases": [
+        "Suspension Trainer T Fly",
+        "TRX Rear Delt T-Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-t-fly",
+      "poster": "https://movekit.com/media/exercises/trx-t-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-t-fly/video.mp4"
+    },
+    {
+      "id": "677",
+      "slug": "trx-w-fly",
+      "name": "TRX W Fly",
+      "aliases": [
+        "Suspension Trainer W Fly",
+        "TRX W-Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-w-fly",
+      "poster": "https://movekit.com/media/exercises/trx-w-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-w-fly/video.mp4"
+    },
+    {
+      "id": "678",
+      "slug": "trx-y-raise",
+      "name": "TRX Y Raise",
+      "aliases": [
+        "Suspension Trainer Y Raise",
+        "TRX Y-Deltoid Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.23,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-y-raise",
+      "poster": "https://movekit.com/media/exercises/trx-y-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-y-raise/video.mp4"
     }
   ]
 }

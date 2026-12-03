@@ -1,7 +1,7 @@
 {
   "muscle": "Adductors",
   "slug": "adductors",
-  "count": 11,
+  "count": 12,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -366,6 +366,36 @@
       "url": "https://movekit.com/exercises/machine-hip-adduction",
       "poster": "https://movekit.com/media/exercises/machine-hip-adduction/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/machine-hip-adduction/video.mp4"
+    },
+    {
+      "id": "625",
+      "slug": "slider-adductor-slide",
+      "name": "Adductor Slide (slider adduction test)",
+      "aliases": [
+        "Standing Slider Adduction",
+        "Floor Slider Groin Adductor Slide"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/slider-adductor-slide",
+      "poster": "https://movekit.com/media/exercises/slider-adductor-slide/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/slider-adductor-slide/video.mp4"
     },
     {
       "id": "582",

@@ -1,7 +1,7 @@
 {
   "equipment": "Machine",
   "slug": "machine",
-  "count": 70,
+  "count": 81,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -315,6 +315,38 @@
       "preview": "https://movekit.com/media/exercises/hammer-strength-high-row/video.mp4"
     },
     {
+      "id": "607",
+      "slug": "hammer-strength-iso-lateral-bench-press",
+      "name": "Iso-Lateral Bench Press (Hammer Strength)",
+      "aliases": [
+        "Hammer Strength Flat Chest Press",
+        "Plate-Loaded Iso-Lateral Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-bench-press",
+      "poster": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-bench-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-bench-press/video.mp4"
+    },
+    {
       "id": "283",
       "slug": "hammer-strength-iso-lateral-row",
       "name": "Hammer Strength Iso-Lateral Row",
@@ -347,6 +379,72 @@
       "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-row",
       "poster": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-row/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-row/video.mp4"
+    },
+    {
+      "id": "608",
+      "slug": "hammer-strength-single-arm-high-row",
+      "name": "Single-Arm Hammer Strength High Row",
+      "aliases": [
+        "One-Arm Hammer Strength High Row",
+        "Unilateral Plate-Loaded High Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.25,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/hammer-strength-single-arm-high-row",
+      "poster": "https://movekit.com/media/exercises/hammer-strength-single-arm-high-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hammer-strength-single-arm-high-row/video.mp4"
+    },
+    {
+      "id": "609",
+      "slug": "hammer-strength-single-arm-iso-lateral-row",
+      "name": "Single-Arm Hammer Strength Iso-Lateral Row",
+      "aliases": [
+        "One-Arm Hammer Strength Iso-Lateral Row",
+        "Unilateral Iso-Lateral Machine Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/hammer-strength-single-arm-iso-lateral-row",
+      "poster": "https://movekit.com/media/exercises/hammer-strength-single-arm-iso-lateral-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hammer-strength-single-arm-iso-lateral-row/video.mp4"
     },
     {
       "id": "291",
@@ -510,6 +608,38 @@
       "preview": "https://movekit.com/media/exercises/leg-press-calf-raise/video.mp4"
     },
     {
+      "id": "613",
+      "slug": "lever-incline-single-arm-chest-press",
+      "name": "Lever Incline Single Arm Chest Press",
+      "aliases": [
+        "Single-Arm Plate-Loaded Incline Chest Press",
+        "One-Arm Lever Incline Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/lever-incline-single-arm-chest-press",
+      "poster": "https://movekit.com/media/exercises/lever-incline-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/lever-incline-single-arm-chest-press/video.mp4"
+    },
+    {
       "id": "496",
       "slug": "lever-lateral-wide-pulldown",
       "name": "Lever Lateral Wide Pulldown",
@@ -542,6 +672,72 @@
       "url": "https://movekit.com/exercises/lever-lateral-wide-pulldown",
       "poster": "https://movekit.com/media/exercises/lever-lateral-wide-pulldown/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/lever-lateral-wide-pulldown/video.mp4"
+    },
+    {
+      "id": "614",
+      "slug": "lever-lying-chest-press-plate-loaded",
+      "name": "Lever Lying Chest Press (plate loaded)",
+      "aliases": [
+        "Plate-Loaded Lying Chest Press",
+        "Flat Plate-Loaded Lever Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/lever-lying-chest-press-plate-loaded",
+      "poster": "https://movekit.com/media/exercises/lever-lying-chest-press-plate-loaded/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/lever-lying-chest-press-plate-loaded/video.mp4"
+    },
+    {
+      "id": "615",
+      "slug": "lever-romanian-deadlift-plate-loaded",
+      "name": "Machine Romanian Deadlift (plate-loaded lever)",
+      "aliases": [
+        "Plate-Loaded Lever RDL",
+        "Standing Machine Lever Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Adductors",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/lever-romanian-deadlift-plate-loaded",
+      "poster": "https://movekit.com/media/exercises/lever-romanian-deadlift-plate-loaded/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/lever-romanian-deadlift-plate-loaded/video.mp4"
     },
     {
       "id": "305",
@@ -609,6 +805,39 @@
       "url": "https://movekit.com/exercises/lying-leg-curl",
       "poster": "https://movekit.com/media/exercises/lying-leg-curl/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/lying-leg-curl/video.mp4"
+    },
+    {
+      "id": "616",
+      "slug": "machine-45-degree-single-leg-press",
+      "name": "Single-Leg 45° Leg Press",
+      "aliases": [
+        "One-Leg 45-Degree Leg Press",
+        "Unilateral 45-Degree Sled Leg Press"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.63,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-45-degree-single-leg-press",
+      "poster": "https://movekit.com/media/exercises/machine-45-degree-single-leg-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-45-degree-single-leg-press/video.mp4"
     },
     {
       "id": "307",
@@ -1290,6 +1519,34 @@
       "preview": "https://movekit.com/media/exercises/machine-preacher-curl/video.mp4"
     },
     {
+      "id": "617",
+      "slug": "machine-seated-calf-raises",
+      "name": "Machine Seated Calf Raises",
+      "aliases": [
+        "Plate-Loaded Seated Calf Raise Machine",
+        "Seated Machine Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-seated-calf-raises",
+      "poster": "https://movekit.com/media/exercises/machine-seated-calf-raises/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-seated-calf-raises/video.mp4"
+    },
+    {
       "id": "316",
       "slug": "machine-tricep-extension",
       "name": "Machine Tricep Extension",
@@ -1830,6 +2087,42 @@
       "preview": "https://movekit.com/media/exercises/smith-machine-bent-over-row/video.mp4"
     },
     {
+      "id": "626",
+      "slug": "smith-machine-bulgarian-split-squat",
+      "name": "Smith Machine Bulgarian Split Squat (rear foot on bench)",
+      "aliases": [
+        "Smith Machine Rear-Foot-Elevated Split Squat",
+        "Smith Bulgarian Split Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Adductors",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge",
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-bulgarian-split-squat",
+      "poster": "https://movekit.com/media/exercises/smith-machine-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-bulgarian-split-squat/video.mp4"
+    },
+    {
       "id": "370",
       "slug": "smith-machine-calf-raise",
       "name": "Smith Machine Calf Raise",
@@ -2060,6 +2353,37 @@
       "preview": "https://movekit.com/media/exercises/smith-machine-seated-overhead-press/video.mp4"
     },
     {
+      "id": "627",
+      "slug": "smith-machine-single-arm-shoulder-press-seated-side-on",
+      "name": "Single-Arm Smith Machine Shoulder Press (seated, side-on)",
+      "aliases": [
+        "Seated Side-On Single-Arm Smith Shoulder Press",
+        "One-Arm Seated Smith Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-single-arm-shoulder-press-seated-side-on",
+      "poster": "https://movekit.com/media/exercises/smith-machine-single-arm-shoulder-press-seated-side-on/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-single-arm-shoulder-press-seated-side-on/video.mp4"
+    },
+    {
       "id": "373",
       "slug": "smith-machine-squat",
       "name": "Smith Machine Squat",
@@ -2217,6 +2541,37 @@
       "url": "https://movekit.com/exercises/standing-calf-raise-machine",
       "poster": "https://movekit.com/media/exercises/standing-calf-raise-machine/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/standing-calf-raise-machine/video.mp4"
+    },
+    {
+      "id": "629",
+      "slug": "standing-calf-raise-machine-shrug",
+      "name": "Shrug on a standing calf raise machine",
+      "aliases": [
+        "Standing Calf Machine Shrug",
+        "Shoulder Shrug on Calf Raise Machine"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-calf-raise-machine-shrug",
+      "poster": "https://movekit.com/media/exercises/standing-calf-raise-machine-shrug/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/standing-calf-raise-machine-shrug/video.mp4"
     },
     {
       "id": "390",

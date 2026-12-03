@@ -1,7 +1,7 @@
 {
   "equipment": "Box",
   "slug": "box",
-  "count": 29,
+  "count": 30,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -313,6 +313,44 @@
       "url": "https://movekit.com/exercises/bodyweight-elevated-push-up",
       "poster": "https://movekit.com/media/exercises/bodyweight-elevated-push-up/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/bodyweight-elevated-push-up/video.mp4"
+    },
+    {
+      "id": "596",
+      "slug": "bodyweight-step-up",
+      "name": "Bodyweight Step-Up",
+      "aliases": [
+        "BW Step-Up",
+        "Box Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Adductors",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-step-up",
+      "poster": "https://movekit.com/media/exercises/bodyweight-step-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bodyweight-step-up/video.mp4"
     },
     {
       "id": "57",

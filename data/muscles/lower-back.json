@@ -1,7 +1,7 @@
 {
   "muscle": "Lower Back",
   "slug": "lower-back",
-  "count": 14,
+  "count": 15,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -417,6 +417,38 @@
       "url": "https://movekit.com/exercises/machine-back-extension",
       "poster": "https://movekit.com/media/exercises/machine-back-extension/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/machine-back-extension/video.mp4"
+    },
+    {
+      "id": "621",
+      "slug": "prone-press-up-spinal-extension",
+      "name": "Spinal Extension Mobility (prone press-up)",
+      "aliases": [
+        "McKenzie Prone Press-Up",
+        "Prone Lumbar Extension Press-Up"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-press-up-spinal-extension",
+      "poster": "https://movekit.com/media/exercises/prone-press-up-spinal-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/prone-press-up-spinal-extension/video.mp4"
     },
     {
       "id": "356",

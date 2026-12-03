@@ -1,7 +1,7 @@
 {
   "equipment": "Barbell",
   "slug": "barbell",
-  "count": 86,
+  "count": 90,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -211,6 +211,40 @@
       "url": "https://movekit.com/exercises/barbell-box-squats",
       "poster": "https://movekit.com/media/exercises/barbell-box-squats/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/barbell-box-squats/video.mp4"
+    },
+    {
+      "id": "591",
+      "slug": "barbell-bulgarian-split-squat",
+      "name": "Barbell Bulgarian Split Squat",
+      "aliases": [
+        "BB Bulgarian Split Squat",
+        "Barbell Rear-Foot-Elevated Split Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Adductors"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bulgarian-split-squat",
+      "poster": "https://movekit.com/media/exercises/barbell-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-bulgarian-split-squat/video.mp4"
     },
     {
       "id": "429",
@@ -451,6 +485,39 @@
       "preview": "https://movekit.com/media/exercises/barbell-floor-press/video.mp4"
     },
     {
+      "id": "592",
+      "slug": "barbell-forward-lunges",
+      "name": "Barbell Lunges",
+      "aliases": [
+        "Barbell Alternating Forward Lunges",
+        "BB Forward Lunges"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-forward-lunges",
+      "poster": "https://movekit.com/media/exercises/barbell-forward-lunges/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-forward-lunges/video.mp4"
+    },
+    {
       "id": "26",
       "slug": "barbell-front-rack-step-up-knee-drive",
       "name": "Barbell Front Rack Step Up Knee Drive",
@@ -480,6 +547,37 @@
       "url": "https://movekit.com/exercises/barbell-front-rack-step-up-knee-drive",
       "poster": "https://movekit.com/media/exercises/barbell-front-rack-step-up-knee-drive/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/barbell-front-rack-step-up-knee-drive/video.mp4"
+    },
+    {
+      "id": "593",
+      "slug": "barbell-front-raise",
+      "name": "Barbell Front Raise",
+      "aliases": [
+        "BB Front Raise",
+        "Standing Barbell Front Delt Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-front-raise",
+      "poster": "https://movekit.com/media/exercises/barbell-front-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-front-raise/video.mp4"
     },
     {
       "id": "430",
@@ -1678,6 +1776,38 @@
       "url": "https://movekit.com/exercises/ez-bar-skullcrusher",
       "poster": "https://movekit.com/media/exercises/ez-bar-skullcrusher/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/ez-bar-skullcrusher/video.mp4"
+    },
+    {
+      "id": "606",
+      "slug": "ez-bar-upright-row",
+      "name": "EZ-Bar Upright Row",
+      "aliases": [
+        "EZ-Curl Bar Upright Row",
+        "Cambered-Bar Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-upright-row",
+      "poster": "https://movekit.com/media/exercises/ez-bar-upright-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/ez-bar-upright-row/video.mp4"
     },
     {
       "id": "279",

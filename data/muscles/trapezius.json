@@ -1,7 +1,7 @@
 {
   "muscle": "Trapezius",
   "slug": "trapezius",
-  "count": 33,
+  "count": 42,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -201,6 +201,39 @@
       "url": "https://movekit.com/exercises/cable-30-degree-shrug",
       "poster": "https://movekit.com/media/exercises/cable-30-degree-shrug/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/cable-30-degree-shrug/video.mp4"
+    },
+    {
+      "id": "601",
+      "slug": "cable-seated-single-arm-row",
+      "name": "Seated Single-Arm Cable Row",
+      "aliases": [
+        "One-Arm Seated Cable Row",
+        "Unilateral Seated Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-seated-single-arm-row",
+      "poster": "https://movekit.com/media/exercises/cable-seated-single-arm-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-seated-single-arm-row/video.mp4"
     },
     {
       "id": "245",
@@ -554,6 +587,38 @@
       "preview": "https://movekit.com/media/exercises/dumbbell-upright-row/video.mp4"
     },
     {
+      "id": "606",
+      "slug": "ez-bar-upright-row",
+      "name": "EZ-Bar Upright Row",
+      "aliases": [
+        "EZ-Curl Bar Upright Row",
+        "Cambered-Bar Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-upright-row",
+      "poster": "https://movekit.com/media/exercises/ez-bar-upright-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/ez-bar-upright-row/video.mp4"
+    },
+    {
       "id": "283",
       "slug": "hammer-strength-iso-lateral-row",
       "name": "Hammer Strength Iso-Lateral Row",
@@ -586,6 +651,39 @@
       "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-row",
       "poster": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-row/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-row/video.mp4"
+    },
+    {
+      "id": "609",
+      "slug": "hammer-strength-single-arm-iso-lateral-row",
+      "name": "Single-Arm Hammer Strength Iso-Lateral Row",
+      "aliases": [
+        "One-Arm Hammer Strength Iso-Lateral Row",
+        "Unilateral Iso-Lateral Machine Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/hammer-strength-single-arm-iso-lateral-row",
+      "poster": "https://movekit.com/media/exercises/hammer-strength-single-arm-iso-lateral-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hammer-strength-single-arm-iso-lateral-row/video.mp4"
     },
     {
       "id": "285",
@@ -1044,6 +1142,37 @@
       "preview": "https://movekit.com/media/exercises/snatch-pull/video.mp4"
     },
     {
+      "id": "629",
+      "slug": "standing-calf-raise-machine-shrug",
+      "name": "Shrug on a standing calf raise machine",
+      "aliases": [
+        "Standing Calf Machine Shrug",
+        "Shoulder Shrug on Calf Raise Machine"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-calf-raise-machine-shrug",
+      "poster": "https://movekit.com/media/exercises/standing-calf-raise-machine-shrug/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/standing-calf-raise-machine-shrug/video.mp4"
+    },
+    {
       "id": "554",
       "slug": "trap-bar-carry",
       "name": "Trap Bar Carry",
@@ -1107,6 +1236,169 @@
       "url": "https://movekit.com/exercises/trap-bar-shrug",
       "poster": "https://movekit.com/media/exercises/trap-bar-shrug/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/trap-bar-shrug/video.mp4"
+    },
+    {
+      "id": "652",
+      "slug": "trx-inverted-row",
+      "name": "TRX Inverted Row",
+      "aliases": [
+        "Suspension Trainer Inverted Row",
+        "TRX Supine Body Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-inverted-row",
+      "poster": "https://movekit.com/media/exercises/trx-inverted-row/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-inverted-row/video.mp4"
+    },
+    {
+      "id": "657",
+      "slug": "trx-power-pull",
+      "name": "TRX Power Pull",
+      "aliases": [
+        "Suspension Trainer Power Pull",
+        "TRX Rotational Single-Arm Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Core",
+        "Shoulders"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-power-pull",
+      "poster": "https://movekit.com/media/exercises/trx-power-pull/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-power-pull/video.mp4"
+    },
+    {
+      "id": "660",
+      "slug": "trx-shoulder-scarecrow",
+      "name": "TRX Shoulder Scarecrow",
+      "aliases": [
+        "Suspension Trainer Scarecrow",
+        "TRX External Rotation Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-shoulder-scarecrow",
+      "poster": "https://movekit.com/media/exercises/trx-shoulder-scarecrow/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-shoulder-scarecrow/video.mp4"
+    },
+    {
+      "id": "676",
+      "slug": "trx-t-fly",
+      "name": "TRX T Fly",
+      "aliases": [
+        "Suspension Trainer T Fly",
+        "TRX Rear Delt T-Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-t-fly",
+      "poster": "https://movekit.com/media/exercises/trx-t-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-t-fly/video.mp4"
+    },
+    {
+      "id": "677",
+      "slug": "trx-w-fly",
+      "name": "TRX W Fly",
+      "aliases": [
+        "Suspension Trainer W Fly",
+        "TRX W-Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-w-fly",
+      "poster": "https://movekit.com/media/exercises/trx-w-fly/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-w-fly/video.mp4"
     },
     {
       "id": "407",

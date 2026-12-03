@@ -1,7 +1,7 @@
 {
   "equipment": "Chair",
   "slug": "chair",
-  "count": 10,
+  "count": 11,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,38 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
   },
   "exercises": [
+    {
+      "id": "612",
+      "slug": "knee-flexion-extension-range-of-motion",
+      "name": "Knee Flexion / Extension Range of Motion",
+      "aliases": [
+        "Seated Knee Flexion and Extension ROM",
+        "Seated Active Knee Mobility"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/knee-flexion-extension-range-of-motion",
+      "poster": "https://movekit.com/media/exercises/knee-flexion-extension-range-of-motion/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/knee-flexion-extension-range-of-motion/video.mp4"
+    },
     {
       "id": "497",
       "slug": "loaded-wrist-extensor-eccentric",

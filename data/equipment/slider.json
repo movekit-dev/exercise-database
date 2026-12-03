@@ -1,7 +1,7 @@
 {
   "equipment": "Slider",
   "slug": "slider",
-  "count": 1,
+  "count": 3,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,66 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
   },
   "exercises": [
+    {
+      "id": "595",
+      "slug": "body-saw",
+      "name": "Body Saw",
+      "aliases": [
+        "Slider Body Saw",
+        "Forearm Plank Body Saw"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/body-saw",
+      "poster": "https://movekit.com/media/exercises/body-saw/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/body-saw/video.mp4"
+    },
+    {
+      "id": "625",
+      "slug": "slider-adductor-slide",
+      "name": "Adductor Slide (slider adduction test)",
+      "aliases": [
+        "Standing Slider Adduction",
+        "Floor Slider Groin Adductor Slide"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/slider-adductor-slide",
+      "poster": "https://movekit.com/media/exercises/slider-adductor-slide/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/slider-adductor-slide/video.mp4"
+    },
     {
       "id": "538",
       "slug": "slider-leg-curl",

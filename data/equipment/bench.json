@@ -1,7 +1,7 @@
 {
   "equipment": "Bench",
   "slug": "bench",
-  "count": 101,
+  "count": 107,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -229,6 +229,40 @@
       "url": "https://movekit.com/exercises/barbell-bench-press",
       "poster": "https://movekit.com/media/exercises/barbell-bench-press/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/barbell-bench-press/video.mp4"
+    },
+    {
+      "id": "591",
+      "slug": "barbell-bulgarian-split-squat",
+      "name": "Barbell Bulgarian Split Squat",
+      "aliases": [
+        "BB Bulgarian Split Squat",
+        "Barbell Rear-Foot-Elevated Split Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Adductors"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bulgarian-split-squat",
+      "poster": "https://movekit.com/media/exercises/barbell-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-bulgarian-split-squat/video.mp4"
     },
     {
       "id": "22",
@@ -491,6 +525,40 @@
       "preview": "https://movekit.com/media/exercises/bench-dips/video.mp4"
     },
     {
+      "id": "594",
+      "slug": "bench-dragon-flag",
+      "name": "Dragon Flag (bench-anchored)",
+      "aliases": [
+        "Bench-Anchored Dragon Flag",
+        "Flat Bench Dragon Flag"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bench-dragon-flag",
+      "poster": "https://movekit.com/media/exercises/bench-dragon-flag/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bench-dragon-flag/video.mp4"
+    },
+    {
       "id": "49",
       "slug": "bodyweight-donkey-calf-raise",
       "name": "Bodyweight Donkey Calf Raise",
@@ -686,6 +754,40 @@
       "url": "https://movekit.com/exercises/cable-incline-bench-press",
       "poster": "https://movekit.com/media/exercises/cable-incline-bench-press/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/cable-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "602",
+      "slug": "cable-single-arm-high-row-bench-supported",
+      "name": "Single-Arm High Cable Row, Seated on a Bench (chest-supported)",
+      "aliases": [
+        "Chest-Supported Single-Arm High Cable Row",
+        "Bench-Supported One-Arm High Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-single-arm-high-row-bench-supported",
+      "poster": "https://movekit.com/media/exercises/cable-single-arm-high-row-bench-supported/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-single-arm-high-row-bench-supported/video.mp4"
     },
     {
       "id": "245",
@@ -2847,6 +2949,40 @@
       "preview": "https://movekit.com/media/exercises/reverse-hyperextension/video.mp4"
     },
     {
+      "id": "624",
+      "slug": "roman-chair-45-degree-side-bend",
+      "name": "45° Roman Chair Side Bend (oblique hyperextension)",
+      "aliases": [
+        "45-Degree Back Extension Side Bend",
+        "Roman Chair Oblique Side Bend"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/roman-chair-45-degree-side-bend",
+      "poster": "https://movekit.com/media/exercises/roman-chair-45-degree-side-bend/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/roman-chair-45-degree-side-bend/video.mp4"
+    },
+    {
       "id": "345",
       "slug": "seal-row",
       "name": "Seal Row",
@@ -3122,6 +3258,42 @@
       "preview": "https://movekit.com/media/exercises/smith-machine-bench-press/video.mp4"
     },
     {
+      "id": "626",
+      "slug": "smith-machine-bulgarian-split-squat",
+      "name": "Smith Machine Bulgarian Split Squat (rear foot on bench)",
+      "aliases": [
+        "Smith Machine Rear-Foot-Elevated Split Squat",
+        "Smith Bulgarian Split Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Adductors",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge",
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-bulgarian-split-squat",
+      "poster": "https://movekit.com/media/exercises/smith-machine-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-bulgarian-split-squat/video.mp4"
+    },
+    {
       "id": "200",
       "slug": "smith-machine-close-grip-bench-press",
       "name": "Smith Machine Close Grip Bench Press",
@@ -3284,6 +3456,37 @@
       "url": "https://movekit.com/exercises/smith-machine-seated-overhead-press",
       "poster": "https://movekit.com/media/exercises/smith-machine-seated-overhead-press/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/smith-machine-seated-overhead-press/video.mp4"
+    },
+    {
+      "id": "627",
+      "slug": "smith-machine-single-arm-shoulder-press-seated-side-on",
+      "name": "Single-Arm Smith Machine Shoulder Press (seated, side-on)",
+      "aliases": [
+        "Seated Side-On Single-Arm Smith Shoulder Press",
+        "One-Arm Seated Smith Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-single-arm-shoulder-press-seated-side-on",
+      "poster": "https://movekit.com/media/exercises/smith-machine-single-arm-shoulder-press-seated-side-on/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-single-arm-shoulder-press-seated-side-on/video.mp4"
     },
     {
       "id": "377",

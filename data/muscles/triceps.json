@@ -1,7 +1,7 @@
 {
   "muscle": "Triceps",
   "slug": "triceps",
-  "count": 31,
+  "count": 37,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -195,6 +195,34 @@
       "url": "https://movekit.com/exercises/cable-overhead-straight-bar-extensions",
       "poster": "https://movekit.com/media/exercises/cable-overhead-straight-bar-extensions/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/cable-overhead-straight-bar-extensions/video.mp4"
+    },
+    {
+      "id": "599",
+      "slug": "cable-overhead-tricep-press",
+      "name": "Cable Overhead Tricep Press",
+      "aliases": [
+        "Overhead Cable Triceps Press",
+        "Cable Overhead Triceps Extension Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-overhead-tricep-press",
+      "poster": "https://movekit.com/media/exercises/cable-overhead-tricep-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/cable-overhead-tricep-press/video.mp4"
     },
     {
       "id": "240",
@@ -788,6 +816,42 @@
       "preview": "https://movekit.com/media/exercises/muscle-up/video.mp4"
     },
     {
+      "id": "619",
+      "slug": "parallel-bar-support-hold",
+      "name": "Parallel Support Hold (chairs or parallel bars)",
+      "aliases": [
+        "Dip Bar Support Hold",
+        "Straight-Arm Parallel Bar Hold"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/parallel-bar-support-hold",
+      "poster": "https://movekit.com/media/exercises/parallel-bar-support-hold/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/parallel-bar-support-hold/video.mp4"
+    },
+    {
       "id": "335",
       "slug": "reverse-grip-tricep-pushdown",
       "name": "Reverse-Grip Tricep Pushdown",
@@ -1027,6 +1091,138 @@
       "url": "https://movekit.com/exercises/tate-press",
       "poster": "https://movekit.com/media/exercises/tate-press/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/tate-press/video.mp4"
+    },
+    {
+      "id": "646",
+      "slug": "trx-feet-suspended-push-up",
+      "name": "TRX Feet-Suspended Push-Up",
+      "aliases": [
+        "Suspension Trainer Push-Up",
+        "TRX Suspended Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-feet-suspended-push-up",
+      "poster": "https://movekit.com/media/exercises/trx-feet-suspended-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-feet-suspended-push-up/video.mp4"
+    },
+    {
+      "id": "653",
+      "slug": "trx-inverted-shoulder-press",
+      "name": "TRX Inverted Shoulder Press",
+      "aliases": [
+        "Suspension Trainer Pike Push-Up",
+        "TRX Inverted Pike Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-inverted-shoulder-press",
+      "poster": "https://movekit.com/media/exercises/trx-inverted-shoulder-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-inverted-shoulder-press/video.mp4"
+    },
+    {
+      "id": "655",
+      "slug": "trx-kneeling-triceps-extension",
+      "name": "TRX Kneeling Triceps Extension",
+      "aliases": [
+        "Suspension Trainer Kneeling Triceps Press",
+        "TRX Kneeling Skullcrusher"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-kneeling-triceps-extension",
+      "poster": "https://movekit.com/media/exercises/trx-kneeling-triceps-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-kneeling-triceps-extension/video.mp4"
+    },
+    {
+      "id": "668",
+      "slug": "trx-standing-triceps-extension",
+      "name": "TRX Standing Triceps Extension",
+      "aliases": [
+        "Suspension Trainer Triceps Extension",
+        "TRX Standing Skullcrusher"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Chest",
+        "Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-standing-triceps-extension",
+      "poster": "https://movekit.com/media/exercises/trx-standing-triceps-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-standing-triceps-extension/video.mp4"
     }
   ]
 }

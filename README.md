@@ -1,6 +1,6 @@
 # MoveKit Exercise Database
 
-Open CC BY 4.0 metadata for <!-- movekit:count -->588<!-- /movekit:count --> exercises from [MoveKit](https://movekit.com): canonical names, aliases, <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, movement patterns, and difficulty levels in JSON and CSV.
+Open CC BY 4.0 metadata for <!-- movekit:count -->678<!-- /movekit:count --> exercises from [MoveKit](https://movekit.com): canonical names, aliases, <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, movement patterns, and difficulty levels in JSON and CSV.
 
 Query it directly via GitHub and jsDelivr CDN with no API key or rate limits, or seed your workout app database in seconds.
 
@@ -24,8 +24,8 @@ Every dataset file is mirrored on jsDelivr CDN and refreshed automatically as th
 
 | Endpoint | Contents |
 | --- | --- |
-| `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.json` | All <!-- movekit:count -->588<!-- /movekit:count --> exercises (JSON) |
-| `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.csv` | All <!-- movekit:count -->588<!-- /movekit:count --> exercises (CSV) |
+| `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.json` | All <!-- movekit:count -->678<!-- /movekit:count --> exercises (JSON) |
+| `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.csv` | All <!-- movekit:count -->678<!-- /movekit:count --> exercises (CSV) |
 | `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/taxonomies.json` | All <!-- movekit:muscles -->16<!-- /movekit:muscles --> muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, <!-- movekit:difficulties -->3<!-- /movekit:difficulties --> difficulties, and <!-- movekit:patterns -->14<!-- /movekit:patterns --> patterns |
 | `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/muscles/{slug}.json` | Exercises by primary muscle (`chest.json`, `quadriceps.json`, `back.json`, ...) |
 | `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/equipment/{slug}.json` | Exercises by equipment (`barbell.json`, `dumbbell.json`, `bodyweight.json`, ...) |
@@ -146,7 +146,7 @@ Validated by [`schema/exercise.schema.json`](./schema/exercise.schema.json):
 | `equipment` | `string[]` | Required equipment (<!-- movekit:equipment -->29<!-- /movekit:equipment --> canonical types) |
 | `implementsNeeded` | `1 \| 2 \| null` | `2` for a matched pair of dumbbells/kettlebells, `1` for one, `null` otherwise |
 | `movementPattern` | `string[]` | Movement pattern (`Push`, `Pull`, `Squat`, `Hinge`, `Lunge`, `Core`, ...) |
-| `difficulty` | `string` | <!-- movekit:difficulties-inline -->beginner (366), intermediate (189), or advanced (33)<!-- /movekit:difficulties-inline --> |
+| `difficulty` | `string` | <!-- movekit:difficulties-inline -->beginner (399), intermediate (232), or advanced (47)<!-- /movekit:difficulties-inline --> |
 | `durationSeconds` | `number` | Length of the corresponding 3D animation clip in seconds |
 | `packs` | `string[]` | MoveKit packs containing this exercise |
 | `url` | `string` | Public MoveKit exercise page |
@@ -163,20 +163,20 @@ Validated by [`schema/exercise.schema.json`](./schema/exercise.schema.json):
 <!-- movekit:muscles-table:start -->
 | Muscle | Exercises | Static JSON |
 | --- | ---: | --- |
-| Quadriceps | 135 | [`data/muscles/quadriceps.json`](./data/muscles/quadriceps.json) |
-| Glutes | 131 | [`data/muscles/glutes.json`](./data/muscles/glutes.json) |
-| Shoulders | 95 | [`data/muscles/shoulders.json`](./data/muscles/shoulders.json) |
-| Back | 84 | [`data/muscles/back.json`](./data/muscles/back.json) |
-| Chest | 64 | [`data/muscles/chest.json`](./data/muscles/chest.json) |
-| Core | 57 | [`data/muscles/core.json`](./data/muscles/core.json) |
-| Hamstrings | 43 | [`data/muscles/hamstrings.json`](./data/muscles/hamstrings.json) |
-| Trapezius | 33 | [`data/muscles/trapezius.json`](./data/muscles/trapezius.json) |
-| Biceps | 31 | [`data/muscles/biceps.json`](./data/muscles/biceps.json) |
-| Triceps | 31 | [`data/muscles/triceps.json`](./data/muscles/triceps.json) |
-| Calves | 22 | [`data/muscles/calves.json`](./data/muscles/calves.json) |
-| Forearms | 18 | [`data/muscles/forearms.json`](./data/muscles/forearms.json) |
-| Lower Back | 14 | [`data/muscles/lower-back.json`](./data/muscles/lower-back.json) |
-| Adductors | 11 | [`data/muscles/adductors.json`](./data/muscles/adductors.json) |
+| Quadriceps | 154 | [`data/muscles/quadriceps.json`](./data/muscles/quadriceps.json) |
+| Glutes | 148 | [`data/muscles/glutes.json`](./data/muscles/glutes.json) |
+| Shoulders | 112 | [`data/muscles/shoulders.json`](./data/muscles/shoulders.json) |
+| Back | 94 | [`data/muscles/back.json`](./data/muscles/back.json) |
+| Chest | 77 | [`data/muscles/chest.json`](./data/muscles/chest.json) |
+| Core | 71 | [`data/muscles/core.json`](./data/muscles/core.json) |
+| Hamstrings | 50 | [`data/muscles/hamstrings.json`](./data/muscles/hamstrings.json) |
+| Trapezius | 42 | [`data/muscles/trapezius.json`](./data/muscles/trapezius.json) |
+| Triceps | 37 | [`data/muscles/triceps.json`](./data/muscles/triceps.json) |
+| Biceps | 35 | [`data/muscles/biceps.json`](./data/muscles/biceps.json) |
+| Calves | 26 | [`data/muscles/calves.json`](./data/muscles/calves.json) |
+| Forearms | 20 | [`data/muscles/forearms.json`](./data/muscles/forearms.json) |
+| Lower Back | 15 | [`data/muscles/lower-back.json`](./data/muscles/lower-back.json) |
+| Adductors | 12 | [`data/muscles/adductors.json`](./data/muscles/adductors.json) |
 | Tibialis | 5 | [`data/muscles/tibialis.json`](./data/muscles/tibialis.json) |
 | Neck | 4 | [`data/muscles/neck.json`](./data/muscles/neck.json) |
 <!-- movekit:muscles-table:end -->
@@ -184,15 +184,15 @@ Validated by [`schema/exercise.schema.json`](./schema/exercise.schema.json):
 Top equipment slices (all <!-- movekit:equipment -->29<!-- /movekit:equipment --> listed in [`data/taxonomies.json`](./data/taxonomies.json)):
 
 <!-- movekit:equipment-list:start -->
-- Bodyweight (142): [`data/equipment/bodyweight.json`](./data/equipment/bodyweight.json)
-- Dumbbell (135): [`data/equipment/dumbbell.json`](./data/equipment/dumbbell.json)
-- Bench (101): [`data/equipment/bench.json`](./data/equipment/bench.json)
-- Barbell (86): [`data/equipment/barbell.json`](./data/equipment/barbell.json)
-- Machine (70): [`data/equipment/machine.json`](./data/equipment/machine.json)
-- Cable Machine (61): [`data/equipment/cable-machine.json`](./data/equipment/cable-machine.json)
+- Bodyweight (157): [`data/equipment/bodyweight.json`](./data/equipment/bodyweight.json)
+- Dumbbell (136): [`data/equipment/dumbbell.json`](./data/equipment/dumbbell.json)
+- Bench (107): [`data/equipment/bench.json`](./data/equipment/bench.json)
+- Barbell (90): [`data/equipment/barbell.json`](./data/equipment/barbell.json)
+- Machine (81): [`data/equipment/machine.json`](./data/equipment/machine.json)
+- Cable Machine (68): [`data/equipment/cable-machine.json`](./data/equipment/cable-machine.json)
+- TRX (50): [`data/equipment/trx.json`](./data/equipment/trx.json)
 - Kettlebell (37): [`data/equipment/kettlebell.json`](./data/equipment/kettlebell.json)
-- Band (29): [`data/equipment/band.json`](./data/equipment/band.json)
-- Box (29): [`data/equipment/box.json`](./data/equipment/box.json)
+- Band (30): [`data/equipment/band.json`](./data/equipment/band.json)
 <!-- movekit:equipment-list:end -->
 
 </details>

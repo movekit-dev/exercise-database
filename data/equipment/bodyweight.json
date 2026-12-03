@@ -1,7 +1,7 @@
 {
   "equipment": "Bodyweight",
   "slug": "bodyweight",
-  "count": 142,
+  "count": 157,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,41 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
   },
   "exercises": [
+    {
+      "id": "589",
+      "slug": "2-to-1-landing",
+      "name": "2-to-1 Landing",
+      "aliases": [
+        "Two-to-One Landing",
+        "Double-to-Single-Leg Landing",
+        "2-to-1 Jump Landing"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/2-to-1-landing",
+      "poster": "https://movekit.com/media/exercises/2-to-1-landing/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/2-to-1-landing/video.mp4"
+    },
     {
       "id": "413",
       "slug": "90-90-hip-switches",
@@ -454,6 +489,40 @@
       "url": "https://movekit.com/exercises/bench-dips",
       "poster": "https://movekit.com/media/exercises/bench-dips/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/bench-dips/video.mp4"
+    },
+    {
+      "id": "594",
+      "slug": "bench-dragon-flag",
+      "name": "Dragon Flag (bench-anchored)",
+      "aliases": [
+        "Bench-Anchored Dragon Flag",
+        "Flat Bench Dragon Flag"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bench-dragon-flag",
+      "poster": "https://movekit.com/media/exercises/bench-dragon-flag/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bench-dragon-flag/video.mp4"
     },
     {
       "id": "437",
@@ -1027,6 +1096,44 @@
       "url": "https://movekit.com/exercises/bodyweight-squat-to-stand",
       "poster": "https://movekit.com/media/exercises/bodyweight-squat-to-stand/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/bodyweight-squat-to-stand/video.mp4"
+    },
+    {
+      "id": "596",
+      "slug": "bodyweight-step-up",
+      "name": "Bodyweight Step-Up",
+      "aliases": [
+        "BW Step-Up",
+        "Box Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Adductors",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-step-up",
+      "poster": "https://movekit.com/media/exercises/bodyweight-step-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bodyweight-step-up/video.mp4"
     },
     {
       "id": "441",
@@ -1698,6 +1805,41 @@
       "preview": "https://movekit.com/media/exercises/diamond-push-ups/video.mp4"
     },
     {
+      "id": "604",
+      "slug": "dip-bar-knee-raise",
+      "name": "Dip-Bar Knee Raise",
+      "aliases": [
+        "Parallel Bar Knee Raise",
+        "Parallel Dip Bar Knee Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dip-bar-knee-raise",
+      "poster": "https://movekit.com/media/exercises/dip-bar-knee-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/dip-bar-knee-raise/video.mp4"
+    },
+    {
       "id": "477",
       "slug": "eccentric-calf-lowers",
       "name": "Eccentric Calf Lowers",
@@ -1728,6 +1870,40 @@
       "url": "https://movekit.com/exercises/eccentric-calf-lowers",
       "poster": "https://movekit.com/media/exercises/eccentric-calf-lowers/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/eccentric-calf-lowers/video.mp4"
+    },
+    {
+      "id": "605",
+      "slug": "eccentric-nordic-assisted",
+      "name": "Eccentric Nordic (Assisted)",
+      "aliases": [
+        "Assisted Eccentric Nordic Curl",
+        "Assisted Nordic Hamstring Lowering"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/eccentric-nordic-assisted",
+      "poster": "https://movekit.com/media/exercises/eccentric-nordic-assisted/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/eccentric-nordic-assisted/video.mp4"
     },
     {
       "id": "144",
@@ -2180,6 +2356,42 @@
       "preview": "https://movekit.com/media/exercises/heel-and-toe-walks/video.mp4"
     },
     {
+      "id": "610",
+      "slug": "high-knees-running",
+      "name": "High-Knees Running",
+      "aliases": [
+        "High Knees Sprint in Place",
+        "Running High Knees"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/high-knees-running",
+      "poster": "https://movekit.com/media/exercises/high-knees-running/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/high-knees-running/video.mp4"
+    },
+    {
       "id": "288",
       "slug": "hiking",
       "name": "Hiking",
@@ -2284,6 +2496,42 @@
       "url": "https://movekit.com/exercises/hip-hinge-drill",
       "poster": "https://movekit.com/media/exercises/hip-hinge-drill/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/hip-hinge-drill/video.mp4"
+    },
+    {
+      "id": "611",
+      "slug": "hollow-body-hold",
+      "name": "Hollow Body Hold",
+      "aliases": [
+        "Hollow Hold",
+        "Gymnastics Hollow Body Hold"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Lower Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 16,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/hollow-body-hold",
+      "poster": "https://movekit.com/media/exercises/hollow-body-hold/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hollow-body-hold/video.mp4"
     },
     {
       "id": "151",
@@ -2502,6 +2750,38 @@
       "url": "https://movekit.com/exercises/jumping-jack",
       "poster": "https://movekit.com/media/exercises/jumping-jack/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/jumping-jack/video.mp4"
+    },
+    {
+      "id": "612",
+      "slug": "knee-flexion-extension-range-of-motion",
+      "name": "Knee Flexion / Extension Range of Motion",
+      "aliases": [
+        "Seated Knee Flexion and Extension ROM",
+        "Seated Active Knee Mobility"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/knee-flexion-extension-range-of-motion",
+      "poster": "https://movekit.com/media/exercises/knee-flexion-extension-range-of-motion/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/knee-flexion-extension-range-of-motion/video.mp4"
     },
     {
       "id": "587",
@@ -2857,6 +3137,42 @@
       "preview": "https://movekit.com/media/exercises/nordic-hamstring-curl/video.mp4"
     },
     {
+      "id": "619",
+      "slug": "parallel-bar-support-hold",
+      "name": "Parallel Support Hold (chairs or parallel bars)",
+      "aliases": [
+        "Dip Bar Support Hold",
+        "Straight-Arm Parallel Bar Hold"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/parallel-bar-support-hold",
+      "poster": "https://movekit.com/media/exercises/parallel-bar-support-hold/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/parallel-bar-support-hold/video.mp4"
+    },
+    {
       "id": "195",
       "slug": "parralel-bar-dips",
       "name": "Parallel Bar Dips",
@@ -3002,6 +3318,42 @@
       "preview": "https://movekit.com/media/exercises/pistol-squat/video.mp4"
     },
     {
+      "id": "620",
+      "slug": "plyometric-push-up-test",
+      "name": "Plyometric Push-Up Test (hands off the floor)",
+      "aliases": [
+        "Explosive Plyo Push-Up Test",
+        "Airborne Hand-Release Plyo Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/plyometric-push-up-test",
+      "poster": "https://movekit.com/media/exercises/plyometric-push-up-test/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/plyometric-push-up-test/video.mp4"
+    },
+    {
       "id": "509",
       "slug": "pogo-hops",
       "name": "Pogo Hops",
@@ -3033,6 +3385,38 @@
       "url": "https://movekit.com/exercises/pogo-hops",
       "poster": "https://movekit.com/media/exercises/pogo-hops/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/pogo-hops/video.mp4"
+    },
+    {
+      "id": "621",
+      "slug": "prone-press-up-spinal-extension",
+      "name": "Spinal Extension Mobility (prone press-up)",
+      "aliases": [
+        "McKenzie Prone Press-Up",
+        "Prone Lumbar Extension Press-Up"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-press-up-spinal-extension",
+      "poster": "https://movekit.com/media/exercises/prone-press-up-spinal-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/prone-press-up-spinal-extension/video.mp4"
     },
     {
       "id": "512",
@@ -3139,6 +3523,75 @@
       "url": "https://movekit.com/exercises/push-up",
       "poster": "https://movekit.com/media/exercises/push-up/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/push-up/video.mp4"
+    },
+    {
+      "id": "622",
+      "slug": "push-up-plus",
+      "name": "Push-Up Plus on the Floor: Repetitions",
+      "aliases": [
+        "Scapular Push-Up Plus",
+        "Floor Push-Up Plus"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/push-up-plus",
+      "poster": "https://movekit.com/media/exercises/push-up-plus/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/push-up-plus/video.mp4"
+    },
+    {
+      "id": "623",
+      "slug": "quadruped-bent-knee-hip-extension",
+      "name": "Quadruped Bent-Knee Hip Extension",
+      "aliases": [
+        "Donkey Kick",
+        "Quadruped Glute Kickback"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.17,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/quadruped-bent-knee-hip-extension",
+      "poster": "https://movekit.com/media/exercises/quadruped-bent-knee-hip-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/quadruped-bent-knee-hip-extension/video.mp4"
     },
     {
       "id": "514",
@@ -3314,6 +3767,40 @@
       "url": "https://movekit.com/exercises/rkc-plank",
       "poster": "https://movekit.com/media/exercises/rkc-plank/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/rkc-plank/video.mp4"
+    },
+    {
+      "id": "624",
+      "slug": "roman-chair-45-degree-side-bend",
+      "name": "45° Roman Chair Side Bend (oblique hyperextension)",
+      "aliases": [
+        "45-Degree Back Extension Side Bend",
+        "Roman Chair Oblique Side Bend"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/roman-chair-45-degree-side-bend",
+      "poster": "https://movekit.com/media/exercises/roman-chair-45-degree-side-bend/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/roman-chair-45-degree-side-bend/video.mp4"
     },
     {
       "id": "339",
@@ -4297,6 +4784,41 @@
       "url": "https://movekit.com/exercises/squat-thrusts",
       "poster": "https://movekit.com/media/exercises/squat-thrusts/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/squat-thrusts/video.mp4"
+    },
+    {
+      "id": "628",
+      "slug": "squat-to-calf-raise",
+      "name": "Squat to Calf Raise",
+      "aliases": [
+        "Bodyweight Squat to Calf Raise",
+        "Squat into Heel Raise"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/squat-to-calf-raise",
+      "poster": "https://movekit.com/media/exercises/squat-to-calf-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/squat-to-calf-raise/video.mp4"
     },
     {
       "id": "547",

@@ -1,7 +1,7 @@
 {
   "muscle": "Glutes",
   "slug": "glutes",
-  "count": 131,
+  "count": 148,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -431,6 +431,40 @@
       "url": "https://movekit.com/exercises/barbell-box-squats",
       "poster": "https://movekit.com/media/exercises/barbell-box-squats/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/barbell-box-squats/video.mp4"
+    },
+    {
+      "id": "591",
+      "slug": "barbell-bulgarian-split-squat",
+      "name": "Barbell Bulgarian Split Squat",
+      "aliases": [
+        "BB Bulgarian Split Squat",
+        "Barbell Rear-Foot-Elevated Split Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Adductors"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bulgarian-split-squat",
+      "poster": "https://movekit.com/media/exercises/barbell-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/barbell-bulgarian-split-squat/video.mp4"
     },
     {
       "id": "429",
@@ -1230,6 +1264,44 @@
       "url": "https://movekit.com/exercises/bodyweight-squat-to-stand",
       "poster": "https://movekit.com/media/exercises/bodyweight-squat-to-stand/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/bodyweight-squat-to-stand/video.mp4"
+    },
+    {
+      "id": "596",
+      "slug": "bodyweight-step-up",
+      "name": "Bodyweight Step-Up",
+      "aliases": [
+        "BW Step-Up",
+        "Box Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Adductors",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-step-up",
+      "poster": "https://movekit.com/media/exercises/bodyweight-step-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/bodyweight-step-up/video.mp4"
     },
     {
       "id": "57",
@@ -3306,6 +3378,40 @@
       "preview": "https://movekit.com/media/exercises/kickstand-dumbbell-romanian-deadlift/video.mp4"
     },
     {
+      "id": "615",
+      "slug": "lever-romanian-deadlift-plate-loaded",
+      "name": "Machine Romanian Deadlift (plate-loaded lever)",
+      "aliases": [
+        "Plate-Loaded Lever RDL",
+        "Standing Machine Lever Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Adductors",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/lever-romanian-deadlift-plate-loaded",
+      "poster": "https://movekit.com/media/exercises/lever-romanian-deadlift-plate-loaded/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/lever-romanian-deadlift-plate-loaded/video.mp4"
+    },
+    {
       "id": "205",
       "slug": "lunge-walking",
       "name": "Walking Lunge",
@@ -3370,6 +3476,39 @@
       "url": "https://movekit.com/exercises/machine-45-degree-back-extension",
       "poster": "https://movekit.com/media/exercises/machine-45-degree-back-extension/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/machine-45-degree-back-extension/video.mp4"
+    },
+    {
+      "id": "616",
+      "slug": "machine-45-degree-single-leg-press",
+      "name": "Single-Leg 45° Leg Press",
+      "aliases": [
+        "One-Leg 45-Degree Leg Press",
+        "Unilateral 45-Degree Sled Leg Press"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.63,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-45-degree-single-leg-press",
+      "poster": "https://movekit.com/media/exercises/machine-45-degree-single-leg-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/machine-45-degree-single-leg-press/video.mp4"
     },
     {
       "id": "309",
@@ -3576,6 +3715,40 @@
       "url": "https://movekit.com/exercises/power-clean",
       "poster": "https://movekit.com/media/exercises/power-clean/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/power-clean/video.mp4"
+    },
+    {
+      "id": "623",
+      "slug": "quadruped-bent-knee-hip-extension",
+      "name": "Quadruped Bent-Knee Hip Extension",
+      "aliases": [
+        "Donkey Kick",
+        "Quadruped Glute Kickback"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.17,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/quadruped-bent-knee-hip-extension",
+      "poster": "https://movekit.com/media/exercises/quadruped-bent-knee-hip-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/quadruped-bent-knee-hip-extension/video.mp4"
     },
     {
       "id": "336",
@@ -3973,6 +4146,42 @@
       "url": "https://movekit.com/exercises/skater-bound",
       "poster": "https://movekit.com/media/exercises/skater-bound/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/skater-bound/video.mp4"
+    },
+    {
+      "id": "626",
+      "slug": "smith-machine-bulgarian-split-squat",
+      "name": "Smith Machine Bulgarian Split Squat (rear foot on bench)",
+      "aliases": [
+        "Smith Machine Rear-Foot-Elevated Split Squat",
+        "Smith Bulgarian Split Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Adductors",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge",
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-bulgarian-split-squat",
+      "poster": "https://movekit.com/media/exercises/smith-machine-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/smith-machine-bulgarian-split-squat/video.mp4"
     },
     {
       "id": "203",
@@ -4394,6 +4603,365 @@
       "url": "https://movekit.com/exercises/treadmill-run",
       "poster": "https://movekit.com/media/exercises/treadmill-run/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/treadmill-run/video.mp4"
+    },
+    {
+      "id": "631",
+      "slug": "trx-assisted-hip-hinge",
+      "name": "TRX Assisted Hip Hinge",
+      "aliases": [
+        "Suspension Trainer Assisted Hip Hinge",
+        "TRX Supported Hip Hinge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-hip-hinge",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-hip-hinge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-hip-hinge/video.mp4"
+    },
+    {
+      "id": "632",
+      "slug": "trx-assisted-jump-squat",
+      "name": "TRX Assisted Jump Squat",
+      "aliases": [
+        "Suspension Trainer Jump Squat",
+        "TRX Squat Jump"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-jump-squat",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-jump-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-jump-squat/video.mp4"
+    },
+    {
+      "id": "633",
+      "slug": "trx-assisted-lateral-lunge",
+      "name": "TRX Assisted Lateral Lunge",
+      "aliases": [
+        "Suspension Trainer Lateral Lunge",
+        "TRX Side Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Adductors",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-lateral-lunge",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-lateral-lunge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-lateral-lunge/video.mp4"
+    },
+    {
+      "id": "634",
+      "slug": "trx-assisted-reverse-lunge",
+      "name": "TRX Assisted Reverse Lunge",
+      "aliases": [
+        "Suspension Trainer Reverse Lunge",
+        "TRX Supported Step-Back Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-reverse-lunge",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-reverse-lunge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-reverse-lunge/video.mp4"
+    },
+    {
+      "id": "635",
+      "slug": "trx-assisted-single-leg-hinge",
+      "name": "TRX Assisted Single-Leg Hinge",
+      "aliases": [
+        "Suspension Trainer Single-Leg RDL",
+        "TRX Assisted Single-Leg Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-single-leg-hinge",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-single-leg-hinge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-single-leg-hinge/video.mp4"
+    },
+    {
+      "id": "636",
+      "slug": "trx-assisted-single-leg-squat",
+      "name": "TRX Assisted Single-Leg Squat",
+      "aliases": [
+        "Suspension Trainer Pistol Squat",
+        "TRX Assisted Pistol Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-assisted-single-leg-squat",
+      "poster": "https://movekit.com/media/exercises/trx-assisted-single-leg-squat/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-assisted-single-leg-squat/video.mp4"
+    },
+    {
+      "id": "644",
+      "slug": "trx-crossing-balance-lunge",
+      "name": "TRX Crossing Balance Lunge",
+      "aliases": [
+        "Suspension Trainer Curtsy Lunge",
+        "TRX Crossover Balance Lunge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-crossing-balance-lunge",
+      "poster": "https://movekit.com/media/exercises/trx-crossing-balance-lunge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-crossing-balance-lunge/video.mp4"
+    },
+    {
+      "id": "666",
+      "slug": "trx-sprinter-start",
+      "name": "TRX Sprinter Start",
+      "aliases": [
+        "Suspension Trainer Sprinter Start",
+        "TRX Leaning Sprinter Drive"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-sprinter-start",
+      "poster": "https://movekit.com/media/exercises/trx-sprinter-start/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-sprinter-start/video.mp4"
+    },
+    {
+      "id": "669",
+      "slug": "trx-suspended-burpee",
+      "name": "TRX Suspended Burpee",
+      "aliases": [
+        "Suspension Trainer Single-Leg Burpee",
+        "TRX One-Leg Suspended Burpee"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric",
+        "Cardio"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.03,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-suspended-burpee",
+      "poster": "https://movekit.com/media/exercises/trx-suspended-burpee/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-suspended-burpee/video.mp4"
+    },
+    {
+      "id": "671",
+      "slug": "trx-suspended-hip-press",
+      "name": "TRX Suspended Hip Press",
+      "aliases": [
+        "Suspension Trainer Glute Bridge",
+        "TRX Suspended Hip Bridge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-suspended-hip-press",
+      "poster": "https://movekit.com/media/exercises/trx-suspended-hip-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-suspended-hip-press/video.mp4"
+    },
+    {
+      "id": "673",
+      "slug": "trx-suspended-lunge",
+      "name": "TRX Suspended Lunge",
+      "aliases": [
+        "Suspension Trainer Bulgarian Split Squat",
+        "TRX Rear-Foot-Suspended Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "TRX"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trx-suspended-lunge",
+      "poster": "https://movekit.com/media/exercises/trx-suspended-lunge/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/trx-suspended-lunge/video.mp4"
     },
     {
       "id": "557",
