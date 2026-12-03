@@ -1,7 +1,7 @@
 {
   "equipment": "Towel",
   "slug": "towel",
-  "count": 6,
+  "count": 7,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -144,6 +144,35 @@
       "url": "https://movekit.com/exercises/towel-doorframe-row",
       "poster": "https://movekit.com/media/exercises/towel-doorframe-row/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/towel-doorframe-row/video.mp4"
+    },
+    {
+      "id": "696",
+      "slug": "towel-hang",
+      "name": "Towel Hang",
+      "aliases": [
+        "Double Towel Dead Hang",
+        "Two-Towel Pull-Up Bar Hang"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Towel",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.23,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/towel-hang",
+      "poster": "https://movekit.com/media/exercises/towel-hang/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/towel-hang/video.mp4"
     },
     {
       "id": "553",

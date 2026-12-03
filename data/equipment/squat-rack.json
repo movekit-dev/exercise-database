@@ -1,7 +1,7 @@
 {
   "equipment": "Squat Rack",
   "slug": "squat-rack",
-  "count": 7,
+  "count": 8,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -179,6 +179,40 @@
       "url": "https://movekit.com/exercises/dumbbell-single-leg-calf-raise",
       "poster": "https://movekit.com/media/exercises/dumbbell-single-leg-calf-raise/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/dumbbell-single-leg-calf-raise/video.mp4"
+    },
+    {
+      "id": "681",
+      "slug": "foot-assisted-pull-up",
+      "name": "Foot-Assisted Pull-Up",
+      "aliases": [
+        "Self-Assisted Pull-Up",
+        "Box Foot-Assisted Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/foot-assisted-pull-up",
+      "poster": "https://movekit.com/media/exercises/foot-assisted-pull-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/foot-assisted-pull-up/video.mp4"
     },
     {
       "id": "152",

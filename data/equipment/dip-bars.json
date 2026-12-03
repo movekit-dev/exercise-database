@@ -1,7 +1,7 @@
 {
   "equipment": "Dip Bars",
   "slug": "dip-bars",
-  "count": 5,
+  "count": 6,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -77,6 +77,42 @@
       "url": "https://movekit.com/exercises/dip-bar-knee-raise",
       "poster": "https://movekit.com/media/exercises/dip-bar-knee-raise/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/dip-bar-knee-raise/video.mp4"
+    },
+    {
+      "id": "685",
+      "slug": "l-sit-hold-parallel-bars",
+      "name": "L-Sit Hold (parallel bars)",
+      "aliases": [
+        "Parallel Bars L-Sit",
+        "Dip Bar L-Sit Hold"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/l-sit-hold-parallel-bars",
+      "poster": "https://movekit.com/media/exercises/l-sit-hold-parallel-bars/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/l-sit-hold-parallel-bars/video.mp4"
     },
     {
       "id": "619",

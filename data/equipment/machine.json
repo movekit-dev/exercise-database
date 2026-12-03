@@ -1,7 +1,7 @@
 {
   "equipment": "Machine",
   "slug": "machine",
-  "count": 81,
+  "count": 82,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -144,6 +144,34 @@
       "url": "https://movekit.com/exercises/cable-single-leg-laying-leg-curl",
       "poster": "https://movekit.com/media/exercises/cable-single-leg-laying-leg-curl/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/cable-single-leg-laying-leg-curl/video.mp4"
+    },
+    {
+      "id": "679",
+      "slug": "calf-raise-seated",
+      "name": "Machine Seated Calf Raise",
+      "aliases": [
+        "Seated Calf Raise Machine",
+        "Plate-Loaded Seated Calf Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/calf-raise-seated",
+      "poster": "https://movekit.com/media/exercises/calf-raise-seated/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/calf-raise-seated/video.mp4"
     },
     {
       "id": "246",

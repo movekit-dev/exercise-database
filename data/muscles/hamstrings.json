@@ -1,7 +1,7 @@
 {
   "muscle": "Hamstrings",
   "slug": "hamstrings",
-  "count": 50,
+  "count": 52,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -1186,6 +1186,41 @@
       "preview": "https://movekit.com/media/exercises/seated-leg-curl/video.mp4"
     },
     {
+      "id": "690",
+      "slug": "single-arm-dumbbell-snatch",
+      "name": "Single-Arm DB Snatch",
+      "aliases": [
+        "One-Arm Dumbbell Snatch",
+        "Unilateral DB Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-dumbbell-snatch",
+      "poster": "https://movekit.com/media/exercises/single-arm-dumbbell-snatch/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-arm-dumbbell-snatch/video.mp4"
+    },
+    {
       "id": "356",
       "slug": "single-leg-back-extension",
       "name": "Single-Leg Back Extension",
@@ -1771,6 +1806,41 @@
       "url": "https://movekit.com/exercises/tuck-jump",
       "poster": "https://movekit.com/media/exercises/tuck-jump/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/tuck-jump/video.mp4"
+    },
+    {
+      "id": "697",
+      "slug": "vertical-jump",
+      "name": "Vertical Jump",
+      "aliases": [
+        "Standing Vertical Leap",
+        "Countermovement Vertical Jump"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/vertical-jump",
+      "poster": "https://movekit.com/media/exercises/vertical-jump/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/vertical-jump/video.mp4"
     }
   ]
 }

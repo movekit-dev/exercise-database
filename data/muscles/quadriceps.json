@@ -1,7 +1,7 @@
 {
   "muscle": "Quadriceps",
   "slug": "quadriceps",
-  "count": 154,
+  "count": 158,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -3799,6 +3799,41 @@
       "preview": "https://movekit.com/media/exercises/running-intervals/video.mp4"
     },
     {
+      "id": "690",
+      "slug": "single-arm-dumbbell-snatch",
+      "name": "Single-Arm DB Snatch",
+      "aliases": [
+        "One-Arm Dumbbell Snatch",
+        "Unilateral DB Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-dumbbell-snatch",
+      "poster": "https://movekit.com/media/exercises/single-arm-dumbbell-snatch/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-arm-dumbbell-snatch/video.mp4"
+    },
+    {
       "id": "533",
       "slug": "single-leg-balance",
       "name": "Single-Leg Balance (Ankle Proprioception)",
@@ -4651,6 +4686,42 @@
       "preview": "https://movekit.com/media/exercises/step-down-to-balance/video.mp4"
     },
     {
+      "id": "693",
+      "slug": "step-up",
+      "name": "Step Up",
+      "aliases": [
+        "Bodyweight Box Step-Up",
+        "Basic Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/step-up",
+      "poster": "https://movekit.com/media/exercises/step-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/step-up/video.mp4"
+    },
+    {
       "id": "582",
       "slug": "sumo-deadlift",
       "name": "Sumo Deadlift",
@@ -4758,6 +4829,37 @@
       "url": "https://movekit.com/exercises/tempo-run",
       "poster": "https://movekit.com/media/exercises/tempo-run/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/tempo-run/video.mp4"
+    },
+    {
+      "id": "695",
+      "slug": "thomas-test-hip-extension",
+      "name": "Hip Extension Test (Thomas Test)",
+      "aliases": [
+        "Modified Thomas Test",
+        "Bench Hip Flexor Length Test"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/thomas-test-hip-extension",
+      "poster": "https://movekit.com/media/exercises/thomas-test-hip-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/thomas-test-hip-extension/video.mp4"
     },
     {
       "id": "394",
@@ -5301,6 +5403,41 @@
       "url": "https://movekit.com/exercises/versaclimber",
       "poster": "https://movekit.com/media/exercises/versaclimber/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/versaclimber/video.mp4"
+    },
+    {
+      "id": "697",
+      "slug": "vertical-jump",
+      "name": "Vertical Jump",
+      "aliases": [
+        "Standing Vertical Leap",
+        "Countermovement Vertical Jump"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/vertical-jump",
+      "poster": "https://movekit.com/media/exercises/vertical-jump/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/vertical-jump/video.mp4"
     },
     {
       "id": "560",

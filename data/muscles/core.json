@@ -1,7 +1,7 @@
 {
   "muscle": "Core",
   "slug": "core",
-  "count": 71,
+  "count": 77,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -1275,6 +1275,40 @@
       "preview": "https://movekit.com/media/exercises/hanging-knee-raises/video.mp4"
     },
     {
+      "id": "682",
+      "slug": "hanging-leg-raise",
+      "name": "Hanging Leg Raise",
+      "aliases": [
+        "Straight-Leg Hanging Raise",
+        "Bar Hanging Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/hanging-leg-raise",
+      "poster": "https://movekit.com/media/exercises/hanging-leg-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hanging-leg-raise/video.mp4"
+    },
+    {
       "id": "485",
       "slug": "hip-circles",
       "name": "Hip Circles",
@@ -1486,6 +1520,115 @@
       "preview": "https://movekit.com/media/exercises/kneeling-cable-crunch/video.mp4"
     },
     {
+      "id": "685",
+      "slug": "l-sit-hold-parallel-bars",
+      "name": "L-Sit Hold (parallel bars)",
+      "aliases": [
+        "Parallel Bars L-Sit",
+        "Dip Bar L-Sit Hold"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/l-sit-hold-parallel-bars",
+      "poster": "https://movekit.com/media/exercises/l-sit-hold-parallel-bars/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/l-sit-hold-parallel-bars/video.mp4"
+    },
+    {
+      "id": "686",
+      "slug": "l-sit-pull-up",
+      "name": "L-Sit Pull-Up",
+      "aliases": [
+        "L-Hang Pull-Up",
+        "Strict L-Sit Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/l-sit-pull-up",
+      "poster": "https://movekit.com/media/exercises/l-sit-pull-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/l-sit-pull-up/video.mp4"
+    },
+    {
+      "id": "687",
+      "slug": "lying-straight-leg-raise",
+      "name": "Lying Leg Raise, straight legs",
+      "aliases": [
+        "Supine Straight-Leg Raise",
+        "Floor Straight-Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/lying-straight-leg-raise",
+      "poster": "https://movekit.com/media/exercises/lying-straight-leg-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/lying-straight-leg-raise/video.mp4"
+    },
+    {
       "id": "181",
       "slug": "machine-crunch",
       "name": "Machine Crunch",
@@ -1650,6 +1793,40 @@
       "url": "https://movekit.com/exercises/pallof-press",
       "poster": "https://movekit.com/media/exercises/pallof-press/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/pallof-press/video.mp4"
+    },
+    {
+      "id": "688",
+      "slug": "pilates-mermaid",
+      "name": "Mermaid",
+      "aliases": [
+        "Pilates Side Bend Mermaid",
+        "Seated Mermaid Stretch"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility",
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/pilates-mermaid",
+      "poster": "https://movekit.com/media/exercises/pilates-mermaid/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/pilates-mermaid/video.mp4"
     },
     {
       "id": "510",
@@ -1955,6 +2132,39 @@
       "url": "https://movekit.com/exercises/ski-erg",
       "poster": "https://movekit.com/media/exercises/ski-erg/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/ski-erg/video.mp4"
+    },
+    {
+      "id": "692",
+      "slug": "standing-cable-chop",
+      "name": "Standing Cable Chop",
+      "aliases": [
+        "High-to-Low Standing Cable Wood Chop",
+        "Standing High-Pulley Cable Chop"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-cable-chop",
+      "poster": "https://movekit.com/media/exercises/standing-cable-chop/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/standing-cable-chop/video.mp4"
     },
     {
       "id": "392",

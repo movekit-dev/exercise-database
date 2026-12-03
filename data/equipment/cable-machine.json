@@ -1,7 +1,7 @@
 {
   "equipment": "Cable Machine",
   "slug": "cable-machine",
-  "count": 68,
+  "count": 69,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -2015,6 +2015,39 @@
       "url": "https://movekit.com/exercises/single-arm-overhead-cable-extension",
       "poster": "https://movekit.com/media/exercises/single-arm-overhead-cable-extension/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/single-arm-overhead-cable-extension/video.mp4"
+    },
+    {
+      "id": "692",
+      "slug": "standing-cable-chop",
+      "name": "Standing Cable Chop",
+      "aliases": [
+        "High-to-Low Standing Cable Wood Chop",
+        "Standing High-Pulley Cable Chop"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-cable-chop",
+      "poster": "https://movekit.com/media/exercises/standing-cable-chop/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/standing-cable-chop/video.mp4"
     },
     {
       "id": "382",

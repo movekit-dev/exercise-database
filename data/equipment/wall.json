@@ -1,7 +1,7 @@
 {
   "equipment": "Wall",
   "slug": "wall",
-  "count": 9,
+  "count": 10,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -44,6 +44,39 @@
       "url": "https://movekit.com/exercises/dumbbell-superman",
       "poster": "https://movekit.com/media/exercises/dumbbell-superman/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/dumbbell-superman/video.mp4"
+    },
+    {
+      "id": "684",
+      "slug": "knee-to-wall-ankle-dorsiflexion-test",
+      "name": "Knee-to-Wall Test (weight-bearing ankle dorsiflexion lunge)",
+      "aliases": [
+        "Weight-Bearing Lunge Test",
+        "Ankle Dorsiflexion Knee-to-Wall Screen"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test",
+      "poster": "https://movekit.com/media/exercises/knee-to-wall-ankle-dorsiflexion-test/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4"
     },
     {
       "id": "587",

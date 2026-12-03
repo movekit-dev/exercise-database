@@ -1,7 +1,7 @@
 {
   "muscle": "Calves",
   "slug": "calves",
-  "count": 26,
+  "count": 28,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -74,6 +74,34 @@
       "url": "https://movekit.com/exercises/bodyweight-donkey-calf-raise",
       "poster": "https://movekit.com/media/exercises/bodyweight-donkey-calf-raise/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/bodyweight-donkey-calf-raise/video.mp4"
+    },
+    {
+      "id": "679",
+      "slug": "calf-raise-seated",
+      "name": "Machine Seated Calf Raise",
+      "aliases": [
+        "Seated Calf Raise Machine",
+        "Plate-Loaded Seated Calf Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/calf-raise-seated",
+      "poster": "https://movekit.com/media/exercises/calf-raise-seated/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/calf-raise-seated/video.mp4"
     },
     {
       "id": "131",
@@ -346,6 +374,39 @@
       "url": "https://movekit.com/exercises/kettlebell-calf-raise",
       "poster": "https://movekit.com/media/exercises/kettlebell-calf-raise/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/kettlebell-calf-raise/video.mp4"
+    },
+    {
+      "id": "684",
+      "slug": "knee-to-wall-ankle-dorsiflexion-test",
+      "name": "Knee-to-Wall Test (weight-bearing ankle dorsiflexion lunge)",
+      "aliases": [
+        "Weight-Bearing Lunge Test",
+        "Ankle Dorsiflexion Knee-to-Wall Screen"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test",
+      "poster": "https://movekit.com/media/exercises/knee-to-wall-ankle-dorsiflexion-test/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4"
     },
     {
       "id": "581",

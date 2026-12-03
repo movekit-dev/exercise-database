@@ -1,7 +1,7 @@
 {
   "muscle": "Forearms",
   "slug": "forearms",
-  "count": 20,
+  "count": 21,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -555,6 +555,35 @@
       "url": "https://movekit.com/exercises/seated-wrist-flexor-stretch",
       "poster": "https://movekit.com/media/exercises/seated-wrist-flexor-stretch/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/seated-wrist-flexor-stretch/video.mp4"
+    },
+    {
+      "id": "696",
+      "slug": "towel-hang",
+      "name": "Towel Hang",
+      "aliases": [
+        "Double Towel Dead Hang",
+        "Two-Towel Pull-Up Bar Hang"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Towel",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.23,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/towel-hang",
+      "poster": "https://movekit.com/media/exercises/towel-hang/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/towel-hang/video.mp4"
     },
     {
       "id": "554",

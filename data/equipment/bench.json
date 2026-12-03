@@ -1,7 +1,7 @@
 {
   "equipment": "Bench",
   "slug": "bench",
-  "count": 107,
+  "count": 108,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -3592,6 +3592,37 @@
       "url": "https://movekit.com/exercises/tate-press",
       "poster": "https://movekit.com/media/exercises/tate-press/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/tate-press/video.mp4"
+    },
+    {
+      "id": "695",
+      "slug": "thomas-test-hip-extension",
+      "name": "Hip Extension Test (Thomas Test)",
+      "aliases": [
+        "Modified Thomas Test",
+        "Bench Hip Flexor Length Test"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/thomas-test-hip-extension",
+      "poster": "https://movekit.com/media/exercises/thomas-test-hip-extension/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/thomas-test-hip-extension/video.mp4"
     },
     {
       "id": "403",

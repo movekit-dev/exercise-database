@@ -1,7 +1,7 @@
 {
   "equipment": "Stability Ball",
   "slug": "stability-ball",
-  "count": 2,
+  "count": 3,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -40,6 +40,42 @@
       "url": "https://movekit.com/exercises/abdominals-stretch-variation-four",
       "poster": "https://movekit.com/media/exercises/abdominals-stretch-variation-four/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/abdominals-stretch-variation-four/video.mp4"
+    },
+    {
+      "id": "691",
+      "slug": "stability-ball-feet-elevated-push-up",
+      "name": "Push-Ups Feet On Exercise Ball",
+      "aliases": [
+        "Swiss Ball Feet-Elevated Push-Up",
+        "Stability Ball Decline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/stability-ball-feet-elevated-push-up",
+      "poster": "https://movekit.com/media/exercises/stability-ball-feet-elevated-push-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/stability-ball-feet-elevated-push-up/video.mp4"
     },
     {
       "id": "380",

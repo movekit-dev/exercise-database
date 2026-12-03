@@ -1,7 +1,7 @@
 {
   "equipment": "Dumbbell",
   "slug": "dumbbell",
-  "count": 136,
+  "count": 138,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -329,6 +329,45 @@
       "url": "https://movekit.com/exercises/deficit-dumbbell-romanian-deadlift",
       "poster": "https://movekit.com/media/exercises/deficit-dumbbell-romanian-deadlift/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/deficit-dumbbell-romanian-deadlift/video.mp4"
+    },
+    {
+      "id": "680",
+      "slug": "devil-press",
+      "name": "Devil Press",
+      "aliases": [
+        "Double Dumbbell Devil Press",
+        "Dumbbell Burpee Snatch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Core",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/devil-press",
+      "poster": "https://movekit.com/media/exercises/devil-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/devil-press/video.mp4"
     },
     {
       "id": "88",
@@ -4374,6 +4413,41 @@
       "url": "https://movekit.com/exercises/single-arm-dumbbell-overhead-press",
       "poster": "https://movekit.com/media/exercises/single-arm-dumbbell-overhead-press/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/single-arm-dumbbell-overhead-press/video.mp4"
+    },
+    {
+      "id": "690",
+      "slug": "single-arm-dumbbell-snatch",
+      "name": "Single-Arm DB Snatch",
+      "aliases": [
+        "One-Arm Dumbbell Snatch",
+        "Unilateral DB Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-dumbbell-snatch",
+      "poster": "https://movekit.com/media/exercises/single-arm-dumbbell-snatch/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/single-arm-dumbbell-snatch/video.mp4"
     },
     {
       "id": "530",

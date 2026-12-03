@@ -1,7 +1,7 @@
 {
   "muscle": "Shoulders",
   "slug": "shoulders",
-  "count": 112,
+  "count": 114,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -1241,6 +1241,45 @@
       "preview": "https://movekit.com/media/exercises/cuban-press/video.mp4"
     },
     {
+      "id": "680",
+      "slug": "devil-press",
+      "name": "Devil Press",
+      "aliases": [
+        "Double Dumbbell Devil Press",
+        "Dumbbell Burpee Snatch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Core",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/devil-press",
+      "poster": "https://movekit.com/media/exercises/devil-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/devil-press/video.mp4"
+    },
+    {
       "id": "455",
       "slug": "double-kettlebell-clean-and-press",
       "name": "Kettlebell Clean & Press (Double)",
@@ -2054,6 +2093,39 @@
       "url": "https://movekit.com/exercises/jumping-jack",
       "poster": "https://movekit.com/media/exercises/jumping-jack/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/jumping-jack/video.mp4"
+    },
+    {
+      "id": "683",
+      "slug": "kettlebell-floor-press",
+      "name": "Double Kettlebell Floor Press",
+      "aliases": [
+        "Two-Kettlebell Floor Press",
+        "Double KB Floor Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-floor-press",
+      "poster": "https://movekit.com/media/exercises/kettlebell-floor-press/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/kettlebell-floor-press/video.mp4"
     },
     {
       "id": "160",

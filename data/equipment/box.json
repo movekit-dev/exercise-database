@@ -1,7 +1,7 @@
 {
   "equipment": "Box",
   "slug": "box",
-  "count": 30,
+  "count": 31,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -1067,6 +1067,42 @@
       "url": "https://movekit.com/exercises/step-down-to-balance",
       "poster": "https://movekit.com/media/exercises/step-down-to-balance/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/step-down-to-balance/video.mp4"
+    },
+    {
+      "id": "693",
+      "slug": "step-up",
+      "name": "Step Up",
+      "aliases": [
+        "Bodyweight Box Step-Up",
+        "Basic Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/step-up",
+      "poster": "https://movekit.com/media/exercises/step-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/step-up/video.mp4"
     }
   ]
 }

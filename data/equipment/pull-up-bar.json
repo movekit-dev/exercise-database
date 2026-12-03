@@ -1,7 +1,7 @@
 {
   "equipment": "Pull-up Bar",
   "slug": "pull-up-bar",
-  "count": 12,
+  "count": 15,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -152,6 +152,79 @@
       "url": "https://movekit.com/exercises/hanging-knee-raises",
       "poster": "https://movekit.com/media/exercises/hanging-knee-raises/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/hanging-knee-raises/video.mp4"
+    },
+    {
+      "id": "682",
+      "slug": "hanging-leg-raise",
+      "name": "Hanging Leg Raise",
+      "aliases": [
+        "Straight-Leg Hanging Raise",
+        "Bar Hanging Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/hanging-leg-raise",
+      "poster": "https://movekit.com/media/exercises/hanging-leg-raise/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/hanging-leg-raise/video.mp4"
+    },
+    {
+      "id": "686",
+      "slug": "l-sit-pull-up",
+      "name": "L-Sit Pull-Up",
+      "aliases": [
+        "L-Hang Pull-Up",
+        "Strict L-Sit Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/l-sit-pull-up",
+      "poster": "https://movekit.com/media/exercises/l-sit-pull-up/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/l-sit-pull-up/video.mp4"
     },
     {
       "id": "504",
@@ -379,6 +452,35 @@
       "url": "https://movekit.com/exercises/toes-to-bar",
       "poster": "https://movekit.com/media/exercises/toes-to-bar/poster-thumb.webp",
       "preview": "https://movekit.com/media/exercises/toes-to-bar/video.mp4"
+    },
+    {
+      "id": "696",
+      "slug": "towel-hang",
+      "name": "Towel Hang",
+      "aliases": [
+        "Double Towel Dead Hang",
+        "Two-Towel Pull-Up Bar Hang"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Towel",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.23,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/towel-hang",
+      "poster": "https://movekit.com/media/exercises/towel-hang/poster-thumb.webp",
+      "preview": "https://movekit.com/media/exercises/towel-hang/video.mp4"
     },
     {
       "id": "402",
