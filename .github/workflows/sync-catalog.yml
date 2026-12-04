@@ -26,22 +26,45 @@ jobs:
         run: node scripts/sync-from-catalog.mjs
       - name: Validate dataset and license boundaries
         run: node scripts/validate.mjs
-      - name: Commit, push, and tag when data changed
+      - name: Commit, push, tag, and publish release when changed or monthly snapshot due
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "Catalog unchanged. Nothing to commit."
+          COUNT="$(node -e 'console.log(JSON.parse(require("fs").readFileSync("data/exercises.json","utf8")).count)')"
+          MUSCLES="$(node -e 'console.log(JSON.parse(require("fs").readFileSync("data/taxonomies.json","utf8")).muscles.length)')"
+          EQUIPMENT="$(node -e 'console.log(JSON.parse(require("fs").readFileSync("data/taxonomies.json","utf8")).equipment.length)')"
+          YM="$(date -u +%Y-%m)"
+          MONTH_LABEL="$(date -u '+%B %Y')"
+          HAS_MONTHLY="$(gh release list --limit 20 --json publishedAt --jq "[.[] | select(.publishedAt | startswith(\"${YM}\"))] | length")"
+          DIRTY="$(git status --porcelain)"
+
+          if [ -z "$DIRTY" ] && [ "$HAS_MONTHLY" -gt 0 ]; then
+            echo "Catalog unchanged and ${YM} release already exists. Nothing to do."
             exit 0
           fi
-          COUNT="$(node -e 'console.log(JSON.parse(require("fs").readFileSync("data/exercises.json","utf8")).count)')"
+
+          if [ -n "$DIRTY" ]; then
+            git config user.name "MoveKit"
+            git config user.email "hello@movekit.com"
+            git add data/ README.md
+            git commit -m "Sync exercise database: ${COUNT} exercises"
+            git push origin main
+          fi
+
           TAG="v1.0.$(date -u +%Y%m%d)"
           if git rev-parse "$TAG" >/dev/null 2>&1; then
             TAG="${TAG}-$(date -u +%H%M)"
           fi
           git config user.name "MoveKit"
           git config user.email "hello@movekit.com"
-          git add data/ README.md
-          git commit -m "Sync exercise database: ${COUNT} exercises"
-          git push origin main
-          git tag -a "$TAG" -m "Sync ${COUNT} exercises (${TAG})"
+          git tag -a "$TAG" -m "MoveKit Exercise Database (${MONTH_LABEL}): ${COUNT} exercises"
           git push origin "$TAG"
-          echo "Published ${COUNT} exercises under tag ${TAG}"
+
+          gh release create "$TAG" \
+            data/exercises.json \
+            data/exercises.csv \
+            data/taxonomies.json \
+            schema/exercise.schema.json \
+            --title "MoveKit Exercise Database (${MONTH_LABEL}): ${COUNT} exercises" \
+            --notes "Snapshot of ${COUNT} exercises across ${MUSCLES} primary muscles and ${EQUIPMENT} equipment types in JSON and CSV (CC BY 4.0 metadata). Includes downloadable JSON, CSV, taxonomies, and JSON Schema files. Clean commercial 3D MP4 animations, exact first-frame posters, coaching cues, and API access ship via https://movekit.com/packs (one-time Starter US\$199 to Complete US\$399, localized by country) and optional MoveKit Hosted from US\$29/month."
+          echo "Published ${COUNT} exercises release ${TAG}"

@@ -16,6 +16,8 @@ Query the CC BY 4.0 metadata directly from GitHub or jsDelivr CDN with no API ke
 
 [Browse all exercises](https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=exercise-database) | [Explore in Datasette Lite](https://lite.datasette.io/?csv=https://raw.githubusercontent.com/movekit-dev/exercise-database/main/data/exercises.csv) | [TypeScript SDK & CLI (`movekit`)](https://github.com/movekit-dev/movekit) | [Agent skills & MCP](https://github.com/movekit-dev/agent-skills) | [Live JSON source](https://movekit.com/catalog.json)
 
+> If this dataset saves you time, a GitHub star helps other developers find it.
+
 ## Free vs. Paid
 
 | | Free (`exercise-database`) | Paid Packs (one-time) | MoveKit Hosted (optional add-on) |
@@ -257,6 +259,28 @@ claude mcp add --transport http movekit https://movekit.com/mcp
 ```
 
 Every MoveKit pack or single exercise is a one-time purchase (Starter US$199, Complete US$399, localized by country) that includes API access for self-hosting, with optional MoveKit Hosted streaming URLs from US$29/month. See [movekit.com/packs](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database) and [movekit.com/docs](https://movekit.com/docs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database).
+
+## Frequently asked questions
+
+### Is this a free ExerciseDB alternative without RapidAPI or rate limits?
+
+Yes. The structured dataset (<!-- movekit:count -->697<!-- /movekit:count --> exercises in JSON and CSV with muscles, equipment, aliases, movement patterns, and difficulty) is licensed under CC BY 4.0 and served statically over GitHub, jsDelivr CDN, and [GitHub Releases](https://github.com/movekit-dev/exercise-database/releases) with no API key, no signup, and no rate limits. You can also import 12 unwatermarked sample clips keyless with `npx movekit import`.
+
+### Can I use the JSON metadata and preview videos in a commercial fitness app?
+
+You can use the structured metadata in commercial and non-commercial apps under CC BY 4.0 with attribution to MoveKit. The watermarked previews on `previews.movekit.com` are for development, staging, and evaluation only. Commercial apps license clean, unwatermarked H.264 MP4 clips, exact first-frame posters, print-grade stills, and audited coaching cues via a one-time MoveKit pack (Starter US$199, Home US$269, Gym US$329, Complete US$399, localized by country) with no recurring fee to keep your files.
+
+### Why use H.264 MP4 loops instead of animated GIFs in React Native, Flutter, or SwiftUI?
+
+H.264 MP4 loops are typically 15x to 25x smaller than equivalent animated GIFs, decode in hardware instead of CPU, and pair with exact first-frame posters to avoid layout shift on workout screens. Self-host owned clips offline with `expo-video`, Flutter `video_player`, SwiftUI `AVPlayer`, or HTML5 `<video autoPlay loop muted playsInline>`, or stream owned clips through optional MoveKit Hosted (from US$29/month).
+
+### How do I upgrade from free previews to paid MoveKit clips without rewriting my app?
+
+Every MoveKit surface shares the same `id` and `slug` join keys. Wire your UI with `createExerciseMediaResolver({ mode: "preview", catalog })` from the `movekit` npm package while building. After buying a pack, run `npx movekit import` (self-hosted) or `npx movekit sync-hosted` (MoveKit Hosted) and switch `mode` to `"local"` or `"hosted"`.
+
+### Can AI coding agents and AI workout coaches use MoveKit via MCP?
+
+Yes. Connect the keyless remote MCP server at `https://movekit.com/mcp/catalog` (`com.movekit/exercise-catalog` in the Official MCP Registry) to search exercises and check catalogue coverage, or install the coding-agent skill with `npx skills add movekit-dev/agent-skills` for Claude Code, Cursor, and Codex.
 
 ## Refresh locally
 
