@@ -299,7 +299,7 @@
       "equipment": [
         "Kettlebell"
       ],
-      "implementsNeeded": null,
+      "implementsNeeded": 2,
       "movementPattern": [
         "Push"
       ],

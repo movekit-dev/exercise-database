@@ -808,7 +808,7 @@
       "equipment": [
         "Dumbbell"
       ],
-      "implementsNeeded": null,
+      "implementsNeeded": 2,
       "movementPattern": [
         "Hinge",
         "Push"
@@ -1484,7 +1484,7 @@
       "equipment": [
         "Kettlebell"
       ],
-      "implementsNeeded": null,
+      "implementsNeeded": 2,
       "movementPattern": [
         "Push"
       ],
