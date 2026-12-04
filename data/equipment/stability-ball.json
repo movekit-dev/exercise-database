@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -38,8 +38,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/abdominals-stretch-variation-four",
-      "poster": "https://movekit.com/media/exercises/abdominals-stretch-variation-four/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/abdominals-stretch-variation-four/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/abdominals-stretch-variation-four/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/abdominals-stretch-variation-four/video.mp4"
     },
     {
       "id": "691",
@@ -74,8 +74,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/stability-ball-feet-elevated-push-up",
-      "poster": "https://movekit.com/media/exercises/stability-ball-feet-elevated-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/stability-ball-feet-elevated-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/video.mp4"
     },
     {
       "id": "380",
@@ -110,8 +110,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/stability-ball-leg-curl",
-      "poster": "https://movekit.com/media/exercises/stability-ball-leg-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/stability-ball-leg-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/stability-ball-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/stability-ball-leg-curl/video.mp4"
     }
   ]
 }

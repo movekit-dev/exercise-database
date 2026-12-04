@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -39,8 +39,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/knee-flexion-extension-range-of-motion",
-      "poster": "https://movekit.com/media/exercises/knee-flexion-extension-range-of-motion/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/knee-flexion-extension-range-of-motion/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/knee-flexion-extension-range-of-motion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/knee-flexion-extension-range-of-motion/video.mp4"
     },
     {
       "id": "497",
@@ -71,8 +71,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/loaded-wrist-extensor-eccentric",
-      "poster": "https://movekit.com/media/exercises/loaded-wrist-extensor-eccentric/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/loaded-wrist-extensor-eccentric/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/loaded-wrist-extensor-eccentric/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/loaded-wrist-extensor-eccentric/video.mp4"
     },
     {
       "id": "498",
@@ -104,8 +104,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/loaded-wrist-flexor-eccentric",
-      "poster": "https://movekit.com/media/exercises/loaded-wrist-flexor-eccentric/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/loaded-wrist-flexor-eccentric/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/loaded-wrist-flexor-eccentric/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/loaded-wrist-flexor-eccentric/video.mp4"
     },
     {
       "id": "574",
@@ -137,8 +137,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-ankle-circles",
-      "poster": "https://movekit.com/media/exercises/seated-ankle-circles/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-ankle-circles/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-ankle-circles/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-ankle-circles/video.mp4"
     },
     {
       "id": "520",
@@ -170,8 +170,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-chin-tuck-neck-retraction",
-      "poster": "https://movekit.com/media/exercises/seated-chin-tuck-neck-retraction/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-chin-tuck-neck-retraction/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-chin-tuck-neck-retraction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-chin-tuck-neck-retraction/video.mp4"
     },
     {
       "id": "521",
@@ -204,8 +204,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-lateral-neck-flexion-hold",
-      "poster": "https://movekit.com/media/exercises/seated-lateral-neck-flexion-hold/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-lateral-neck-flexion-hold/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-lateral-neck-flexion-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-lateral-neck-flexion-hold/video.mp4"
     },
     {
       "id": "522",
@@ -239,8 +239,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-pelvic-tilt-anterior-posterior",
-      "poster": "https://movekit.com/media/exercises/seated-pelvic-tilt-anterior-posterior/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-pelvic-tilt-anterior-posterior/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-pelvic-tilt-anterior-posterior/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-pelvic-tilt-anterior-posterior/video.mp4"
     },
     {
       "id": "523",
@@ -272,8 +272,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-shoulder-rolls-scapular-retraction",
-      "poster": "https://movekit.com/media/exercises/seated-shoulder-rolls-scapular-retraction/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-shoulder-rolls-scapular-retraction/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-shoulder-rolls-scapular-retraction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-shoulder-rolls-scapular-retraction/video.mp4"
     },
     {
       "id": "524",
@@ -306,8 +306,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-thoracic-extension-chest-opener",
-      "poster": "https://movekit.com/media/exercises/seated-thoracic-extension-chest-opener/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-thoracic-extension-chest-opener/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-thoracic-extension-chest-opener/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-thoracic-extension-chest-opener/video.mp4"
     },
     {
       "id": "588",
@@ -338,8 +338,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-wrist-extensor-stretch",
-      "poster": "https://movekit.com/media/exercises/seated-wrist-extensor-stretch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-wrist-extensor-stretch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-wrist-extensor-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-wrist-extensor-stretch/video.mp4"
     },
     {
       "id": "525",
@@ -370,8 +370,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-wrist-flexor-stretch",
-      "poster": "https://movekit.com/media/exercises/seated-wrist-flexor-stretch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-wrist-flexor-stretch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-wrist-flexor-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-wrist-flexor-stretch/video.mp4"
     }
   ]
 }

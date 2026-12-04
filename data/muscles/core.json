@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -38,8 +38,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/abdominals-stretch-variation-four",
-      "poster": "https://movekit.com/media/exercises/abdominals-stretch-variation-four/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/abdominals-stretch-variation-four/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/abdominals-stretch-variation-four/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/abdominals-stretch-variation-four/video.mp4"
     },
     {
       "id": "2",
@@ -69,8 +69,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/abdominals-stretch-variation-one",
-      "poster": "https://movekit.com/media/exercises/abdominals-stretch-variation-one/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/abdominals-stretch-variation-one/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/abdominals-stretch-variation-one/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/abdominals-stretch-variation-one/video.mp4"
     },
     {
       "id": "3",
@@ -100,8 +100,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/abdominals-stretch-variation-three",
-      "poster": "https://movekit.com/media/exercises/abdominals-stretch-variation-three/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/abdominals-stretch-variation-three/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/abdominals-stretch-variation-three/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/abdominals-stretch-variation-three/video.mp4"
     },
     {
       "id": "4",
@@ -129,8 +129,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/abdominals-stretch-variation-two",
-      "poster": "https://movekit.com/media/exercises/abdominals-stretch-variation-two/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/abdominals-stretch-variation-two/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/abdominals-stretch-variation-two/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/abdominals-stretch-variation-two/video.mp4"
     },
     {
       "id": "16",
@@ -161,8 +161,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-wood-chopper",
-      "poster": "https://movekit.com/media/exercises/band-wood-chopper/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-wood-chopper/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-wood-chopper/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-wood-chopper/video.mp4"
     },
     {
       "id": "224",
@@ -197,8 +197,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/battle-ropes",
-      "poster": "https://movekit.com/media/exercises/battle-ropes/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/battle-ropes/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/battle-ropes/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/battle-ropes/video.mp4"
     },
     {
       "id": "579",
@@ -235,8 +235,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bear-crawl",
-      "poster": "https://movekit.com/media/exercises/bear-crawl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bear-crawl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bear-crawl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bear-crawl/video.mp4"
     },
     {
       "id": "594",
@@ -269,8 +269,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bench-dragon-flag",
-      "poster": "https://movekit.com/media/exercises/bench-dragon-flag/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bench-dragon-flag/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bench-dragon-flag/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bench-dragon-flag/video.mp4"
     },
     {
       "id": "438",
@@ -302,8 +302,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bicycle-crunches",
-      "poster": "https://movekit.com/media/exercises/bicycle-crunches/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bicycle-crunches/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bicycle-crunches/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bicycle-crunches/video.mp4"
     },
     {
       "id": "228",
@@ -338,8 +338,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bird-dog",
-      "poster": "https://movekit.com/media/exercises/bird-dog/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bird-dog/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bird-dog/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bird-dog/video.mp4"
     },
     {
       "id": "595",
@@ -368,8 +368,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/body-saw",
-      "poster": "https://movekit.com/media/exercises/body-saw/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/body-saw/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/body-saw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/body-saw/video.mp4"
     },
     {
       "id": "54",
@@ -399,8 +399,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-russian-twist",
-      "poster": "https://movekit.com/media/exercises/bodyweight-russian-twist/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-russian-twist/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-russian-twist/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-russian-twist/video.mp4"
     },
     {
       "id": "59",
@@ -433,8 +433,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/burpee",
-      "poster": "https://movekit.com/media/exercises/burpee/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/burpee/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/burpee/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/burpee/video.mp4"
     },
     {
       "id": "444",
@@ -462,8 +462,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-chop",
-      "poster": "https://movekit.com/media/exercises/cable-chop/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-chop/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-chop/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-chop/video.mp4"
     },
     {
       "id": "446",
@@ -494,8 +494,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-pallof-press",
-      "poster": "https://movekit.com/media/exercises/cable-pallof-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-pallof-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-pallof-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-pallof-press/video.mp4"
     },
     {
       "id": "77",
@@ -525,8 +525,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-side-bend",
-      "poster": "https://movekit.com/media/exercises/cable-side-bend/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-side-bend/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-side-bend/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-side-bend/video.mp4"
     },
     {
       "id": "81",
@@ -555,8 +555,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-standing-low-to-high-wood-chopper",
-      "poster": "https://movekit.com/media/exercises/cable-standing-low-to-high-wood-chopper/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-standing-low-to-high-wood-chopper/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-standing-low-to-high-wood-chopper/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-standing-low-to-high-wood-chopper/video.mp4"
     },
     {
       "id": "84",
@@ -583,8 +583,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-wood-chopper",
-      "poster": "https://movekit.com/media/exercises/cable-wood-chopper/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-wood-chopper/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-wood-chopper/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-wood-chopper/video.mp4"
     },
     {
       "id": "244",
@@ -616,8 +616,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/captains-chair-knee-raise",
-      "poster": "https://movekit.com/media/exercises/captains-chair-knee-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/captains-chair-knee-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/captains-chair-knee-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/captains-chair-knee-raise/video.mp4"
     },
     {
       "id": "580",
@@ -650,8 +650,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/cat-camel",
-      "poster": "https://movekit.com/media/exercises/cat-camel/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cat-camel/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cat-camel/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cat-camel/video.mp4"
     },
     {
       "id": "567",
@@ -684,8 +684,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/crunches",
-      "poster": "https://movekit.com/media/exercises/crunches/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/crunches/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/crunches/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/crunches/video.mp4"
     },
     {
       "id": "255",
@@ -716,8 +716,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dead-bug",
-      "poster": "https://movekit.com/media/exercises/dead-bug/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dead-bug/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dead-bug/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dead-bug/video.mp4"
     },
     {
       "id": "453",
@@ -749,8 +749,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dead-bug-weighted",
-      "poster": "https://movekit.com/media/exercises/dead-bug-weighted/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dead-bug-weighted/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dead-bug-weighted/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dead-bug-weighted/video.mp4"
     },
     {
       "id": "258",
@@ -782,8 +782,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/decline-crunch",
-      "poster": "https://movekit.com/media/exercises/decline-crunch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/decline-crunch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/decline-crunch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/decline-crunch/video.mp4"
     },
     {
       "id": "260",
@@ -817,8 +817,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/decline-sit-up",
-      "poster": "https://movekit.com/media/exercises/decline-sit-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/decline-sit-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/decline-sit-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/decline-sit-up/video.mp4"
     },
     {
       "id": "604",
@@ -852,8 +852,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dip-bar-knee-raise",
-      "poster": "https://movekit.com/media/exercises/dip-bar-knee-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dip-bar-knee-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dip-bar-knee-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dip-bar-knee-raise/video.mp4"
     },
     {
       "id": "457",
@@ -885,8 +885,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-decline-crunch-behind-head",
-      "poster": "https://movekit.com/media/exercises/dumbbell-decline-crunch-behind-head/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-decline-crunch-behind-head/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-decline-crunch-behind-head/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-decline-crunch-behind-head/video.mp4"
     },
     {
       "id": "121",
@@ -919,8 +919,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-russian-twist",
-      "poster": "https://movekit.com/media/exercises/dumbbell-russian-twist/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-russian-twist/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-russian-twist/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-russian-twist/video.mp4"
     },
     {
       "id": "127",
@@ -952,8 +952,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-side-bend",
-      "poster": "https://movekit.com/media/exercises/dumbbell-side-bend/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-side-bend/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-side-bend/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-side-bend/video.mp4"
     },
     {
       "id": "466",
@@ -988,8 +988,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-side-plank",
-      "poster": "https://movekit.com/media/exercises/dumbbell-side-plank/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-side-plank/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-side-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-side-plank/video.mp4"
     },
     {
       "id": "132",
@@ -1021,8 +1021,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-situp",
-      "poster": "https://movekit.com/media/exercises/dumbbell-situp/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-situp/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-situp/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-situp/video.mp4"
     },
     {
       "id": "472",
@@ -1057,8 +1057,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-suitcase-carry",
-      "poster": "https://movekit.com/media/exercises/dumbbell-suitcase-carry/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-suitcase-carry/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-suitcase-carry/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-suitcase-carry/video.mp4"
     },
     {
       "id": "474",
@@ -1095,8 +1095,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-turkish-get-up",
-      "poster": "https://movekit.com/media/exercises/dumbbell-turkish-get-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-turkish-get-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-turkish-get-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-turkish-get-up/video.mp4"
     },
     {
       "id": "476",
@@ -1134,8 +1134,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-windmill",
-      "poster": "https://movekit.com/media/exercises/dumbbell-windmill/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-windmill/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-windmill/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-windmill/video.mp4"
     },
     {
       "id": "144",
@@ -1166,8 +1166,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/elbow-side-plank",
-      "poster": "https://movekit.com/media/exercises/elbow-side-plank/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/elbow-side-plank/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/elbow-side-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/elbow-side-plank/video.mp4"
     },
     {
       "id": "278",
@@ -1203,8 +1203,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/front-plank",
-      "poster": "https://movekit.com/media/exercises/front-plank/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/front-plank/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/front-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/front-plank/video.mp4"
     },
     {
       "id": "149",
@@ -1238,8 +1238,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/hand-plank",
-      "poster": "https://movekit.com/media/exercises/hand-plank/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hand-plank/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hand-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hand-plank/video.mp4"
     },
     {
       "id": "150",
@@ -1271,8 +1271,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/hanging-knee-raises",
-      "poster": "https://movekit.com/media/exercises/hanging-knee-raises/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hanging-knee-raises/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hanging-knee-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hanging-knee-raises/video.mp4"
     },
     {
       "id": "682",
@@ -1305,8 +1305,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/hanging-leg-raise",
-      "poster": "https://movekit.com/media/exercises/hanging-leg-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hanging-leg-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hanging-leg-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hanging-leg-raise/video.mp4"
     },
     {
       "id": "485",
@@ -1338,8 +1338,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/hip-circles",
-      "poster": "https://movekit.com/media/exercises/hip-circles/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hip-circles/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hip-circles/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hip-circles/video.mp4"
     },
     {
       "id": "611",
@@ -1374,8 +1374,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/hollow-body-hold",
-      "poster": "https://movekit.com/media/exercises/hollow-body-hold/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hollow-body-hold/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hollow-body-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hollow-body-hold/video.mp4"
     },
     {
       "id": "491",
@@ -1409,8 +1409,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-suitcase-carry",
-      "poster": "https://movekit.com/media/exercises/kettlebell-suitcase-carry/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-suitcase-carry/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-suitcase-carry/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-suitcase-carry/video.mp4"
     },
     {
       "id": "299",
@@ -1449,8 +1449,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-turkish-get-up",
-      "poster": "https://movekit.com/media/exercises/kettlebell-turkish-get-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-turkish-get-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-turkish-get-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-turkish-get-up/video.mp4"
     },
     {
       "id": "176",
@@ -1483,8 +1483,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-windmill",
-      "poster": "https://movekit.com/media/exercises/kettlebell-windmill/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-windmill/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-windmill/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-windmill/video.mp4"
     },
     {
       "id": "301",
@@ -1516,8 +1516,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/kneeling-cable-crunch",
-      "poster": "https://movekit.com/media/exercises/kneeling-cable-crunch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kneeling-cable-crunch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kneeling-cable-crunch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kneeling-cable-crunch/video.mp4"
     },
     {
       "id": "685",
@@ -1552,8 +1552,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/l-sit-hold-parallel-bars",
-      "poster": "https://movekit.com/media/exercises/l-sit-hold-parallel-bars/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/l-sit-hold-parallel-bars/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/l-sit-hold-parallel-bars/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/l-sit-hold-parallel-bars/video.mp4"
     },
     {
       "id": "686",
@@ -1591,8 +1591,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/l-sit-pull-up",
-      "poster": "https://movekit.com/media/exercises/l-sit-pull-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/l-sit-pull-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/l-sit-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/l-sit-pull-up/video.mp4"
     },
     {
       "id": "687",
@@ -1625,8 +1625,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/lying-straight-leg-raise",
-      "poster": "https://movekit.com/media/exercises/lying-straight-leg-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/lying-straight-leg-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/lying-straight-leg-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/lying-straight-leg-raise/video.mp4"
     },
     {
       "id": "181",
@@ -1656,8 +1656,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/machine-crunch",
-      "poster": "https://movekit.com/media/exercises/machine-crunch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-crunch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-crunch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-crunch/video.mp4"
     },
     {
       "id": "193",
@@ -1688,8 +1688,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/mountain-climber",
-      "poster": "https://movekit.com/media/exercises/mountain-climber/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/mountain-climber/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/mountain-climber/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/mountain-climber/video.mp4"
     },
     {
       "id": "505",
@@ -1723,8 +1723,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/open-book-rotation",
-      "poster": "https://movekit.com/media/exercises/open-book-rotation/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/open-book-rotation/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/open-book-rotation/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/open-book-rotation/video.mp4"
     },
     {
       "id": "506",
@@ -1757,8 +1757,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/open-book-rotations",
-      "poster": "https://movekit.com/media/exercises/open-book-rotations/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/open-book-rotations/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/open-book-rotations/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/open-book-rotations/video.mp4"
     },
     {
       "id": "325",
@@ -1791,8 +1791,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/pallof-press",
-      "poster": "https://movekit.com/media/exercises/pallof-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/pallof-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/pallof-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pallof-press/video.mp4"
     },
     {
       "id": "688",
@@ -1825,8 +1825,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/pilates-mermaid",
-      "poster": "https://movekit.com/media/exercises/pilates-mermaid/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/pilates-mermaid/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/pilates-mermaid/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pilates-mermaid/video.mp4"
     },
     {
       "id": "510",
@@ -1859,8 +1859,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/press-sit-up",
-      "poster": "https://movekit.com/media/exercises/press-sit-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/press-sit-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/press-sit-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/press-sit-up/video.mp4"
     },
     {
       "id": "514",
@@ -1894,8 +1894,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/quadruped-thoracic-rotation",
-      "poster": "https://movekit.com/media/exercises/quadruped-thoracic-rotation/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/quadruped-thoracic-rotation/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/quadruped-thoracic-rotation/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/quadruped-thoracic-rotation/video.mp4"
     },
     {
       "id": "515",
@@ -1926,8 +1926,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/reverse-crunch",
-      "poster": "https://movekit.com/media/exercises/reverse-crunch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/reverse-crunch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/reverse-crunch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-crunch/video.mp4"
     },
     {
       "id": "517",
@@ -1961,8 +1961,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/rkc-plank",
-      "poster": "https://movekit.com/media/exercises/rkc-plank/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/rkc-plank/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/rkc-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/rkc-plank/video.mp4"
     },
     {
       "id": "624",
@@ -1995,8 +1995,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/roman-chair-45-degree-side-bend",
-      "poster": "https://movekit.com/media/exercises/roman-chair-45-degree-side-bend/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/roman-chair-45-degree-side-bend/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/roman-chair-45-degree-side-bend/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/roman-chair-45-degree-side-bend/video.mp4"
     },
     {
       "id": "522",
@@ -2030,8 +2030,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-pelvic-tilt-anterior-posterior",
-      "poster": "https://movekit.com/media/exercises/seated-pelvic-tilt-anterior-posterior/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-pelvic-tilt-anterior-posterior/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-pelvic-tilt-anterior-posterior/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-pelvic-tilt-anterior-posterior/video.mp4"
     },
     {
       "id": "527",
@@ -2060,8 +2060,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/selectorized-torso-rotation-machine",
-      "poster": "https://movekit.com/media/exercises/selectorized-torso-rotation-machine/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/selectorized-torso-rotation-machine/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/selectorized-torso-rotation-machine/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/selectorized-torso-rotation-machine/video.mp4"
     },
     {
       "id": "576",
@@ -2093,8 +2093,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/sit-up",
-      "poster": "https://movekit.com/media/exercises/sit-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/sit-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/sit-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sit-up/video.mp4"
     },
     {
       "id": "365",
@@ -2130,8 +2130,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/ski-erg",
-      "poster": "https://movekit.com/media/exercises/ski-erg/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/ski-erg/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/ski-erg/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ski-erg/video.mp4"
     },
     {
       "id": "692",
@@ -2163,8 +2163,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/standing-cable-chop",
-      "poster": "https://movekit.com/media/exercises/standing-cable-chop/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/standing-cable-chop/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/standing-cable-chop/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-cable-chop/video.mp4"
     },
     {
       "id": "392",
@@ -2201,8 +2201,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/toes-to-bar",
-      "poster": "https://movekit.com/media/exercises/toes-to-bar/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/toes-to-bar/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/toes-to-bar/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/toes-to-bar/video.mp4"
     },
     {
       "id": "637",
@@ -2234,8 +2234,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-atomic-push-up",
-      "poster": "https://movekit.com/media/exercises/trx-atomic-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-atomic-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-atomic-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-atomic-push-up/video.mp4"
     },
     {
       "id": "639",
@@ -2265,8 +2265,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-body-saw",
-      "poster": "https://movekit.com/media/exercises/trx-body-saw/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-body-saw/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-body-saw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-body-saw/video.mp4"
     },
     {
       "id": "654",
@@ -2296,8 +2296,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-kneeling-rollout",
-      "poster": "https://movekit.com/media/exercises/trx-kneeling-rollout/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-kneeling-rollout/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-kneeling-rollout/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-kneeling-rollout/video.mp4"
     },
     {
       "id": "656",
@@ -2327,8 +2327,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-pike",
-      "poster": "https://movekit.com/media/exercises/trx-pike/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-pike/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-pike/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-pike/video.mp4"
     },
     {
       "id": "658",
@@ -2359,8 +2359,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-resisted-rotation",
-      "poster": "https://movekit.com/media/exercises/trx-resisted-rotation/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-resisted-rotation/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-resisted-rotation/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-resisted-rotation/video.mp4"
     },
     {
       "id": "670",
@@ -2389,8 +2389,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-high-plank",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-high-plank/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-high-plank/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-high-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-high-plank/video.mp4"
     },
     {
       "id": "672",
@@ -2419,8 +2419,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-knee-tuck",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-knee-tuck/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-knee-tuck/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-knee-tuck/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-knee-tuck/video.mp4"
     },
     {
       "id": "674",
@@ -2450,8 +2450,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-mountain-climber",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-mountain-climber/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-mountain-climber/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-mountain-climber/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-mountain-climber/video.mp4"
     },
     {
       "id": "675",
@@ -2482,8 +2482,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-side-plank",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-side-plank/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-side-plank/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-side-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-side-plank/video.mp4"
     },
     {
       "id": "577",
@@ -2518,8 +2518,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/turkish-get-up",
-      "poster": "https://movekit.com/media/exercises/turkish-get-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/turkish-get-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/turkish-get-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/turkish-get-up/video.mp4"
     },
     {
       "id": "399",
@@ -2552,8 +2552,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/v-up",
-      "poster": "https://movekit.com/media/exercises/v-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/v-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/v-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/v-up/video.mp4"
     },
     {
       "id": "561",
@@ -2586,8 +2586,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/weighted-parallel-bar-straight-leg-raise",
-      "poster": "https://movekit.com/media/exercises/weighted-parallel-bar-straight-leg-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/weighted-parallel-bar-straight-leg-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/weighted-parallel-bar-straight-leg-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/weighted-parallel-bar-straight-leg-raise/video.mp4"
     }
   ]
 }

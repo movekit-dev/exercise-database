@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -38,8 +38,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/banded-eccentric-tibialis-raise",
-      "poster": "https://movekit.com/media/exercises/banded-eccentric-tibialis-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/banded-eccentric-tibialis-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/banded-eccentric-tibialis-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-eccentric-tibialis-raise/video.mp4"
     },
     {
       "id": "473",
@@ -71,8 +71,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-tibialis-raise",
-      "poster": "https://movekit.com/media/exercises/dumbbell-tibialis-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-tibialis-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-tibialis-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-tibialis-raise/video.mp4"
     },
     {
       "id": "483",
@@ -103,8 +103,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/heel-and-toe-walks",
-      "poster": "https://movekit.com/media/exercises/heel-and-toe-walks/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/heel-and-toe-walks/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/heel-and-toe-walks/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/heel-and-toe-walks/video.mp4"
     },
     {
       "id": "574",
@@ -136,8 +136,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-ankle-circles",
-      "poster": "https://movekit.com/media/exercises/seated-ankle-circles/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-ankle-circles/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-ankle-circles/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-ankle-circles/video.mp4"
     },
     {
       "id": "391",
@@ -168,8 +168,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/tibialis-raise",
-      "poster": "https://movekit.com/media/exercises/tibialis-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/tibialis-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/tibialis-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/tibialis-raise/video.mp4"
     }
   ]
 }

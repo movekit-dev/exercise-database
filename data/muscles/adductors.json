@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -41,8 +41,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/adductor-groin-stretch",
-      "poster": "https://movekit.com/media/exercises/adductor-groin-stretch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/adductor-groin-stretch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/adductor-groin-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/adductor-groin-stretch/video.mp4"
     },
     {
       "id": "440",
@@ -79,8 +79,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-squat-to-stand",
-      "poster": "https://movekit.com/media/exercises/bodyweight-squat-to-stand/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-squat-to-stand/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/video.mp4"
     },
     {
       "id": "229",
@@ -118,8 +118,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/breaststroke-swim",
-      "poster": "https://movekit.com/media/exercises/breaststroke-swim/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/breaststroke-swim/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/breaststroke-swim/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/breaststroke-swim/video.mp4"
     },
     {
       "id": "451",
@@ -149,8 +149,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/copenhagen-plank",
-      "poster": "https://movekit.com/media/exercises/copenhagen-plank/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/copenhagen-plank/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/copenhagen-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/copenhagen-plank/video.mp4"
     },
     {
       "id": "248",
@@ -187,8 +187,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/cossack-squat",
-      "poster": "https://movekit.com/media/exercises/cossack-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cossack-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cossack-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cossack-squat/video.mp4"
     },
     {
       "id": "264",
@@ -226,8 +226,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-cossack-squat",
-      "poster": "https://movekit.com/media/exercises/dumbbell-cossack-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-cossack-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-cossack-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-cossack-squat/video.mp4"
     },
     {
       "id": "268",
@@ -264,8 +264,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-lateral-lunge",
-      "poster": "https://movekit.com/media/exercises/dumbbell-lateral-lunge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-lateral-lunge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-lateral-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-lateral-lunge/video.mp4"
     },
     {
       "id": "480",
@@ -298,8 +298,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/frog-rock-backs",
-      "poster": "https://movekit.com/media/exercises/frog-rock-backs/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/frog-rock-backs/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/frog-rock-backs/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/frog-rock-backs/video.mp4"
     },
     {
       "id": "571",
@@ -334,8 +334,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/goblet-squat-prying-hold",
-      "poster": "https://movekit.com/media/exercises/goblet-squat-prying-hold/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/goblet-squat-prying-hold/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/video.mp4"
     },
     {
       "id": "310",
@@ -364,8 +364,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/machine-hip-adduction",
-      "poster": "https://movekit.com/media/exercises/machine-hip-adduction/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-hip-adduction/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-hip-adduction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-hip-adduction/video.mp4"
     },
     {
       "id": "625",
@@ -394,8 +394,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/slider-adductor-slide",
-      "poster": "https://movekit.com/media/exercises/slider-adductor-slide/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/slider-adductor-slide/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/slider-adductor-slide/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/slider-adductor-slide/video.mp4"
     },
     {
       "id": "582",
@@ -430,8 +430,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/sumo-deadlift",
-      "poster": "https://movekit.com/media/exercises/sumo-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/sumo-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/sumo-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sumo-deadlift/video.mp4"
     }
   ]
 }

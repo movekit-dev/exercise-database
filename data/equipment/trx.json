@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -38,8 +38,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-assisted-hip-hinge",
-      "poster": "https://movekit.com/media/exercises/trx-assisted-hip-hinge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-assisted-hip-hinge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-assisted-hip-hinge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-assisted-hip-hinge/video.mp4"
     },
     {
       "id": "632",
@@ -72,8 +72,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-assisted-jump-squat",
-      "poster": "https://movekit.com/media/exercises/trx-assisted-jump-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-assisted-jump-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-assisted-jump-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-assisted-jump-squat/video.mp4"
     },
     {
       "id": "633",
@@ -105,8 +105,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-assisted-lateral-lunge",
-      "poster": "https://movekit.com/media/exercises/trx-assisted-lateral-lunge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-assisted-lateral-lunge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-assisted-lateral-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-assisted-lateral-lunge/video.mp4"
     },
     {
       "id": "634",
@@ -138,8 +138,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-assisted-reverse-lunge",
-      "poster": "https://movekit.com/media/exercises/trx-assisted-reverse-lunge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-assisted-reverse-lunge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-assisted-reverse-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-assisted-reverse-lunge/video.mp4"
     },
     {
       "id": "635",
@@ -169,8 +169,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-assisted-single-leg-hinge",
-      "poster": "https://movekit.com/media/exercises/trx-assisted-single-leg-hinge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-assisted-single-leg-hinge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-assisted-single-leg-hinge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-assisted-single-leg-hinge/video.mp4"
     },
     {
       "id": "636",
@@ -201,8 +201,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-assisted-single-leg-squat",
-      "poster": "https://movekit.com/media/exercises/trx-assisted-single-leg-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-assisted-single-leg-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-assisted-single-leg-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-assisted-single-leg-squat/video.mp4"
     },
     {
       "id": "637",
@@ -234,8 +234,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-atomic-push-up",
-      "poster": "https://movekit.com/media/exercises/trx-atomic-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-atomic-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-atomic-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-atomic-push-up/video.mp4"
     },
     {
       "id": "638",
@@ -265,8 +265,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-biceps-curl",
-      "poster": "https://movekit.com/media/exercises/trx-biceps-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-biceps-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-biceps-curl/video.mp4"
     },
     {
       "id": "639",
@@ -296,8 +296,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-body-saw",
-      "poster": "https://movekit.com/media/exercises/trx-body-saw/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-body-saw/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-body-saw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-body-saw/video.mp4"
     },
     {
       "id": "640",
@@ -329,8 +329,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-chest-fly",
-      "poster": "https://movekit.com/media/exercises/trx-chest-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-chest-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-chest-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-chest-fly/video.mp4"
     },
     {
       "id": "641",
@@ -361,8 +361,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-chest-press",
-      "poster": "https://movekit.com/media/exercises/trx-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-chest-press/video.mp4"
     },
     {
       "id": "642",
@@ -391,8 +391,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-chest-stretch",
-      "poster": "https://movekit.com/media/exercises/trx-chest-stretch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-chest-stretch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-chest-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-chest-stretch/video.mp4"
     },
     {
       "id": "643",
@@ -423,8 +423,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-clock-press",
-      "poster": "https://movekit.com/media/exercises/trx-clock-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-clock-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-clock-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-clock-press/video.mp4"
     },
     {
       "id": "644",
@@ -456,8 +456,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-crossing-balance-lunge",
-      "poster": "https://movekit.com/media/exercises/trx-crossing-balance-lunge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-crossing-balance-lunge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-crossing-balance-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-crossing-balance-lunge/video.mp4"
     },
     {
       "id": "645",
@@ -489,8 +489,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-face-pull",
-      "poster": "https://movekit.com/media/exercises/trx-face-pull/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-face-pull/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-face-pull/video.mp4"
     },
     {
       "id": "646",
@@ -521,8 +521,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-feet-suspended-push-up",
-      "poster": "https://movekit.com/media/exercises/trx-feet-suspended-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-feet-suspended-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-feet-suspended-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-feet-suspended-push-up/video.mp4"
     },
     {
       "id": "647",
@@ -552,8 +552,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-half-kneeling-hip-flexor-stretch",
-      "poster": "https://movekit.com/media/exercises/trx-half-kneeling-hip-flexor-stretch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-half-kneeling-hip-flexor-stretch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-half-kneeling-hip-flexor-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-half-kneeling-hip-flexor-stretch/video.mp4"
     },
     {
       "id": "648",
@@ -583,8 +583,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-hamstring-curl",
-      "poster": "https://movekit.com/media/exercises/trx-hamstring-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-hamstring-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-hamstring-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-hamstring-curl/video.mp4"
     },
     {
       "id": "649",
@@ -614,8 +614,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-hamstring-stretch",
-      "poster": "https://movekit.com/media/exercises/trx-hamstring-stretch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-hamstring-stretch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-hamstring-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-hamstring-stretch/video.mp4"
     },
     {
       "id": "650",
@@ -645,8 +645,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-i-raise",
-      "poster": "https://movekit.com/media/exercises/trx-i-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-i-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-i-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-i-raise/video.mp4"
     },
     {
       "id": "651",
@@ -675,8 +675,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-inverted-biceps-curl",
-      "poster": "https://movekit.com/media/exercises/trx-inverted-biceps-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-inverted-biceps-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-inverted-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-inverted-biceps-curl/video.mp4"
     },
     {
       "id": "652",
@@ -709,8 +709,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-inverted-row",
-      "poster": "https://movekit.com/media/exercises/trx-inverted-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-inverted-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-inverted-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-inverted-row/video.mp4"
     },
     {
       "id": "653",
@@ -742,8 +742,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-inverted-shoulder-press",
-      "poster": "https://movekit.com/media/exercises/trx-inverted-shoulder-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-inverted-shoulder-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-inverted-shoulder-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-inverted-shoulder-press/video.mp4"
     },
     {
       "id": "654",
@@ -773,8 +773,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-kneeling-rollout",
-      "poster": "https://movekit.com/media/exercises/trx-kneeling-rollout/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-kneeling-rollout/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-kneeling-rollout/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-kneeling-rollout/video.mp4"
     },
     {
       "id": "655",
@@ -806,8 +806,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-kneeling-triceps-extension",
-      "poster": "https://movekit.com/media/exercises/trx-kneeling-triceps-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-kneeling-triceps-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-kneeling-triceps-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-kneeling-triceps-extension/video.mp4"
     },
     {
       "id": "656",
@@ -837,8 +837,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-pike",
-      "poster": "https://movekit.com/media/exercises/trx-pike/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-pike/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-pike/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-pike/video.mp4"
     },
     {
       "id": "657",
@@ -871,8 +871,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-power-pull",
-      "poster": "https://movekit.com/media/exercises/trx-power-pull/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-power-pull/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-power-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-power-pull/video.mp4"
     },
     {
       "id": "658",
@@ -903,8 +903,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-resisted-rotation",
-      "poster": "https://movekit.com/media/exercises/trx-resisted-rotation/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-resisted-rotation/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-resisted-rotation/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-resisted-rotation/video.mp4"
     },
     {
       "id": "659",
@@ -935,8 +935,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-reverse-biceps-curl",
-      "poster": "https://movekit.com/media/exercises/trx-reverse-biceps-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-reverse-biceps-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-reverse-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-reverse-biceps-curl/video.mp4"
     },
     {
       "id": "555",
@@ -968,8 +968,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-row",
-      "poster": "https://movekit.com/media/exercises/trx-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-row/video.mp4"
     },
     {
       "id": "660",
@@ -1001,8 +1001,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-shoulder-scarecrow",
-      "poster": "https://movekit.com/media/exercises/trx-shoulder-scarecrow/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-shoulder-scarecrow/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-shoulder-scarecrow/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-shoulder-scarecrow/video.mp4"
     },
     {
       "id": "661",
@@ -1033,8 +1033,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-single-arm-biceps-curl",
-      "poster": "https://movekit.com/media/exercises/trx-single-arm-biceps-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-single-arm-biceps-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-single-arm-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-single-arm-biceps-curl/video.mp4"
     },
     {
       "id": "662",
@@ -1065,8 +1065,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-single-arm-chest-press",
-      "poster": "https://movekit.com/media/exercises/trx-single-arm-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-single-arm-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-single-arm-chest-press/video.mp4"
     },
     {
       "id": "663",
@@ -1099,8 +1099,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-single-arm-row",
-      "poster": "https://movekit.com/media/exercises/trx-single-arm-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-single-arm-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-single-arm-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-single-arm-row/video.mp4"
     },
     {
       "id": "664",
@@ -1131,8 +1131,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-single-leg-chest-press",
-      "poster": "https://movekit.com/media/exercises/trx-single-leg-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-single-leg-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-single-leg-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-single-leg-chest-press/video.mp4"
     },
     {
       "id": "665",
@@ -1163,8 +1163,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-split-fly",
-      "poster": "https://movekit.com/media/exercises/trx-split-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-split-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-split-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-split-fly/video.mp4"
     },
     {
       "id": "666",
@@ -1196,8 +1196,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-sprinter-start",
-      "poster": "https://movekit.com/media/exercises/trx-sprinter-start/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-sprinter-start/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-sprinter-start/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-sprinter-start/video.mp4"
     },
     {
       "id": "556",
@@ -1228,8 +1228,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-squat",
-      "poster": "https://movekit.com/media/exercises/trx-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-squat/video.mp4"
     },
     {
       "id": "667",
@@ -1263,8 +1263,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-squat-row",
-      "poster": "https://movekit.com/media/exercises/trx-squat-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-squat-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-squat-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-squat-row/video.mp4"
     },
     {
       "id": "668",
@@ -1297,8 +1297,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-standing-triceps-extension",
-      "poster": "https://movekit.com/media/exercises/trx-standing-triceps-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-standing-triceps-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-standing-triceps-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-standing-triceps-extension/video.mp4"
     },
     {
       "id": "669",
@@ -1332,8 +1332,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-burpee",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-burpee/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-burpee/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-burpee/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-burpee/video.mp4"
     },
     {
       "id": "670",
@@ -1362,8 +1362,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-high-plank",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-high-plank/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-high-plank/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-high-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-high-plank/video.mp4"
     },
     {
       "id": "671",
@@ -1394,8 +1394,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-hip-press",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-hip-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-hip-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-hip-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-hip-press/video.mp4"
     },
     {
       "id": "672",
@@ -1424,8 +1424,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-knee-tuck",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-knee-tuck/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-knee-tuck/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-knee-tuck/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-knee-tuck/video.mp4"
     },
     {
       "id": "673",
@@ -1456,8 +1456,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-lunge",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-lunge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-lunge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-lunge/video.mp4"
     },
     {
       "id": "674",
@@ -1487,8 +1487,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-mountain-climber",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-mountain-climber/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-mountain-climber/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-mountain-climber/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-mountain-climber/video.mp4"
     },
     {
       "id": "675",
@@ -1519,8 +1519,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-side-plank",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-side-plank/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-side-plank/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-side-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-side-plank/video.mp4"
     },
     {
       "id": "676",
@@ -1550,8 +1550,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-t-fly",
-      "poster": "https://movekit.com/media/exercises/trx-t-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-t-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-t-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-t-fly/video.mp4"
     },
     {
       "id": "677",
@@ -1581,8 +1581,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-w-fly",
-      "poster": "https://movekit.com/media/exercises/trx-w-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-w-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-w-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-w-fly/video.mp4"
     },
     {
       "id": "678",
@@ -1612,8 +1612,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-y-raise",
-      "poster": "https://movekit.com/media/exercises/trx-y-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-y-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-y-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-y-raise/video.mp4"
     }
   ]
 }

@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -43,8 +43,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/banded-ankle-dorsiflexion-mobilization",
-      "poster": "https://movekit.com/media/exercises/banded-ankle-dorsiflexion-mobilization/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/banded-ankle-dorsiflexion-mobilization/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/video.mp4"
     },
     {
       "id": "584",
@@ -80,8 +80,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-box-squats",
-      "poster": "https://movekit.com/media/exercises/barbell-box-squats/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-box-squats/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-box-squats/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-box-squats/video.mp4"
     },
     {
       "id": "26",
@@ -111,8 +111,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-front-rack-step-up-knee-drive",
-      "poster": "https://movekit.com/media/exercises/barbell-front-rack-step-up-knee-drive/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-front-rack-step-up-knee-drive/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-front-rack-step-up-knee-drive/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-front-rack-step-up-knee-drive/video.mp4"
     },
     {
       "id": "39",
@@ -143,8 +143,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-step-up-knee-drive",
-      "poster": "https://movekit.com/media/exercises/barbell-step-up-knee-drive/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-step-up-knee-drive/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-step-up-knee-drive/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-step-up-knee-drive/video.mp4"
     },
     {
       "id": "437",
@@ -175,8 +175,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/bent-knee-soleus-raise",
-      "poster": "https://movekit.com/media/exercises/bent-knee-soleus-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bent-knee-soleus-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/video.mp4"
     },
     {
       "id": "47",
@@ -208,8 +208,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-box-squat",
-      "poster": "https://movekit.com/media/exercises/bodyweight-box-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-box-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-box-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-box-squat/video.mp4"
     },
     {
       "id": "439",
@@ -245,8 +245,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-deficit-reverse-lunge",
-      "poster": "https://movekit.com/media/exercises/bodyweight-deficit-reverse-lunge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-deficit-reverse-lunge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-deficit-reverse-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-deficit-reverse-lunge/video.mp4"
     },
     {
       "id": "49",
@@ -278,8 +278,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-donkey-calf-raise",
-      "poster": "https://movekit.com/media/exercises/bodyweight-donkey-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-donkey-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/video.mp4"
     },
     {
       "id": "50",
@@ -311,8 +311,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-elevated-push-up",
-      "poster": "https://movekit.com/media/exercises/bodyweight-elevated-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-elevated-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-elevated-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-elevated-push-up/video.mp4"
     },
     {
       "id": "596",
@@ -349,8 +349,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-step-up",
-      "poster": "https://movekit.com/media/exercises/bodyweight-step-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-step-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-step-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-step-up/video.mp4"
     },
     {
       "id": "57",
@@ -384,8 +384,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/box-jump",
-      "poster": "https://movekit.com/media/exercises/box-jump/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/box-jump/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/box-jump/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/box-jump/video.mp4"
     },
     {
       "id": "86",
@@ -420,8 +420,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/decline-push-up",
-      "poster": "https://movekit.com/media/exercises/decline-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/decline-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/decline-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/decline-push-up/video.mp4"
     },
     {
       "id": "261",
@@ -457,8 +457,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/deficit-deadlift",
-      "poster": "https://movekit.com/media/exercises/deficit-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/deficit-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/deficit-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/deficit-deadlift/video.mp4"
     },
     {
       "id": "262",
@@ -497,8 +497,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/deficit-dumbbell-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/deficit-dumbbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/deficit-dumbbell-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/deficit-dumbbell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/deficit-dumbbell-romanian-deadlift/video.mp4"
     },
     {
       "id": "90",
@@ -532,8 +532,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-bulgarian-split-squat",
-      "poster": "https://movekit.com/media/exercises/dumbbell-bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-bulgarian-split-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-bulgarian-split-squat/video.mp4"
     },
     {
       "id": "98",
@@ -565,8 +565,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-feet-elevated-glute-bridge",
-      "poster": "https://movekit.com/media/exercises/dumbbell-feet-elevated-glute-bridge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-feet-elevated-glute-bridge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-feet-elevated-glute-bridge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-feet-elevated-glute-bridge/video.mp4"
     },
     {
       "id": "124",
@@ -600,8 +600,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-seated-rear-delt-fly",
-      "poster": "https://movekit.com/media/exercises/dumbbell-seated-rear-delt-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-seated-rear-delt-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-seated-rear-delt-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-seated-rear-delt-fly/video.mp4"
     },
     {
       "id": "586",
@@ -638,8 +638,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-step-up-high",
-      "poster": "https://movekit.com/media/exercises/dumbbell-step-up-high/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-step-up-high/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-step-up-high/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-step-up-high/video.mp4"
     },
     {
       "id": "272",
@@ -677,8 +677,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-step-up-low",
-      "poster": "https://movekit.com/media/exercises/dumbbell-step-up-low/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-step-up-low/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-step-up-low/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-step-up-low/video.mp4"
     },
     {
       "id": "477",
@@ -709,8 +709,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/eccentric-calf-lowers",
-      "poster": "https://movekit.com/media/exercises/eccentric-calf-lowers/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/eccentric-calf-lowers/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/eccentric-calf-lowers/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/eccentric-calf-lowers/video.mp4"
     },
     {
       "id": "277",
@@ -747,8 +747,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/front-foot-elevated-split-squat",
-      "poster": "https://movekit.com/media/exercises/front-foot-elevated-split-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/front-foot-elevated-split-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/front-foot-elevated-split-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/front-foot-elevated-split-squat/video.mp4"
     },
     {
       "id": "151",
@@ -783,8 +783,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/incline-push-up",
-      "poster": "https://movekit.com/media/exercises/incline-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/incline-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/incline-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/incline-push-up/video.mp4"
     },
     {
       "id": "488",
@@ -820,8 +820,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/incline-push-up-depth-jump",
-      "poster": "https://movekit.com/media/exercises/incline-push-up-depth-jump/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/incline-push-up-depth-jump/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/incline-push-up-depth-jump/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/incline-push-up-depth-jump/video.mp4"
     },
     {
       "id": "516",
@@ -857,8 +857,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
-      "poster": "https://movekit.com/media/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/reverse-grip-incline-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/video.mp4"
     },
     {
       "id": "346",
@@ -890,8 +890,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-calf-raise",
-      "poster": "https://movekit.com/media/exercises/seated-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-calf-raise/video.mp4"
     },
     {
       "id": "575",
@@ -925,8 +925,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/single-leg-barbell-squat",
-      "poster": "https://movekit.com/media/exercises/single-leg-barbell-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-leg-barbell-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-leg-barbell-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-barbell-squat/video.mp4"
     },
     {
       "id": "360",
@@ -963,8 +963,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit",
-      "poster": "https://movekit.com/media/exercises/single-leg-kettlebell-romanian-deadlift-deficit/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4"
     },
     {
       "id": "363",
@@ -1000,8 +1000,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/single-leg-step-down",
-      "poster": "https://movekit.com/media/exercises/single-leg-step-down/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-leg-step-down/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-leg-step-down/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-step-down/video.mp4"
     },
     {
       "id": "370",
@@ -1030,8 +1030,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/smith-machine-calf-raise",
-      "poster": "https://movekit.com/media/exercises/smith-machine-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/smith-machine-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/smith-machine-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-calf-raise/video.mp4"
     },
     {
       "id": "548",
@@ -1065,8 +1065,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/step-down-to-balance",
-      "poster": "https://movekit.com/media/exercises/step-down-to-balance/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/step-down-to-balance/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/step-down-to-balance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/step-down-to-balance/video.mp4"
     },
     {
       "id": "693",
@@ -1101,8 +1101,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/step-up",
-      "poster": "https://movekit.com/media/exercises/step-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/step-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/step-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/step-up/video.mp4"
     }
   ]
 }

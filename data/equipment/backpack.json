@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -39,8 +39,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/backpack-curls",
-      "poster": "https://movekit.com/media/exercises/backpack-curls/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/backpack-curls/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/backpack-curls/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/backpack-curls/video.mp4"
     },
     {
       "id": "420",
@@ -72,8 +72,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/backpack-row",
-      "poster": "https://movekit.com/media/exercises/backpack-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/backpack-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/backpack-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/backpack-row/video.mp4"
     }
   ]
 }

@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -45,8 +45,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/double-kettlebell-clean-and-press",
-      "poster": "https://movekit.com/media/exercises/double-kettlebell-clean-and-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/double-kettlebell-clean-and-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/double-kettlebell-clean-and-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/double-kettlebell-clean-and-press/video.mp4"
     },
     {
       "id": "571",
@@ -81,8 +81,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/goblet-squat-prying-hold",
-      "poster": "https://movekit.com/media/exercises/goblet-squat-prying-hold/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/goblet-squat-prying-hold/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/video.mp4"
     },
     {
       "id": "154",
@@ -114,8 +114,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-alternating-curtsy-lunge",
-      "poster": "https://movekit.com/media/exercises/kettlebell-alternating-curtsy-lunge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-alternating-curtsy-lunge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-alternating-curtsy-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-alternating-curtsy-lunge/video.mp4"
     },
     {
       "id": "155",
@@ -149,8 +149,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat",
-      "poster": "https://movekit.com/media/exercises/kettlebell-assisted-bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-assisted-bulgarian-split-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/video.mp4"
     },
     {
       "id": "156",
@@ -184,8 +184,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-bench-press",
-      "poster": "https://movekit.com/media/exercises/kettlebell-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-bench-press/video.mp4"
     },
     {
       "id": "157",
@@ -215,8 +215,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-calf-raise",
-      "poster": "https://movekit.com/media/exercises/kettlebell-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-calf-raise/video.mp4"
     },
     {
       "id": "158",
@@ -247,8 +247,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-curl",
-      "poster": "https://movekit.com/media/exercises/kettlebell-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-curl/video.mp4"
     },
     {
       "id": "159",
@@ -278,8 +278,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-farmers-carry",
-      "poster": "https://movekit.com/media/exercises/kettlebell-farmers-carry/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-farmers-carry/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-farmers-carry/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-farmers-carry/video.mp4"
     },
     {
       "id": "683",
@@ -311,8 +311,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-floor-press",
-      "poster": "https://movekit.com/media/exercises/kettlebell-floor-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-floor-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-floor-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-floor-press/video.mp4"
     },
     {
       "id": "160",
@@ -343,8 +343,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-front-raise",
-      "poster": "https://movekit.com/media/exercises/kettlebell-front-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-front-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-front-raise/video.mp4"
     },
     {
       "id": "161",
@@ -375,8 +375,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-goblet-curl",
-      "poster": "https://movekit.com/media/exercises/kettlebell-goblet-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-goblet-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/video.mp4"
     },
     {
       "id": "298",
@@ -413,8 +413,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-goblet-squat",
-      "poster": "https://movekit.com/media/exercises/kettlebell-goblet-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-goblet-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-goblet-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-squat/video.mp4"
     },
     {
       "id": "162",
@@ -447,8 +447,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-gorilla-row",
-      "poster": "https://movekit.com/media/exercises/kettlebell-gorilla-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-gorilla-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-gorilla-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-gorilla-row/video.mp4"
     },
     {
       "id": "489",
@@ -481,8 +481,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-halo",
-      "poster": "https://movekit.com/media/exercises/kettlebell-halo/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-halo/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-halo/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-halo/video.mp4"
     },
     {
       "id": "163",
@@ -513,8 +513,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-hip-thrust",
-      "poster": "https://movekit.com/media/exercises/kettlebell-hip-thrust/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-hip-thrust/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-hip-thrust/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-hip-thrust/video.mp4"
     },
     {
       "id": "164",
@@ -549,8 +549,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-incline-bench-press",
-      "poster": "https://movekit.com/media/exercises/kettlebell-incline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-incline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-incline-bench-press/video.mp4"
     },
     {
       "id": "165",
@@ -584,8 +584,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-push-press",
-      "poster": "https://movekit.com/media/exercises/kettlebell-push-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-push-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-push-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-push-press/video.mp4"
     },
     {
       "id": "490",
@@ -620,8 +620,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-renegade-rows",
-      "poster": "https://movekit.com/media/exercises/kettlebell-renegade-rows/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-renegade-rows/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-renegade-rows/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-renegade-rows/video.mp4"
     },
     {
       "id": "166",
@@ -656,8 +656,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/kettlebell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-romanian-deadlift/video.mp4"
     },
     {
       "id": "167",
@@ -691,8 +691,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-row",
-      "poster": "https://movekit.com/media/exercises/kettlebell-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-row/video.mp4"
     },
     {
       "id": "168",
@@ -729,8 +729,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-row-single",
-      "poster": "https://movekit.com/media/exercises/kettlebell-row-single/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-row-single/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-row-single/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-row-single/video.mp4"
     },
     {
       "id": "169",
@@ -765,8 +765,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-seated-overhead-press",
-      "poster": "https://movekit.com/media/exercises/kettlebell-seated-overhead-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-seated-overhead-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-seated-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-seated-overhead-press/video.mp4"
     },
     {
       "id": "170",
@@ -797,8 +797,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-shrug",
-      "poster": "https://movekit.com/media/exercises/kettlebell-shrug/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-shrug/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-shrug/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-shrug/video.mp4"
     },
     {
       "id": "171",
@@ -830,8 +830,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-single-arm-row",
-      "poster": "https://movekit.com/media/exercises/kettlebell-single-arm-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-single-arm-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-single-arm-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-single-arm-row/video.mp4"
     },
     {
       "id": "172",
@@ -861,8 +861,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-spinal-jefferson-curl",
-      "poster": "https://movekit.com/media/exercises/kettlebell-spinal-jefferson-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-spinal-jefferson-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-spinal-jefferson-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-spinal-jefferson-curl/video.mp4"
     },
     {
       "id": "491",
@@ -896,8 +896,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-suitcase-carry",
-      "poster": "https://movekit.com/media/exercises/kettlebell-suitcase-carry/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-suitcase-carry/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-suitcase-carry/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-suitcase-carry/video.mp4"
     },
     {
       "id": "173",
@@ -932,8 +932,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-sumo-deadlift",
-      "poster": "https://movekit.com/media/exercises/kettlebell-sumo-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-sumo-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-sumo-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-sumo-deadlift/video.mp4"
     },
     {
       "id": "174",
@@ -966,8 +966,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-swing",
-      "poster": "https://movekit.com/media/exercises/kettlebell-swing/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-swing/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-swing/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-swing/video.mp4"
     },
     {
       "id": "175",
@@ -1001,8 +1001,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-thruster",
-      "poster": "https://movekit.com/media/exercises/kettlebell-thruster/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-thruster/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-thruster/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-thruster/video.mp4"
     },
     {
       "id": "299",
@@ -1041,8 +1041,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-turkish-get-up",
-      "poster": "https://movekit.com/media/exercises/kettlebell-turkish-get-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-turkish-get-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-turkish-get-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-turkish-get-up/video.mp4"
     },
     {
       "id": "492",
@@ -1077,8 +1077,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-walking-lunges",
-      "poster": "https://movekit.com/media/exercises/kettlebell-walking-lunges/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-walking-lunges/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-walking-lunges/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-walking-lunges/video.mp4"
     },
     {
       "id": "176",
@@ -1111,8 +1111,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-windmill",
-      "poster": "https://movekit.com/media/exercises/kettlebell-windmill/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-windmill/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-windmill/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-windmill/video.mp4"
     },
     {
       "id": "508",
@@ -1148,8 +1148,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/plyometric-kettlebell-push-up",
-      "poster": "https://movekit.com/media/exercises/plyometric-kettlebell-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/plyometric-kettlebell-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/plyometric-kettlebell-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/plyometric-kettlebell-push-up/video.mp4"
     },
     {
       "id": "513",
@@ -1182,8 +1182,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/prying-goblet-squat",
-      "poster": "https://movekit.com/media/exercises/prying-goblet-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/prying-goblet-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/prying-goblet-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prying-goblet-squat/video.mp4"
     },
     {
       "id": "531",
@@ -1218,8 +1218,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/single-arm-kettlebell-military-press-to-side",
-      "poster": "https://movekit.com/media/exercises/single-arm-kettlebell-military-press-to-side/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-arm-kettlebell-military-press-to-side/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-arm-kettlebell-military-press-to-side/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-kettlebell-military-press-to-side/video.mp4"
     },
     {
       "id": "360",
@@ -1256,8 +1256,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit",
-      "poster": "https://movekit.com/media/exercises/single-leg-kettlebell-romanian-deadlift-deficit/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4"
     },
     {
       "id": "577",
@@ -1292,8 +1292,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/turkish-get-up",
-      "poster": "https://movekit.com/media/exercises/turkish-get-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/turkish-get-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/turkish-get-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/turkish-get-up/video.mp4"
     },
     {
       "id": "558",
@@ -1327,8 +1327,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/two-arm-kettlebell-military-press",
-      "poster": "https://movekit.com/media/exercises/two-arm-kettlebell-military-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/two-arm-kettlebell-military-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/two-arm-kettlebell-military-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/two-arm-kettlebell-military-press/video.mp4"
     }
   ]
 }

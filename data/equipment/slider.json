@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -37,8 +37,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/body-saw",
-      "poster": "https://movekit.com/media/exercises/body-saw/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/body-saw/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/body-saw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/body-saw/video.mp4"
     },
     {
       "id": "625",
@@ -67,8 +67,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/slider-adductor-slide",
-      "poster": "https://movekit.com/media/exercises/slider-adductor-slide/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/slider-adductor-slide/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/slider-adductor-slide/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/slider-adductor-slide/video.mp4"
     },
     {
       "id": "538",
@@ -100,8 +100,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/slider-leg-curl",
-      "poster": "https://movekit.com/media/exercises/slider-leg-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/slider-leg-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/slider-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/slider-leg-curl/video.mp4"
     }
   ]
 }

@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -43,8 +43,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/archer-push-up",
-      "poster": "https://movekit.com/media/exercises/archer-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/archer-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/archer-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/archer-push-up/video.mp4"
     },
     {
       "id": "19",
@@ -79,8 +79,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-bench-press",
-      "poster": "https://movekit.com/media/exercises/barbell-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-bench-press/video.mp4"
     },
     {
       "id": "220",
@@ -111,8 +111,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-floor-press",
-      "poster": "https://movekit.com/media/exercises/barbell-floor-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-floor-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-floor-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-floor-press/video.mp4"
     },
     {
       "id": "27",
@@ -144,8 +144,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-high-incline-bench-press",
-      "poster": "https://movekit.com/media/exercises/barbell-high-incline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-high-incline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-high-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-high-incline-bench-press/video.mp4"
     },
     {
       "id": "28",
@@ -178,8 +178,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-incline-bench-press",
-      "poster": "https://movekit.com/media/exercises/barbell-incline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-incline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-incline-bench-press/video.mp4"
     },
     {
       "id": "50",
@@ -211,8 +211,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-elevated-push-up",
-      "poster": "https://movekit.com/media/exercises/bodyweight-elevated-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-elevated-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-elevated-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-elevated-push-up/video.mp4"
     },
     {
       "id": "52",
@@ -245,8 +245,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-knee-push-ups",
-      "poster": "https://movekit.com/media/exercises/bodyweight-knee-push-ups/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-knee-push-ups/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-knee-push-ups/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-knee-push-ups/video.mp4"
     },
     {
       "id": "229",
@@ -284,8 +284,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/breaststroke-swim",
-      "poster": "https://movekit.com/media/exercises/breaststroke-swim/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/breaststroke-swim/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/breaststroke-swim/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/breaststroke-swim/video.mp4"
     },
     {
       "id": "59",
@@ -318,8 +318,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/burpee",
-      "poster": "https://movekit.com/media/exercises/burpee/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/burpee/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/burpee/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/burpee/video.mp4"
     },
     {
       "id": "230",
@@ -355,8 +355,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/butterfly-swim",
-      "poster": "https://movekit.com/media/exercises/butterfly-swim/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/butterfly-swim/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/butterfly-swim/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/butterfly-swim/video.mp4"
     },
     {
       "id": "64",
@@ -385,8 +385,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-bench-chest-fly",
-      "poster": "https://movekit.com/media/exercises/cable-bench-chest-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-bench-chest-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-bench-chest-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bench-chest-fly/video.mp4"
     },
     {
       "id": "65",
@@ -417,8 +417,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-bench-press",
-      "poster": "https://movekit.com/media/exercises/cable-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bench-press/video.mp4"
     },
     {
       "id": "67",
@@ -450,8 +450,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-chest-press",
-      "poster": "https://movekit.com/media/exercises/cable-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-chest-press/video.mp4"
     },
     {
       "id": "68",
@@ -482,8 +482,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-decline-bench-press",
-      "poster": "https://movekit.com/media/exercises/cable-decline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-decline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-decline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-decline-bench-press/video.mp4"
     },
     {
       "id": "233",
@@ -515,8 +515,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-high-to-low-fly",
-      "poster": "https://movekit.com/media/exercises/cable-high-to-low-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-high-to-low-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-high-to-low-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-high-to-low-fly/video.mp4"
     },
     {
       "id": "69",
@@ -548,8 +548,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-incline-bench-press",
-      "poster": "https://movekit.com/media/exercises/cable-incline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-incline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-incline-bench-press/video.mp4"
     },
     {
       "id": "237",
@@ -580,8 +580,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-low-to-high-fly",
-      "poster": "https://movekit.com/media/exercises/cable-low-to-high-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-low-to-high-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-low-to-high-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-low-to-high-fly/video.mp4"
     },
     {
       "id": "71",
@@ -611,8 +611,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-pec-fly",
-      "poster": "https://movekit.com/media/exercises/cable-pec-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-pec-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-pec-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-pec-fly/video.mp4"
     },
     {
       "id": "82",
@@ -644,8 +644,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-standing-single-arm-chest-press",
-      "poster": "https://movekit.com/media/exercises/cable-standing-single-arm-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-standing-single-arm-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-standing-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-standing-single-arm-chest-press/video.mp4"
     },
     {
       "id": "449",
@@ -680,8 +680,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/close-grip-incline-push-up",
-      "poster": "https://movekit.com/media/exercises/close-grip-incline-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/close-grip-incline-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/close-grip-incline-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/close-grip-incline-push-up/video.mp4"
     },
     {
       "id": "257",
@@ -713,8 +713,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/decline-barbell-bench-press",
-      "poster": "https://movekit.com/media/exercises/decline-barbell-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/decline-barbell-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/decline-barbell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/decline-barbell-bench-press/video.mp4"
     },
     {
       "id": "259",
@@ -747,8 +747,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/decline-machine-chest-press",
-      "poster": "https://movekit.com/media/exercises/decline-machine-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/decline-machine-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/decline-machine-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/decline-machine-chest-press/video.mp4"
     },
     {
       "id": "86",
@@ -783,8 +783,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/decline-push-up",
-      "poster": "https://movekit.com/media/exercises/decline-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/decline-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/decline-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/decline-push-up/video.mp4"
     },
     {
       "id": "680",
@@ -822,8 +822,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/devil-press",
-      "poster": "https://movekit.com/media/exercises/devil-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/devil-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/devil-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/devil-press/video.mp4"
     },
     {
       "id": "89",
@@ -859,8 +859,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-bench-press",
-      "poster": "https://movekit.com/media/exercises/dumbbell-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-bench-press/video.mp4"
     },
     {
       "id": "91",
@@ -892,8 +892,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-chest-fly",
-      "poster": "https://movekit.com/media/exercises/dumbbell-chest-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-chest-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-chest-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-chest-fly/video.mp4"
     },
     {
       "id": "456",
@@ -927,8 +927,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-close-grip-push-up",
-      "poster": "https://movekit.com/media/exercises/dumbbell-close-grip-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-close-grip-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-close-grip-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-close-grip-push-up/video.mp4"
     },
     {
       "id": "95",
@@ -964,8 +964,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-decline-bench-press",
-      "poster": "https://movekit.com/media/exercises/dumbbell-decline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-decline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-decline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-decline-bench-press/video.mp4"
     },
     {
       "id": "96",
@@ -998,8 +998,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-decline-chest-fly",
-      "poster": "https://movekit.com/media/exercises/dumbbell-decline-chest-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-decline-chest-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-decline-chest-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-decline-chest-fly/video.mp4"
     },
     {
       "id": "109",
@@ -1034,8 +1034,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-incline-bench-press",
-      "poster": "https://movekit.com/media/exercises/dumbbell-incline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-incline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-bench-press/video.mp4"
     },
     {
       "id": "110",
@@ -1068,8 +1068,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-incline-chest-fly",
-      "poster": "https://movekit.com/media/exercises/dumbbell-incline-chest-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-incline-chest-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-incline-chest-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-chest-fly/video.mp4"
     },
     {
       "id": "462",
@@ -1104,8 +1104,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-neutral-high-incline-bench-press",
-      "poster": "https://movekit.com/media/exercises/dumbbell-neutral-high-incline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-neutral-high-incline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-neutral-high-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-neutral-high-incline-bench-press/video.mp4"
     },
     {
       "id": "128",
@@ -1141,8 +1141,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-single-arm-chest-press",
-      "poster": "https://movekit.com/media/exercises/dumbbell-single-arm-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-single-arm-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-chest-press/video.mp4"
     },
     {
       "id": "274",
@@ -1177,8 +1177,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/floor-press",
-      "poster": "https://movekit.com/media/exercises/floor-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/floor-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/floor-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/floor-press/video.mp4"
     },
     {
       "id": "275",
@@ -1215,8 +1215,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/freestyle-swim",
-      "poster": "https://movekit.com/media/exercises/freestyle-swim/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/freestyle-swim/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/freestyle-swim/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/freestyle-swim/video.mp4"
     },
     {
       "id": "481",
@@ -1252,8 +1252,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/front-raise-and-pullover",
-      "poster": "https://movekit.com/media/exercises/front-raise-and-pullover/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/front-raise-and-pullover/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/front-raise-and-pullover/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/front-raise-and-pullover/video.mp4"
     },
     {
       "id": "607",
@@ -1284,8 +1284,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-bench-press",
-      "poster": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hammer-strength-iso-lateral-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hammer-strength-iso-lateral-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hammer-strength-iso-lateral-bench-press/video.mp4"
     },
     {
       "id": "487",
@@ -1321,8 +1321,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/incline-dumbbell-fly-with-twist",
-      "poster": "https://movekit.com/media/exercises/incline-dumbbell-fly-with-twist/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/incline-dumbbell-fly-with-twist/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/incline-dumbbell-fly-with-twist/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/incline-dumbbell-fly-with-twist/video.mp4"
     },
     {
       "id": "292",
@@ -1355,8 +1355,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/incline-machine-chest-press",
-      "poster": "https://movekit.com/media/exercises/incline-machine-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/incline-machine-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/incline-machine-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/incline-machine-chest-press/video.mp4"
     },
     {
       "id": "151",
@@ -1391,8 +1391,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/incline-push-up",
-      "poster": "https://movekit.com/media/exercises/incline-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/incline-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/incline-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/incline-push-up/video.mp4"
     },
     {
       "id": "488",
@@ -1428,8 +1428,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/incline-push-up-depth-jump",
-      "poster": "https://movekit.com/media/exercises/incline-push-up-depth-jump/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/incline-push-up-depth-jump/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/incline-push-up-depth-jump/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/incline-push-up-depth-jump/video.mp4"
     },
     {
       "id": "156",
@@ -1463,8 +1463,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-bench-press",
-      "poster": "https://movekit.com/media/exercises/kettlebell-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-bench-press/video.mp4"
     },
     {
       "id": "683",
@@ -1496,8 +1496,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-floor-press",
-      "poster": "https://movekit.com/media/exercises/kettlebell-floor-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-floor-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-floor-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-floor-press/video.mp4"
     },
     {
       "id": "164",
@@ -1532,8 +1532,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-incline-bench-press",
-      "poster": "https://movekit.com/media/exercises/kettlebell-incline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-incline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-incline-bench-press/video.mp4"
     },
     {
       "id": "613",
@@ -1564,8 +1564,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/lever-incline-single-arm-chest-press",
-      "poster": "https://movekit.com/media/exercises/lever-incline-single-arm-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/lever-incline-single-arm-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/lever-incline-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/lever-incline-single-arm-chest-press/video.mp4"
     },
     {
       "id": "614",
@@ -1596,8 +1596,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/lever-lying-chest-press-plate-loaded",
-      "poster": "https://movekit.com/media/exercises/lever-lying-chest-press-plate-loaded/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/lever-lying-chest-press-plate-loaded/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/lever-lying-chest-press-plate-loaded/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/lever-lying-chest-press-plate-loaded/video.mp4"
     },
     {
       "id": "180",
@@ -1629,8 +1629,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/machine-chest-press",
-      "poster": "https://movekit.com/media/exercises/machine-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-chest-press/video.mp4"
     },
     {
       "id": "182",
@@ -1662,8 +1662,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/machine-dips",
-      "poster": "https://movekit.com/media/exercises/machine-dips/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-dips/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-dips/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-dips/video.mp4"
     },
     {
       "id": "186",
@@ -1694,8 +1694,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/machine-pec-fly",
-      "poster": "https://movekit.com/media/exercises/machine-pec-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-pec-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-pec-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-pec-fly/video.mp4"
     },
     {
       "id": "572",
@@ -1733,8 +1733,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/medicine-ball-throw",
-      "poster": "https://movekit.com/media/exercises/medicine-ball-throw/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/medicine-ball-throw/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/medicine-ball-throw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/medicine-ball-throw/video.mp4"
     },
     {
       "id": "504",
@@ -1774,8 +1774,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/muscle-up",
-      "poster": "https://movekit.com/media/exercises/muscle-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/muscle-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/muscle-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/muscle-up/video.mp4"
     },
     {
       "id": "321",
@@ -1810,8 +1810,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/neutral-grip-dumbbell-bench-press",
-      "poster": "https://movekit.com/media/exercises/neutral-grip-dumbbell-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/neutral-grip-dumbbell-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/neutral-grip-dumbbell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neutral-grip-dumbbell-bench-press/video.mp4"
     },
     {
       "id": "195",
@@ -1845,8 +1845,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/parralel-bar-dips",
-      "poster": "https://movekit.com/media/exercises/parralel-bar-dips/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/parralel-bar-dips/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/parralel-bar-dips/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/parralel-bar-dips/video.mp4"
     },
     {
       "id": "508",
@@ -1882,8 +1882,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/plyometric-kettlebell-push-up",
-      "poster": "https://movekit.com/media/exercises/plyometric-kettlebell-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/plyometric-kettlebell-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/plyometric-kettlebell-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/plyometric-kettlebell-push-up/video.mp4"
     },
     {
       "id": "620",
@@ -1918,8 +1918,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/plyometric-push-up-test",
-      "poster": "https://movekit.com/media/exercises/plyometric-push-up-test/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/plyometric-push-up-test/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/plyometric-push-up-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/plyometric-push-up-test/video.mp4"
     },
     {
       "id": "198",
@@ -1953,8 +1953,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/push-up",
-      "poster": "https://movekit.com/media/exercises/push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/push-up/video.mp4"
     },
     {
       "id": "622",
@@ -1988,8 +1988,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/push-up-plus",
-      "poster": "https://movekit.com/media/exercises/push-up-plus/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/push-up-plus/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/push-up-plus/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/push-up-plus/video.mp4"
     },
     {
       "id": "333",
@@ -2022,8 +2022,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/reverse-grip-barbell-bench-press",
-      "poster": "https://movekit.com/media/exercises/reverse-grip-barbell-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/reverse-grip-barbell-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/reverse-grip-barbell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-barbell-bench-press/video.mp4"
     },
     {
       "id": "516",
@@ -2059,8 +2059,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
-      "poster": "https://movekit.com/media/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/reverse-grip-incline-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/video.mp4"
     },
     {
       "id": "350",
@@ -2094,8 +2094,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/single-arm-cable-fly",
-      "poster": "https://movekit.com/media/exercises/single-arm-cable-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-arm-cable-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-arm-cable-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-cable-fly/video.mp4"
     },
     {
       "id": "529",
@@ -2128,8 +2128,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/single-arm-dumbbell-bench-press",
-      "poster": "https://movekit.com/media/exercises/single-arm-dumbbell-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-arm-dumbbell-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-arm-dumbbell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-dumbbell-bench-press/video.mp4"
     },
     {
       "id": "368",
@@ -2162,8 +2162,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/smith-machine-bench-press",
-      "poster": "https://movekit.com/media/exercises/smith-machine-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/smith-machine-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/smith-machine-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-bench-press/video.mp4"
     },
     {
       "id": "539",
@@ -2196,8 +2196,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/smith-machine-decline-bench-press",
-      "poster": "https://movekit.com/media/exercises/smith-machine-decline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/smith-machine-decline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/smith-machine-decline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-decline-bench-press/video.mp4"
     },
     {
       "id": "201",
@@ -2229,8 +2229,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/smith-machine-incline-bench-press",
-      "poster": "https://movekit.com/media/exercises/smith-machine-incline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/smith-machine-incline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/smith-machine-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-incline-bench-press/video.mp4"
     },
     {
       "id": "691",
@@ -2265,8 +2265,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/stability-ball-feet-elevated-push-up",
-      "poster": "https://movekit.com/media/exercises/stability-ball-feet-elevated-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/stability-ball-feet-elevated-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/video.mp4"
     },
     {
       "id": "547",
@@ -2298,8 +2298,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/standing-wall-shoulder-opening-stretch",
-      "poster": "https://movekit.com/media/exercises/standing-wall-shoulder-opening-stretch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/standing-wall-shoulder-opening-stretch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/video.mp4"
     },
     {
       "id": "387",
@@ -2338,8 +2338,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/swim-pull-drill",
-      "poster": "https://movekit.com/media/exercises/swim-pull-drill/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/swim-pull-drill/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/swim-pull-drill/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/swim-pull-drill/video.mp4"
     },
     {
       "id": "388",
@@ -2375,8 +2375,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/swim-sprint-intervals",
-      "poster": "https://movekit.com/media/exercises/swim-sprint-intervals/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/swim-sprint-intervals/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/swim-sprint-intervals/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/swim-sprint-intervals/video.mp4"
     },
     {
       "id": "637",
@@ -2408,8 +2408,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-atomic-push-up",
-      "poster": "https://movekit.com/media/exercises/trx-atomic-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-atomic-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-atomic-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-atomic-push-up/video.mp4"
     },
     {
       "id": "640",
@@ -2441,8 +2441,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-chest-fly",
-      "poster": "https://movekit.com/media/exercises/trx-chest-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-chest-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-chest-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-chest-fly/video.mp4"
     },
     {
       "id": "641",
@@ -2473,8 +2473,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-chest-press",
-      "poster": "https://movekit.com/media/exercises/trx-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-chest-press/video.mp4"
     },
     {
       "id": "642",
@@ -2503,8 +2503,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-chest-stretch",
-      "poster": "https://movekit.com/media/exercises/trx-chest-stretch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-chest-stretch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-chest-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-chest-stretch/video.mp4"
     },
     {
       "id": "643",
@@ -2535,8 +2535,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-clock-press",
-      "poster": "https://movekit.com/media/exercises/trx-clock-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-clock-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-clock-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-clock-press/video.mp4"
     },
     {
       "id": "646",
@@ -2567,8 +2567,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-feet-suspended-push-up",
-      "poster": "https://movekit.com/media/exercises/trx-feet-suspended-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-feet-suspended-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-feet-suspended-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-feet-suspended-push-up/video.mp4"
     },
     {
       "id": "662",
@@ -2599,8 +2599,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-single-arm-chest-press",
-      "poster": "https://movekit.com/media/exercises/trx-single-arm-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-single-arm-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-single-arm-chest-press/video.mp4"
     },
     {
       "id": "664",
@@ -2631,8 +2631,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-single-leg-chest-press",
-      "poster": "https://movekit.com/media/exercises/trx-single-leg-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-single-leg-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-single-leg-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-single-leg-chest-press/video.mp4"
     },
     {
       "id": "403",
@@ -2664,8 +2664,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/wide-grip-barbell-bench-press",
-      "poster": "https://movekit.com/media/exercises/wide-grip-barbell-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/wide-grip-barbell-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/wide-grip-barbell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-grip-barbell-bench-press/video.mp4"
     },
     {
       "id": "562",
@@ -2701,8 +2701,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/wide-incline-push-up",
-      "poster": "https://movekit.com/media/exercises/wide-incline-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/wide-incline-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/wide-incline-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-incline-push-up/video.mp4"
     },
     {
       "id": "563",
@@ -2736,8 +2736,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/wide-push-up",
-      "poster": "https://movekit.com/media/exercises/wide-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/wide-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/wide-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-push-up/video.mp4"
     },
     {
       "id": "564",
@@ -2772,8 +2772,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/wide-push-ups",
-      "poster": "https://movekit.com/media/exercises/wide-push-ups/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/wide-push-ups/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/wide-push-ups/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-push-ups/video.mp4"
     }
   ]
 }

@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -42,8 +42,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-superman",
-      "poster": "https://movekit.com/media/exercises/dumbbell-superman/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-superman/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-superman/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-superman/video.mp4"
     },
     {
       "id": "684",
@@ -75,8 +75,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test",
-      "poster": "https://movekit.com/media/exercises/knee-to-wall-ankle-dorsiflexion-test/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4"
     },
     {
       "id": "587",
@@ -110,8 +110,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/leg-swings",
-      "poster": "https://movekit.com/media/exercises/leg-swings/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/leg-swings/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/leg-swings/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leg-swings/video.mp4"
     },
     {
       "id": "495",
@@ -145,8 +145,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/leg-swings-front-to-back",
-      "poster": "https://movekit.com/media/exercises/leg-swings-front-to-back/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/leg-swings-front-to-back/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/leg-swings-front-to-back/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leg-swings-front-to-back/video.mp4"
     },
     {
       "id": "572",
@@ -184,8 +184,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/medicine-ball-throw",
-      "poster": "https://movekit.com/media/exercises/medicine-ball-throw/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/medicine-ball-throw/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/medicine-ball-throw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/medicine-ball-throw/video.mp4"
     },
     {
       "id": "547",
@@ -217,8 +217,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/standing-wall-shoulder-opening-stretch",
-      "poster": "https://movekit.com/media/exercises/standing-wall-shoulder-opening-stretch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/standing-wall-shoulder-opening-stretch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/video.mp4"
     },
     {
       "id": "391",
@@ -249,8 +249,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/tibialis-raise",
-      "poster": "https://movekit.com/media/exercises/tibialis-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/tibialis-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/tibialis-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/tibialis-raise/video.mp4"
     },
     {
       "id": "552",
@@ -285,8 +285,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/towel-doorframe-row",
-      "poster": "https://movekit.com/media/exercises/towel-doorframe-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/towel-doorframe-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/towel-doorframe-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/towel-doorframe-row/video.mp4"
     },
     {
       "id": "401",
@@ -326,8 +326,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/wall-ball",
-      "poster": "https://movekit.com/media/exercises/wall-ball/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/wall-ball/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/wall-ball/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-ball/video.mp4"
     },
     {
       "id": "206",
@@ -358,8 +358,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/wall-sit",
-      "poster": "https://movekit.com/media/exercises/wall-sit/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/wall-sit/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/wall-sit/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-sit/video.mp4"
     }
   ]
 }

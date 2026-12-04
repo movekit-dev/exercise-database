@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -39,8 +39,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/bent-knee-soleus-raise",
-      "poster": "https://movekit.com/media/exercises/bent-knee-soleus-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bent-knee-soleus-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/video.mp4"
     },
     {
       "id": "49",
@@ -72,8 +72,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-donkey-calf-raise",
-      "poster": "https://movekit.com/media/exercises/bodyweight-donkey-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-donkey-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/video.mp4"
     },
     {
       "id": "679",
@@ -100,8 +100,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/calf-raise-seated",
-      "poster": "https://movekit.com/media/exercises/calf-raise-seated/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/calf-raise-seated/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/calf-raise-seated/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/calf-raise-seated/video.mp4"
     },
     {
       "id": "131",
@@ -134,8 +134,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-single-leg-calf-raise",
-      "poster": "https://movekit.com/media/exercises/dumbbell-single-leg-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-single-leg-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/video.mp4"
     },
     {
       "id": "477",
@@ -166,8 +166,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/eccentric-calf-lowers",
-      "poster": "https://movekit.com/media/exercises/eccentric-calf-lowers/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/eccentric-calf-lowers/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/eccentric-calf-lowers/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/eccentric-calf-lowers/video.mp4"
     },
     {
       "id": "483",
@@ -198,8 +198,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/heel-and-toe-walks",
-      "poster": "https://movekit.com/media/exercises/heel-and-toe-walks/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/heel-and-toe-walks/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/heel-and-toe-walks/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/heel-and-toe-walks/video.mp4"
     },
     {
       "id": "610",
@@ -234,8 +234,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/high-knees-running",
-      "poster": "https://movekit.com/media/exercises/high-knees-running/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/high-knees-running/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/high-knees-running/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/high-knees-running/video.mp4"
     },
     {
       "id": "288",
@@ -273,8 +273,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/hiking",
-      "poster": "https://movekit.com/media/exercises/hiking/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hiking/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hiking/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hiking/video.mp4"
     },
     {
       "id": "291",
@@ -305,8 +305,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/horizontal-leg-press-calf-press",
-      "poster": "https://movekit.com/media/exercises/horizontal-leg-press-calf-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/horizontal-leg-press-calf-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/horizontal-leg-press-calf-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/horizontal-leg-press-calf-press/video.mp4"
     },
     {
       "id": "296",
@@ -341,8 +341,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/jump-rope",
-      "poster": "https://movekit.com/media/exercises/jump-rope/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/jump-rope/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/jump-rope/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/jump-rope/video.mp4"
     },
     {
       "id": "157",
@@ -372,8 +372,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-calf-raise",
-      "poster": "https://movekit.com/media/exercises/kettlebell-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-calf-raise/video.mp4"
     },
     {
       "id": "684",
@@ -405,8 +405,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test",
-      "poster": "https://movekit.com/media/exercises/knee-to-wall-ankle-dorsiflexion-test/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4"
     },
     {
       "id": "581",
@@ -433,8 +433,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/leg-press-calf-raise",
-      "poster": "https://movekit.com/media/exercises/leg-press-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/leg-press-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/leg-press-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leg-press-calf-raise/video.mp4"
     },
     {
       "id": "305",
@@ -468,8 +468,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/long-run",
-      "poster": "https://movekit.com/media/exercises/long-run/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/long-run/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/long-run/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/long-run/video.mp4"
     },
     {
       "id": "617",
@@ -496,8 +496,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/machine-seated-calf-raises",
-      "poster": "https://movekit.com/media/exercises/machine-seated-calf-raises/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-seated-calf-raises/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-seated-calf-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-seated-calf-raises/video.mp4"
     },
     {
       "id": "509",
@@ -529,8 +529,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/pogo-hops",
-      "poster": "https://movekit.com/media/exercises/pogo-hops/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/pogo-hops/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/pogo-hops/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pogo-hops/video.mp4"
     },
     {
       "id": "343",
@@ -564,8 +564,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/running-cooldown",
-      "poster": "https://movekit.com/media/exercises/running-cooldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/running-cooldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/running-cooldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/running-cooldown/video.mp4"
     },
     {
       "id": "344",
@@ -600,8 +600,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/running-intervals",
-      "poster": "https://movekit.com/media/exercises/running-intervals/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/running-intervals/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/running-intervals/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/running-intervals/video.mp4"
     },
     {
       "id": "574",
@@ -633,8 +633,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-ankle-circles",
-      "poster": "https://movekit.com/media/exercises/seated-ankle-circles/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-ankle-circles/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-ankle-circles/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-ankle-circles/video.mp4"
     },
     {
       "id": "346",
@@ -666,8 +666,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-calf-raise",
-      "poster": "https://movekit.com/media/exercises/seated-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-calf-raise/video.mp4"
     },
     {
       "id": "362",
@@ -697,8 +697,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/single-leg-standing-calf-raise",
-      "poster": "https://movekit.com/media/exercises/single-leg-standing-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-leg-standing-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-leg-standing-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-standing-calf-raise/video.mp4"
     },
     {
       "id": "370",
@@ -727,8 +727,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/smith-machine-calf-raise",
-      "poster": "https://movekit.com/media/exercises/smith-machine-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/smith-machine-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/smith-machine-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-calf-raise/video.mp4"
     },
     {
       "id": "628",
@@ -762,8 +762,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/squat-to-calf-raise",
-      "poster": "https://movekit.com/media/exercises/squat-to-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/squat-to-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/squat-to-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/squat-to-calf-raise/video.mp4"
     },
     {
       "id": "383",
@@ -791,8 +791,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/standing-calf-raise-machine",
-      "poster": "https://movekit.com/media/exercises/standing-calf-raise-machine/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/standing-calf-raise-machine/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/standing-calf-raise-machine/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-calf-raise-machine/video.mp4"
     },
     {
       "id": "390",
@@ -826,8 +826,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/tempo-run",
-      "poster": "https://movekit.com/media/exercises/tempo-run/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/tempo-run/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/tempo-run/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/tempo-run/video.mp4"
     },
     {
       "id": "630",
@@ -856,8 +856,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/timed-side-hop-test",
-      "poster": "https://movekit.com/media/exercises/timed-side-hop-test/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/timed-side-hop-test/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/timed-side-hop-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/timed-side-hop-test/video.mp4"
     },
     {
       "id": "394",
@@ -892,8 +892,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/trail-run",
-      "poster": "https://movekit.com/media/exercises/trail-run/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trail-run/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trail-run/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trail-run/video.mp4"
     },
     {
       "id": "397",
@@ -926,8 +926,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/treadmill-run",
-      "poster": "https://movekit.com/media/exercises/treadmill-run/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/treadmill-run/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/treadmill-run/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/treadmill-run/video.mp4"
     }
   ]
 }

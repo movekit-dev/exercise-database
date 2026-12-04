@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -40,8 +40,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/captains-chair-knee-raise",
-      "poster": "https://movekit.com/media/exercises/captains-chair-knee-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/captains-chair-knee-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/captains-chair-knee-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/captains-chair-knee-raise/video.mp4"
     },
     {
       "id": "604",
@@ -75,8 +75,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dip-bar-knee-raise",
-      "poster": "https://movekit.com/media/exercises/dip-bar-knee-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dip-bar-knee-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dip-bar-knee-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dip-bar-knee-raise/video.mp4"
     },
     {
       "id": "685",
@@ -111,8 +111,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/l-sit-hold-parallel-bars",
-      "poster": "https://movekit.com/media/exercises/l-sit-hold-parallel-bars/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/l-sit-hold-parallel-bars/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/l-sit-hold-parallel-bars/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/l-sit-hold-parallel-bars/video.mp4"
     },
     {
       "id": "619",
@@ -147,8 +147,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/parallel-bar-support-hold",
-      "poster": "https://movekit.com/media/exercises/parallel-bar-support-hold/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/parallel-bar-support-hold/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/parallel-bar-support-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/parallel-bar-support-hold/video.mp4"
     },
     {
       "id": "195",
@@ -182,8 +182,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/parralel-bar-dips",
-      "poster": "https://movekit.com/media/exercises/parralel-bar-dips/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/parralel-bar-dips/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/parralel-bar-dips/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/parralel-bar-dips/video.mp4"
     },
     {
       "id": "561",
@@ -216,8 +216,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/weighted-parallel-bar-straight-leg-raise",
-      "poster": "https://movekit.com/media/exercises/weighted-parallel-bar-straight-leg-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/weighted-parallel-bar-straight-leg-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/weighted-parallel-bar-straight-leg-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/weighted-parallel-bar-straight-leg-raise/video.mp4"
     }
   ]
 }

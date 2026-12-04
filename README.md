@@ -1,8 +1,8 @@
 # MoveKit Exercise Database
 
-<!-- movekit:count -->697<!-- /movekit:count --> exercises in JSON and CSV with canonical names, aliases, <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, movement patterns, difficulty levels, and working 3D MP4 preview links.
+<!-- movekit:count -->697<!-- /movekit:count --> exercises in JSON and CSV with canonical names, aliases, <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, movement patterns, difficulty levels, and watermarked 3D MP4 evaluation previews. An open, zero-key ExerciseDB alternative backed by a commercial 3D animation library.
 
-Query it directly from GitHub or jsDelivr CDN with no API key, no rate limits, and zero signup, or seed your workout app database in seconds.
+Query the CC BY 4.0 metadata directly from GitHub or jsDelivr CDN with no API key, no rate limits, and zero signup, or seed your workout app database in seconds.
 
 <p align="center">
   <a href="https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=exercise-database">
@@ -11,10 +11,19 @@ Query it directly from GitHub or jsDelivr CDN with no API key, no rate limits, a
 </p>
 
 <p align="center">
-  <em>Every row includes a working watermarked 3D MP4 <code>preview</code> and WebP <code>poster</code> URL on <code>movekit.com</code> for instant prototyping. No binary media files live in this git repo so clones stay tiny; clean commercial H.264 MP4s and coaching cues ship via the <a href="https://movekit.com/docs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database">MoveKit API</a>.</em>
+  <em>Structured metadata is CC BY 4.0 and safe for production apps. Watermarked 3D MP4 <code>preview</code> and WebP <code>poster</code> URLs on <code>previews.movekit.com</code> are for development, staging, and evaluation only; clean unwatermarked H.264 MP4s and coaching cues ship via a one-time MoveKit pack or optional Hosted streaming.</em>
 </p>
 
 [Browse all exercises](https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=exercise-database) | [Explore in Datasette Lite](https://lite.datasette.io/?csv=https://raw.githubusercontent.com/movekit-dev/exercise-database/main/data/exercises.csv) | [TypeScript SDK & CLI (`movekit`)](https://github.com/movekit-dev/movekit) | [Agent skills & MCP](https://github.com/movekit-dev/agent-skills) | [Live JSON source](https://movekit.com/catalog.json)
+
+## Free vs. Paid
+
+| | Free (`exercise-database`) | Paid Packs (one-time) | MoveKit Hosted (optional add-on) |
+| --- | --- | --- | --- |
+| **Exercise metadata** | All <!-- movekit:count -->697<!-- /movekit:count --> exercises (CC BY 4.0, production-ready) | All owned exercises + audited coaching cues | All owned exercises + audited coaching cues |
+| **3D MP4 videos & posters** | Watermarked 480p previews on `previews.movekit.com` (dev/staging only, no SLA) | Clean unwatermarked H.264 MP4s + exact first-frame posters (self-host offline) | Clean streaming URLs from `media.movekit.com` (`GET /v1/embeds`) |
+| **Pricing** | US$0 | One-time purchase: Starter US$199, Complete US$399 (localized by country; API included) | From US$29/mo (25 GB), US$99/mo (100 GB), US$299/mo (500 GB) |
+| **Upgrade path** | Build against `id` and `slug` | Run `npx movekit import` or unzip pack; flip `mode: "local"` | Run `npx movekit sync-hosted`; flip `mode: "hosted"` |
 
 ---
 
@@ -30,20 +39,25 @@ Every JSON and CSV file is mirrored on jsDelivr CDN and refreshed automatically 
 | `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/muscles/{slug}.json` | Exercises by primary muscle (`chest.json`, `quadriceps.json`, `back.json`, ...) |
 | `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/equipment/{slug}.json` | Exercises by equipment (`barbell.json`, `dumbbell.json`, `bodyweight.json`, ...) |
 
-Pin a release tag like `@v1.0.20261203` in production if you want an immutable snapshot.
+Pin a release tag like `@v1.0.20261204` in production for an immutable metadata snapshot. Use the `preview` and `poster` URLs in development and staging only, then switch to self-hosted or MoveKit Hosted media before launch.
 
-**JavaScript / React (with live 3D preview video)**
+**JavaScript / React (dev & staging preview, 1-line switch to paid)**
 
 ```tsx
+import { createExerciseMediaResolver } from "movekit";
+
 const res = await fetch(
   "https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/muscles/chest.json",
 );
-const { exercises } = await res.json();
-const ex = exercises[0];
+const catalog = await res.json();
 
-// Watermarked 3D MP4 preview and WebP poster work out of the box for prototyping
-// <video src={ex.preview} poster={ex.poster} autoPlay loop muted playsInline />
-console.log(ex.name, ex.equipment, ex.preview);
+// Dev/staging only: watermarked previews from previews.movekit.com.
+// When you upgrade, swap `catalog` to `./movekit/catalog.json` and flip `mode` to "local" or "hosted".
+const media = createExerciseMediaResolver({ mode: "preview", catalog });
+const { videoUrl, posterUrl } = media.resolve("barbell-bench-press");
+
+// <video src={videoUrl} poster={posterUrl} autoPlay loop muted playsInline />
+console.log(videoUrl, posterUrl);
 ```
 
 **Python**
@@ -56,7 +70,7 @@ with urllib.request.urlopen(url) as res:
     db = json.load(res)
 
 dumbbell_chest = [
-    (e["name"], e["preview"]) for e in db["exercises"]
+    (e["id"], e["name"], e["preview"]) for e in db["exercises"]
     if "Chest" in e["primaryMuscles"] and "Dumbbell" in e["equipment"]
 ]
 print(len(dumbbell_chest), dumbbell_chest[:3])
@@ -112,7 +126,7 @@ print('${first['name']}: ${first['preview']}');
 ```bash
 curl -fsSL https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.csv -o exercises.csv
 sqlite3 exercises.db ".mode csv" ".import exercises.csv exercises"
-sqlite3 exercises.db "SELECT name, equipment FROM exercises WHERE primaryMuscles LIKE '%Chest%' LIMIT 5;"
+sqlite3 exercises.db "SELECT id, name, equipment FROM exercises WHERE primaryMuscles LIKE '%Chest%' LIMIT 5;"
 ```
 
 </details>
@@ -124,10 +138,10 @@ sqlite3 exercises.db "SELECT name, equipment FROM exercises WHERE primaryMuscles
 | **Exercises** | <!-- movekit:count -->697<!-- /movekit:count --> (growing continuously) | 876 (static archive) | 1,500 free V1 / 2,000+ to 11,000+ paid |
 | **Data formats** | JSON, CSV, per-muscle & per-equipment slices, JSON Schema | JSON | REST JSON API |
 | **Static CDN / no key** | Yes (GitHub + jsDelivr + `movekit.com/catalog.json`) | Yes (GitHub) | Free V1 hosted API; paid tiers via RapidAPI |
-| **Visuals** | Working watermarked 3D MP4 & WebP preview URLs; clean commercial H.264 MP4s via MoveKit | Static start/end JPG photos (no video or animations) | 180p GIFs on free V1; paid GIF/video plans on RapidAPI |
+| **Visuals** | Watermarked 480p 3D MP4 & WebP evaluation previews (`previews.movekit.com`); clean commercial H.264 MP4s via MoveKit | Static start/end JPG photos (no video or animations) | 180p GIFs on free V1; paid GIF/video plans on RapidAPI |
 | **Consistent style** | Single faceless 3D anatomical figure across all clips | Mixed archival gym photos | Mixed illustrations/videos by tier |
-| **Commercial video path** | One-time purchase (self-host offline, no monthly API fee) or optional MoveKit Hosted | N/A (still photos only) | Recurring RapidAPI subscription |
-| **Dataset license** | CC BY 4.0 (metadata); commercial license for clean videos | Unlicense (public domain) | Proprietary API terms |
+| **Commercial video path** | One-time purchase (Starter US$199 / Complete US$399, self-host offline) or optional MoveKit Hosted | N/A (still photos only) | Recurring RapidAPI subscription |
+| **Dataset license** | CC BY 4.0 (metadata); commercial license for clean videos and coaching cues | Unlicense (public domain) | Proprietary API terms |
 
 *Third-party rows checked Dec 2026 on GitHub and AscendAPI docs.*
 
@@ -154,8 +168,8 @@ sqlite3 exercises.db "SELECT name, equipment FROM exercises WHERE primaryMuscles
   "durationSeconds": 6.67,
   "packs": ["Complete Pack", "Gym Pack"],
   "url": "https://movekit.com/exercises/barbell-bench-press",
-  "poster": "https://movekit.com/media/exercises/barbell-bench-press/poster-thumb.webp",
-  "preview": "https://movekit.com/media/exercises/barbell-bench-press/video.mp4"
+  "poster": "https://previews.movekit.com/exercises/barbell-bench-press/poster-thumb.webp",
+  "preview": "https://previews.movekit.com/exercises/barbell-bench-press/video.mp4"
 }
 ```
 
@@ -166,7 +180,7 @@ Validated by [`schema/exercise.schema.json`](./schema/exercise.schema.json):
 
 | Field | Type | Description |
 | --- | --- | --- |
-| `id` | `string` | Stable numeric-string ID (use as your database primary/cache key) |
+| `id` | `string` | Stable numeric-string ID (same across `exercise-database`, Paid Pack ZIPs, API v1, and Hosted) |
 | `slug` | `string` | Canonical URL slug (`barbell-bench-press`) |
 | `name` | `string` | Canonical display name |
 | `aliases` | `string[]` | Alternate names and gym abbreviations (`Bench Press`, `BB Bench Press`) |
@@ -179,8 +193,8 @@ Validated by [`schema/exercise.schema.json`](./schema/exercise.schema.json):
 | `durationSeconds` | `number` | Length of the corresponding 3D animation clip in seconds |
 | `packs` | `string[]` | MoveKit packs containing this exercise |
 | `url` | `string` | Public MoveKit exercise page |
-| `poster` | `string` | Watermarked WebP preview thumbnail URL on `movekit.com` for prototyping (not CC BY) |
-| `preview` | `string` | Watermarked 3D MP4 preview video URL on `movekit.com` for prototyping (not CC BY) |
+| `poster` | `string` | Watermarked WebP evaluation poster on `previews.movekit.com` (dev/staging only, not CC BY) |
+| `preview` | `string` | Watermarked 480p 3D MP4 evaluation preview on `previews.movekit.com` (dev/staging only, not CC BY) |
 
 </details>
 
@@ -228,18 +242,21 @@ Top equipment slices (all <!-- movekit:equipment -->29<!-- /movekit:equipment --
 
 ## Upgrade to clean 3D videos and coaching cues
 
-Prototype with the watermarked preview URLs in this dataset. When you are ready to ship clean, unwatermarked H.264 MP4 clips, exact first-frame posters, and audited step-by-step coaching cues:
+Every MoveKit surface shares the same `id` and `slug` join keys. Prototype with the watermarked previews above, then upgrade without changing your data model or player code:
 
 ```bash
-# Pull the 12 sample clips straight into ./movekit/ (no API key needed)
+# Self-hosted: pull the 12 free sample clips (or every exercise you own with MOVEKIT_API_KEY)
 npx movekit import
 
-# Or connect your coding agent / AI workout coach (Claude Code, Cursor, Codex)
+# MoveKit Hosted: sync clean streaming URLs and metadata into ./movekit/catalog.json
+npx movekit sync-hosted --csv
+
+# Coding agents / AI workout coaches (Claude Code, Cursor, Codex)
 npx skills add movekit-dev/agent-skills
 claude mcp add --transport http movekit https://movekit.com/mcp
 ```
 
-Every MoveKit pack or single exercise is a one-time purchase that includes API access for self-hosting (with optional MoveKit Hosted streaming URLs from US$29/month). See [movekit.com/packs](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database) and [movekit.com/docs](https://movekit.com/docs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database).
+Every MoveKit pack or single exercise is a one-time purchase (Starter US$199, Complete US$399, localized by country) that includes API access for self-hosting, with optional MoveKit Hosted streaming URLs from US$29/month. See [movekit.com/packs](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database) and [movekit.com/docs](https://movekit.com/docs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database).
 
 ## Refresh locally
 
@@ -250,8 +267,8 @@ node scripts/validate.mjs
 
 ## License and attribution
 
-- **Exercise metadata (`data/`, `schema/`):** [CC BY 4.0](./LICENSE). Free to use in commercial and non-commercial apps with attribution:
+- **Exercise metadata (`data/`, `schema/`):** [CC BY 4.0](./LICENSE). Free to use in commercial and non-commercial production apps with attribution:
   > Exercise data by [MoveKit](https://movekit.com), licensed under CC BY 4.0.
   (`rel="nofollow"` is fine.)
 - **Scripts (`scripts/`):** [MIT License](./LICENSE-CODE).
-- **Excluded media:** MoveKit 3D videos, posters, watermarked `preview` and `poster` media hosted on `movekit.com`, promotional README images, and licensed exercise instructions are **not** covered by CC BY 4.0 or MIT. Do not ship watermarked previews in production apps, remove watermarks, redistribute raw media, or train AI models on MoveKit animations. See [NOTICE](./NOTICE) and the [MoveKit License Agreement](https://movekit.com/license).
+- **Watermarked previews (`previews.movekit.com`) and excluded media:** MoveKit 3D videos, posters, watermarked `preview` and `poster` media on `previews.movekit.com`, promotional README images, and licensed coaching instructions are **not** covered by CC BY 4.0 or MIT. Previews on `previews.movekit.com` are provided on a best-effort basis for development, staging, and evaluation only (no uptime SLA). Do not ship watermarked previews in production apps, remove watermarks, mirror or redistribute raw media, or train AI models on MoveKit animations. Coaching text readable on `movekit.com` or via the catalogue MCP server is for interactive display only and requires a MoveKit license to ship in an app. See [NOTICE](./NOTICE) and the [MoveKit License Agreement](https://movekit.com/license).

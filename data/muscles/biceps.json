@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -41,8 +41,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/alternating-hammer-curl",
-      "poster": "https://movekit.com/media/exercises/alternating-hammer-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/alternating-hammer-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/alternating-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/alternating-hammer-curl/video.mp4"
     },
     {
       "id": "419",
@@ -73,8 +73,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/backpack-curls",
-      "poster": "https://movekit.com/media/exercises/backpack-curls/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/backpack-curls/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/backpack-curls/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/backpack-curls/video.mp4"
     },
     {
       "id": "5",
@@ -105,8 +105,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-curl",
-      "poster": "https://movekit.com/media/exercises/band-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-curl/video.mp4"
     },
     {
       "id": "23",
@@ -137,8 +137,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-curl",
-      "poster": "https://movekit.com/media/exercises/barbell-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-curl/video.mp4"
     },
     {
       "id": "25",
@@ -166,8 +166,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-drag-curl",
-      "poster": "https://movekit.com/media/exercises/barbell-drag-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-drag-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-drag-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-drag-curl/video.mp4"
     },
     {
       "id": "225",
@@ -197,8 +197,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/bayesian-curl",
-      "poster": "https://movekit.com/media/exercises/bayesian-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bayesian-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bayesian-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bayesian-curl/video.mp4"
     },
     {
       "id": "61",
@@ -224,8 +224,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-bar-curl",
-      "poster": "https://movekit.com/media/exercises/cable-bar-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-bar-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-bar-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bar-curl/video.mp4"
     },
     {
       "id": "239",
@@ -257,8 +257,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-rope-hammer-curl",
-      "poster": "https://movekit.com/media/exercises/cable-rope-hammer-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-rope-hammer-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-rope-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-hammer-curl/video.mp4"
     },
     {
       "id": "247",
@@ -288,8 +288,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/close-grip-barbell-curl",
-      "poster": "https://movekit.com/media/exercises/close-grip-barbell-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/close-grip-barbell-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/close-grip-barbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/close-grip-barbell-curl/video.mp4"
     },
     {
       "id": "249",
@@ -322,8 +322,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/cross-body-hammer-curl",
-      "poster": "https://movekit.com/media/exercises/cross-body-hammer-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cross-body-hammer-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cross-body-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cross-body-hammer-curl/video.mp4"
     },
     {
       "id": "92",
@@ -355,8 +355,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-concentration-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-concentration-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-concentration-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-concentration-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-concentration-curl/video.mp4"
     },
     {
       "id": "94",
@@ -389,8 +389,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-curl/video.mp4"
     },
     {
       "id": "107",
@@ -422,8 +422,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-hammer-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-hammer-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-hammer-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-hammer-curl/video.mp4"
     },
     {
       "id": "569",
@@ -456,8 +456,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-hammer-preacher-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-hammer-preacher-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-hammer-preacher-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-hammer-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-hammer-preacher-curl/video.mp4"
     },
     {
       "id": "111",
@@ -488,8 +488,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-incline-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-incline-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-incline-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-incline-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-curl/video.mp4"
     },
     {
       "id": "113",
@@ -520,8 +520,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-incline-hammer-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-incline-hammer-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-incline-hammer-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-incline-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-hammer-curl/video.mp4"
     },
     {
       "id": "117",
@@ -553,8 +553,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-preacher-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-preacher-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-preacher-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-preacher-curl/video.mp4"
     },
     {
       "id": "467",
@@ -587,8 +587,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-single-arm-incline-bench-preacher-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-single-arm-incline-bench-preacher-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-single-arm-incline-bench-preacher-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-single-arm-incline-bench-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-incline-bench-preacher-curl/video.mp4"
     },
     {
       "id": "135",
@@ -619,8 +619,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-standing-single-arm-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-standing-single-arm-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-standing-single-arm-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-curl/video.mp4"
     },
     {
       "id": "136",
@@ -652,8 +652,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-standing-single-arm-hammer-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-standing-single-arm-hammer-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl/video.mp4"
     },
     {
       "id": "145",
@@ -682,8 +682,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/ez-bar-preacher-curl",
-      "poster": "https://movekit.com/media/exercises/ez-bar-preacher-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/ez-bar-preacher-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/ez-bar-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ez-bar-preacher-curl/video.mp4"
     },
     {
       "id": "146",
@@ -713,8 +713,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/ez-bar-reverse-preacher-curl",
-      "poster": "https://movekit.com/media/exercises/ez-bar-reverse-preacher-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/ez-bar-reverse-preacher-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/video.mp4"
     },
     {
       "id": "158",
@@ -745,8 +745,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-curl",
-      "poster": "https://movekit.com/media/exercises/kettlebell-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-curl/video.mp4"
     },
     {
       "id": "161",
@@ -777,8 +777,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-goblet-curl",
-      "poster": "https://movekit.com/media/exercises/kettlebell-goblet-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-goblet-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/video.mp4"
     },
     {
       "id": "315",
@@ -809,8 +809,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/machine-preacher-curl",
-      "poster": "https://movekit.com/media/exercises/machine-preacher-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-preacher-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-preacher-curl/video.mp4"
     },
     {
       "id": "347",
@@ -844,8 +844,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-dumbbell-curl",
-      "poster": "https://movekit.com/media/exercises/seated-dumbbell-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-dumbbell-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-dumbbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-dumbbell-curl/video.mp4"
     },
     {
       "id": "366",
@@ -881,8 +881,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/sled-pull",
-      "poster": "https://movekit.com/media/exercises/sled-pull/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/sled-pull/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/sled-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sled-pull/video.mp4"
     },
     {
       "id": "377",
@@ -916,8 +916,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/spider-curl",
-      "poster": "https://movekit.com/media/exercises/spider-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/spider-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/spider-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/spider-curl/video.mp4"
     },
     {
       "id": "553",
@@ -947,8 +947,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/towel-isometric-curls",
-      "poster": "https://movekit.com/media/exercises/towel-isometric-curls/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/towel-isometric-curls/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/towel-isometric-curls/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/towel-isometric-curls/video.mp4"
     },
     {
       "id": "638",
@@ -978,8 +978,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-biceps-curl",
-      "poster": "https://movekit.com/media/exercises/trx-biceps-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-biceps-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-biceps-curl/video.mp4"
     },
     {
       "id": "651",
@@ -1008,8 +1008,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-inverted-biceps-curl",
-      "poster": "https://movekit.com/media/exercises/trx-inverted-biceps-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-inverted-biceps-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-inverted-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-inverted-biceps-curl/video.mp4"
     },
     {
       "id": "659",
@@ -1040,8 +1040,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-reverse-biceps-curl",
-      "poster": "https://movekit.com/media/exercises/trx-reverse-biceps-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-reverse-biceps-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-reverse-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-reverse-biceps-curl/video.mp4"
     },
     {
       "id": "661",
@@ -1072,8 +1072,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-single-arm-biceps-curl",
-      "poster": "https://movekit.com/media/exercises/trx-single-arm-biceps-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-single-arm-biceps-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-single-arm-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-single-arm-biceps-curl/video.mp4"
     },
     {
       "id": "404",
@@ -1103,8 +1103,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/wide-grip-barbell-curl",
-      "poster": "https://movekit.com/media/exercises/wide-grip-barbell-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/wide-grip-barbell-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/wide-grip-barbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-grip-barbell-curl/video.mp4"
     },
     {
       "id": "412",
@@ -1136,8 +1136,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/zottman-curl",
-      "poster": "https://movekit.com/media/exercises/zottman-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/zottman-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/zottman-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/zottman-curl/video.mp4"
     }
   ]
 }

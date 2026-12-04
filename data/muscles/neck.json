@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -39,8 +39,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/neck-curl",
-      "poster": "https://movekit.com/media/exercises/neck-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/neck-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/neck-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neck-curl/video.mp4"
     },
     {
       "id": "320",
@@ -73,8 +73,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/neck-extension",
-      "poster": "https://movekit.com/media/exercises/neck-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/neck-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/neck-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neck-extension/video.mp4"
     },
     {
       "id": "520",
@@ -106,8 +106,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-chin-tuck-neck-retraction",
-      "poster": "https://movekit.com/media/exercises/seated-chin-tuck-neck-retraction/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-chin-tuck-neck-retraction/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-chin-tuck-neck-retraction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-chin-tuck-neck-retraction/video.mp4"
     },
     {
       "id": "521",
@@ -140,8 +140,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/seated-lateral-neck-flexion-hold",
-      "poster": "https://movekit.com/media/exercises/seated-lateral-neck-flexion-hold/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-lateral-neck-flexion-hold/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-lateral-neck-flexion-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-lateral-neck-flexion-hold/video.mp4"
     }
   ]
 }

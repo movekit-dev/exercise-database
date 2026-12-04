@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -44,8 +44,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/deficit-barbell-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/deficit-barbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/deficit-barbell-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/video.mp4"
     },
     {
       "id": "99",
@@ -79,8 +79,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-figure-four-heels-elevated-hip-thrust",
-      "poster": "https://movekit.com/media/exercises/dumbbell-figure-four-heels-elevated-hip-thrust/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-figure-four-heels-elevated-hip-thrust/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-figure-four-heels-elevated-hip-thrust/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-figure-four-heels-elevated-hip-thrust/video.mp4"
     },
     {
       "id": "108",
@@ -116,8 +116,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-heels-elevated-hip-thrust",
-      "poster": "https://movekit.com/media/exercises/dumbbell-heels-elevated-hip-thrust/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-heels-elevated-hip-thrust/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-heels-elevated-hip-thrust/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-heels-elevated-hip-thrust/video.mp4"
     },
     {
       "id": "131",
@@ -150,8 +150,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-single-leg-calf-raise",
-      "poster": "https://movekit.com/media/exercises/dumbbell-single-leg-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-single-leg-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/video.mp4"
     },
     {
       "id": "484",
@@ -188,8 +188,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/heel-elevated-dumbbell-front-squat",
-      "poster": "https://movekit.com/media/exercises/heel-elevated-dumbbell-front-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/heel-elevated-dumbbell-front-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/heel-elevated-dumbbell-front-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/heel-elevated-dumbbell-front-squat/video.mp4"
     },
     {
       "id": "319",
@@ -220,8 +220,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/neck-curl",
-      "poster": "https://movekit.com/media/exercises/neck-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/neck-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/neck-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neck-curl/video.mp4"
     },
     {
       "id": "196",
@@ -252,8 +252,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/plate-forward-lunge",
-      "poster": "https://movekit.com/media/exercises/plate-forward-lunge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/plate-forward-lunge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/plate-forward-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/plate-forward-lunge/video.mp4"
     },
     {
       "id": "329",
@@ -283,8 +283,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/plate-front-raise",
-      "poster": "https://movekit.com/media/exercises/plate-front-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/plate-front-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/plate-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/plate-front-raise/video.mp4"
     },
     {
       "id": "330",
@@ -312,8 +312,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/plate-pinch",
-      "poster": "https://movekit.com/media/exercises/plate-pinch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/plate-pinch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/plate-pinch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/plate-pinch/video.mp4"
     },
     {
       "id": "510",
@@ -346,8 +346,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/press-sit-up",
-      "poster": "https://movekit.com/media/exercises/press-sit-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/press-sit-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/press-sit-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/press-sit-up/video.mp4"
     },
     {
       "id": "402",
@@ -384,8 +384,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/weighted-pull-ups",
-      "poster": "https://movekit.com/media/exercises/weighted-pull-ups/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/weighted-pull-ups/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/weighted-pull-ups/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/weighted-pull-ups/video.mp4"
     },
     {
       "id": "408",
@@ -414,8 +414,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/wrist-roller",
-      "poster": "https://movekit.com/media/exercises/wrist-roller/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/wrist-roller/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/wrist-roller/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wrist-roller/video.mp4"
     }
   ]
 }

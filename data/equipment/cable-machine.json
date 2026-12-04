@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -38,8 +38,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/bayesian-curl",
-      "poster": "https://movekit.com/media/exercises/bayesian-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bayesian-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bayesian-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bayesian-curl/video.mp4"
     },
     {
       "id": "60",
@@ -67,8 +67,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-30-degree-shrug",
-      "poster": "https://movekit.com/media/exercises/cable-30-degree-shrug/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-30-degree-shrug/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-30-degree-shrug/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-30-degree-shrug/video.mp4"
     },
     {
       "id": "61",
@@ -94,8 +94,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-bar-curl",
-      "poster": "https://movekit.com/media/exercises/cable-bar-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-bar-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-bar-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bar-curl/video.mp4"
     },
     {
       "id": "62",
@@ -126,8 +126,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-bar-face-pull",
-      "poster": "https://movekit.com/media/exercises/cable-bar-face-pull/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-bar-face-pull/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-bar-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bar-face-pull/video.mp4"
     },
     {
       "id": "63",
@@ -155,8 +155,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-bar-pushdown",
-      "poster": "https://movekit.com/media/exercises/cable-bar-pushdown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-bar-pushdown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-bar-pushdown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bar-pushdown/video.mp4"
     },
     {
       "id": "597",
@@ -187,8 +187,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-bar-reverse-grip-curl",
-      "poster": "https://movekit.com/media/exercises/cable-bar-reverse-grip-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-bar-reverse-grip-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-bar-reverse-grip-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bar-reverse-grip-curl/video.mp4"
     },
     {
       "id": "64",
@@ -217,8 +217,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-bench-chest-fly",
-      "poster": "https://movekit.com/media/exercises/cable-bench-chest-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-bench-chest-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-bench-chest-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bench-chest-fly/video.mp4"
     },
     {
       "id": "65",
@@ -249,8 +249,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-bench-press",
-      "poster": "https://movekit.com/media/exercises/cable-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bench-press/video.mp4"
     },
     {
       "id": "66",
@@ -282,8 +282,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-bench-straight-leg-kickback",
-      "poster": "https://movekit.com/media/exercises/cable-bench-straight-leg-kickback/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-bench-straight-leg-kickback/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-bench-straight-leg-kickback/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bench-straight-leg-kickback/video.mp4"
     },
     {
       "id": "67",
@@ -315,8 +315,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-chest-press",
-      "poster": "https://movekit.com/media/exercises/cable-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-chest-press/video.mp4"
     },
     {
       "id": "444",
@@ -344,8 +344,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-chop",
-      "poster": "https://movekit.com/media/exercises/cable-chop/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-chop/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-chop/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-chop/video.mp4"
     },
     {
       "id": "598",
@@ -374,8 +374,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-crossover-rear-delt-fly",
-      "poster": "https://movekit.com/media/exercises/cable-crossover-rear-delt-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-crossover-rear-delt-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-crossover-rear-delt-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-crossover-rear-delt-fly/video.mp4"
     },
     {
       "id": "68",
@@ -406,8 +406,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-decline-bench-press",
-      "poster": "https://movekit.com/media/exercises/cable-decline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-decline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-decline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-decline-bench-press/video.mp4"
     },
     {
       "id": "231",
@@ -435,8 +435,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-external-rotation",
-      "poster": "https://movekit.com/media/exercises/cable-external-rotation/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-external-rotation/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-external-rotation/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-external-rotation/video.mp4"
     },
     {
       "id": "232",
@@ -467,8 +467,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-front-raise",
-      "poster": "https://movekit.com/media/exercises/cable-front-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-front-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-front-raise/video.mp4"
     },
     {
       "id": "233",
@@ -500,8 +500,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-high-to-low-fly",
-      "poster": "https://movekit.com/media/exercises/cable-high-to-low-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-high-to-low-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-high-to-low-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-high-to-low-fly/video.mp4"
     },
     {
       "id": "234",
@@ -534,8 +534,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-hip-abduction",
-      "poster": "https://movekit.com/media/exercises/cable-hip-abduction/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-hip-abduction/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-hip-abduction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-hip-abduction/video.mp4"
     },
     {
       "id": "69",
@@ -567,8 +567,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-incline-bench-press",
-      "poster": "https://movekit.com/media/exercises/cable-incline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-incline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-incline-bench-press/video.mp4"
     },
     {
       "id": "235",
@@ -598,8 +598,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-kickback",
-      "poster": "https://movekit.com/media/exercises/cable-kickback/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-kickback/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-kickback/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-kickback/video.mp4"
     },
     {
       "id": "236",
@@ -630,8 +630,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-low-single-arm-lateral-raise",
-      "poster": "https://movekit.com/media/exercises/cable-low-single-arm-lateral-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-low-single-arm-lateral-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-low-single-arm-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-low-single-arm-lateral-raise/video.mp4"
     },
     {
       "id": "237",
@@ -662,8 +662,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-low-to-high-fly",
-      "poster": "https://movekit.com/media/exercises/cable-low-to-high-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-low-to-high-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-low-to-high-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-low-to-high-fly/video.mp4"
     },
     {
       "id": "70",
@@ -694,8 +694,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-overhead-press",
-      "poster": "https://movekit.com/media/exercises/cable-overhead-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-overhead-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-overhead-press/video.mp4"
     },
     {
       "id": "445",
@@ -723,8 +723,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-overhead-straight-bar-extensions",
-      "poster": "https://movekit.com/media/exercises/cable-overhead-straight-bar-extensions/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-overhead-straight-bar-extensions/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-overhead-straight-bar-extensions/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-overhead-straight-bar-extensions/video.mp4"
     },
     {
       "id": "599",
@@ -751,8 +751,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-overhead-tricep-press",
-      "poster": "https://movekit.com/media/exercises/cable-overhead-tricep-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-overhead-tricep-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-overhead-tricep-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-overhead-tricep-press/video.mp4"
     },
     {
       "id": "446",
@@ -783,8 +783,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-pallof-press",
-      "poster": "https://movekit.com/media/exercises/cable-pallof-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-pallof-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-pallof-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-pallof-press/video.mp4"
     },
     {
       "id": "71",
@@ -814,8 +814,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-pec-fly",
-      "poster": "https://movekit.com/media/exercises/cable-pec-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-pec-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-pec-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-pec-fly/video.mp4"
     },
     {
       "id": "238",
@@ -848,8 +848,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-pull-through",
-      "poster": "https://movekit.com/media/exercises/cable-pull-through/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-pull-through/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-pull-through/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-pull-through/video.mp4"
     },
     {
       "id": "239",
@@ -881,8 +881,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-rope-hammer-curl",
-      "poster": "https://movekit.com/media/exercises/cable-rope-hammer-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-rope-hammer-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-rope-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-hammer-curl/video.mp4"
     },
     {
       "id": "73",
@@ -914,8 +914,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-rope-kneeling-face-pull",
-      "poster": "https://movekit.com/media/exercises/cable-rope-kneeling-face-pull/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-rope-kneeling-face-pull/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-rope-kneeling-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-kneeling-face-pull/video.mp4"
     },
     {
       "id": "240",
@@ -945,8 +945,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-rope-overhead-tricep-extension",
-      "poster": "https://movekit.com/media/exercises/cable-rope-overhead-tricep-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-rope-overhead-tricep-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-rope-overhead-tricep-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-overhead-tricep-extension/video.mp4"
     },
     {
       "id": "241",
@@ -979,8 +979,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-rope-pullover",
-      "poster": "https://movekit.com/media/exercises/cable-rope-pullover/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-rope-pullover/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-rope-pullover/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-pullover/video.mp4"
     },
     {
       "id": "74",
@@ -1010,8 +1010,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-rope-pushdown",
-      "poster": "https://movekit.com/media/exercises/cable-rope-pushdown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-rope-pushdown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-rope-pushdown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-pushdown/video.mp4"
     },
     {
       "id": "600",
@@ -1042,8 +1042,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-rope-upright-row",
-      "poster": "https://movekit.com/media/exercises/cable-rope-upright-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-rope-upright-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-rope-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-upright-row/video.mp4"
     },
     {
       "id": "75",
@@ -1075,8 +1075,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-row-bar-standing-row",
-      "poster": "https://movekit.com/media/exercises/cable-row-bar-standing-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-row-bar-standing-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-row-bar-standing-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-row-bar-standing-row/video.mp4"
     },
     {
       "id": "76",
@@ -1108,8 +1108,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-seated-rope-face-pull",
-      "poster": "https://movekit.com/media/exercises/cable-seated-rope-face-pull/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-seated-rope-face-pull/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-seated-rope-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-seated-rope-face-pull/video.mp4"
     },
     {
       "id": "601",
@@ -1141,8 +1141,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-seated-single-arm-row",
-      "poster": "https://movekit.com/media/exercises/cable-seated-single-arm-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-seated-single-arm-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-seated-single-arm-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-seated-single-arm-row/video.mp4"
     },
     {
       "id": "77",
@@ -1172,8 +1172,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-side-bend",
-      "poster": "https://movekit.com/media/exercises/cable-side-bend/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-side-bend/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-side-bend/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-side-bend/video.mp4"
     },
     {
       "id": "602",
@@ -1206,8 +1206,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-single-arm-high-row-bench-supported",
-      "poster": "https://movekit.com/media/exercises/cable-single-arm-high-row-bench-supported/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-single-arm-high-row-bench-supported/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-single-arm-high-row-bench-supported/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-high-row-bench-supported/video.mp4"
     },
     {
       "id": "78",
@@ -1239,8 +1239,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-single-arm-neutral-grip-row",
-      "poster": "https://movekit.com/media/exercises/cable-single-arm-neutral-grip-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-single-arm-neutral-grip-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-single-arm-neutral-grip-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-neutral-grip-row/video.mp4"
     },
     {
       "id": "447",
@@ -1272,8 +1272,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-single-arm-rear-delt-row",
-      "poster": "https://movekit.com/media/exercises/cable-single-arm-rear-delt-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-single-arm-rear-delt-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-single-arm-rear-delt-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-rear-delt-row/video.mp4"
     },
     {
       "id": "79",
@@ -1302,8 +1302,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-single-arm-rope-pushdown",
-      "poster": "https://movekit.com/media/exercises/cable-single-arm-rope-pushdown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-single-arm-rope-pushdown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-single-arm-rope-pushdown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-rope-pushdown/video.mp4"
     },
     {
       "id": "80",
@@ -1335,8 +1335,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-single-arm-underhand-grip-row",
-      "poster": "https://movekit.com/media/exercises/cable-single-arm-underhand-grip-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-single-arm-underhand-grip-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-single-arm-underhand-grip-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-underhand-grip-row/video.mp4"
     },
     {
       "id": "81",
@@ -1365,8 +1365,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-standing-low-to-high-wood-chopper",
-      "poster": "https://movekit.com/media/exercises/cable-standing-low-to-high-wood-chopper/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-standing-low-to-high-wood-chopper/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-standing-low-to-high-wood-chopper/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-standing-low-to-high-wood-chopper/video.mp4"
     },
     {
       "id": "82",
@@ -1398,8 +1398,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-standing-single-arm-chest-press",
-      "poster": "https://movekit.com/media/exercises/cable-standing-single-arm-chest-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-standing-single-arm-chest-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-standing-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-standing-single-arm-chest-press/video.mp4"
     },
     {
       "id": "83",
@@ -1431,8 +1431,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-supinating-row",
-      "poster": "https://movekit.com/media/exercises/cable-supinating-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-supinating-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-supinating-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-supinating-row/video.mp4"
     },
     {
       "id": "448",
@@ -1461,8 +1461,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-tricep-kickback",
-      "poster": "https://movekit.com/media/exercises/cable-tricep-kickback/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-tricep-kickback/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-tricep-kickback/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-tricep-kickback/video.mp4"
     },
     {
       "id": "603",
@@ -1493,8 +1493,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-upright-row",
-      "poster": "https://movekit.com/media/exercises/cable-upright-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-upright-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-upright-row/video.mp4"
     },
     {
       "id": "84",
@@ -1521,8 +1521,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-wood-chopper",
-      "poster": "https://movekit.com/media/exercises/cable-wood-chopper/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-wood-chopper/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-wood-chopper/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-wood-chopper/video.mp4"
     },
     {
       "id": "243",
@@ -1550,8 +1550,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-wrist-curl",
-      "poster": "https://movekit.com/media/exercises/cable-wrist-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-wrist-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-wrist-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-wrist-curl/video.mp4"
     },
     {
       "id": "452",
@@ -1580,8 +1580,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cross-body-cable-tricep-extension",
-      "poster": "https://movekit.com/media/exercises/cross-body-cable-tricep-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cross-body-cable-tricep-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cross-body-cable-tricep-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cross-body-cable-tricep-extension/video.mp4"
     },
     {
       "id": "301",
@@ -1613,8 +1613,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/kneeling-cable-crunch",
-      "poster": "https://movekit.com/media/exercises/kneeling-cable-crunch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kneeling-cable-crunch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kneeling-cable-crunch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kneeling-cable-crunch/video.mp4"
     },
     {
       "id": "303",
@@ -1650,8 +1650,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/lat-pulldown",
-      "poster": "https://movekit.com/media/exercises/lat-pulldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/lat-pulldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/lat-pulldown/video.mp4"
     },
     {
       "id": "304",
@@ -1683,8 +1683,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/leaning-cable-lateral-raise",
-      "poster": "https://movekit.com/media/exercises/leaning-cable-lateral-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/leaning-cable-lateral-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/leaning-cable-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leaning-cable-lateral-raise/video.mp4"
     },
     {
       "id": "179",
@@ -1714,8 +1714,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/machine-cable-v-bar-push-downs",
-      "poster": "https://movekit.com/media/exercises/machine-cable-v-bar-push-downs/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-cable-v-bar-push-downs/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-cable-v-bar-push-downs/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-cable-v-bar-push-downs/video.mp4"
     },
     {
       "id": "72",
@@ -1749,8 +1749,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/machine-face-pulls",
-      "poster": "https://movekit.com/media/exercises/machine-face-pulls/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-face-pulls/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-face-pulls/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-face-pulls/video.mp4"
     },
     {
       "id": "190",
@@ -1779,8 +1779,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/machine-pulldown",
-      "poster": "https://movekit.com/media/exercises/machine-pulldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-pulldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-pulldown/video.mp4"
     },
     {
       "id": "191",
@@ -1811,8 +1811,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/machine-seated-cable-row",
-      "poster": "https://movekit.com/media/exercises/machine-seated-cable-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-seated-cable-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-seated-cable-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-seated-cable-row/video.mp4"
     },
     {
       "id": "194",
@@ -1843,8 +1843,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/narrow-pulldown",
-      "poster": "https://movekit.com/media/exercises/narrow-pulldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/narrow-pulldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/narrow-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/narrow-pulldown/video.mp4"
     },
     {
       "id": "322",
@@ -1878,8 +1878,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/neutral-grip-lat-pulldown",
-      "poster": "https://movekit.com/media/exercises/neutral-grip-lat-pulldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/neutral-grip-lat-pulldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/neutral-grip-lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neutral-grip-lat-pulldown/video.mp4"
     },
     {
       "id": "335",
@@ -1910,8 +1910,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/reverse-grip-tricep-pushdown",
-      "poster": "https://movekit.com/media/exercises/reverse-grip-tricep-pushdown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/reverse-grip-tricep-pushdown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/reverse-grip-tricep-pushdown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-tricep-pushdown/video.mp4"
     },
     {
       "id": "350",
@@ -1945,8 +1945,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/single-arm-cable-fly",
-      "poster": "https://movekit.com/media/exercises/single-arm-cable-fly/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-arm-cable-fly/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-arm-cable-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-cable-fly/video.mp4"
     },
     {
       "id": "353",
@@ -1982,8 +1982,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/single-arm-lat-pulldown",
-      "poster": "https://movekit.com/media/exercises/single-arm-lat-pulldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-arm-lat-pulldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-arm-lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-lat-pulldown/video.mp4"
     },
     {
       "id": "354",
@@ -2013,8 +2013,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/single-arm-overhead-cable-extension",
-      "poster": "https://movekit.com/media/exercises/single-arm-overhead-cable-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-arm-overhead-cable-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-arm-overhead-cable-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-overhead-cable-extension/video.mp4"
     },
     {
       "id": "692",
@@ -2046,8 +2046,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/standing-cable-chop",
-      "poster": "https://movekit.com/media/exercises/standing-cable-chop/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/standing-cable-chop/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/standing-cable-chop/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-cable-chop/video.mp4"
     },
     {
       "id": "382",
@@ -2077,8 +2077,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/standing-cable-hip-abduction",
-      "poster": "https://movekit.com/media/exercises/standing-cable-hip-abduction/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/standing-cable-hip-abduction/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/standing-cable-hip-abduction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-cable-hip-abduction/video.mp4"
     },
     {
       "id": "385",
@@ -2110,8 +2110,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/straight-arm-lat-pulldown",
-      "poster": "https://movekit.com/media/exercises/straight-arm-lat-pulldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/straight-arm-lat-pulldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/straight-arm-lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/straight-arm-lat-pulldown/video.mp4"
     },
     {
       "id": "549",
@@ -2144,8 +2144,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/straight-arm-rope-pulldown-light",
-      "poster": "https://movekit.com/media/exercises/straight-arm-rope-pulldown-light/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/straight-arm-rope-pulldown-light/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/straight-arm-rope-pulldown-light/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/straight-arm-rope-pulldown-light/video.mp4"
     },
     {
       "id": "405",
@@ -2181,8 +2181,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/wide-grip-lat-pulldown",
-      "poster": "https://movekit.com/media/exercises/wide-grip-lat-pulldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/wide-grip-lat-pulldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/wide-grip-lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-grip-lat-pulldown/video.mp4"
     },
     {
       "id": "407",
@@ -2217,8 +2217,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/wide-grip-seated-cable-row",
-      "poster": "https://movekit.com/media/exercises/wide-grip-seated-cable-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/wide-grip-seated-cable-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/wide-grip-seated-cable-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-grip-seated-cable-row/video.mp4"
     }
   ]
 }

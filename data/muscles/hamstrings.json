@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -42,8 +42,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-good-morning",
-      "poster": "https://movekit.com/media/exercises/band-good-morning/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-good-morning/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-good-morning/video.mp4"
     },
     {
       "id": "216",
@@ -77,8 +77,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-leg-curl",
-      "poster": "https://movekit.com/media/exercises/band-leg-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-leg-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-leg-curl/video.mp4"
     },
     {
       "id": "11",
@@ -112,8 +112,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/band-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-romanian-deadlift/video.mp4"
     },
     {
       "id": "24",
@@ -150,8 +150,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-deadlift",
-      "poster": "https://movekit.com/media/exercises/barbell-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-deadlift/video.mp4"
     },
     {
       "id": "223",
@@ -187,8 +187,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/barbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-romanian-deadlift/video.mp4"
     },
     {
       "id": "40",
@@ -220,8 +220,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-stiff-leg-deadlifts",
-      "poster": "https://movekit.com/media/exercises/barbell-stiff-leg-deadlifts/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-stiff-leg-deadlifts/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-stiff-leg-deadlifts/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-stiff-leg-deadlifts/video.mp4"
     },
     {
       "id": "48",
@@ -255,8 +255,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-deadlift",
-      "poster": "https://movekit.com/media/exercises/bodyweight-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-deadlift/video.mp4"
     },
     {
       "id": "440",
@@ -293,8 +293,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-squat-to-stand",
-      "poster": "https://movekit.com/media/exercises/bodyweight-squat-to-stand/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-squat-to-stand/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/video.mp4"
     },
     {
       "id": "238",
@@ -327,8 +327,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/cable-pull-through",
-      "poster": "https://movekit.com/media/exercises/cable-pull-through/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-pull-through/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-pull-through/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-pull-through/video.mp4"
     },
     {
       "id": "242",
@@ -359,8 +359,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cable-single-leg-laying-leg-curl",
-      "poster": "https://movekit.com/media/exercises/cable-single-leg-laying-leg-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cable-single-leg-laying-leg-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cable-single-leg-laying-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-leg-laying-leg-curl/video.mp4"
     },
     {
       "id": "454",
@@ -396,8 +396,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/deficit-barbell-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/deficit-barbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/deficit-barbell-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/video.mp4"
     },
     {
       "id": "261",
@@ -433,8 +433,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/deficit-deadlift",
-      "poster": "https://movekit.com/media/exercises/deficit-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/deficit-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/deficit-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/deficit-deadlift/video.mp4"
     },
     {
       "id": "262",
@@ -473,8 +473,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/deficit-dumbbell-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/deficit-dumbbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/deficit-dumbbell-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/deficit-dumbbell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/deficit-dumbbell-romanian-deadlift/video.mp4"
     },
     {
       "id": "93",
@@ -509,8 +509,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-cross-body-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/dumbbell-cross-body-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-cross-body-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-cross-body-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-cross-body-romanian-deadlift/video.mp4"
     },
     {
       "id": "265",
@@ -548,8 +548,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-deadlift",
-      "poster": "https://movekit.com/media/exercises/dumbbell-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-deadlift/video.mp4"
     },
     {
       "id": "585",
@@ -584,8 +584,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-good-morning",
-      "poster": "https://movekit.com/media/exercises/dumbbell-good-morning/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-good-morning/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-good-morning/video.mp4"
     },
     {
       "id": "116",
@@ -616,8 +616,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-leg-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-leg-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-leg-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-leg-curl/video.mp4"
     },
     {
       "id": "471",
@@ -654,8 +654,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-stiff-leg-deadlift",
-      "poster": "https://movekit.com/media/exercises/dumbbell-stiff-leg-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-stiff-leg-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-stiff-leg-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-stiff-leg-deadlift/video.mp4"
     },
     {
       "id": "605",
@@ -688,8 +688,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/eccentric-nordic-assisted",
-      "poster": "https://movekit.com/media/exercises/eccentric-nordic-assisted/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/eccentric-nordic-assisted/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/eccentric-nordic-assisted/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/eccentric-nordic-assisted/video.mp4"
     },
     {
       "id": "148",
@@ -724,8 +724,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/good-mornings",
-      "poster": "https://movekit.com/media/exercises/good-mornings/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/good-mornings/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/good-mornings/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/good-mornings/video.mp4"
     },
     {
       "id": "284",
@@ -756,8 +756,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/hamstring-curl",
-      "poster": "https://movekit.com/media/exercises/hamstring-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hamstring-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hamstring-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hamstring-curl/video.mp4"
     },
     {
       "id": "290",
@@ -794,8 +794,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/hip-hinge-speed-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/hip-hinge-speed-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hip-hinge-speed-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hip-hinge-speed-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hip-hinge-speed-romanian-deadlift/video.mp4"
     },
     {
       "id": "166",
@@ -830,8 +830,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/kettlebell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-romanian-deadlift/video.mp4"
     },
     {
       "id": "174",
@@ -864,8 +864,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-swing",
-      "poster": "https://movekit.com/media/exercises/kettlebell-swing/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-swing/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-swing/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-swing/video.mp4"
     },
     {
       "id": "300",
@@ -902,8 +902,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/kickstand-dumbbell-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/kickstand-dumbbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kickstand-dumbbell-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kickstand-dumbbell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kickstand-dumbbell-romanian-deadlift/video.mp4"
     },
     {
       "id": "587",
@@ -937,8 +937,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/leg-swings",
-      "poster": "https://movekit.com/media/exercises/leg-swings/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/leg-swings/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/leg-swings/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leg-swings/video.mp4"
     },
     {
       "id": "495",
@@ -972,8 +972,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/leg-swings-front-to-back",
-      "poster": "https://movekit.com/media/exercises/leg-swings-front-to-back/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/leg-swings-front-to-back/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/leg-swings-front-to-back/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leg-swings-front-to-back/video.mp4"
     },
     {
       "id": "615",
@@ -1006,8 +1006,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/lever-romanian-deadlift-plate-loaded",
-      "poster": "https://movekit.com/media/exercises/lever-romanian-deadlift-plate-loaded/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/lever-romanian-deadlift-plate-loaded/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/lever-romanian-deadlift-plate-loaded/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/lever-romanian-deadlift-plate-loaded/video.mp4"
     },
     {
       "id": "306",
@@ -1038,8 +1038,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/lying-leg-curl",
-      "poster": "https://movekit.com/media/exercises/lying-leg-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/lying-leg-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/lying-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/lying-leg-curl/video.mp4"
     },
     {
       "id": "324",
@@ -1074,8 +1074,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/nordic-hamstring-curl",
-      "poster": "https://movekit.com/media/exercises/nordic-hamstring-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/nordic-hamstring-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/nordic-hamstring-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/nordic-hamstring-curl/video.mp4"
     },
     {
       "id": "331",
@@ -1113,8 +1113,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/power-clean",
-      "poster": "https://movekit.com/media/exercises/power-clean/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/power-clean/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/power-clean/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/power-clean/video.mp4"
     },
     {
       "id": "339",
@@ -1151,8 +1151,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/romanian-deadlift-hamstring-sweeps",
-      "poster": "https://movekit.com/media/exercises/romanian-deadlift-hamstring-sweeps/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/romanian-deadlift-hamstring-sweeps/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/romanian-deadlift-hamstring-sweeps/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/romanian-deadlift-hamstring-sweeps/video.mp4"
     },
     {
       "id": "348",
@@ -1182,8 +1182,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/seated-leg-curl",
-      "poster": "https://movekit.com/media/exercises/seated-leg-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-leg-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-leg-curl/video.mp4"
     },
     {
       "id": "690",
@@ -1217,8 +1217,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/single-arm-dumbbell-snatch",
-      "poster": "https://movekit.com/media/exercises/single-arm-dumbbell-snatch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-arm-dumbbell-snatch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-arm-dumbbell-snatch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-dumbbell-snatch/video.mp4"
     },
     {
       "id": "356",
@@ -1252,8 +1252,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/single-leg-back-extension",
-      "poster": "https://movekit.com/media/exercises/single-leg-back-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-leg-back-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-leg-back-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-back-extension/video.mp4"
     },
     {
       "id": "357",
@@ -1289,8 +1289,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/single-leg-dumbbell-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/single-leg-dumbbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-leg-dumbbell-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-leg-dumbbell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-dumbbell-romanian-deadlift/video.mp4"
     },
     {
       "id": "360",
@@ -1327,8 +1327,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit",
-      "poster": "https://movekit.com/media/exercises/single-leg-kettlebell-romanian-deadlift-deficit/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4"
     },
     {
       "id": "199",
@@ -1362,8 +1362,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/single-legged-romanian-deadlifts",
-      "poster": "https://movekit.com/media/exercises/single-legged-romanian-deadlifts/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-legged-romanian-deadlifts/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-legged-romanian-deadlifts/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-legged-romanian-deadlifts/video.mp4"
     },
     {
       "id": "538",
@@ -1395,8 +1395,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/slider-leg-curl",
-      "poster": "https://movekit.com/media/exercises/slider-leg-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/slider-leg-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/slider-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/slider-leg-curl/video.mp4"
     },
     {
       "id": "374",
@@ -1432,8 +1432,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/snatch-grip-deadlift",
-      "poster": "https://movekit.com/media/exercises/snatch-grip-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/snatch-grip-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/snatch-grip-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/snatch-grip-deadlift/video.mp4"
     },
     {
       "id": "542",
@@ -1466,8 +1466,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/spiderman-stretch",
-      "poster": "https://movekit.com/media/exercises/spiderman-stretch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/spiderman-stretch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/spiderman-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/spiderman-stretch/video.mp4"
     },
     {
       "id": "380",
@@ -1502,8 +1502,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/stability-ball-leg-curl",
-      "poster": "https://movekit.com/media/exercises/stability-ball-leg-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/stability-ball-leg-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/stability-ball-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/stability-ball-leg-curl/video.mp4"
     },
     {
       "id": "386",
@@ -1540,8 +1540,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/swim-kick-drill",
-      "poster": "https://movekit.com/media/exercises/swim-kick-drill/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/swim-kick-drill/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/swim-kick-drill/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/swim-kick-drill/video.mp4"
     },
     {
       "id": "393",
@@ -1575,8 +1575,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/towel-slide-leg-curl",
-      "poster": "https://movekit.com/media/exercises/towel-slide-leg-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/towel-slide-leg-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/towel-slide-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/towel-slide-leg-curl/video.mp4"
     },
     {
       "id": "395",
@@ -1612,8 +1612,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/trap-bar-deadlift",
-      "poster": "https://movekit.com/media/exercises/trap-bar-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trap-bar-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trap-bar-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trap-bar-deadlift/video.mp4"
     },
     {
       "id": "631",
@@ -1643,8 +1643,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-assisted-hip-hinge",
-      "poster": "https://movekit.com/media/exercises/trx-assisted-hip-hinge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-assisted-hip-hinge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-assisted-hip-hinge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-assisted-hip-hinge/video.mp4"
     },
     {
       "id": "635",
@@ -1674,8 +1674,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-assisted-single-leg-hinge",
-      "poster": "https://movekit.com/media/exercises/trx-assisted-single-leg-hinge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-assisted-single-leg-hinge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-assisted-single-leg-hinge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-assisted-single-leg-hinge/video.mp4"
     },
     {
       "id": "648",
@@ -1705,8 +1705,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-hamstring-curl",
-      "poster": "https://movekit.com/media/exercises/trx-hamstring-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-hamstring-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-hamstring-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-hamstring-curl/video.mp4"
     },
     {
       "id": "649",
@@ -1736,8 +1736,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-hamstring-stretch",
-      "poster": "https://movekit.com/media/exercises/trx-hamstring-stretch/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-hamstring-stretch/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-hamstring-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-hamstring-stretch/video.mp4"
     },
     {
       "id": "671",
@@ -1768,8 +1768,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/trx-suspended-hip-press",
-      "poster": "https://movekit.com/media/exercises/trx-suspended-hip-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/trx-suspended-hip-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/trx-suspended-hip-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trx-suspended-hip-press/video.mp4"
     },
     {
       "id": "557",
@@ -1804,8 +1804,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/tuck-jump",
-      "poster": "https://movekit.com/media/exercises/tuck-jump/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/tuck-jump/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/tuck-jump/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/tuck-jump/video.mp4"
     },
     {
       "id": "697",
@@ -1839,8 +1839,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/vertical-jump",
-      "poster": "https://movekit.com/media/exercises/vertical-jump/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/vertical-jump/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/vertical-jump/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/vertical-jump/video.mp4"
     }
   ]
 }

@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -44,8 +44,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/back-extension",
-      "poster": "https://movekit.com/media/exercises/back-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/back-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/back-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/back-extension/video.mp4"
     },
     {
       "id": "24",
@@ -82,8 +82,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-deadlift",
-      "poster": "https://movekit.com/media/exercises/barbell-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-deadlift/video.mp4"
     },
     {
       "id": "36",
@@ -114,8 +114,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-spinal-jefferson-curl",
-      "poster": "https://movekit.com/media/exercises/barbell-spinal-jefferson-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-spinal-jefferson-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-spinal-jefferson-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-spinal-jefferson-curl/video.mp4"
     },
     {
       "id": "228",
@@ -150,8 +150,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/bird-dog",
-      "poster": "https://movekit.com/media/exercises/bird-dog/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bird-dog/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bird-dog/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bird-dog/video.mp4"
     },
     {
       "id": "55",
@@ -181,8 +181,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/bodyweight-spinal-jefferson-curl",
-      "poster": "https://movekit.com/media/exercises/bodyweight-spinal-jefferson-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/bodyweight-spinal-jefferson-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/bodyweight-spinal-jefferson-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-spinal-jefferson-curl/video.mp4"
     },
     {
       "id": "580",
@@ -215,8 +215,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/cat-camel",
-      "poster": "https://movekit.com/media/exercises/cat-camel/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cat-camel/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cat-camel/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cat-camel/video.mp4"
     },
     {
       "id": "263",
@@ -252,8 +252,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-back-extension",
-      "poster": "https://movekit.com/media/exercises/dumbbell-back-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-back-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-back-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-back-extension/video.mp4"
     },
     {
       "id": "134",
@@ -284,8 +284,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-spinal-jefferson-curl",
-      "poster": "https://movekit.com/media/exercises/dumbbell-spinal-jefferson-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-spinal-jefferson-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-spinal-jefferson-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-spinal-jefferson-curl/video.mp4"
     },
     {
       "id": "138",
@@ -319,8 +319,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-superman",
-      "poster": "https://movekit.com/media/exercises/dumbbell-superman/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-superman/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-superman/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-superman/video.mp4"
     },
     {
       "id": "172",
@@ -350,8 +350,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-spinal-jefferson-curl",
-      "poster": "https://movekit.com/media/exercises/kettlebell-spinal-jefferson-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-spinal-jefferson-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-spinal-jefferson-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-spinal-jefferson-curl/video.mp4"
     },
     {
       "id": "178",
@@ -383,8 +383,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/machine-45-degree-back-extension",
-      "poster": "https://movekit.com/media/exercises/machine-45-degree-back-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-45-degree-back-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-45-degree-back-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-45-degree-back-extension/video.mp4"
     },
     {
       "id": "502",
@@ -415,8 +415,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/machine-back-extension",
-      "poster": "https://movekit.com/media/exercises/machine-back-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/machine-back-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/machine-back-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-back-extension/video.mp4"
     },
     {
       "id": "621",
@@ -447,8 +447,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/prone-press-up-spinal-extension",
-      "poster": "https://movekit.com/media/exercises/prone-press-up-spinal-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/prone-press-up-spinal-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/prone-press-up-spinal-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-press-up-spinal-extension/video.mp4"
     },
     {
       "id": "356",
@@ -482,8 +482,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/single-leg-back-extension",
-      "poster": "https://movekit.com/media/exercises/single-leg-back-extension/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-leg-back-extension/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-leg-back-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-back-extension/video.mp4"
     },
     {
       "id": "204",
@@ -517,8 +517,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/supermans",
-      "poster": "https://movekit.com/media/exercises/supermans/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/supermans/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/supermans/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/supermans/video.mp4"
     }
   ]
 }

@@ -36,7 +36,11 @@ function slugify(label) {
 }
 
 function csvEscape(value) {
-  const str = value === null || value === undefined ? "" : String(value);
+  let str = value === null || value === undefined ? "" : String(value);
+  // OWASP CSV formula-injection guard: prefix cells starting with =, +, -, @, tab, or CR.
+  if (/^[=+\-@\t\r]/.test(str)) {
+    str = `'${str}`;
+  }
   if (/[",\r\n]/.test(str)) {
     return `"${str.replace(/"/g, '""')}"`;
   }
@@ -89,7 +93,9 @@ async function main() {
     name: catalog.license?.name ?? "CC BY 4.0",
     url: catalog.license?.url ?? "https://creativecommons.org/licenses/by/4.0/",
     attribution: catalog.license?.attribution ?? "MoveKit, https://movekit.com",
-    note: "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license",
+    note:
+      catalog.license?.note ??
+      "Structured exercise metadata only (CC BY 4.0). Watermarked previews on previews.movekit.com are for development, staging, and evaluation only (not production apps, redistribution, watermark removal, or AI training). Clean commercial clips, posters, and coaching cues require a MoveKit license: https://movekit.com/license",
   };
 
   const musclesMap = new Map();

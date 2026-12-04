@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -45,8 +45,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-assisted-pull-up",
-      "poster": "https://movekit.com/media/exercises/band-assisted-pull-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-assisted-pull-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-assisted-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-assisted-pull-up/video.mp4"
     },
     {
       "id": "5",
@@ -77,8 +77,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-curl",
-      "poster": "https://movekit.com/media/exercises/band-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-curl/video.mp4"
     },
     {
       "id": "214",
@@ -111,8 +111,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-external-rotation",
-      "poster": "https://movekit.com/media/exercises/band-external-rotation/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-external-rotation/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-external-rotation/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-external-rotation/video.mp4"
     },
     {
       "id": "215",
@@ -146,8 +146,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-glute-bridge",
-      "poster": "https://movekit.com/media/exercises/band-glute-bridge/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-glute-bridge/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-glute-bridge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-glute-bridge/video.mp4"
     },
     {
       "id": "421",
@@ -181,8 +181,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-good-morning",
-      "poster": "https://movekit.com/media/exercises/band-good-morning/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-good-morning/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-good-morning/video.mp4"
     },
     {
       "id": "6",
@@ -215,8 +215,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-high-face-pull",
-      "poster": "https://movekit.com/media/exercises/band-high-face-pull/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-high-face-pull/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-high-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-high-face-pull/video.mp4"
     },
     {
       "id": "7",
@@ -247,8 +247,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-hip-abduction",
-      "poster": "https://movekit.com/media/exercises/band-hip-abduction/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-hip-abduction/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-hip-abduction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-hip-abduction/video.mp4"
     },
     {
       "id": "590",
@@ -280,8 +280,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-internal-rotation-endurance-test",
-      "poster": "https://movekit.com/media/exercises/band-internal-rotation-endurance-test/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-internal-rotation-endurance-test/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-internal-rotation-endurance-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-internal-rotation-endurance-test/video.mp4"
     },
     {
       "id": "8",
@@ -313,8 +313,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-kneeling-pulldown",
-      "poster": "https://movekit.com/media/exercises/band-kneeling-pulldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-kneeling-pulldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-kneeling-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-kneeling-pulldown/video.mp4"
     },
     {
       "id": "9",
@@ -344,8 +344,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-lateral-raise",
-      "poster": "https://movekit.com/media/exercises/band-lateral-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-lateral-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-lateral-raise/video.mp4"
     },
     {
       "id": "216",
@@ -379,8 +379,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-leg-curl",
-      "poster": "https://movekit.com/media/exercises/band-leg-curl/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-leg-curl/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-leg-curl/video.mp4"
     },
     {
       "id": "217",
@@ -415,8 +415,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-overhead-press",
-      "poster": "https://movekit.com/media/exercises/band-overhead-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-overhead-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-overhead-press/video.mp4"
     },
     {
       "id": "422",
@@ -449,8 +449,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-pull-through",
-      "poster": "https://movekit.com/media/exercises/band-pull-through/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-pull-through/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-pull-through/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-pull-through/video.mp4"
     },
     {
       "id": "10",
@@ -479,8 +479,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-pullover",
-      "poster": "https://movekit.com/media/exercises/band-pullover/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-pullover/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-pullover/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-pullover/video.mp4"
     },
     {
       "id": "11",
@@ -514,8 +514,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-romanian-deadlift",
-      "poster": "https://movekit.com/media/exercises/band-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-romanian-deadlift/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-romanian-deadlift/video.mp4"
     },
     {
       "id": "12",
@@ -547,8 +547,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-row",
-      "poster": "https://movekit.com/media/exercises/band-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-row/video.mp4"
     },
     {
       "id": "13",
@@ -581,8 +581,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-seated-pulldown",
-      "poster": "https://movekit.com/media/exercises/band-seated-pulldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-seated-pulldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-seated-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-seated-pulldown/video.mp4"
     },
     {
       "id": "423",
@@ -614,8 +614,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-shoulder-dislocates",
-      "poster": "https://movekit.com/media/exercises/band-shoulder-dislocates/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-shoulder-dislocates/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-shoulder-dislocates/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-shoulder-dislocates/video.mp4"
     },
     {
       "id": "14",
@@ -645,8 +645,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-shrug",
-      "poster": "https://movekit.com/media/exercises/band-shrug/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-shrug/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-shrug/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-shrug/video.mp4"
     },
     {
       "id": "15",
@@ -676,8 +676,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-single-arm-lateral-raise",
-      "poster": "https://movekit.com/media/exercises/band-single-arm-lateral-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-single-arm-lateral-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-single-arm-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-single-arm-lateral-raise/video.mp4"
     },
     {
       "id": "218",
@@ -711,8 +711,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-squat",
-      "poster": "https://movekit.com/media/exercises/band-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-squat/video.mp4"
     },
     {
       "id": "424",
@@ -743,8 +743,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-straight-arm-pulldown",
-      "poster": "https://movekit.com/media/exercises/band-straight-arm-pulldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-straight-arm-pulldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-straight-arm-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-straight-arm-pulldown/video.mp4"
     },
     {
       "id": "425",
@@ -774,8 +774,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-tricep-kickbacks",
-      "poster": "https://movekit.com/media/exercises/band-tricep-kickbacks/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-tricep-kickbacks/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-tricep-kickbacks/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-tricep-kickbacks/video.mp4"
     },
     {
       "id": "16",
@@ -806,8 +806,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-wood-chopper",
-      "poster": "https://movekit.com/media/exercises/band-wood-chopper/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-wood-chopper/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-wood-chopper/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-wood-chopper/video.mp4"
     },
     {
       "id": "426",
@@ -842,8 +842,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/banded-ankle-dorsiflexion-mobilization",
-      "poster": "https://movekit.com/media/exercises/banded-ankle-dorsiflexion-mobilization/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/banded-ankle-dorsiflexion-mobilization/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/video.mp4"
     },
     {
       "id": "427",
@@ -876,8 +876,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/banded-clamshell",
-      "poster": "https://movekit.com/media/exercises/banded-clamshell/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/banded-clamshell/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/banded-clamshell/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-clamshell/video.mp4"
     },
     {
       "id": "428",
@@ -907,8 +907,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/banded-eccentric-tibialis-raise",
-      "poster": "https://movekit.com/media/exercises/banded-eccentric-tibialis-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/banded-eccentric-tibialis-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/banded-eccentric-tibialis-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-eccentric-tibialis-raise/video.mp4"
     },
     {
       "id": "583",
@@ -943,8 +943,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/banded-monster-walk",
-      "poster": "https://movekit.com/media/exercises/banded-monster-walk/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/banded-monster-walk/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/banded-monster-walk/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-monster-walk/video.mp4"
     },
     {
       "id": "17",
@@ -976,8 +976,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-banded-back-squat",
-      "poster": "https://movekit.com/media/exercises/barbell-banded-back-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-banded-back-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-banded-back-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-banded-back-squat/video.mp4"
     },
     {
       "id": "325",
@@ -1010,8 +1010,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/pallof-press",
-      "poster": "https://movekit.com/media/exercises/pallof-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/pallof-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/pallof-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pallof-press/video.mp4"
     }
   ]
 }

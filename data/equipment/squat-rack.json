@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -39,8 +39,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-hip-abduction",
-      "poster": "https://movekit.com/media/exercises/band-hip-abduction/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-hip-abduction/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-hip-abduction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-hip-abduction/video.mp4"
     },
     {
       "id": "17",
@@ -72,8 +72,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-banded-back-squat",
-      "poster": "https://movekit.com/media/exercises/barbell-banded-back-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-banded-back-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-banded-back-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-banded-back-squat/video.mp4"
     },
     {
       "id": "28",
@@ -106,8 +106,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-incline-bench-press",
-      "poster": "https://movekit.com/media/exercises/barbell-incline-bench-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-incline-bench-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-incline-bench-press/video.mp4"
     },
     {
       "id": "33",
@@ -143,8 +143,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-rack-pull",
-      "poster": "https://movekit.com/media/exercises/barbell-rack-pull/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-rack-pull/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-rack-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-rack-pull/video.mp4"
     },
     {
       "id": "131",
@@ -177,8 +177,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dumbbell-single-leg-calf-raise",
-      "poster": "https://movekit.com/media/exercises/dumbbell-single-leg-calf-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dumbbell-single-leg-calf-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/video.mp4"
     },
     {
       "id": "681",
@@ -211,8 +211,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/foot-assisted-pull-up",
-      "poster": "https://movekit.com/media/exercises/foot-assisted-pull-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/foot-assisted-pull-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/foot-assisted-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/foot-assisted-pull-up/video.mp4"
     },
     {
       "id": "152",
@@ -248,8 +248,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/inverted-row",
-      "poster": "https://movekit.com/media/exercises/inverted-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/inverted-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/inverted-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/inverted-row/video.mp4"
     },
     {
       "id": "519",
@@ -282,8 +282,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/seated-barbell-military-press",
-      "poster": "https://movekit.com/media/exercises/seated-barbell-military-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/seated-barbell-military-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/seated-barbell-military-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-barbell-military-press/video.mp4"
     }
   ]
 }

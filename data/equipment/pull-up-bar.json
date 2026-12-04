@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -45,8 +45,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/band-assisted-pull-up",
-      "poster": "https://movekit.com/media/exercises/band-assisted-pull-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/band-assisted-pull-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/band-assisted-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-assisted-pull-up/video.mp4"
     },
     {
       "id": "85",
@@ -80,8 +80,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/chin-ups",
-      "poster": "https://movekit.com/media/exercises/chin-ups/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/chin-ups/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/chin-ups/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/chin-ups/video.mp4"
     },
     {
       "id": "256",
@@ -117,8 +117,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/dead-hang",
-      "poster": "https://movekit.com/media/exercises/dead-hang/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/dead-hang/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/dead-hang/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dead-hang/video.mp4"
     },
     {
       "id": "150",
@@ -150,8 +150,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/hanging-knee-raises",
-      "poster": "https://movekit.com/media/exercises/hanging-knee-raises/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hanging-knee-raises/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hanging-knee-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hanging-knee-raises/video.mp4"
     },
     {
       "id": "682",
@@ -184,8 +184,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/hanging-leg-raise",
-      "poster": "https://movekit.com/media/exercises/hanging-leg-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hanging-leg-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hanging-leg-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hanging-leg-raise/video.mp4"
     },
     {
       "id": "686",
@@ -223,8 +223,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/l-sit-pull-up",
-      "poster": "https://movekit.com/media/exercises/l-sit-pull-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/l-sit-pull-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/l-sit-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/l-sit-pull-up/video.mp4"
     },
     {
       "id": "504",
@@ -264,8 +264,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/muscle-up",
-      "poster": "https://movekit.com/media/exercises/muscle-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/muscle-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/muscle-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/muscle-up/video.mp4"
     },
     {
       "id": "323",
@@ -302,8 +302,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/neutral-grip-pull-up",
-      "poster": "https://movekit.com/media/exercises/neutral-grip-pull-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/neutral-grip-pull-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/neutral-grip-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neutral-grip-pull-up/video.mp4"
     },
     {
       "id": "197",
@@ -339,8 +339,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/pull-ups",
-      "poster": "https://movekit.com/media/exercises/pull-ups/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/pull-ups/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/pull-ups/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pull-ups/video.mp4"
     },
     {
       "id": "516",
@@ -376,8 +376,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
-      "poster": "https://movekit.com/media/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/reverse-grip-incline-push-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/video.mp4"
     },
     {
       "id": "518",
@@ -412,8 +412,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/scapular-pull-up",
-      "poster": "https://movekit.com/media/exercises/scapular-pull-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/scapular-pull-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/scapular-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/scapular-pull-up/video.mp4"
     },
     {
       "id": "392",
@@ -450,8 +450,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/toes-to-bar",
-      "poster": "https://movekit.com/media/exercises/toes-to-bar/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/toes-to-bar/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/toes-to-bar/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/toes-to-bar/video.mp4"
     },
     {
       "id": "696",
@@ -479,8 +479,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/towel-hang",
-      "poster": "https://movekit.com/media/exercises/towel-hang/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/towel-hang/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/towel-hang/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/towel-hang/video.mp4"
     },
     {
       "id": "402",
@@ -517,8 +517,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/weighted-pull-ups",
-      "poster": "https://movekit.com/media/exercises/weighted-pull-ups/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/weighted-pull-ups/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/weighted-pull-ups/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/weighted-pull-ups/video.mp4"
     },
     {
       "id": "406",
@@ -556,8 +556,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/wide-grip-pull-up",
-      "poster": "https://movekit.com/media/exercises/wide-grip-pull-up/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/wide-grip-pull-up/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/wide-grip-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-grip-pull-up/video.mp4"
     }
   ]
 }

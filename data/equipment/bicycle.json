@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -42,8 +42,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/cycling-cooldown",
-      "poster": "https://movekit.com/media/exercises/cycling-cooldown/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cycling-cooldown/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cycling-cooldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cycling-cooldown/video.mp4"
     },
     {
       "id": "252",
@@ -76,8 +76,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cycling-intervals",
-      "poster": "https://movekit.com/media/exercises/cycling-intervals/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cycling-intervals/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cycling-intervals/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cycling-intervals/video.mp4"
     },
     {
       "id": "253",
@@ -109,8 +109,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/cycling-sprint",
-      "poster": "https://movekit.com/media/exercises/cycling-sprint/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cycling-sprint/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cycling-sprint/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cycling-sprint/video.mp4"
     },
     {
       "id": "254",
@@ -144,8 +144,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/cycling-warmup",
-      "poster": "https://movekit.com/media/exercises/cycling-warmup/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/cycling-warmup/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/cycling-warmup/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cycling-warmup/video.mp4"
     },
     {
       "id": "289",
@@ -177,8 +177,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/hill-climb-repeats",
-      "poster": "https://movekit.com/media/exercises/hill-climb-repeats/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hill-climb-repeats/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hill-climb-repeats/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hill-climb-repeats/video.mp4"
     },
     {
       "id": "384",
@@ -211,8 +211,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/steady-state-ride",
-      "poster": "https://movekit.com/media/exercises/steady-state-ride/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/steady-state-ride/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/steady-state-ride/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/steady-state-ride/video.mp4"
     }
   ]
 }

@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -44,8 +44,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/barbell-landmine-row",
-      "poster": "https://movekit.com/media/exercises/barbell-landmine-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/barbell-landmine-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/barbell-landmine-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-landmine-row/video.mp4"
     },
     {
       "id": "302",
@@ -79,8 +79,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/landmine-press",
-      "poster": "https://movekit.com/media/exercises/landmine-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/landmine-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/landmine-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/landmine-press/video.mp4"
     },
     {
       "id": "177",
@@ -112,8 +112,8 @@
         "Gym Pack"
       ],
       "url": "https://movekit.com/exercises/landmine-t-bar-rows",
-      "poster": "https://movekit.com/media/exercises/landmine-t-bar-rows/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/landmine-t-bar-rows/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/landmine-t-bar-rows/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/landmine-t-bar-rows/video.mp4"
     },
     {
       "id": "318",
@@ -148,8 +148,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/meadows-row",
-      "poster": "https://movekit.com/media/exercises/meadows-row/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/meadows-row/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/meadows-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/meadows-row/video.mp4"
     },
     {
       "id": "352",
@@ -182,8 +182,8 @@
         "Complete Pack"
       ],
       "url": "https://movekit.com/exercises/single-arm-landmine-press",
-      "poster": "https://movekit.com/media/exercises/single-arm-landmine-press/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/single-arm-landmine-press/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/single-arm-landmine-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-landmine-press/video.mp4"
     }
   ]
 }

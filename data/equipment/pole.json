@@ -7,7 +7,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "MoveKit, https://movekit.com",
-    "note": "Data only. This licence grants no rights to MoveKit media or posters. Licensed videos and posters: https://movekit.com/license"
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
     {
@@ -45,8 +45,8 @@
         "Starter Pack"
       ],
       "url": "https://movekit.com/exercises/assisted-pistol-squat",
-      "poster": "https://movekit.com/media/exercises/assisted-pistol-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/assisted-pistol-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/assisted-pistol-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/assisted-pistol-squat/video.mp4"
     },
     {
       "id": "288",
@@ -84,8 +84,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/hiking",
-      "poster": "https://movekit.com/media/exercises/hiking/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/hiking/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/hiking/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hiking/video.mp4"
     },
     {
       "id": "155",
@@ -119,8 +119,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat",
-      "poster": "https://movekit.com/media/exercises/kettlebell-assisted-bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/kettlebell-assisted-bulgarian-split-squat/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/video.mp4"
     },
     {
       "id": "494",
@@ -154,8 +154,8 @@
         "Home Pack"
       ],
       "url": "https://movekit.com/exercises/leaning-single-arm-dumbbell-lateral-raise",
-      "poster": "https://movekit.com/media/exercises/leaning-single-arm-dumbbell-lateral-raise/poster-thumb.webp",
-      "preview": "https://movekit.com/media/exercises/leaning-single-arm-dumbbell-lateral-raise/video.mp4"
+      "poster": "https://previews.movekit.com/exercises/leaning-single-arm-dumbbell-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leaning-single-arm-dumbbell-lateral-raise/video.mp4"
     }
   ]
 }
