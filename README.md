@@ -5,16 +5,16 @@
 Query it directly from GitHub or jsDelivr CDN with no API key, no rate limits, and zero signup, or seed your workout app database in seconds.
 
 <p align="center">
-  <a href="https://movekit.com/library">
+  <a href="https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=exercise-database">
     <img src="https://raw.githubusercontent.com/movekit-dev/movekit/main/assets/movekit-preview.gif" alt="MoveKit 3D exercise animations: Barbell Bench Press, Dumbbell Goblet Squat, Cable Row, and Kettlebell Swing" width="786" />
   </a>
 </p>
 
 <p align="center">
-  <em>Every row includes a working watermarked 3D MP4 <code>preview</code> and WebP <code>poster</code> URL on <code>movekit.com</code> for instant prototyping. No binary media files live in this git repo so clones stay tiny; clean commercial H.264 MP4s and coaching cues ship via the <a href="https://movekit.com/docs">MoveKit API</a>.</em>
+  <em>Every row includes a working watermarked 3D MP4 <code>preview</code> and WebP <code>poster</code> URL on <code>movekit.com</code> for instant prototyping. No binary media files live in this git repo so clones stay tiny; clean commercial H.264 MP4s and coaching cues ship via the <a href="https://movekit.com/docs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database">MoveKit API</a>.</em>
 </p>
 
-[Browse all exercises](https://movekit.com/library) | [Explore in Datasette Lite](https://lite.datasette.io/?csv=https://raw.githubusercontent.com/movekit-dev/exercise-database/main/data/exercises.csv) | [TypeScript SDK & CLI (`movekit`)](https://github.com/movekit-dev/movekit) | [Agent skills & MCP](https://github.com/movekit-dev/agent-skills) | [Live JSON source](https://movekit.com/catalog.json)
+[Browse all exercises](https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=exercise-database) | [Explore in Datasette Lite](https://lite.datasette.io/?csv=https://raw.githubusercontent.com/movekit-dev/exercise-database/main/data/exercises.csv) | [TypeScript SDK & CLI (`movekit`)](https://github.com/movekit-dev/movekit) | [Agent skills & MCP](https://github.com/movekit-dev/agent-skills) | [Live JSON source](https://movekit.com/catalog.json)
 
 ---
 
@@ -239,7 +239,7 @@ npx skills add movekit-dev/agent-skills
 claude mcp add --transport http movekit https://movekit.com/mcp
 ```
 
-Every MoveKit pack or single exercise is a one-time purchase that includes API access for self-hosting (with optional MoveKit Hosted streaming URLs from US$29/month). See [movekit.com/packs](https://movekit.com/packs) and [movekit.com/docs](https://movekit.com/docs).
+Every MoveKit pack or single exercise is a one-time purchase that includes API access for self-hosting (with optional MoveKit Hosted streaming URLs from US$29/month). See [movekit.com/packs](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database) and [movekit.com/docs](https://movekit.com/docs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database).
 
 ## Refresh locally
 
