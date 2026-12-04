@@ -6,7 +6,7 @@ Query the CC BY 4.0 metadata directly from GitHub or jsDelivr CDN with no API ke
 
 <p align="center">
   <a href="https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=exercise-database">
-    <img src="https://raw.githubusercontent.com/movekit-dev/movekit/main/assets/movekit-preview.gif" alt="MoveKit 3D exercise animations: Barbell Bench Press, Dumbbell Goblet Squat, Cable Row, and Kettlebell Swing" width="786" />
+    <img src="https://raw.githubusercontent.com/movekit-dev/movekit/main/assets/movekit-preview.gif?v=2" alt="MoveKit 3D exercise animations: Barbell Bench Press, Dumbbell Goblet Squat, Cable Row, and Kettlebell Swing" width="100%" />
   </a>
 </p>
 
