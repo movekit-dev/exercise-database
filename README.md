@@ -2,7 +2,7 @@
 
 <!-- movekit:count -->697<!-- /movekit:count --> exercises in JSON and CSV with canonical names, aliases, <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, movement patterns, difficulty levels, and watermarked 3D MP4 evaluation previews. An open, zero-key ExerciseDB alternative backed by a commercial 3D animation library.
 
-Query the CC BY 4.0 metadata directly from GitHub or jsDelivr CDN with no API key, no rate limits, and zero signup, or seed your workout app database in seconds.
+Query the open JSON and CSV directly from GitHub or jsDelivr CDN with no API key, no rate limits, and zero signup, or seed your workout app database in seconds.
 
 <p align="center">
   <a href="https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=exercise-database">
@@ -11,7 +11,7 @@ Query the CC BY 4.0 metadata directly from GitHub or jsDelivr CDN with no API ke
 </p>
 
 <p align="center">
-  <em>Structured metadata is CC BY 4.0 and safe for production apps. Watermarked 3D MP4 <code>preview</code> and WebP <code>poster</code> URLs on <code>previews.movekit.com</code> are for development, staging, and evaluation only; clean unwatermarked H.264 MP4s and coaching cues ship via a one-time MoveKit pack or optional Hosted streaming.</em>
+  <em>Free open exercise data ready for commercial and indie apps. Watermarked 3D MP4 <code>preview</code> and WebP <code>poster</code> URLs on <code>previews.movekit.com</code> are for development, staging, and evaluation only; clean unwatermarked H.264 MP4s and coaching cues ship via MoveKit.</em>
 </p>
 
 [Browse all exercises](https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=exercise-database) | [Explore in Datasette Lite](https://lite.datasette.io/?csv=https://raw.githubusercontent.com/movekit-dev/exercise-database/main/data/exercises.csv) | [TypeScript SDK & CLI (`movekit`)](https://github.com/movekit-dev/movekit) | [Agent skills & MCP](https://github.com/movekit-dev/agent-skills) | [Live JSON source](https://movekit.com/catalog.json)
@@ -22,7 +22,7 @@ Query the CC BY 4.0 metadata directly from GitHub or jsDelivr CDN with no API ke
 
 | | Free (`exercise-database`) | Paid Packs (one-time) | MoveKit Hosted (optional add-on) |
 | --- | --- | --- | --- |
-| **Exercise metadata** | All <!-- movekit:count -->697<!-- /movekit:count --> exercises (CC BY 4.0, production-ready) | All owned exercises + audited coaching cues | All owned exercises + audited coaching cues |
+| **Exercise metadata** | All <!-- movekit:count -->697<!-- /movekit:count --> exercises (free for commercial apps) | All owned exercises + audited coaching cues | All owned exercises + audited coaching cues |
 | **3D MP4 videos & posters** | Watermarked 480p previews on `previews.movekit.com` (dev/staging only, no SLA) | Clean unwatermarked H.264 MP4s + exact first-frame posters (self-host offline) | Clean streaming URLs from `media.movekit.com` (`GET /v1/embeds`) |
 | **Pricing** | US$0 | One-time purchase: Starter US$199, Complete US$399 (localized by country; API included) | From US$29/mo (25 GB), US$99/mo (100 GB), US$299/mo (500 GB) |
 | **Upgrade path** | Build against `id` and `slug` | Run `npx movekit import` or unzip pack; flip `mode: "local"` | Run `npx movekit sync-hosted`; flip `mode: "hosted"` |
