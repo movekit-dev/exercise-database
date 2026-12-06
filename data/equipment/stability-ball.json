@@ -1,0 +1,117 @@
+{
+  "equipment": "Stability Ball",
+  "slug": "stability-ball",
+  "count": 3,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "1",
+      "slug": "abdominals-stretch-variation-four",
+      "name": "Abdominals Stretch Variation Four",
+      "aliases": [
+        "Stability Ball Ab Stretch",
+        "Stability Ball Abdominal Stretch",
+        "Ball Back Extension Stretch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/abdominals-stretch-variation-four",
+      "poster": "https://previews.movekit.com/exercises/abdominals-stretch-variation-four/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/abdominals-stretch-variation-four/video.mp4"
+    },
+    {
+      "id": "691",
+      "slug": "stability-ball-feet-elevated-push-up",
+      "name": "Push-Ups Feet On Exercise Ball",
+      "aliases": [
+        "Swiss Ball Feet-Elevated Push-Up",
+        "Stability Ball Decline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/stability-ball-feet-elevated-push-up",
+      "poster": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/video.mp4"
+    },
+    {
+      "id": "380",
+      "slug": "stability-ball-leg-curl",
+      "name": "Stability Ball Leg Curl",
+      "aliases": [
+        "Swiss Ball Leg Curl",
+        "Stability Ball Hamstring Curl",
+        "Physio Ball Leg Curl",
+        "Exercise Ball Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/stability-ball-leg-curl",
+      "poster": "https://previews.movekit.com/exercises/stability-ball-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/stability-ball-leg-curl/video.mp4"
+    }
+  ]
+}

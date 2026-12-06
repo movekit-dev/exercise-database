@@ -1,0 +1,563 @@
+{
+  "equipment": "Pull-up Bar",
+  "slug": "pull-up-bar",
+  "count": 15,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "213",
+      "slug": "band-assisted-pull-up",
+      "name": "Band Assisted Pull-Up",
+      "aliases": [
+        "Band-Assisted Pullup",
+        "Banded Pull-Up",
+        "Assisted Pull-Up with Band",
+        "Band Pull-Up Assist"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Band",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-assisted-pull-up",
+      "poster": "https://previews.movekit.com/exercises/band-assisted-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-assisted-pull-up/video.mp4"
+    },
+    {
+      "id": "85",
+      "slug": "chin-ups",
+      "name": "Chin Ups",
+      "aliases": [
+        "Chin Up",
+        "Underhand Pull-Up",
+        "Supinated Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/chin-ups",
+      "poster": "https://previews.movekit.com/exercises/chin-ups/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/chin-ups/video.mp4"
+    },
+    {
+      "id": "256",
+      "slug": "dead-hang",
+      "name": "Dead Hang",
+      "aliases": [
+        "Dead Hangs",
+        "Passive Hang",
+        "Bar Hang"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dead-hang",
+      "poster": "https://previews.movekit.com/exercises/dead-hang/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dead-hang/video.mp4"
+    },
+    {
+      "id": "150",
+      "slug": "hanging-knee-raises",
+      "name": "Hanging Knee Raises",
+      "aliases": [
+        "Hanging Knee Raise",
+        "Hanging Knee Tucks",
+        "Bar Knee Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/hanging-knee-raises",
+      "poster": "https://previews.movekit.com/exercises/hanging-knee-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hanging-knee-raises/video.mp4"
+    },
+    {
+      "id": "682",
+      "slug": "hanging-leg-raise",
+      "name": "Hanging Leg Raise",
+      "aliases": [
+        "Straight-Leg Hanging Raise",
+        "Bar Hanging Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/hanging-leg-raise",
+      "poster": "https://previews.movekit.com/exercises/hanging-leg-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hanging-leg-raise/video.mp4"
+    },
+    {
+      "id": "686",
+      "slug": "l-sit-pull-up",
+      "name": "L-Sit Pull-Up",
+      "aliases": [
+        "L-Hang Pull-Up",
+        "Strict L-Sit Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/l-sit-pull-up",
+      "poster": "https://previews.movekit.com/exercises/l-sit-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/l-sit-pull-up/video.mp4"
+    },
+    {
+      "id": "504",
+      "slug": "muscle-up",
+      "name": "Muscle-up",
+      "aliases": [
+        "Bar Muscle-Up",
+        "Pullup to Dip",
+        "Muscle-Ups"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/muscle-up",
+      "poster": "https://previews.movekit.com/exercises/muscle-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/muscle-up/video.mp4"
+    },
+    {
+      "id": "323",
+      "slug": "neutral-grip-pull-up",
+      "name": "Neutral-Grip Pull-Up",
+      "aliases": [
+        "Parallel-Handle Pull-Up",
+        "Parallel-Grip Pull-Up",
+        "Hammer Grip Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/neutral-grip-pull-up",
+      "poster": "https://previews.movekit.com/exercises/neutral-grip-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neutral-grip-pull-up/video.mp4"
+    },
+    {
+      "id": "197",
+      "slug": "pull-ups",
+      "name": "Pull Ups",
+      "aliases": [
+        "Pull Up",
+        "Pullups",
+        "Strict Pull-Up",
+        "Overhand Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/pull-ups",
+      "poster": "https://previews.movekit.com/exercises/pull-ups/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pull-ups/video.mp4"
+    },
+    {
+      "id": "516",
+      "slug": "reverse-grip-incline-push-up",
+      "name": "Incline Push-Up Reverse Grip",
+      "aliases": [
+        "Reverse-Grip Incline Pushup",
+        "Fingers-Back Incline Push-Up",
+        "Reverse-Hand Incline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
+      "poster": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/video.mp4"
+    },
+    {
+      "id": "518",
+      "slug": "scapular-pull-up",
+      "name": "Scapular Pull-up",
+      "aliases": [
+        "Scapular Pull-Ups",
+        "Scapula Pull-Up",
+        "Shrug Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/scapular-pull-up",
+      "poster": "https://previews.movekit.com/exercises/scapular-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/scapular-pull-up/video.mp4"
+    },
+    {
+      "id": "392",
+      "slug": "toes-to-bar",
+      "name": "Toes-to-Bar",
+      "aliases": [
+        "TTB",
+        "Toes 2 Bar",
+        "T2B"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Forearms",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/toes-to-bar",
+      "poster": "https://previews.movekit.com/exercises/toes-to-bar/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/toes-to-bar/video.mp4"
+    },
+    {
+      "id": "696",
+      "slug": "towel-hang",
+      "name": "Towel Hang",
+      "aliases": [
+        "Double Towel Dead Hang",
+        "Two-Towel Pull-Up Bar Hang"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Towel",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.23,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/towel-hang",
+      "poster": "https://previews.movekit.com/exercises/towel-hang/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/towel-hang/video.mp4"
+    },
+    {
+      "id": "402",
+      "slug": "weighted-pull-ups",
+      "name": "Weighted Pull Ups",
+      "aliases": [
+        "Weighted Pull-Up",
+        "Dip Belt Pull-Up",
+        "Loaded Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Pull-up Bar",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/weighted-pull-ups",
+      "poster": "https://previews.movekit.com/exercises/weighted-pull-ups/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/weighted-pull-ups/video.mp4"
+    },
+    {
+      "id": "406",
+      "slug": "wide-grip-pull-up",
+      "name": "Wide-Grip Pull-Up",
+      "aliases": [
+        "Wide-Grip Pull-Ups",
+        "Wide-Grip Pullup",
+        "Snatch-Grip Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-pull-up",
+      "poster": "https://previews.movekit.com/exercises/wide-grip-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-grip-pull-up/video.mp4"
+    }
+  ]
+}

@@ -1,0 +1,1667 @@
+{
+  "equipment": "Suspension Straps",
+  "slug": "suspension-straps",
+  "count": 50,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "631",
+      "slug": "suspension-assisted-hip-hinge",
+      "name": "Suspension Assisted Hip Hinge",
+      "aliases": [
+        "Suspension Strap Assisted Hip Hinge",
+        "Suspension Supported Hip Hinge",
+        "Suspended Assisted Hip Hinge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-assisted-hip-hinge",
+      "poster": "https://previews.movekit.com/exercises/suspension-assisted-hip-hinge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-hip-hinge/video.mp4"
+    },
+    {
+      "id": "632",
+      "slug": "suspension-assisted-jump-squat",
+      "name": "Suspension Assisted Jump Squat",
+      "aliases": [
+        "Suspension Strap Jump Squat",
+        "Suspension Squat Jump",
+        "Suspended Assisted Jump Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-assisted-jump-squat",
+      "poster": "https://previews.movekit.com/exercises/suspension-assisted-jump-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-jump-squat/video.mp4"
+    },
+    {
+      "id": "633",
+      "slug": "suspension-assisted-lateral-lunge",
+      "name": "Suspension Assisted Lateral Lunge",
+      "aliases": [
+        "Suspension Strap Lateral Lunge",
+        "Suspension Side Lunge",
+        "Suspended Assisted Lateral Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Adductors",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-assisted-lateral-lunge",
+      "poster": "https://previews.movekit.com/exercises/suspension-assisted-lateral-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-lateral-lunge/video.mp4"
+    },
+    {
+      "id": "634",
+      "slug": "suspension-assisted-reverse-lunge",
+      "name": "Suspension Assisted Reverse Lunge",
+      "aliases": [
+        "Suspension Strap Reverse Lunge",
+        "Suspension Supported Step-Back Lunge",
+        "Suspended Assisted Reverse Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-assisted-reverse-lunge",
+      "poster": "https://previews.movekit.com/exercises/suspension-assisted-reverse-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-reverse-lunge/video.mp4"
+    },
+    {
+      "id": "635",
+      "slug": "suspension-assisted-single-leg-hinge",
+      "name": "Suspension Assisted Single-Leg Hinge",
+      "aliases": [
+        "Suspension Strap Single-Leg RDL",
+        "Suspension Assisted Single-Leg Deadlift",
+        "Suspended Assisted Single-Leg Hinge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-assisted-single-leg-hinge",
+      "poster": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-hinge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-hinge/video.mp4"
+    },
+    {
+      "id": "636",
+      "slug": "suspension-assisted-single-leg-squat",
+      "name": "Suspension Assisted Single-Leg Squat",
+      "aliases": [
+        "Suspension Strap Pistol Squat",
+        "Suspension Assisted Pistol Squat",
+        "Suspended Assisted Single-Leg Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-assisted-single-leg-squat",
+      "poster": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-squat/video.mp4"
+    },
+    {
+      "id": "637",
+      "slug": "suspension-atomic-push-up",
+      "name": "Suspension Atomic Push-Up",
+      "aliases": [
+        "Suspension Strap Atomic Push-Up",
+        "Suspension Push-Up to Knee Tuck",
+        "Suspended Atomic Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-atomic-push-up",
+      "poster": "https://previews.movekit.com/exercises/suspension-atomic-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-atomic-push-up/video.mp4"
+    },
+    {
+      "id": "638",
+      "slug": "suspension-biceps-curl",
+      "name": "Suspension Biceps Curl",
+      "aliases": [
+        "Suspension Strap Biceps Curl",
+        "Suspension Curl",
+        "Suspended Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-biceps-curl",
+      "poster": "https://previews.movekit.com/exercises/suspension-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-biceps-curl/video.mp4"
+    },
+    {
+      "id": "639",
+      "slug": "suspension-body-saw",
+      "name": "Suspension Body Saw",
+      "aliases": [
+        "Suspension Strap Body Saw",
+        "Suspended Plank Saw",
+        "Suspended Body Saw"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-body-saw",
+      "poster": "https://previews.movekit.com/exercises/suspension-body-saw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-body-saw/video.mp4"
+    },
+    {
+      "id": "669",
+      "slug": "suspension-burpee",
+      "name": "Suspension Burpee",
+      "aliases": [
+        "Suspension Strap Single-Leg Burpee",
+        "Suspension One-Leg Suspended Burpee",
+        "Suspended Burpee"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric",
+        "Cardio"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.03,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-burpee",
+      "poster": "https://previews.movekit.com/exercises/suspension-burpee/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-burpee/video.mp4"
+    },
+    {
+      "id": "640",
+      "slug": "suspension-chest-fly",
+      "name": "Suspension Chest Fly",
+      "aliases": [
+        "Suspension Strap Chest Fly",
+        "Suspension Pec Fly",
+        "Suspended Chest Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-chest-fly",
+      "poster": "https://previews.movekit.com/exercises/suspension-chest-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-chest-fly/video.mp4"
+    },
+    {
+      "id": "641",
+      "slug": "suspension-chest-press",
+      "name": "Suspension Chest Press",
+      "aliases": [
+        "Suspension Strap Chest Press",
+        "Suspension Push-Up",
+        "Suspended Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-chest-press",
+      "poster": "https://previews.movekit.com/exercises/suspension-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-chest-press/video.mp4"
+    },
+    {
+      "id": "642",
+      "slug": "suspension-chest-stretch",
+      "name": "Suspension Chest Stretch",
+      "aliases": [
+        "Suspension Strap Chest Stretch",
+        "Suspension Pec Opener Stretch",
+        "Suspended Chest Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-chest-stretch",
+      "poster": "https://previews.movekit.com/exercises/suspension-chest-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-chest-stretch/video.mp4"
+    },
+    {
+      "id": "643",
+      "slug": "suspension-clock-press",
+      "name": "Suspension Clock Press",
+      "aliases": [
+        "Suspension Strap Clock Press",
+        "Suspension Single-Arm Assisted Archer Press",
+        "Suspended Clock Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-clock-press",
+      "poster": "https://previews.movekit.com/exercises/suspension-clock-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-clock-press/video.mp4"
+    },
+    {
+      "id": "644",
+      "slug": "suspension-crossing-balance-lunge",
+      "name": "Suspension Crossing Balance Lunge",
+      "aliases": [
+        "Suspension Strap Curtsy Lunge",
+        "Suspension Crossover Balance Lunge",
+        "Suspended Crossing Balance Lunge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-crossing-balance-lunge",
+      "poster": "https://previews.movekit.com/exercises/suspension-crossing-balance-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-crossing-balance-lunge/video.mp4"
+    },
+    {
+      "id": "645",
+      "slug": "suspension-face-pull",
+      "name": "Suspension Face Pull",
+      "aliases": [
+        "Suspension Strap Face Pull",
+        "Suspension High Face Pull",
+        "Suspended Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-face-pull",
+      "poster": "https://previews.movekit.com/exercises/suspension-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-face-pull/video.mp4"
+    },
+    {
+      "id": "646",
+      "slug": "suspension-feet-elevated-push-up",
+      "name": "Suspension Feet-Elevated Push-Up",
+      "aliases": [
+        "Suspension Strap Push-Up",
+        "Suspended Push-Up",
+        "Suspended Feet-Elevated Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-feet-elevated-push-up",
+      "poster": "https://previews.movekit.com/exercises/suspension-feet-elevated-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-feet-elevated-push-up/video.mp4"
+    },
+    {
+      "id": "647",
+      "slug": "suspension-half-kneeling-hip-flexor-stretch",
+      "name": "Suspension Half-Kneeling Hip Flexor Stretch",
+      "aliases": [
+        "Suspension Strap Hip Flexor Stretch",
+        "Suspension Kneeling Hip Flexor Stretch",
+        "Suspended Half-Kneeling Hip Flexor Stretch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch",
+      "poster": "https://previews.movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch/video.mp4"
+    },
+    {
+      "id": "648",
+      "slug": "suspension-hamstring-curl",
+      "name": "Suspension Hamstring Curl",
+      "aliases": [
+        "Suspension Strap Hamstring Curl",
+        "Suspension Supine Leg Curl",
+        "Suspended Hamstring Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-hamstring-curl",
+      "poster": "https://previews.movekit.com/exercises/suspension-hamstring-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-hamstring-curl/video.mp4"
+    },
+    {
+      "id": "649",
+      "slug": "suspension-hamstring-stretch",
+      "name": "Suspension Hamstring Stretch",
+      "aliases": [
+        "Suspension Strap Hamstring Stretch",
+        "Suspension Standing Hamstring Stretch",
+        "Suspended Hamstring Stretch"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.75,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-hamstring-stretch",
+      "poster": "https://previews.movekit.com/exercises/suspension-hamstring-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-hamstring-stretch/video.mp4"
+    },
+    {
+      "id": "670",
+      "slug": "suspension-high-plank",
+      "name": "Suspension High Plank",
+      "aliases": [
+        "Suspension Strap High Plank",
+        "Suspension Feet-in-Straps Plank",
+        "Suspended High Plank"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-high-plank",
+      "poster": "https://previews.movekit.com/exercises/suspension-high-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-high-plank/video.mp4"
+    },
+    {
+      "id": "671",
+      "slug": "suspension-hip-press",
+      "name": "Suspension Hip Press",
+      "aliases": [
+        "Suspension Strap Glute Bridge",
+        "Suspended Hip Bridge",
+        "Suspended Hip Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-hip-press",
+      "poster": "https://previews.movekit.com/exercises/suspension-hip-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-hip-press/video.mp4"
+    },
+    {
+      "id": "650",
+      "slug": "suspension-i-raise",
+      "name": "Suspension I Raise",
+      "aliases": [
+        "Suspension Strap I Raise",
+        "Suspension Overhead I-Deltoid Fly",
+        "Suspended I Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-i-raise",
+      "poster": "https://previews.movekit.com/exercises/suspension-i-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-i-raise/video.mp4"
+    },
+    {
+      "id": "651",
+      "slug": "suspension-inverted-biceps-curl",
+      "name": "Suspension Inverted Biceps Curl",
+      "aliases": [
+        "Suspension Strap Inverted Curl",
+        "Suspension Supine Underhand Biceps Curl",
+        "Suspended Inverted Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-inverted-biceps-curl",
+      "poster": "https://previews.movekit.com/exercises/suspension-inverted-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-inverted-biceps-curl/video.mp4"
+    },
+    {
+      "id": "652",
+      "slug": "suspension-inverted-row",
+      "name": "Suspension Inverted Row",
+      "aliases": [
+        "Suspension Strap Inverted Row",
+        "Suspension Supine Body Row",
+        "Suspended Inverted Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-inverted-row",
+      "poster": "https://previews.movekit.com/exercises/suspension-inverted-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-inverted-row/video.mp4"
+    },
+    {
+      "id": "653",
+      "slug": "suspension-inverted-shoulder-press",
+      "name": "Suspension Inverted Shoulder Press",
+      "aliases": [
+        "Suspension Strap Pike Push-Up",
+        "Suspension Inverted Pike Press",
+        "Suspended Inverted Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-inverted-shoulder-press",
+      "poster": "https://previews.movekit.com/exercises/suspension-inverted-shoulder-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-inverted-shoulder-press/video.mp4"
+    },
+    {
+      "id": "672",
+      "slug": "suspension-knee-tuck",
+      "name": "Suspension Knee Tuck",
+      "aliases": [
+        "Suspension Strap Knee Tuck",
+        "Suspended Crunch",
+        "Suspended Knee Tuck"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-knee-tuck",
+      "poster": "https://previews.movekit.com/exercises/suspension-knee-tuck/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-knee-tuck/video.mp4"
+    },
+    {
+      "id": "654",
+      "slug": "suspension-kneeling-rollout",
+      "name": "Suspension Kneeling Rollout",
+      "aliases": [
+        "Suspension Strap Kneeling Ab Rollout",
+        "Suspension Kneeling Fallout",
+        "Suspended Kneeling Rollout"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-kneeling-rollout",
+      "poster": "https://previews.movekit.com/exercises/suspension-kneeling-rollout/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-kneeling-rollout/video.mp4"
+    },
+    {
+      "id": "655",
+      "slug": "suspension-kneeling-triceps-extension",
+      "name": "Suspension Kneeling Triceps Extension",
+      "aliases": [
+        "Suspension Strap Kneeling Triceps Press",
+        "Suspension Kneeling Skullcrusher",
+        "Suspended Kneeling Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-kneeling-triceps-extension",
+      "poster": "https://previews.movekit.com/exercises/suspension-kneeling-triceps-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-kneeling-triceps-extension/video.mp4"
+    },
+    {
+      "id": "673",
+      "slug": "suspension-lunge",
+      "name": "Suspension Lunge",
+      "aliases": [
+        "Suspension Strap Bulgarian Split Squat",
+        "Suspension Rear-Foot-Suspended Lunge",
+        "Suspended Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-lunge",
+      "poster": "https://previews.movekit.com/exercises/suspension-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-lunge/video.mp4"
+    },
+    {
+      "id": "674",
+      "slug": "suspension-mountain-climber",
+      "name": "Suspension Mountain Climber",
+      "aliases": [
+        "Suspension Strap Mountain Climber",
+        "Suspension Feet-in-Straps Mountain Climber",
+        "Suspended Mountain Climber"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-mountain-climber",
+      "poster": "https://previews.movekit.com/exercises/suspension-mountain-climber/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-mountain-climber/video.mp4"
+    },
+    {
+      "id": "656",
+      "slug": "suspension-pike",
+      "name": "Suspension Pike",
+      "aliases": [
+        "Suspension Strap Pike",
+        "Suspended Plank Pike",
+        "Suspended Pike"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-pike",
+      "poster": "https://previews.movekit.com/exercises/suspension-pike/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-pike/video.mp4"
+    },
+    {
+      "id": "657",
+      "slug": "suspension-power-pull",
+      "name": "Suspension Power Pull",
+      "aliases": [
+        "Suspension Strap Power Pull",
+        "Suspension Rotational Single-Arm Row",
+        "Suspended Power Pull"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Core",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-power-pull",
+      "poster": "https://previews.movekit.com/exercises/suspension-power-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-power-pull/video.mp4"
+    },
+    {
+      "id": "658",
+      "slug": "suspension-resisted-rotation",
+      "name": "Suspension Resisted Rotation",
+      "aliases": [
+        "Suspension Strap Anti-Rotation",
+        "Suspension Standing Pallof Rotation",
+        "Suspended Resisted Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-resisted-rotation",
+      "poster": "https://previews.movekit.com/exercises/suspension-resisted-rotation/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-resisted-rotation/video.mp4"
+    },
+    {
+      "id": "659",
+      "slug": "suspension-reverse-biceps-curl",
+      "name": "Suspension Reverse Biceps Curl",
+      "aliases": [
+        "Suspension Strap Reverse Curl",
+        "Suspension Pronated-Grip Curl",
+        "Suspended Reverse Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.5,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-reverse-biceps-curl",
+      "poster": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/video.mp4"
+    },
+    {
+      "id": "555",
+      "slug": "suspension-row",
+      "name": "Suspension Row",
+      "aliases": [
+        "Suspension Strap Row",
+        "Inverted Suspension Row",
+        "Suspended Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-row",
+      "poster": "https://previews.movekit.com/exercises/suspension-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-row/video.mp4"
+    },
+    {
+      "id": "660",
+      "slug": "suspension-shoulder-scarecrow",
+      "name": "Suspension Shoulder Scarecrow",
+      "aliases": [
+        "Suspension Strap Scarecrow",
+        "Suspension External Rotation Row",
+        "Suspended Shoulder Scarecrow"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-shoulder-scarecrow",
+      "poster": "https://previews.movekit.com/exercises/suspension-shoulder-scarecrow/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-shoulder-scarecrow/video.mp4"
+    },
+    {
+      "id": "675",
+      "slug": "suspension-side-plank",
+      "name": "Suspension Side Plank",
+      "aliases": [
+        "Suspension Strap Side Plank",
+        "Suspension Feet-in-Straps Side Plank",
+        "Suspended Side Plank"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Lower Back",
+        "Glutes"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-side-plank",
+      "poster": "https://previews.movekit.com/exercises/suspension-side-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-side-plank/video.mp4"
+    },
+    {
+      "id": "661",
+      "slug": "suspension-single-arm-biceps-curl",
+      "name": "Suspension Single-Arm Biceps Curl",
+      "aliases": [
+        "Suspension Strap Single-Arm Curl",
+        "Suspension One-Arm Biceps Curl",
+        "Suspended Single-Arm Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-single-arm-biceps-curl",
+      "poster": "https://previews.movekit.com/exercises/suspension-single-arm-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-biceps-curl/video.mp4"
+    },
+    {
+      "id": "662",
+      "slug": "suspension-single-arm-chest-press",
+      "name": "Suspension Single-Arm Chest Press",
+      "aliases": [
+        "Suspension Strap Single-Arm Chest Press",
+        "Suspension One-Arm Chest Press",
+        "Suspended Single-Arm Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-single-arm-chest-press",
+      "poster": "https://previews.movekit.com/exercises/suspension-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-chest-press/video.mp4"
+    },
+    {
+      "id": "663",
+      "slug": "suspension-single-arm-row",
+      "name": "Suspension Single-Arm Row",
+      "aliases": [
+        "Suspension Strap Single-Arm Row",
+        "Suspension One-Arm Row",
+        "Suspended Single-Arm Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-single-arm-row",
+      "poster": "https://previews.movekit.com/exercises/suspension-single-arm-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-row/video.mp4"
+    },
+    {
+      "id": "664",
+      "slug": "suspension-single-leg-chest-press",
+      "name": "Suspension Single-Leg Chest Press",
+      "aliases": [
+        "Suspension Strap Single-Leg Chest Press",
+        "Suspension One-Leg Chest Press",
+        "Suspended Single-Leg Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-single-leg-chest-press",
+      "poster": "https://previews.movekit.com/exercises/suspension-single-leg-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-single-leg-chest-press/video.mp4"
+    },
+    {
+      "id": "665",
+      "slug": "suspension-split-fly",
+      "name": "Suspension Split Fly",
+      "aliases": [
+        "Suspension Strap Split Fly",
+        "Suspension Alternating Vertical Fly",
+        "Suspended Split Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-split-fly",
+      "poster": "https://previews.movekit.com/exercises/suspension-split-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-split-fly/video.mp4"
+    },
+    {
+      "id": "666",
+      "slug": "suspension-sprinter-start",
+      "name": "Suspension Sprinter Start",
+      "aliases": [
+        "Suspension Strap Sprinter Start",
+        "Suspension Leaning Sprinter Drive",
+        "Suspended Sprinter Start"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-sprinter-start",
+      "poster": "https://previews.movekit.com/exercises/suspension-sprinter-start/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-sprinter-start/video.mp4"
+    },
+    {
+      "id": "556",
+      "slug": "suspension-squat",
+      "name": "Suspension Squat",
+      "aliases": [
+        "Suspension Strap Squat",
+        "Suspension Assisted Squat",
+        "Suspended Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-squat",
+      "poster": "https://previews.movekit.com/exercises/suspension-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-squat/video.mp4"
+    },
+    {
+      "id": "667",
+      "slug": "suspension-squat-row",
+      "name": "Suspension Squat Row",
+      "aliases": [
+        "Suspension Strap Squat to Row",
+        "Suspension Squat and Row",
+        "Suspended Squat Row"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Biceps",
+        "Shoulders",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-squat-row",
+      "poster": "https://previews.movekit.com/exercises/suspension-squat-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-squat-row/video.mp4"
+    },
+    {
+      "id": "668",
+      "slug": "suspension-standing-triceps-extension",
+      "name": "Suspension Standing Triceps Extension",
+      "aliases": [
+        "Suspension Strap Triceps Extension",
+        "Suspension Standing Skullcrusher",
+        "Suspended Standing Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Chest",
+        "Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-standing-triceps-extension",
+      "poster": "https://previews.movekit.com/exercises/suspension-standing-triceps-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-standing-triceps-extension/video.mp4"
+    },
+    {
+      "id": "676",
+      "slug": "suspension-t-fly",
+      "name": "Suspension T Fly",
+      "aliases": [
+        "Suspension Strap T Fly",
+        "Suspension Rear Delt T-Fly",
+        "Suspended T Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-t-fly",
+      "poster": "https://previews.movekit.com/exercises/suspension-t-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-t-fly/video.mp4"
+    },
+    {
+      "id": "677",
+      "slug": "suspension-w-fly",
+      "name": "Suspension W Fly",
+      "aliases": [
+        "Suspension Strap W Fly",
+        "Suspension W-Raise",
+        "Suspended W Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-w-fly",
+      "poster": "https://previews.movekit.com/exercises/suspension-w-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-w-fly/video.mp4"
+    },
+    {
+      "id": "678",
+      "slug": "suspension-y-raise",
+      "name": "Suspension Y Raise",
+      "aliases": [
+        "Suspension Strap Y Raise",
+        "Suspension Y-Deltoid Fly",
+        "Suspended Y Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.23,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-y-raise",
+      "poster": "https://previews.movekit.com/exercises/suspension-y-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-y-raise/video.mp4"
+    }
+  ]
+}

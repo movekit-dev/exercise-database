@@ -1,0 +1,933 @@
+{
+  "muscle": "Calves",
+  "slug": "calves",
+  "count": 28,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "437",
+      "slug": "bent-knee-soleus-raise",
+      "name": "Bent-Knee Soleus Raise",
+      "aliases": [
+        "Standing Bent-Knee Soleus Raise",
+        "Knee-Bent Calf Raise",
+        "Standing Soleus Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/bent-knee-soleus-raise",
+      "poster": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/video.mp4"
+    },
+    {
+      "id": "49",
+      "slug": "bodyweight-donkey-calf-raise",
+      "name": "Bodyweight Donkey Calf Raise",
+      "aliases": [
+        "Donkey Calf Raise",
+        "Donkey Calf Raises",
+        "Bent-Over Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-donkey-calf-raise",
+      "poster": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/video.mp4"
+    },
+    {
+      "id": "679",
+      "slug": "calf-raise-seated",
+      "name": "Machine Seated Calf Raise",
+      "aliases": [
+        "Seated Calf Raise Machine",
+        "Plate-Loaded Seated Calf Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/calf-raise-seated",
+      "poster": "https://previews.movekit.com/exercises/calf-raise-seated/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/calf-raise-seated/video.mp4"
+    },
+    {
+      "id": "131",
+      "slug": "dumbbell-single-leg-calf-raise",
+      "name": "Dumbbell Single Leg Calf Raise",
+      "aliases": [
+        "Single-Leg Dumbbell Calf Raise",
+        "One-Leg Dumbbell Calf Raise",
+        "Unilateral Dumbbell Calf Raise",
+        "DB Single-Leg Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Weight Plate",
+        "Squat Rack"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-single-leg-calf-raise",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/video.mp4"
+    },
+    {
+      "id": "477",
+      "slug": "eccentric-calf-lowers",
+      "name": "Eccentric Calf Lowers",
+      "aliases": [
+        "Eccentric Calf Raise",
+        "Negative Calf Raise",
+        "Slow Eccentric Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/eccentric-calf-lowers",
+      "poster": "https://previews.movekit.com/exercises/eccentric-calf-lowers/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/eccentric-calf-lowers/video.mp4"
+    },
+    {
+      "id": "483",
+      "slug": "heel-and-toe-walks",
+      "name": "Heel and Toe Walks",
+      "aliases": [
+        "Toe and Heel Walks",
+        "Walking on Heels and Toes",
+        "Heel Walks and Toe Walks"
+      ],
+      "primaryMuscles": [
+        "Calves",
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/heel-and-toe-walks",
+      "poster": "https://previews.movekit.com/exercises/heel-and-toe-walks/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/heel-and-toe-walks/video.mp4"
+    },
+    {
+      "id": "610",
+      "slug": "high-knees-running",
+      "name": "High-Knees Running",
+      "aliases": [
+        "High Knees Sprint in Place",
+        "Running High Knees"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/high-knees-running",
+      "poster": "https://previews.movekit.com/exercises/high-knees-running/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/high-knees-running/video.mp4"
+    },
+    {
+      "id": "288",
+      "slug": "hiking",
+      "name": "Hiking",
+      "aliases": [
+        "Trail Hiking",
+        "Hiking with Trekking Poles",
+        "Outdoor Hiking"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Back",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pole"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/hiking",
+      "poster": "https://previews.movekit.com/exercises/hiking/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hiking/video.mp4"
+    },
+    {
+      "id": "291",
+      "slug": "horizontal-leg-press-calf-press",
+      "name": "Calf Press",
+      "aliases": [
+        "Horizontal Leg Press Calf Press",
+        "Horizontal Calf Press",
+        "Leg Press Toe Press"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.14,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/horizontal-leg-press-calf-press",
+      "poster": "https://previews.movekit.com/exercises/horizontal-leg-press-calf-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/horizontal-leg-press-calf-press/video.mp4"
+    },
+    {
+      "id": "296",
+      "slug": "jump-rope",
+      "name": "Jump Rope",
+      "aliases": [
+        "Jumping Rope",
+        "Skipping Rope",
+        "Rope Skipping"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/jump-rope",
+      "poster": "https://previews.movekit.com/exercises/jump-rope/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/jump-rope/video.mp4"
+    },
+    {
+      "id": "157",
+      "slug": "kettlebell-calf-raise",
+      "name": "Kettlebell Calf Raise",
+      "aliases": [
+        "KB Calf Raise",
+        "Standing Kettlebell Calf Raise",
+        "Kettlebell Loaded Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-calf-raise",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-calf-raise/video.mp4"
+    },
+    {
+      "id": "684",
+      "slug": "knee-to-wall-ankle-dorsiflexion-test",
+      "name": "Knee-to-Wall Test (weight-bearing ankle dorsiflexion lunge)",
+      "aliases": [
+        "Weight-Bearing Lunge Test",
+        "Ankle Dorsiflexion Knee-to-Wall Screen"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test",
+      "poster": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4"
+    },
+    {
+      "id": "581",
+      "slug": "leg-press-calf-raise",
+      "name": "Leg Press Calf Raise",
+      "aliases": [
+        "Leg Press Calf Raises",
+        "Calf Raise in the Leg Press"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/leg-press-calf-raise",
+      "poster": "https://previews.movekit.com/exercises/leg-press-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leg-press-calf-raise/video.mp4"
+    },
+    {
+      "id": "305",
+      "slug": "long-run",
+      "name": "Long Run",
+      "aliases": [
+        "Long Slow Run",
+        "LSD Run",
+        "Endurance Run",
+        "Base Run"
+      ],
+      "primaryMuscles": [
+        "Calves",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/long-run",
+      "poster": "https://previews.movekit.com/exercises/long-run/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/long-run/video.mp4"
+    },
+    {
+      "id": "617",
+      "slug": "machine-seated-calf-raises",
+      "name": "Machine Seated Calf Raises",
+      "aliases": [
+        "Plate-Loaded Seated Calf Raise Machine",
+        "Seated Machine Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-seated-calf-raises",
+      "poster": "https://previews.movekit.com/exercises/machine-seated-calf-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-seated-calf-raises/video.mp4"
+    },
+    {
+      "id": "509",
+      "slug": "pogo-hops",
+      "name": "Pogo Hops",
+      "aliases": [
+        "Pogo Jumps",
+        "Ankle Hops",
+        "Pogos"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/pogo-hops",
+      "poster": "https://previews.movekit.com/exercises/pogo-hops/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pogo-hops/video.mp4"
+    },
+    {
+      "id": "343",
+      "slug": "running-cooldown",
+      "name": "Running Cooldown",
+      "aliases": [
+        "Cooldown Jog",
+        "Post-Run Cooldown",
+        "Recovery Jog"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/running-cooldown",
+      "poster": "https://previews.movekit.com/exercises/running-cooldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/running-cooldown/video.mp4"
+    },
+    {
+      "id": "344",
+      "slug": "running-intervals",
+      "name": "Running Intervals",
+      "aliases": [
+        "Interval Running",
+        "Running Speed Intervals",
+        "Running Interval Training"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/running-intervals",
+      "poster": "https://previews.movekit.com/exercises/running-intervals/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/running-intervals/video.mp4"
+    },
+    {
+      "id": "574",
+      "slug": "seated-ankle-circles",
+      "name": "Seated Ankle Circles",
+      "aliases": [
+        "Ankle Circles",
+        "Ankle Rotations",
+        "Seated Ankle Rotations"
+      ],
+      "primaryMuscles": [
+        "Calves",
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.63,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-ankle-circles",
+      "poster": "https://previews.movekit.com/exercises/seated-ankle-circles/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-ankle-circles/video.mp4"
+    },
+    {
+      "id": "346",
+      "slug": "seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "aliases": [
+        "DB Seated Calf Raise",
+        "Seated Dumbbell Calf Raise",
+        "Seated Soleus Raise",
+        "Weighted Seated Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-calf-raise",
+      "poster": "https://previews.movekit.com/exercises/seated-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-calf-raise/video.mp4"
+    },
+    {
+      "id": "362",
+      "slug": "single-leg-standing-calf-raise",
+      "name": "Single-Leg Standing Calf Raise",
+      "aliases": [
+        "Single-Leg Calf Raise",
+        "One-Leg Calf Raise",
+        "Unilateral Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-standing-calf-raise",
+      "poster": "https://previews.movekit.com/exercises/single-leg-standing-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-standing-calf-raise/video.mp4"
+    },
+    {
+      "id": "370",
+      "slug": "smith-machine-calf-raise",
+      "name": "Smith Machine Calf Raise",
+      "aliases": [
+        "Smith Calf Raise",
+        "Calf Raise Under Smith Bar",
+        "Smith Machine Toe Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-calf-raise",
+      "poster": "https://previews.movekit.com/exercises/smith-machine-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-calf-raise/video.mp4"
+    },
+    {
+      "id": "628",
+      "slug": "squat-to-calf-raise",
+      "name": "Squat to Calf Raise",
+      "aliases": [
+        "Bodyweight Squat to Calf Raise",
+        "Squat into Heel Raise"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/squat-to-calf-raise",
+      "poster": "https://previews.movekit.com/exercises/squat-to-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/squat-to-calf-raise/video.mp4"
+    },
+    {
+      "id": "383",
+      "slug": "standing-calf-raise-machine",
+      "name": "Standing Calf Raise (Machine)",
+      "aliases": [
+        "Machine Standing Calf Raise",
+        "Machine Standing Calf Raises",
+        "Standing Calf Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-calf-raise-machine",
+      "poster": "https://previews.movekit.com/exercises/standing-calf-raise-machine/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-calf-raise-machine/video.mp4"
+    },
+    {
+      "id": "390",
+      "slug": "tempo-run",
+      "name": "Tempo Run",
+      "aliases": [
+        "Threshold Run",
+        "Lactate Threshold Run",
+        "Tempo Pace Run"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/tempo-run",
+      "poster": "https://previews.movekit.com/exercises/tempo-run/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/tempo-run/video.mp4"
+    },
+    {
+      "id": "630",
+      "slug": "timed-side-hop-test",
+      "name": "Timed Side Hop Test",
+      "aliases": [
+        "Lateral Side-Hop Test",
+        "Timed Lateral Hop Test"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/timed-side-hop-test",
+      "poster": "https://previews.movekit.com/exercises/timed-side-hop-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/timed-side-hop-test/video.mp4"
+    },
+    {
+      "id": "394",
+      "slug": "trail-run",
+      "name": "Running",
+      "aliases": [
+        "Level Running",
+        "Level-Surface Run",
+        "Steady Run"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/trail-run",
+      "poster": "https://previews.movekit.com/exercises/trail-run/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trail-run/video.mp4"
+    },
+    {
+      "id": "397",
+      "slug": "treadmill-run",
+      "name": "Treadmill Run",
+      "aliases": [
+        "Treadmill Running",
+        "Indoor Run",
+        "Treadmill Jog"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/treadmill-run",
+      "poster": "https://previews.movekit.com/exercises/treadmill-run/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/treadmill-run/video.mp4"
+    }
+  ]
+}

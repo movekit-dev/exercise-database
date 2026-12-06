@@ -1,0 +1,147 @@
+{
+  "muscle": "Neck",
+  "slug": "neck",
+  "count": 4,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "319",
+      "slug": "neck-curl",
+      "name": "Neck Curl",
+      "aliases": [
+        "Neck Flexion Curl",
+        "Neck Flexor Curl",
+        "Supine Neck Curl"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bench",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/neck-curl",
+      "poster": "https://previews.movekit.com/exercises/neck-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neck-curl/video.mp4"
+    },
+    {
+      "id": "320",
+      "slug": "neck-extension",
+      "name": "Neck Extension",
+      "aliases": [
+        "Prone Neck Extension",
+        "Neck Extensor Curl",
+        "Reverse Neck Curl"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/neck-extension",
+      "poster": "https://previews.movekit.com/exercises/neck-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neck-extension/video.mp4"
+    },
+    {
+      "id": "520",
+      "slug": "seated-chin-tuck-neck-retraction",
+      "name": "Seated Chin Tuck / Neck Retraction",
+      "aliases": [
+        "Chin Tuck",
+        "Chin Tucks",
+        "Neck Retraction",
+        "Cervical Retraction"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-chin-tuck-neck-retraction",
+      "poster": "https://previews.movekit.com/exercises/seated-chin-tuck-neck-retraction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-chin-tuck-neck-retraction/video.mp4"
+    },
+    {
+      "id": "521",
+      "slug": "seated-lateral-neck-flexion-hold",
+      "name": "Seated Lateral Neck Flexion (Hold)",
+      "aliases": [
+        "Lateral Neck Flexion",
+        "Neck Side Bend Stretch",
+        "Ear-to-Shoulder Neck Stretch"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-lateral-neck-flexion-hold",
+      "poster": "https://previews.movekit.com/exercises/seated-lateral-neck-flexion-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-lateral-neck-flexion-hold/video.mp4"
+    }
+  ]
+}

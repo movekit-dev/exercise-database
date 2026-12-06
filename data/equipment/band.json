@@ -1,0 +1,1017 @@
+{
+  "equipment": "Band",
+  "slug": "band",
+  "count": 30,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "213",
+      "slug": "band-assisted-pull-up",
+      "name": "Band Assisted Pull-Up",
+      "aliases": [
+        "Band-Assisted Pullup",
+        "Banded Pull-Up",
+        "Assisted Pull-Up with Band",
+        "Band Pull-Up Assist"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Band",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-assisted-pull-up",
+      "poster": "https://previews.movekit.com/exercises/band-assisted-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-assisted-pull-up/video.mp4"
+    },
+    {
+      "id": "5",
+      "slug": "band-curl",
+      "name": "Band Curl",
+      "aliases": [
+        "Resistance Band Curl",
+        "Band Bicep Curl",
+        "Standing Band Curl",
+        "Band Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-curl",
+      "poster": "https://previews.movekit.com/exercises/band-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-curl/video.mp4"
+    },
+    {
+      "id": "214",
+      "slug": "band-external-rotation",
+      "name": "Band External Rotation",
+      "aliases": [
+        "Band External Rotations",
+        "Banded External Rotation",
+        "Shoulder External Rotation with Band",
+        "Band Cuff External Rotation"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-external-rotation",
+      "poster": "https://previews.movekit.com/exercises/band-external-rotation/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-external-rotation/video.mp4"
+    },
+    {
+      "id": "215",
+      "slug": "band-glute-bridge",
+      "name": "Band Glute Bridge",
+      "aliases": [
+        "Banded Glute Bridge",
+        "Band Hip Bridge",
+        "Resistance Band Glute Bridge"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-glute-bridge",
+      "poster": "https://previews.movekit.com/exercises/band-glute-bridge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-glute-bridge/video.mp4"
+    },
+    {
+      "id": "421",
+      "slug": "band-good-morning",
+      "name": "Band Good Morning",
+      "aliases": [
+        "Banded Good Morning",
+        "Band Good Mornings",
+        "Resistance Band Good Morning"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-good-morning",
+      "poster": "https://previews.movekit.com/exercises/band-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-good-morning/video.mp4"
+    },
+    {
+      "id": "6",
+      "slug": "band-high-face-pull",
+      "name": "Band High Face Pull",
+      "aliases": [
+        "Band Face Pull",
+        "Banded Face Pull",
+        "High Band Face Pull",
+        "Band Rear Delt Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-high-face-pull",
+      "poster": "https://previews.movekit.com/exercises/band-high-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-high-face-pull/video.mp4"
+    },
+    {
+      "id": "7",
+      "slug": "band-hip-abduction",
+      "name": "Band Hip Abduction",
+      "aliases": [
+        "Banded Hip Abduction",
+        "Band Side Hip Abduction",
+        "Standing Band Hip Abduction"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.29,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-hip-abduction",
+      "poster": "https://previews.movekit.com/exercises/band-hip-abduction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-hip-abduction/video.mp4"
+    },
+    {
+      "id": "590",
+      "slug": "band-internal-rotation-endurance-test",
+      "name": "Rotator Cuff Endurance Test (internal rotation, resistance band)",
+      "aliases": [
+        "Banded Shoulder Internal Rotation Endurance Test",
+        "Resistance Band Internal Rotation Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Back"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-internal-rotation-endurance-test",
+      "poster": "https://previews.movekit.com/exercises/band-internal-rotation-endurance-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-internal-rotation-endurance-test/video.mp4"
+    },
+    {
+      "id": "8",
+      "slug": "band-kneeling-pulldown",
+      "name": "Band Kneeling Pulldown",
+      "aliases": [
+        "Kneeling Band Pulldown",
+        "Band Kneeling Lat Pulldown",
+        "Tall-Kneeling Band Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-kneeling-pulldown",
+      "poster": "https://previews.movekit.com/exercises/band-kneeling-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-kneeling-pulldown/video.mp4"
+    },
+    {
+      "id": "9",
+      "slug": "band-lateral-raise",
+      "name": "Band Lateral Raise",
+      "aliases": [
+        "Banded Lateral Raise",
+        "Resistance Band Lateral Raise",
+        "Band Side Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/band-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-lateral-raise/video.mp4"
+    },
+    {
+      "id": "216",
+      "slug": "band-leg-curl",
+      "name": "Band Leg Curl",
+      "aliases": [
+        "Banded Leg Curl",
+        "Band Hamstring Curl",
+        "Prone Band Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": [
+        "Band",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-leg-curl",
+      "poster": "https://previews.movekit.com/exercises/band-leg-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-leg-curl/video.mp4"
+    },
+    {
+      "id": "217",
+      "slug": "band-overhead-press",
+      "name": "Band Overhead Press",
+      "aliases": [
+        "Banded Overhead Press",
+        "Band Shoulder Press",
+        "Resistance Band Overhead Press",
+        "Standing Band Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/band-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-overhead-press/video.mp4"
+    },
+    {
+      "id": "422",
+      "slug": "band-pull-through",
+      "name": "Band Pull-Through",
+      "aliases": [
+        "Banded Pull-Through",
+        "Band Hip Pull-Through",
+        "Resistance Band Pull-Through"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-pull-through",
+      "poster": "https://previews.movekit.com/exercises/band-pull-through/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-pull-through/video.mp4"
+    },
+    {
+      "id": "10",
+      "slug": "band-pullover",
+      "name": "Band Pullover",
+      "aliases": [
+        "Banded Pullover",
+        "Resistance Band Lat Pullover"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-pullover",
+      "poster": "https://previews.movekit.com/exercises/band-pullover/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-pullover/video.mp4"
+    },
+    {
+      "id": "11",
+      "slug": "band-romanian-deadlift",
+      "name": "Band Romanian Deadlift",
+      "aliases": [
+        "Band RDL",
+        "Banded RDL",
+        "Banded Romanian Deadlift",
+        "Resistance Band RDL"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-romanian-deadlift",
+      "poster": "https://previews.movekit.com/exercises/band-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-romanian-deadlift/video.mp4"
+    },
+    {
+      "id": "12",
+      "slug": "band-row",
+      "name": "Band Row",
+      "aliases": [
+        "Banded Row",
+        "Resistance Band Row",
+        "Standing Band Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-row",
+      "poster": "https://previews.movekit.com/exercises/band-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-row/video.mp4"
+    },
+    {
+      "id": "13",
+      "slug": "band-seated-pulldown",
+      "name": "Band Seated Pulldown",
+      "aliases": [
+        "Seated Band Pulldown",
+        "Band Seated Lat Pulldown",
+        "Resistance Band Seated Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.1,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-seated-pulldown",
+      "poster": "https://previews.movekit.com/exercises/band-seated-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-seated-pulldown/video.mp4"
+    },
+    {
+      "id": "423",
+      "slug": "band-shoulder-dislocates",
+      "name": "Band Shoulder Dislocates",
+      "aliases": [
+        "Band Shoulder Dislocations",
+        "Band Pass-Throughs",
+        "Resistance Band Dislocate"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-shoulder-dislocates",
+      "poster": "https://previews.movekit.com/exercises/band-shoulder-dislocates/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-shoulder-dislocates/video.mp4"
+    },
+    {
+      "id": "14",
+      "slug": "band-shrug",
+      "name": "Band Shrug",
+      "aliases": [
+        "Banded Shrug",
+        "Resistance Band Shrug",
+        "Band Trap Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-shrug",
+      "poster": "https://previews.movekit.com/exercises/band-shrug/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-shrug/video.mp4"
+    },
+    {
+      "id": "15",
+      "slug": "band-single-arm-lateral-raise",
+      "name": "Band Single Arm Lateral Raise",
+      "aliases": [
+        "Single-Arm Band Lateral Raise",
+        "Banded Single-Arm Lateral Raise",
+        "Unilateral Band Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-single-arm-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/band-single-arm-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-single-arm-lateral-raise/video.mp4"
+    },
+    {
+      "id": "218",
+      "slug": "band-squat",
+      "name": "Band Squat",
+      "aliases": [
+        "Mini-Band Squat",
+        "Band Bodyweight Squat",
+        "Loop Band Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-squat",
+      "poster": "https://previews.movekit.com/exercises/band-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-squat/video.mp4"
+    },
+    {
+      "id": "424",
+      "slug": "band-straight-arm-pulldown",
+      "name": "Band Straight Arm Pulldown",
+      "aliases": [
+        "Straight-Arm Band Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-straight-arm-pulldown",
+      "poster": "https://previews.movekit.com/exercises/band-straight-arm-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-straight-arm-pulldown/video.mp4"
+    },
+    {
+      "id": "425",
+      "slug": "band-tricep-kickbacks",
+      "name": "Band Tricep Kickbacks",
+      "aliases": [
+        "Banded Tricep Kickback",
+        "Band Triceps Kickbacks",
+        "Resistance Band Triceps Kickback"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-tricep-kickbacks",
+      "poster": "https://previews.movekit.com/exercises/band-tricep-kickbacks/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-tricep-kickbacks/video.mp4"
+    },
+    {
+      "id": "16",
+      "slug": "band-wood-chopper",
+      "name": "Band Wood Chopper",
+      "aliases": [
+        "Banded Wood Chopper",
+        "Band Woodchopper",
+        "Resistance Band Wood Chop",
+        "Standing Band Chop"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-wood-chopper",
+      "poster": "https://previews.movekit.com/exercises/band-wood-chopper/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-wood-chopper/video.mp4"
+    },
+    {
+      "id": "426",
+      "slug": "banded-ankle-dorsiflexion-mobilization",
+      "name": "Banded Ankle Dorsiflexion Mobilization",
+      "aliases": [
+        "Band Ankle Dorsiflexion Mobilization",
+        "Banded Ankle Mobilization",
+        "Ankle Dorsiflexion Band Stretch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Shoulders",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/banded-ankle-dorsiflexion-mobilization",
+      "poster": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/video.mp4"
+    },
+    {
+      "id": "427",
+      "slug": "banded-clamshell",
+      "name": "Banded Clamshell",
+      "aliases": [
+        "Clamshell",
+        "Banded Hip Clamshell",
+        "Side-Lying Band Clamshell",
+        "Band Clamshells"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/banded-clamshell",
+      "poster": "https://previews.movekit.com/exercises/banded-clamshell/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-clamshell/video.mp4"
+    },
+    {
+      "id": "428",
+      "slug": "banded-eccentric-tibialis-raise",
+      "name": "Banded Eccentric Tibialis Raise",
+      "aliases": [
+        "Band Eccentric Tibialis Raise",
+        "Eccentric Tibialis Raise with Band",
+        "Banded Eccentric Tib Raise"
+      ],
+      "primaryMuscles": [
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/banded-eccentric-tibialis-raise",
+      "poster": "https://previews.movekit.com/exercises/banded-eccentric-tibialis-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-eccentric-tibialis-raise/video.mp4"
+    },
+    {
+      "id": "583",
+      "slug": "banded-monster-walk",
+      "name": "Banded Monster Walk",
+      "aliases": [
+        "Monster Walk",
+        "Monster Walks",
+        "Mini Band Monster Walk",
+        "Band Monster Walk"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/banded-monster-walk",
+      "poster": "https://previews.movekit.com/exercises/banded-monster-walk/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-monster-walk/video.mp4"
+    },
+    {
+      "id": "17",
+      "slug": "barbell-banded-back-squat",
+      "name": "Barbell Banded Back Squat",
+      "aliases": [
+        "Barbell Back Squat with Bands",
+        "Banded Barbell Back Squat",
+        "Band-Resisted Back Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell",
+        "Band",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-banded-back-squat",
+      "poster": "https://previews.movekit.com/exercises/barbell-banded-back-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-banded-back-squat/video.mp4"
+    },
+    {
+      "id": "325",
+      "slug": "pallof-press",
+      "name": "Pallof Press",
+      "aliases": [
+        "Band Pallof Press",
+        "Band Anti-Rotation Press",
+        "Standing Pallof Press"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/pallof-press",
+      "poster": "https://previews.movekit.com/exercises/pallof-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pallof-press/video.mp4"
+    }
+  ]
+}

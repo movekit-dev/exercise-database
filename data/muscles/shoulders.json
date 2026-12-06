@@ -1,0 +1,3925 @@
+{
+  "muscle": "Shoulders",
+  "slug": "shoulders",
+  "count": 114,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "578",
+      "slug": "anti-gravity-press",
+      "name": "Anti-Gravity Press",
+      "aliases": [
+        "Prone Incline Dumbbell Press",
+        "Face-Down Incline Press",
+        "Chest-Supported Incline Press",
+        "Prone Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Back"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/anti-gravity-press",
+      "poster": "https://previews.movekit.com/exercises/anti-gravity-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/anti-gravity-press/video.mp4"
+    },
+    {
+      "id": "417",
+      "slug": "arm-circles-front-back",
+      "name": "Arm Circles (Front & Back)",
+      "aliases": [
+        "Arm Circles",
+        "Arm Rotations",
+        "Forward and Backward Arm Circles"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/arm-circles-front-back",
+      "poster": "https://previews.movekit.com/exercises/arm-circles-front-back/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/arm-circles-front-back/video.mp4"
+    },
+    {
+      "id": "208",
+      "slug": "arnold-press",
+      "name": "Arnold Press",
+      "aliases": [
+        "Seated Arnold Press",
+        "Dumbbell Arnold Press",
+        "Rotational Dumbbell Press",
+        "Arnold Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/arnold-press",
+      "poster": "https://previews.movekit.com/exercises/arnold-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/arnold-press/video.mp4"
+    },
+    {
+      "id": "214",
+      "slug": "band-external-rotation",
+      "name": "Band External Rotation",
+      "aliases": [
+        "Band External Rotations",
+        "Banded External Rotation",
+        "Shoulder External Rotation with Band",
+        "Band Cuff External Rotation"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-external-rotation",
+      "poster": "https://previews.movekit.com/exercises/band-external-rotation/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-external-rotation/video.mp4"
+    },
+    {
+      "id": "6",
+      "slug": "band-high-face-pull",
+      "name": "Band High Face Pull",
+      "aliases": [
+        "Band Face Pull",
+        "Banded Face Pull",
+        "High Band Face Pull",
+        "Band Rear Delt Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-high-face-pull",
+      "poster": "https://previews.movekit.com/exercises/band-high-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-high-face-pull/video.mp4"
+    },
+    {
+      "id": "590",
+      "slug": "band-internal-rotation-endurance-test",
+      "name": "Rotator Cuff Endurance Test (internal rotation, resistance band)",
+      "aliases": [
+        "Banded Shoulder Internal Rotation Endurance Test",
+        "Resistance Band Internal Rotation Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Back"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-internal-rotation-endurance-test",
+      "poster": "https://previews.movekit.com/exercises/band-internal-rotation-endurance-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-internal-rotation-endurance-test/video.mp4"
+    },
+    {
+      "id": "9",
+      "slug": "band-lateral-raise",
+      "name": "Band Lateral Raise",
+      "aliases": [
+        "Banded Lateral Raise",
+        "Resistance Band Lateral Raise",
+        "Band Side Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/band-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-lateral-raise/video.mp4"
+    },
+    {
+      "id": "217",
+      "slug": "band-overhead-press",
+      "name": "Band Overhead Press",
+      "aliases": [
+        "Banded Overhead Press",
+        "Band Shoulder Press",
+        "Resistance Band Overhead Press",
+        "Standing Band Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/band-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-overhead-press/video.mp4"
+    },
+    {
+      "id": "423",
+      "slug": "band-shoulder-dislocates",
+      "name": "Band Shoulder Dislocates",
+      "aliases": [
+        "Band Shoulder Dislocations",
+        "Band Pass-Throughs",
+        "Resistance Band Dislocate"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-shoulder-dislocates",
+      "poster": "https://previews.movekit.com/exercises/band-shoulder-dislocates/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-shoulder-dislocates/video.mp4"
+    },
+    {
+      "id": "15",
+      "slug": "band-single-arm-lateral-raise",
+      "name": "Band Single Arm Lateral Raise",
+      "aliases": [
+        "Single-Arm Band Lateral Raise",
+        "Banded Single-Arm Lateral Raise",
+        "Unilateral Band Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-single-arm-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/band-single-arm-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-single-arm-lateral-raise/video.mp4"
+    },
+    {
+      "id": "429",
+      "slug": "barbell-clean-and-jerk",
+      "name": "Barbell Clean And Jerk",
+      "aliases": [
+        "Clean and Jerk",
+        "Clean & Jerk",
+        "C&J",
+        "Olympic Clean and Jerk"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Trapezius",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-clean-and-jerk",
+      "poster": "https://previews.movekit.com/exercises/barbell-clean-and-jerk/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-clean-and-jerk/video.mp4"
+    },
+    {
+      "id": "21",
+      "slug": "barbell-clean-and-press",
+      "name": "Barbell Clean And Press",
+      "aliases": [
+        "Barbell Clean & Press",
+        "Clean and Press",
+        "Clean & Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Back",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 12.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-clean-and-press",
+      "poster": "https://previews.movekit.com/exercises/barbell-clean-and-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-clean-and-press/video.mp4"
+    },
+    {
+      "id": "593",
+      "slug": "barbell-front-raise",
+      "name": "Barbell Front Raise",
+      "aliases": [
+        "BB Front Raise",
+        "Standing Barbell Front Delt Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-front-raise",
+      "poster": "https://previews.movekit.com/exercises/barbell-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-front-raise/video.mp4"
+    },
+    {
+      "id": "27",
+      "slug": "barbell-high-incline-bench-press",
+      "name": "Barbell High Incline Bench Press",
+      "aliases": [
+        "Steep Incline Barbell Bench Press",
+        "High-Incline Barbell Press",
+        "60-Degree Incline Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-high-incline-bench-press",
+      "poster": "https://previews.movekit.com/exercises/barbell-high-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-high-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "29",
+      "slug": "barbell-muscle-snatch",
+      "name": "Barbell Muscle Snatch",
+      "aliases": [
+        "Muscle Snatch",
+        "Strict Muscle Snatch",
+        "BB Muscle Snatch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.23,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-muscle-snatch",
+      "poster": "https://previews.movekit.com/exercises/barbell-muscle-snatch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-muscle-snatch/video.mp4"
+    },
+    {
+      "id": "30",
+      "slug": "barbell-overhead-press",
+      "name": "Barbell Overhead Press",
+      "aliases": [
+        "OHP",
+        "Overhead Press",
+        "Military Press",
+        "Standing Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/barbell-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-overhead-press/video.mp4"
+    },
+    {
+      "id": "31",
+      "slug": "barbell-power-snatch",
+      "name": "Barbell Power Snatch",
+      "aliases": [
+        "Power Snatch",
+        "BB Power Snatch",
+        "Olympic Power Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-power-snatch",
+      "poster": "https://previews.movekit.com/exercises/barbell-power-snatch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-power-snatch/video.mp4"
+    },
+    {
+      "id": "434",
+      "slug": "barbell-rear-delt-row",
+      "name": "Barbell Rear Delt Row",
+      "aliases": [
+        "Wide-Grip Rear Delt Row",
+        "High Rear Delt Barbell Row",
+        "Rear Delt Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back",
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-rear-delt-row",
+      "poster": "https://previews.movekit.com/exercises/barbell-rear-delt-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-rear-delt-row/video.mp4"
+    },
+    {
+      "id": "35",
+      "slug": "barbell-snatch",
+      "name": "Barbell Snatch",
+      "aliases": [
+        "Snatch",
+        "Squat Snatch",
+        "Full Snatch",
+        "Olympic Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Core",
+        "Trapezius",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-snatch",
+      "poster": "https://previews.movekit.com/exercises/barbell-snatch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-snatch/video.mp4"
+    },
+    {
+      "id": "41",
+      "slug": "barbell-thruster",
+      "name": "Barbell Thruster",
+      "aliases": [
+        "Thruster",
+        "BB Thruster",
+        "Barbell Front Squat to Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-thruster",
+      "poster": "https://previews.movekit.com/exercises/barbell-thruster/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-thruster/video.mp4"
+    },
+    {
+      "id": "42",
+      "slug": "barbell-upright-row",
+      "name": "Barbell Upright Row",
+      "aliases": [
+        "BB Upright Row",
+        "Barbell Row to Chin",
+        "Standing Barbell Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-upright-row",
+      "poster": "https://previews.movekit.com/exercises/barbell-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-upright-row/video.mp4"
+    },
+    {
+      "id": "224",
+      "slug": "battle-ropes",
+      "name": "Battle Ropes",
+      "aliases": [
+        "Battle Rope",
+        "Battling Ropes",
+        "Rope Waves"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Glutes",
+        "Quadriceps",
+        "Triceps"
+      ],
+      "equipment": [
+        "Battle Ropes"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/battle-ropes",
+      "poster": "https://previews.movekit.com/exercises/battle-ropes/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/battle-ropes/video.mp4"
+    },
+    {
+      "id": "226",
+      "slug": "behind-the-neck-press",
+      "name": "Behind-the-Neck Press",
+      "aliases": [
+        "BTN Press",
+        "Barbell Behind-the-Neck Press",
+        "Behind-Neck Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/behind-the-neck-press",
+      "poster": "https://previews.movekit.com/exercises/behind-the-neck-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/behind-the-neck-press/video.mp4"
+    },
+    {
+      "id": "442",
+      "slug": "bradford-press",
+      "name": "Bradford/Rocky Presses",
+      "aliases": [
+        "Bradford Press",
+        "Rocky Press",
+        "Standing Bradford Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bradford-press",
+      "poster": "https://previews.movekit.com/exercises/bradford-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bradford-press/video.mp4"
+    },
+    {
+      "id": "443",
+      "slug": "broomstick-pass-throughs",
+      "name": "Broomstick Pass-Throughs",
+      "aliases": [
+        "PVC Pass-Throughs",
+        "Dowel Shoulder Pass-Throughs",
+        "Dowel Pass-Throughs"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Dowel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/broomstick-pass-throughs",
+      "poster": "https://previews.movekit.com/exercises/broomstick-pass-throughs/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/broomstick-pass-throughs/video.mp4"
+    },
+    {
+      "id": "62",
+      "slug": "cable-bar-face-pull",
+      "name": "Cable Bar Face Pull",
+      "aliases": [
+        "Bar Face Pull",
+        "Angled Bar Face Pull",
+        "Standing Bar Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bar-face-pull",
+      "poster": "https://previews.movekit.com/exercises/cable-bar-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bar-face-pull/video.mp4"
+    },
+    {
+      "id": "598",
+      "slug": "cable-crossover-rear-delt-fly",
+      "name": "Cable Rear Delt Fly (crossover, shoulder height)",
+      "aliases": [
+        "High-Pulley Cable Rear Delt Crossover",
+        "Standing Cable Crossover Reverse Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-crossover-rear-delt-fly",
+      "poster": "https://previews.movekit.com/exercises/cable-crossover-rear-delt-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-crossover-rear-delt-fly/video.mp4"
+    },
+    {
+      "id": "231",
+      "slug": "cable-external-rotation",
+      "name": "Cable External Rotation",
+      "aliases": [
+        "External Rotation (Cable)",
+        "Cable Rotator Cuff ER",
+        "Standing Cable External Rotation"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-external-rotation",
+      "poster": "https://previews.movekit.com/exercises/cable-external-rotation/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-external-rotation/video.mp4"
+    },
+    {
+      "id": "232",
+      "slug": "cable-front-raise",
+      "name": "Cable Front Raise",
+      "aliases": [
+        "Cable Front Delt Raise",
+        "Low Pulley Front Raise",
+        "Two-Handed Cable Front Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-front-raise",
+      "poster": "https://previews.movekit.com/exercises/cable-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-front-raise/video.mp4"
+    },
+    {
+      "id": "236",
+      "slug": "cable-low-single-arm-lateral-raise",
+      "name": "Cable Low Single Arm Lateral Raise",
+      "aliases": [
+        "Cable Lateral Raise",
+        "One-Arm Cable Lateral Raise",
+        "Low Pulley Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-low-single-arm-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/cable-low-single-arm-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-low-single-arm-lateral-raise/video.mp4"
+    },
+    {
+      "id": "70",
+      "slug": "cable-overhead-press",
+      "name": "Cable Overhead Press",
+      "aliases": [
+        "Standing Cable Overhead Press",
+        "Cable Shoulder Press",
+        "Dual Cable Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.3,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/cable-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-overhead-press/video.mp4"
+    },
+    {
+      "id": "73",
+      "slug": "cable-rope-kneeling-face-pull",
+      "name": "Cable Rope Kneeling Face Pull",
+      "aliases": [
+        "Kneeling Face Pull",
+        "Kneeling Cable Face Pull",
+        "Kneeling Rope Face Pull",
+        "Half-Kneeling Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-kneeling-face-pull",
+      "poster": "https://previews.movekit.com/exercises/cable-rope-kneeling-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-kneeling-face-pull/video.mp4"
+    },
+    {
+      "id": "600",
+      "slug": "cable-rope-upright-row",
+      "name": "Cable Rope Upright Row",
+      "aliases": [
+        "Rope Cable Upright Row",
+        "Low-Pulley Rope Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-upright-row",
+      "poster": "https://previews.movekit.com/exercises/cable-rope-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-upright-row/video.mp4"
+    },
+    {
+      "id": "76",
+      "slug": "cable-seated-rope-face-pull",
+      "name": "Cable Seated Rope Face Pull",
+      "aliases": [
+        "Seated Face Pull",
+        "Seated Cable Face Pull",
+        "Seated Rope Face Pull",
+        "Floor-Seated Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-seated-rope-face-pull",
+      "poster": "https://previews.movekit.com/exercises/cable-seated-rope-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-seated-rope-face-pull/video.mp4"
+    },
+    {
+      "id": "447",
+      "slug": "cable-single-arm-rear-delt-row",
+      "name": "Cable Single Arm Rear Delt Row",
+      "aliases": [
+        "Single-Arm Rear Delt Cable Row",
+        "Standing Cable Rear Delt Row",
+        "Single-Arm Cable Rear Delt Row",
+        "Cable Rear Delt Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-single-arm-rear-delt-row",
+      "poster": "https://previews.movekit.com/exercises/cable-single-arm-rear-delt-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-rear-delt-row/video.mp4"
+    },
+    {
+      "id": "603",
+      "slug": "cable-upright-row",
+      "name": "Cable Upright Row",
+      "aliases": [
+        "Straight-Bar Cable Upright Row",
+        "Low-Pulley Cable Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-upright-row",
+      "poster": "https://previews.movekit.com/exercises/cable-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-upright-row/video.mp4"
+    },
+    {
+      "id": "250",
+      "slug": "cuban-press",
+      "name": "Cuban Press",
+      "aliases": [
+        "Cuban Rotation Press",
+        "Dumbbell Cuban Press",
+        "DB Cuban Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/cuban-press",
+      "poster": "https://previews.movekit.com/exercises/cuban-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cuban-press/video.mp4"
+    },
+    {
+      "id": "680",
+      "slug": "devil-press",
+      "name": "Devil Press",
+      "aliases": [
+        "Double Dumbbell Devil Press",
+        "Dumbbell Burpee Snatch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Core",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/devil-press",
+      "poster": "https://previews.movekit.com/exercises/devil-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/devil-press/video.mp4"
+    },
+    {
+      "id": "455",
+      "slug": "double-kettlebell-clean-and-press",
+      "name": "Kettlebell Clean & Press (Double)",
+      "aliases": [
+        "Double Kettlebell Clean and Press",
+        "Double KB Clean and Press",
+        "Two-Kettlebell Clean and Press",
+        "Bilateral Kettlebell Clean and Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 14.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/double-kettlebell-clean-and-press",
+      "poster": "https://previews.movekit.com/exercises/double-kettlebell-clean-and-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/double-kettlebell-clean-and-press/video.mp4"
+    },
+    {
+      "id": "100",
+      "slug": "dumbbell-front-raise",
+      "name": "Dumbbell Front Raise",
+      "aliases": [
+        "DB Front Raise",
+        "Standing Dumbbell Front Raise",
+        "Dumbbell Front Delt Raise",
+        "Dumbbell Shoulder Front Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-front-raise",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-front-raise/video.mp4"
+    },
+    {
+      "id": "458",
+      "slug": "dumbbell-halo",
+      "name": "Dumbbell Halo",
+      "aliases": [
+        "DB Halo",
+        "Dumbbell Head Halo",
+        "Dumbbell Shoulder Halo"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius",
+        "Back",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-halo",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-halo/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-halo/video.mp4"
+    },
+    {
+      "id": "112",
+      "slug": "dumbbell-incline-front-raise",
+      "name": "Dumbbell Incline Front Raise",
+      "aliases": [
+        "Incline Dumbbell Front Raise",
+        "Seated Incline Dumbbell Front Raise",
+        "Back-Supported Incline Front Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.38,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-incline-front-raise",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-incline-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-front-raise/video.mp4"
+    },
+    {
+      "id": "114",
+      "slug": "dumbbell-lateral-raise",
+      "name": "Dumbbell Lateral Raise",
+      "aliases": [
+        "DB Lateral Raise",
+        "Standing Dumbbell Lateral Raise",
+        "Dumbbell Side Raise",
+        "Dumbbell Side Delt Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-lateral-raise/video.mp4"
+    },
+    {
+      "id": "115",
+      "slug": "dumbbell-laying-reverse-fly",
+      "name": "Chest-Supported Dumbbell Rear-Delt Row",
+      "aliases": [
+        "Chest-Supported DB Rear-Delt Row",
+        "Incline Dumbbell Rear-Delt Row",
+        "Prone Dumbbell Rear-Delt Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-laying-reverse-fly",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-laying-reverse-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-laying-reverse-fly/video.mp4"
+    },
+    {
+      "id": "460",
+      "slug": "dumbbell-lying-single-arm-rear-lateral-raise",
+      "name": "Dumbbell Lying One-Arm Rear Lateral Raise",
+      "aliases": [
+        "Lying Single-Arm Rear Lateral Raise",
+        "Chest-Supported Single-Arm Rear Delt Raise",
+        "One-Arm Lying Rear Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-lying-single-arm-rear-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-lying-single-arm-rear-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-lying-single-arm-rear-lateral-raise/video.mp4"
+    },
+    {
+      "id": "270",
+      "slug": "dumbbell-push-press",
+      "name": "Dumbbell Push Press",
+      "aliases": [
+        "DB Push Press",
+        "Dumbbell Push Press Overhead",
+        "Push Press with Dumbbells"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-push-press",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-push-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-push-press/video.mp4"
+    },
+    {
+      "id": "118",
+      "slug": "dumbbell-rear-delt-fly",
+      "name": "Dumbbell Rear Delt Fly",
+      "aliases": [
+        "Bent-Over Dumbbell Rear Delt Fly",
+        "Bent-Over Reverse Fly",
+        "DB Rear Delt Fly",
+        "Bent-Over Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-rear-delt-fly",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-rear-delt-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-rear-delt-fly/video.mp4"
+    },
+    {
+      "id": "464",
+      "slug": "dumbbell-seated-full-lateral-raise",
+      "name": "Dumbbell Seated Full Lateral Raise",
+      "aliases": [
+        "Backless Bench Lateral Raise",
+        "Seated Side Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-seated-full-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-seated-full-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-seated-full-lateral-raise/video.mp4"
+    },
+    {
+      "id": "465",
+      "slug": "dumbbell-seated-lateral-raises",
+      "name": "Dumbbell Seated Lateral Raises",
+      "aliases": [
+        "Back-Supported Seated Lateral Raise",
+        "Back-Supported Dumbbell Lateral Raise",
+        "Seated Lateral Raise with Back Support"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-seated-lateral-raises",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-seated-lateral-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-seated-lateral-raises/video.mp4"
+    },
+    {
+      "id": "122",
+      "slug": "dumbbell-seated-overhead-press",
+      "name": "Dumbbell Seated Overhead Press",
+      "aliases": [
+        "Seated Dumbbell Overhead Press",
+        "Seated Dumbbell Shoulder Press",
+        "Seated DB Military Press",
+        "Seated Dumbbell Military Press",
+        "Seated DB Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.29,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-seated-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-seated-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-seated-overhead-press/video.mp4"
+    },
+    {
+      "id": "124",
+      "slug": "dumbbell-seated-rear-delt-fly",
+      "name": "Dumbbell Seated Rear Delt Fly",
+      "aliases": [
+        "Seated Rear Delt Fly",
+        "Seated Dumbbell Reverse Fly",
+        "Seated Rear Deltoid Fly",
+        "Seated Reverse Flye"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-seated-rear-delt-fly",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-seated-rear-delt-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-seated-rear-delt-fly/video.mp4"
+    },
+    {
+      "id": "129",
+      "slug": "dumbbell-single-arm-clean-and-press",
+      "name": "Dumbbell Single Arm Clean And Press",
+      "aliases": [
+        "Single-Arm Dumbbell Clean and Press",
+        "One-Arm Dumbbell Clean and Press",
+        "Dumbbell Clean and Press",
+        "DB Clean and Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-single-arm-clean-and-press",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-single-arm-clean-and-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-clean-and-press/video.mp4"
+    },
+    {
+      "id": "468",
+      "slug": "dumbbell-single-arm-neutral-overhead-press",
+      "name": "Dumbbell Single Arm Neutral Overhead Press",
+      "aliases": [
+        "Standing Palm-In One-Arm Dumbbell Press",
+        "Neutral-Grip One-Arm Dumbbell Press",
+        "Single-Arm Neutral-Grip Dumbbell Press",
+        "One-Arm Hammer-Grip Overhead Press",
+        "DB Single-Arm Neutral Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-single-arm-neutral-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-single-arm-neutral-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-neutral-overhead-press/video.mp4"
+    },
+    {
+      "id": "469",
+      "slug": "dumbbell-single-arm-upright-row",
+      "name": "Dumbbell Single Arm Upright Row",
+      "aliases": [
+        "Dumbbell One-Arm Upright Row",
+        "One-Arm Dumbbell Upright Row",
+        "Single-Arm DB Upright Row",
+        "Unilateral Dumbbell Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-single-arm-upright-row",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-single-arm-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-upright-row/video.mp4"
+    },
+    {
+      "id": "139",
+      "slug": "dumbbell-thruster",
+      "name": "Dumbbell Thruster",
+      "aliases": [
+        "DB Thruster",
+        "Dumbbell Squat to Press",
+        "Two-Dumbbell Thruster",
+        "Front Squat to Overhead Press with Dumbbells"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-thruster",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-thruster/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-thruster/video.mp4"
+    },
+    {
+      "id": "474",
+      "slug": "dumbbell-turkish-get-up",
+      "name": "Turkish Get-Up (Dumbbell)",
+      "aliases": [
+        "Dumbbell Turkish Get-Up",
+        "DB Turkish Get-Up",
+        "TGU with Dumbbell",
+        "Dumbbell TGU"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core",
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-turkish-get-up",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-turkish-get-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-turkish-get-up/video.mp4"
+    },
+    {
+      "id": "141",
+      "slug": "dumbbell-upright-row",
+      "name": "Dumbbell Upright Row",
+      "aliases": [
+        "DB Upright Row",
+        "Two-Arm Dumbbell Upright Row",
+        "Standing Dumbbell Upright Row",
+        "Bilateral Dumbbell Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-upright-row",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-upright-row/video.mp4"
+    },
+    {
+      "id": "476",
+      "slug": "dumbbell-windmill",
+      "name": "Dumbbell Windmill",
+      "aliases": [
+        "DB Windmill",
+        "Standing Dumbbell Windmill",
+        "One-Arm Overhead Windmill with Dumbbell",
+        "Windmill with Dumbbell"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-windmill",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-windmill/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-windmill/video.mp4"
+    },
+    {
+      "id": "606",
+      "slug": "ez-bar-upright-row",
+      "name": "EZ-Bar Upright Row",
+      "aliases": [
+        "EZ-Curl Bar Upright Row",
+        "Cambered-Bar Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-upright-row",
+      "poster": "https://previews.movekit.com/exercises/ez-bar-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ez-bar-upright-row/video.mp4"
+    },
+    {
+      "id": "481",
+      "slug": "front-raise-and-pullover",
+      "name": "Front Raise And Pullover",
+      "aliases": [
+        "Dumbbell Front Raise and Pullover",
+        "Pullover and Front Raise",
+        "Front Raise to Pullover",
+        "Lying Dumbbell Pullover with Front Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/front-raise-and-pullover",
+      "poster": "https://previews.movekit.com/exercises/front-raise-and-pullover/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/front-raise-and-pullover/video.mp4"
+    },
+    {
+      "id": "297",
+      "slug": "jumping-jack",
+      "name": "Jumping Jack",
+      "aliases": [
+        "Jumping Jacks",
+        "Star Jumps",
+        "Side Straddle Hop"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core",
+        "Adductors"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/jumping-jack",
+      "poster": "https://previews.movekit.com/exercises/jumping-jack/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/jumping-jack/video.mp4"
+    },
+    {
+      "id": "683",
+      "slug": "kettlebell-floor-press",
+      "name": "Double Kettlebell Floor Press",
+      "aliases": [
+        "Two-Kettlebell Floor Press",
+        "Double KB Floor Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-floor-press",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-floor-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-floor-press/video.mp4"
+    },
+    {
+      "id": "160",
+      "slug": "kettlebell-front-raise",
+      "name": "Kettlebell Front Raise",
+      "aliases": [
+        "KB Front Raise",
+        "Kettlebell Front Delt Raise",
+        "Two-Hand Kettlebell Front Raise",
+        "Kettlebell Front Shoulder Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-front-raise",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-front-raise/video.mp4"
+    },
+    {
+      "id": "489",
+      "slug": "kettlebell-halo",
+      "name": "Kettlebell Halo",
+      "aliases": [
+        "KB Halo",
+        "Kettlebell Head Halo",
+        "Halo with Kettlebell"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-halo",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-halo/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-halo/video.mp4"
+    },
+    {
+      "id": "165",
+      "slug": "kettlebell-push-press",
+      "name": "Kettlebell Push Press",
+      "aliases": [
+        "KB Push Press",
+        "Leg-Driven Kettlebell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Chest",
+        "Forearms",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-push-press",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-push-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-push-press/video.mp4"
+    },
+    {
+      "id": "169",
+      "slug": "kettlebell-seated-overhead-press",
+      "name": "Kettlebell Seated Overhead Press",
+      "aliases": [
+        "Seated KB Press",
+        "KB Seated Shoulder Press",
+        "Seated Kettlebell Shoulder Press",
+        "Seated Double Kettlebell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Back"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-seated-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-seated-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-seated-overhead-press/video.mp4"
+    },
+    {
+      "id": "175",
+      "slug": "kettlebell-thruster",
+      "name": "Kettlebell Thruster",
+      "aliases": [
+        "KB Thruster",
+        "Double Kettlebell Thruster",
+        "Kettlebell Squat to Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-thruster",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-thruster/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-thruster/video.mp4"
+    },
+    {
+      "id": "299",
+      "slug": "kettlebell-turkish-get-up",
+      "name": "Kettlebell Turkish Get-Up",
+      "aliases": [
+        "KB Turkish Get-Up",
+        "Kettlebell Get-Up",
+        "Turkish Get-Up with Kettlebell",
+        "TGU"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core",
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-turkish-get-up",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-turkish-get-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-turkish-get-up/video.mp4"
+    },
+    {
+      "id": "302",
+      "slug": "landmine-press",
+      "name": "Landmine Press",
+      "aliases": [
+        "Two-Hand Landmine Press",
+        "Two-Handed Landmine Press",
+        "Bilateral Landmine Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/landmine-press",
+      "poster": "https://previews.movekit.com/exercises/landmine-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/landmine-press/video.mp4"
+    },
+    {
+      "id": "493",
+      "slug": "lateral-raise-to-front-raise",
+      "name": "Side Laterals to Front Raise",
+      "aliases": [
+        "Lateral Raise into Front Raise",
+        "Side Raise to Front Raise",
+        "Combo Lateral and Front Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/lateral-raise-to-front-raise",
+      "poster": "https://previews.movekit.com/exercises/lateral-raise-to-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/lateral-raise-to-front-raise/video.mp4"
+    },
+    {
+      "id": "304",
+      "slug": "leaning-cable-lateral-raise",
+      "name": "Leaning Cable Lateral Raise",
+      "aliases": [
+        "Leaning Single-Arm Cable Lateral Raise",
+        "Cable Lean-Away Lateral Raise",
+        "Low Cable Leaning Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/leaning-cable-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/leaning-cable-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leaning-cable-lateral-raise/video.mp4"
+    },
+    {
+      "id": "494",
+      "slug": "leaning-single-arm-dumbbell-lateral-raise",
+      "name": "Leaning Single Arm Lateral Raise",
+      "aliases": [
+        "Leaning Dumbbell Lateral Raise",
+        "One-Arm Leaning Lateral Raise",
+        "Leaning Single-Arm DB Lateral Raise",
+        "Dumbbell Leaning Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Pole"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/leaning-single-arm-dumbbell-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/leaning-single-arm-dumbbell-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leaning-single-arm-dumbbell-lateral-raise/video.mp4"
+    },
+    {
+      "id": "501",
+      "slug": "lying-single-arm-lateral-raise",
+      "name": "Lying One-Arm Lateral Raise",
+      "aliases": [
+        "Side-Lying Lateral Raise",
+        "Lying Single-Arm Lateral Raise",
+        "Side-Lying Dumbbell Raise",
+        "Floor Lying Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/lying-single-arm-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/lying-single-arm-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/lying-single-arm-lateral-raise/video.mp4"
+    },
+    {
+      "id": "72",
+      "slug": "machine-face-pulls",
+      "name": "Cable Rope Face Pulls",
+      "aliases": [
+        "Standing Cable Face Pull",
+        "Standing Rope Face Pull",
+        "High Cable Face Pull",
+        "Rear Delt Face Pull",
+        "Cable Rope Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-face-pulls",
+      "poster": "https://previews.movekit.com/exercises/machine-face-pulls/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-face-pulls/video.mp4"
+    },
+    {
+      "id": "187",
+      "slug": "machine-front-military-press",
+      "name": "Machine Plate Loaded Front Military Press",
+      "aliases": [
+        "Machine Front Military Press",
+        "Plate-Loaded Shoulder Press Machine",
+        "Plate-Loaded Machine Military Press",
+        "Plate-Loaded Overhead Press Machine"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-front-military-press",
+      "poster": "https://previews.movekit.com/exercises/machine-front-military-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-front-military-press/video.mp4"
+    },
+    {
+      "id": "314",
+      "slug": "machine-lateral-raise",
+      "name": "Machine Lateral Raise",
+      "aliases": [
+        "Lateral Machine Raise",
+        "Lateral Raise Machine",
+        "Standing Lateral Raise Machine",
+        "Side Delt Machine"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/machine-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-lateral-raise/video.mp4"
+    },
+    {
+      "id": "317",
+      "slug": "man-maker",
+      "name": "Man Maker",
+      "aliases": [
+        "Dumbbell Man Maker",
+        "Man Makers",
+        "DB Man Maker",
+        "Renegade Row to Overhead Press Complex"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Core",
+        "Glutes"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/man-maker",
+      "poster": "https://previews.movekit.com/exercises/man-maker/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/man-maker/video.mp4"
+    },
+    {
+      "id": "618",
+      "slug": "overhead-hold-with-load",
+      "name": "Overhead Hold with Load",
+      "aliases": [
+        "Loaded Overhead Hold",
+        "Double Dumbbell Overhead Hold"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/overhead-hold-with-load",
+      "poster": "https://previews.movekit.com/exercises/overhead-hold-with-load/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/overhead-hold-with-load/video.mp4"
+    },
+    {
+      "id": "507",
+      "slug": "pike-push-up",
+      "name": "Pike Push-Up",
+      "aliases": [
+        "Pike Push-Ups",
+        "Inverted Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/pike-push-up",
+      "poster": "https://previews.movekit.com/exercises/pike-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pike-push-up/video.mp4"
+    },
+    {
+      "id": "329",
+      "slug": "plate-front-raise",
+      "name": "Plate Front Raise",
+      "aliases": [
+        "Weight Plate Front Raise",
+        "Plate Raise",
+        "Olympic Plate Front Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/plate-front-raise",
+      "poster": "https://previews.movekit.com/exercises/plate-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/plate-front-raise/video.mp4"
+    },
+    {
+      "id": "511",
+      "slug": "prone-lateral-raises",
+      "name": "Prone Lateral Raises",
+      "aliases": [
+        "Prone Lateral Raise",
+        "Incline Prone Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-lateral-raises",
+      "poster": "https://previews.movekit.com/exercises/prone-lateral-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-lateral-raises/video.mp4"
+    },
+    {
+      "id": "512",
+      "slug": "prone-y-t-raises",
+      "name": "Prone Y-T Raises",
+      "aliases": [
+        "Prone YT Raise",
+        "YT Raise",
+        "Scapular Y-T Raise"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 11.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-y-t-raises",
+      "poster": "https://previews.movekit.com/exercises/prone-y-t-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-y-t-raises/video.mp4"
+    },
+    {
+      "id": "332",
+      "slug": "push-jerk",
+      "name": "Push Jerk",
+      "aliases": [
+        "Barbell Push Jerk",
+        "Power Jerk",
+        "Olympic Push Jerk"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/push-jerk",
+      "poster": "https://previews.movekit.com/exercises/push-jerk/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/push-jerk/video.mp4"
+    },
+    {
+      "id": "622",
+      "slug": "push-up-plus",
+      "name": "Push-Up Plus on the Floor: Repetitions",
+      "aliases": [
+        "Scapular Push-Up Plus",
+        "Floor Push-Up Plus"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/push-up-plus",
+      "poster": "https://previews.movekit.com/exercises/push-up-plus/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/push-up-plus/video.mp4"
+    },
+    {
+      "id": "338",
+      "slug": "reverse-pec-deck",
+      "name": "Reverse Pec Deck",
+      "aliases": [
+        "Rear Delt Fly Machine",
+        "Reverse Fly Machine",
+        "Rear Delt Machine",
+        "Pec Deck Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-pec-deck",
+      "poster": "https://previews.movekit.com/exercises/reverse-pec-deck/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-pec-deck/video.mp4"
+    },
+    {
+      "id": "519",
+      "slug": "seated-barbell-military-press",
+      "name": "Seated Barbell Military Press",
+      "aliases": [
+        "Seated Barbell Overhead Press",
+        "Seated BB Shoulder Press",
+        "BB Seated Military Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-barbell-military-press",
+      "poster": "https://previews.movekit.com/exercises/seated-barbell-military-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-barbell-military-press/video.mp4"
+    },
+    {
+      "id": "526",
+      "slug": "selectorized-overhead-press-machine",
+      "name": "Selectorized Overhead Press Machine",
+      "aliases": [
+        "Selectorized Shoulder Press",
+        "Pin-Loaded Shoulder Press",
+        "Selectorized Shoulder Press Machine"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.96,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/selectorized-overhead-press-machine",
+      "poster": "https://previews.movekit.com/exercises/selectorized-overhead-press-machine/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/selectorized-overhead-press-machine/video.mp4"
+    },
+    {
+      "id": "349",
+      "slug": "shadow-boxing",
+      "name": "Shadow Boxing",
+      "aliases": [
+        "Shadowboxing",
+        "Air Boxing",
+        "Boxing Combos"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Chest",
+        "Biceps",
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/shadow-boxing",
+      "poster": "https://previews.movekit.com/exercises/shadow-boxing/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/shadow-boxing/video.mp4"
+    },
+    {
+      "id": "528",
+      "slug": "side-plank-lateral-raise",
+      "name": "Side Plank Lateral Raise",
+      "aliases": [
+        "Side Plank with Lateral Raise",
+        "Dumbbell Side-Plank Lateral Raise",
+        "Side Plank Shoulder Raise",
+        "Lateral Raise Side Plank"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Glutes"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 10.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/side-plank-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/side-plank-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/side-plank-lateral-raise/video.mp4"
+    },
+    {
+      "id": "351",
+      "slug": "single-arm-dumbbell-overhead-press",
+      "name": "Single-Arm Dumbbell Overhead Press",
+      "aliases": [
+        "One-Arm Dumbbell Overhead Press",
+        "One-Arm Dumbbell Shoulder Press",
+        "Standing One-Arm Dumbbell Press",
+        "Dumbbell Single Arm Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-dumbbell-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/single-arm-dumbbell-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-dumbbell-overhead-press/video.mp4"
+    },
+    {
+      "id": "530",
+      "slug": "single-arm-incline-lateral-raise",
+      "name": "One-Arm Incline Lateral Raise",
+      "aliases": [
+        "Side-Lying Incline Lateral Raise",
+        "Incline Bench One-Arm Lateral Raise",
+        "One-Arm Incline Dumbbell Raise",
+        "Single-Arm Incline Dumbbell Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-incline-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/single-arm-incline-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-incline-lateral-raise/video.mp4"
+    },
+    {
+      "id": "531",
+      "slug": "single-arm-kettlebell-military-press-to-side",
+      "name": "One-Arm Kettlebell Military Press To Side",
+      "aliases": [
+        "Single Arm Kettlebell Military Press To Side",
+        "Single-Arm Kettlebell Press",
+        "KB Single-Arm Military Press",
+        "One-Arm Kettlebell Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-kettlebell-military-press-to-side",
+      "poster": "https://previews.movekit.com/exercises/single-arm-kettlebell-military-press-to-side/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-kettlebell-military-press-to-side/video.mp4"
+    },
+    {
+      "id": "352",
+      "slug": "single-arm-landmine-press",
+      "name": "Single-Arm Landmine Press",
+      "aliases": [
+        "One-Arm Landmine Press",
+        "Single-Arm Landmine Shoulder Press",
+        "Unilateral Landmine Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-landmine-press",
+      "poster": "https://previews.movekit.com/exercises/single-arm-landmine-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-landmine-press/video.mp4"
+    },
+    {
+      "id": "540",
+      "slug": "smith-machine-overhead-press",
+      "name": "Smith Machine Overhead Press",
+      "aliases": [
+        "Smith Machine Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/smith-machine-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-overhead-press/video.mp4"
+    },
+    {
+      "id": "372",
+      "slug": "smith-machine-seated-overhead-press",
+      "name": "Smith Machine Seated Overhead Press",
+      "aliases": [
+        "Seated Smith OHP",
+        "Smith Machine Seated Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-seated-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/smith-machine-seated-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-seated-overhead-press/video.mp4"
+    },
+    {
+      "id": "627",
+      "slug": "smith-machine-single-arm-shoulder-press-seated-side-on",
+      "name": "Single-Arm Smith Machine Shoulder Press (seated, side-on)",
+      "aliases": [
+        "Seated Side-On Single-Arm Smith Shoulder Press",
+        "One-Arm Seated Smith Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-single-arm-shoulder-press-seated-side-on",
+      "poster": "https://previews.movekit.com/exercises/smith-machine-single-arm-shoulder-press-seated-side-on/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-single-arm-shoulder-press-seated-side-on/video.mp4"
+    },
+    {
+      "id": "375",
+      "slug": "snatch-grip-high-pull",
+      "name": "Snatch-Grip High Pull",
+      "aliases": [
+        "High Pull",
+        "Snatch High Pull",
+        "Wide-Grip High Pull"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps",
+        "Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/snatch-grip-high-pull",
+      "poster": "https://previews.movekit.com/exercises/snatch-grip-high-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/snatch-grip-high-pull/video.mp4"
+    },
+    {
+      "id": "378",
+      "slug": "split-jerk",
+      "name": "Split Jerk",
+      "aliases": [
+        "Barbell Split Jerk",
+        "Olympic Split Jerk",
+        "Full Split Jerk"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Glutes",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/split-jerk",
+      "poster": "https://previews.movekit.com/exercises/split-jerk/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/split-jerk/video.mp4"
+    },
+    {
+      "id": "544",
+      "slug": "standing-alternating-dumbbell-overhead-press",
+      "name": "Standing Alternating Dumbbell Press",
+      "aliases": [
+        "Alternating Dumbbell Shoulder Press",
+        "Alternating DB Overhead Press",
+        "Alternate Arm Dumbbell Press",
+        "Standing Alternating Dumbbell Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-alternating-dumbbell-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/standing-alternating-dumbbell-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-alternating-dumbbell-overhead-press/video.mp4"
+    },
+    {
+      "id": "545",
+      "slug": "standing-dumbbell-overhead-press",
+      "name": "Standing Dumbbell Press",
+      "aliases": [
+        "Standing Bilateral Dumbbell Overhead Press",
+        "Standing Dumbbell Overhead Press",
+        "DB Military Press",
+        "Standing Dumbbell Shoulder Press",
+        "Two-Arm Standing Dumbbell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-dumbbell-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/standing-dumbbell-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-dumbbell-overhead-press/video.mp4"
+    },
+    {
+      "id": "546",
+      "slug": "standing-neutral-grip-dumbbell-overhead-press",
+      "name": "Standing Palms-In Dumbbell Press",
+      "aliases": [
+        "Neutral-Grip Standing Dumbbell Press",
+        "Palms-In Overhead Press",
+        "Hammer-Grip Dumbbell Shoulder Press",
+        "DB Neutral-Grip Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-neutral-grip-dumbbell-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/standing-neutral-grip-dumbbell-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-neutral-grip-dumbbell-overhead-press/video.mp4"
+    },
+    {
+      "id": "547",
+      "slug": "standing-wall-shoulder-opening-stretch",
+      "name": "Standing Wall Shoulder Opening Stretch",
+      "aliases": [
+        "Wall Shoulder Stretch",
+        "Pec Wall Stretch",
+        "Wall Chest Opener Stretch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-wall-shoulder-opening-stretch",
+      "poster": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/video.mp4"
+    },
+    {
+      "id": "645",
+      "slug": "suspension-face-pull",
+      "name": "Suspension Face Pull",
+      "aliases": [
+        "Suspension Strap Face Pull",
+        "Suspension High Face Pull",
+        "Suspended Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-face-pull",
+      "poster": "https://previews.movekit.com/exercises/suspension-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-face-pull/video.mp4"
+    },
+    {
+      "id": "650",
+      "slug": "suspension-i-raise",
+      "name": "Suspension I Raise",
+      "aliases": [
+        "Suspension Strap I Raise",
+        "Suspension Overhead I-Deltoid Fly",
+        "Suspended I Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-i-raise",
+      "poster": "https://previews.movekit.com/exercises/suspension-i-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-i-raise/video.mp4"
+    },
+    {
+      "id": "653",
+      "slug": "suspension-inverted-shoulder-press",
+      "name": "Suspension Inverted Shoulder Press",
+      "aliases": [
+        "Suspension Strap Pike Push-Up",
+        "Suspension Inverted Pike Press",
+        "Suspended Inverted Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-inverted-shoulder-press",
+      "poster": "https://previews.movekit.com/exercises/suspension-inverted-shoulder-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-inverted-shoulder-press/video.mp4"
+    },
+    {
+      "id": "660",
+      "slug": "suspension-shoulder-scarecrow",
+      "name": "Suspension Shoulder Scarecrow",
+      "aliases": [
+        "Suspension Strap Scarecrow",
+        "Suspension External Rotation Row",
+        "Suspended Shoulder Scarecrow"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-shoulder-scarecrow",
+      "poster": "https://previews.movekit.com/exercises/suspension-shoulder-scarecrow/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-shoulder-scarecrow/video.mp4"
+    },
+    {
+      "id": "665",
+      "slug": "suspension-split-fly",
+      "name": "Suspension Split Fly",
+      "aliases": [
+        "Suspension Strap Split Fly",
+        "Suspension Alternating Vertical Fly",
+        "Suspended Split Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-split-fly",
+      "poster": "https://previews.movekit.com/exercises/suspension-split-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-split-fly/video.mp4"
+    },
+    {
+      "id": "676",
+      "slug": "suspension-t-fly",
+      "name": "Suspension T Fly",
+      "aliases": [
+        "Suspension Strap T Fly",
+        "Suspension Rear Delt T-Fly",
+        "Suspended T Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-t-fly",
+      "poster": "https://previews.movekit.com/exercises/suspension-t-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-t-fly/video.mp4"
+    },
+    {
+      "id": "677",
+      "slug": "suspension-w-fly",
+      "name": "Suspension W Fly",
+      "aliases": [
+        "Suspension Strap W Fly",
+        "Suspension W-Raise",
+        "Suspended W Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-w-fly",
+      "poster": "https://previews.movekit.com/exercises/suspension-w-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-w-fly/video.mp4"
+    },
+    {
+      "id": "678",
+      "slug": "suspension-y-raise",
+      "name": "Suspension Y Raise",
+      "aliases": [
+        "Suspension Strap Y Raise",
+        "Suspension Y-Deltoid Fly",
+        "Suspended Y Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.23,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-y-raise",
+      "poster": "https://previews.movekit.com/exercises/suspension-y-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-y-raise/video.mp4"
+    },
+    {
+      "id": "577",
+      "slug": "turkish-get-up",
+      "name": "Turkish Get-Up",
+      "aliases": [
+        "The Get-Up"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/turkish-get-up",
+      "poster": "https://previews.movekit.com/exercises/turkish-get-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/turkish-get-up/video.mp4"
+    },
+    {
+      "id": "558",
+      "slug": "two-arm-kettlebell-military-press",
+      "name": "Two-Arm Kettlebell Military Press",
+      "aliases": [
+        "Double Kettlebell Military Press",
+        "Double Kettlebell Press",
+        "Two Kettlebell Overhead Press",
+        "Bilateral Kettlebell Strict Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/two-arm-kettlebell-military-press",
+      "poster": "https://previews.movekit.com/exercises/two-arm-kettlebell-military-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/two-arm-kettlebell-military-press/video.mp4"
+    },
+    {
+      "id": "401",
+      "slug": "wall-ball",
+      "name": "Wall Ball",
+      "aliases": [
+        "Wall Ball Shot",
+        "Wall Ball Shots",
+        "WB Shot"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Triceps",
+        "Calves"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-ball",
+      "poster": "https://previews.movekit.com/exercises/wall-ball/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-ball/video.mp4"
+    },
+    {
+      "id": "410",
+      "slug": "z-press",
+      "name": "Z Press",
+      "aliases": [
+        "Dumbbell Z Press",
+        "Floor Seated Overhead Press",
+        "Legs-Straight Overhead Press",
+        "Seated Floor Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Core",
+        "Chest"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/z-press",
+      "poster": "https://previews.movekit.com/exercises/z-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/z-press/video.mp4"
+    }
+  ]
+}

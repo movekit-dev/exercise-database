@@ -1,0 +1,189 @@
+{
+  "equipment": "Landmine",
+  "slug": "landmine",
+  "count": 5,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "432",
+      "slug": "barbell-landmine-row",
+      "name": "Barbell Landmine Row",
+      "aliases": [
+        "Single-Arm Barbell Landmine Row",
+        "Single-Arm Landmine Row",
+        "Landmine Row One Arm"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-landmine-row",
+      "poster": "https://previews.movekit.com/exercises/barbell-landmine-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-landmine-row/video.mp4"
+    },
+    {
+      "id": "302",
+      "slug": "landmine-press",
+      "name": "Landmine Press",
+      "aliases": [
+        "Two-Hand Landmine Press",
+        "Two-Handed Landmine Press",
+        "Bilateral Landmine Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/landmine-press",
+      "poster": "https://previews.movekit.com/exercises/landmine-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/landmine-press/video.mp4"
+    },
+    {
+      "id": "177",
+      "slug": "landmine-t-bar-rows",
+      "name": "Landmine T Bar Rows",
+      "aliases": [
+        "Landmine T-Bar Row",
+        "T-Bar Row Landmine",
+        "Barbell Landmine T-Bar Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/landmine-t-bar-rows",
+      "poster": "https://previews.movekit.com/exercises/landmine-t-bar-rows/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/landmine-t-bar-rows/video.mp4"
+    },
+    {
+      "id": "318",
+      "slug": "meadows-row",
+      "name": "Meadows Row",
+      "aliases": [
+        "Meadows Landmine Row",
+        "One-Arm Meadows Row",
+        "Meadows Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/meadows-row",
+      "poster": "https://previews.movekit.com/exercises/meadows-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/meadows-row/video.mp4"
+    },
+    {
+      "id": "352",
+      "slug": "single-arm-landmine-press",
+      "name": "Single-Arm Landmine Press",
+      "aliases": [
+        "One-Arm Landmine Press",
+        "Single-Arm Landmine Shoulder Press",
+        "Unilateral Landmine Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-landmine-press",
+      "poster": "https://previews.movekit.com/exercises/single-arm-landmine-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-landmine-press/video.mp4"
+    }
+  ]
+}

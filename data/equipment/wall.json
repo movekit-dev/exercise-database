@@ -1,0 +1,365 @@
+{
+  "equipment": "Wall",
+  "slug": "wall",
+  "count": 10,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "138",
+      "slug": "dumbbell-superman",
+      "name": "Dumbbell Superman",
+      "aliases": [
+        "Weighted Superman",
+        "Loaded Superman",
+        "DB Superman",
+        "Weighted Superman Extension"
+      ],
+      "primaryMuscles": [
+        "Lower Back",
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Wall"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-superman",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-superman/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-superman/video.mp4"
+    },
+    {
+      "id": "684",
+      "slug": "knee-to-wall-ankle-dorsiflexion-test",
+      "name": "Knee-to-Wall Test (weight-bearing ankle dorsiflexion lunge)",
+      "aliases": [
+        "Weight-Bearing Lunge Test",
+        "Ankle Dorsiflexion Knee-to-Wall Screen"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test",
+      "poster": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4"
+    },
+    {
+      "id": "587",
+      "slug": "leg-swings",
+      "name": "Leg Swings",
+      "aliases": [
+        "Leg Swing",
+        "Standing Leg Swings",
+        "Wall Leg Swings"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/leg-swings",
+      "poster": "https://previews.movekit.com/exercises/leg-swings/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leg-swings/video.mp4"
+    },
+    {
+      "id": "495",
+      "slug": "leg-swings-front-to-back",
+      "name": "Leg Swings (Front-to-Back)",
+      "aliases": [
+        "Front-to-Back Leg Swings",
+        "Forward and Backward Leg Swings",
+        "Sagittal Leg Swings"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/leg-swings-front-to-back",
+      "poster": "https://previews.movekit.com/exercises/leg-swings-front-to-back/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leg-swings-front-to-back/video.mp4"
+    },
+    {
+      "id": "572",
+      "slug": "medicine-ball-throw",
+      "name": "MB Throw",
+      "aliases": [
+        "Medicine Ball Throw",
+        "Overhead Medicine Ball Throw",
+        "Med Ball Throw",
+        "Overhead MB Throw"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/medicine-ball-throw",
+      "poster": "https://previews.movekit.com/exercises/medicine-ball-throw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/medicine-ball-throw/video.mp4"
+    },
+    {
+      "id": "547",
+      "slug": "standing-wall-shoulder-opening-stretch",
+      "name": "Standing Wall Shoulder Opening Stretch",
+      "aliases": [
+        "Wall Shoulder Stretch",
+        "Pec Wall Stretch",
+        "Wall Chest Opener Stretch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-wall-shoulder-opening-stretch",
+      "poster": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/video.mp4"
+    },
+    {
+      "id": "391",
+      "slug": "tibialis-raise",
+      "name": "Tibialis Raise",
+      "aliases": [
+        "Tib Raise",
+        "Shin Raise",
+        "Wall Tibialis Raise"
+      ],
+      "primaryMuscles": [
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/tibialis-raise",
+      "poster": "https://previews.movekit.com/exercises/tibialis-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/tibialis-raise/video.mp4"
+    },
+    {
+      "id": "552",
+      "slug": "towel-doorframe-row",
+      "name": "Towel Doorframe Row",
+      "aliases": [
+        "Doorway Row",
+        "Towel Row",
+        "Door Row",
+        "Towel Door Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Towel",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/towel-doorframe-row",
+      "poster": "https://previews.movekit.com/exercises/towel-doorframe-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/towel-doorframe-row/video.mp4"
+    },
+    {
+      "id": "401",
+      "slug": "wall-ball",
+      "name": "Wall Ball",
+      "aliases": [
+        "Wall Ball Shot",
+        "Wall Ball Shots",
+        "WB Shot"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Triceps",
+        "Calves"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-ball",
+      "poster": "https://previews.movekit.com/exercises/wall-ball/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-ball/video.mp4"
+    },
+    {
+      "id": "206",
+      "slug": "wall-sit",
+      "name": "Wall Sit",
+      "aliases": [
+        "Wall Squat",
+        "Wall Sits",
+        "Isometric Wall Sit"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-sit",
+      "poster": "https://previews.movekit.com/exercises/wall-sit/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-sit/video.mp4"
+    }
+  ]
+}

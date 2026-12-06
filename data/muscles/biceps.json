@@ -1,0 +1,1147 @@
+{
+  "muscle": "Biceps",
+  "slug": "biceps",
+  "count": 35,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "415",
+      "slug": "alternating-hammer-curl",
+      "name": "Alternate Hammer Curl",
+      "aliases": [
+        "Alternating Hammer Curl",
+        "Alternating Dumbbell Hammer Curl",
+        "DB Alternating Hammer Curl",
+        "Alternate Dumbbell Hammer Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/alternating-hammer-curl",
+      "poster": "https://previews.movekit.com/exercises/alternating-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/alternating-hammer-curl/video.mp4"
+    },
+    {
+      "id": "419",
+      "slug": "backpack-curls",
+      "name": "Backpack Curls",
+      "aliases": [
+        "Backpack Bicep Curl",
+        "Book Bag Curl",
+        "Loaded Backpack Curl",
+        "Weighted Backpack Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Backpack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/backpack-curls",
+      "poster": "https://previews.movekit.com/exercises/backpack-curls/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/backpack-curls/video.mp4"
+    },
+    {
+      "id": "5",
+      "slug": "band-curl",
+      "name": "Band Curl",
+      "aliases": [
+        "Resistance Band Curl",
+        "Band Bicep Curl",
+        "Standing Band Curl",
+        "Band Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-curl",
+      "poster": "https://previews.movekit.com/exercises/band-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-curl/video.mp4"
+    },
+    {
+      "id": "23",
+      "slug": "barbell-curl",
+      "name": "Barbell Curl",
+      "aliases": [
+        "BB Curl",
+        "Standing Barbell Curl",
+        "Barbell Bicep Curl",
+        "Straight Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-curl",
+      "poster": "https://previews.movekit.com/exercises/barbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-curl/video.mp4"
+    },
+    {
+      "id": "25",
+      "slug": "barbell-drag-curl",
+      "name": "Barbell Drag Curl",
+      "aliases": [
+        "Drag Curl",
+        "Barbell Bicep Drag Curl",
+        "BB Drag Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.77,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-drag-curl",
+      "poster": "https://previews.movekit.com/exercises/barbell-drag-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-drag-curl/video.mp4"
+    },
+    {
+      "id": "225",
+      "slug": "bayesian-curl",
+      "name": "Bayesian Curl",
+      "aliases": [
+        "Cable Bayesian Curl",
+        "Behind-the-Body Cable Curl",
+        "Stretch-Position Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bayesian-curl",
+      "poster": "https://previews.movekit.com/exercises/bayesian-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bayesian-curl/video.mp4"
+    },
+    {
+      "id": "61",
+      "slug": "cable-bar-curl",
+      "name": "Cable Bar Curl",
+      "aliases": [
+        "Low Pulley Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bar-curl",
+      "poster": "https://previews.movekit.com/exercises/cable-bar-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bar-curl/video.mp4"
+    },
+    {
+      "id": "239",
+      "slug": "cable-rope-hammer-curl",
+      "name": "Cable Rope Hammer Curl",
+      "aliases": [
+        "Cable Hammer Curl",
+        "Rope Hammer Curl",
+        "Cable Rope Curl",
+        "Standing Cable Hammer Curl",
+        "Neutral-Grip Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-hammer-curl",
+      "poster": "https://previews.movekit.com/exercises/cable-rope-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-hammer-curl/video.mp4"
+    },
+    {
+      "id": "247",
+      "slug": "close-grip-barbell-curl",
+      "name": "Close-Grip Barbell Curl",
+      "aliases": [
+        "Close-Grip Curl",
+        "Narrow-Grip Barbell Curl",
+        "Close-Grip Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/close-grip-barbell-curl",
+      "poster": "https://previews.movekit.com/exercises/close-grip-barbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/close-grip-barbell-curl/video.mp4"
+    },
+    {
+      "id": "249",
+      "slug": "cross-body-hammer-curl",
+      "name": "Cross-Body Hammer Curl",
+      "aliases": [
+        "Pinwheel Curl",
+        "Cross-Body Dumbbell Hammer Curl",
+        "Diagonal Hammer Curl",
+        "Cross-Body Dumbbell Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/cross-body-hammer-curl",
+      "poster": "https://previews.movekit.com/exercises/cross-body-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cross-body-hammer-curl/video.mp4"
+    },
+    {
+      "id": "92",
+      "slug": "dumbbell-concentration-curl",
+      "name": "Dumbbell Concentration Curl",
+      "aliases": [
+        "Concentration Curl",
+        "Seated Concentration Curl",
+        "DB Concentration Curl",
+        "Seated Dumbbell Concentration Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-concentration-curl",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-concentration-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-concentration-curl/video.mp4"
+    },
+    {
+      "id": "94",
+      "slug": "dumbbell-curl",
+      "name": "Dumbbell Curl",
+      "aliases": [
+        "DB Curl",
+        "Standing Dumbbell Curl",
+        "Bicep Curl with Dumbbells",
+        "Dumbbell Bicep Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-curl",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-curl/video.mp4"
+    },
+    {
+      "id": "107",
+      "slug": "dumbbell-hammer-curl",
+      "name": "Dumbbell Hammer Curl",
+      "aliases": [
+        "DB Hammer Curl",
+        "Neutral-Grip Dumbbell Curl",
+        "Standing Hammer Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-hammer-curl",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-hammer-curl/video.mp4"
+    },
+    {
+      "id": "569",
+      "slug": "dumbbell-hammer-preacher-curl",
+      "name": "Dumbbell Hammer Preacher Curl",
+      "aliases": [
+        "Hammer Preacher Curl",
+        "Neutral-Grip Preacher Curl",
+        "Preacher Hammer Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-hammer-preacher-curl",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-hammer-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-hammer-preacher-curl/video.mp4"
+    },
+    {
+      "id": "111",
+      "slug": "dumbbell-incline-curl",
+      "name": "Dumbbell Incline Curl",
+      "aliases": [
+        "Incline Dumbbell Curl",
+        "Incline DB Curl",
+        "Seated Incline Dumbbell Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-incline-curl",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-incline-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-curl/video.mp4"
+    },
+    {
+      "id": "113",
+      "slug": "dumbbell-incline-hammer-curl",
+      "name": "Dumbbell Incline Hammer Curl",
+      "aliases": [
+        "Incline Hammer Curl",
+        "Incline DB Hammer Curl",
+        "Seated Incline Hammer Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-incline-hammer-curl",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-incline-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-hammer-curl/video.mp4"
+    },
+    {
+      "id": "117",
+      "slug": "dumbbell-preacher-curl",
+      "name": "Dumbbell Preacher Curl",
+      "aliases": [
+        "DB Preacher Curl",
+        "Preacher Curl with Dumbbell"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-preacher-curl",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-preacher-curl/video.mp4"
+    },
+    {
+      "id": "467",
+      "slug": "dumbbell-single-arm-incline-bench-preacher-curl",
+      "name": "Single-Arm Dumbbell Preacher Curl on an Incline Bench Backrest",
+      "aliases": [
+        "Standing One-Arm Preacher Curl",
+        "Incline-Bench Dumbbell Preacher Curl",
+        "Incline Backrest Preacher Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-single-arm-incline-bench-preacher-curl",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-single-arm-incline-bench-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-incline-bench-preacher-curl/video.mp4"
+    },
+    {
+      "id": "135",
+      "slug": "dumbbell-standing-single-arm-curl",
+      "name": "Dumbbell Standing Single Arm Curl",
+      "aliases": [
+        "One-Arm Dumbbell Curl",
+        "Single-Arm Dumbbell Bicep Curl",
+        "Standing Single-Arm DB Curl",
+        "DB One-Arm Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-standing-single-arm-curl",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-curl/video.mp4"
+    },
+    {
+      "id": "136",
+      "slug": "dumbbell-standing-single-arm-hammer-curl",
+      "name": "Dumbbell Standing Single Arm Hammer Curl",
+      "aliases": [
+        "One-Arm Hammer Curl",
+        "Single-Arm Dumbbell Hammer Curl",
+        "Standing One-Arm Hammer Curl",
+        "DB Single-Arm Hammer Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl/video.mp4"
+    },
+    {
+      "id": "145",
+      "slug": "ez-bar-preacher-curl",
+      "name": "EZ Bar Preacher Curl",
+      "aliases": [
+        "EZ Bar Preacher",
+        "EZ-Curl Bar Preacher Curl",
+        "Preacher Curl with EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-preacher-curl",
+      "poster": "https://previews.movekit.com/exercises/ez-bar-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ez-bar-preacher-curl/video.mp4"
+    },
+    {
+      "id": "146",
+      "slug": "ez-bar-reverse-preacher-curl",
+      "name": "EZ Bar Reverse Preacher Curl",
+      "aliases": [
+        "Reverse-Grip EZ Bar Preacher Curl",
+        "EZ Bar Pronated Preacher Curl",
+        "Reverse Preacher Curl EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-reverse-preacher-curl",
+      "poster": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/video.mp4"
+    },
+    {
+      "id": "158",
+      "slug": "kettlebell-curl",
+      "name": "Kettlebell Curl",
+      "aliases": [
+        "KB Curl",
+        "Standing Kettlebell Curl",
+        "Double Kettlebell Curl",
+        "Kettlebell Bicep Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-curl",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-curl/video.mp4"
+    },
+    {
+      "id": "161",
+      "slug": "kettlebell-goblet-curl",
+      "name": "Kettlebell Goblet Curl",
+      "aliases": [
+        "KB Goblet Curl",
+        "Two-Handed Kettlebell Curl",
+        "Goblet Bicep Curl",
+        "Double-Grip Kettlebell Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-goblet-curl",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/video.mp4"
+    },
+    {
+      "id": "315",
+      "slug": "machine-preacher-curl",
+      "name": "Machine Preacher Curl",
+      "aliases": [
+        "Machine Seated Plate Loaded Preacher Curl",
+        "Preacher Curl Machine",
+        "Plate-Loaded Preacher Curl",
+        "Seated Machine Preacher Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-preacher-curl",
+      "poster": "https://previews.movekit.com/exercises/machine-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-preacher-curl/video.mp4"
+    },
+    {
+      "id": "347",
+      "slug": "seated-dumbbell-curl",
+      "name": "Seated Dumbbell Curl",
+      "aliases": [
+        "DB Seated Curl",
+        "Seated Bicep Curl with Dumbbell",
+        "Seated Dumbbell Bicep Curl",
+        "Back-Supported Dumbbell Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-dumbbell-curl",
+      "poster": "https://previews.movekit.com/exercises/seated-dumbbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-dumbbell-curl/video.mp4"
+    },
+    {
+      "id": "366",
+      "slug": "sled-pull",
+      "name": "Sled Pull",
+      "aliases": [
+        "Rope Sled Pull",
+        "Rope Sled Drag",
+        "Sled Rope Pull"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Forearms",
+        "Calves"
+      ],
+      "equipment": [
+        "Sled"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/sled-pull",
+      "poster": "https://previews.movekit.com/exercises/sled-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sled-pull/video.mp4"
+    },
+    {
+      "id": "377",
+      "slug": "spider-curl",
+      "name": "Spider Curl",
+      "aliases": [
+        "Dumbbell Spider Curl",
+        "Incline Spider Curl",
+        "Prone Dumbbell Spider Curl",
+        "Chest-Supported Spider Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/spider-curl",
+      "poster": "https://previews.movekit.com/exercises/spider-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/spider-curl/video.mp4"
+    },
+    {
+      "id": "638",
+      "slug": "suspension-biceps-curl",
+      "name": "Suspension Biceps Curl",
+      "aliases": [
+        "Suspension Strap Biceps Curl",
+        "Suspension Curl",
+        "Suspended Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-biceps-curl",
+      "poster": "https://previews.movekit.com/exercises/suspension-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-biceps-curl/video.mp4"
+    },
+    {
+      "id": "651",
+      "slug": "suspension-inverted-biceps-curl",
+      "name": "Suspension Inverted Biceps Curl",
+      "aliases": [
+        "Suspension Strap Inverted Curl",
+        "Suspension Supine Underhand Biceps Curl",
+        "Suspended Inverted Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-inverted-biceps-curl",
+      "poster": "https://previews.movekit.com/exercises/suspension-inverted-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-inverted-biceps-curl/video.mp4"
+    },
+    {
+      "id": "659",
+      "slug": "suspension-reverse-biceps-curl",
+      "name": "Suspension Reverse Biceps Curl",
+      "aliases": [
+        "Suspension Strap Reverse Curl",
+        "Suspension Pronated-Grip Curl",
+        "Suspended Reverse Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.5,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-reverse-biceps-curl",
+      "poster": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/video.mp4"
+    },
+    {
+      "id": "661",
+      "slug": "suspension-single-arm-biceps-curl",
+      "name": "Suspension Single-Arm Biceps Curl",
+      "aliases": [
+        "Suspension Strap Single-Arm Curl",
+        "Suspension One-Arm Biceps Curl",
+        "Suspended Single-Arm Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/suspension-single-arm-biceps-curl",
+      "poster": "https://previews.movekit.com/exercises/suspension-single-arm-biceps-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-biceps-curl/video.mp4"
+    },
+    {
+      "id": "553",
+      "slug": "towel-isometric-curls",
+      "name": "Towel Isometric Curls",
+      "aliases": [
+        "Isometric Towel Curl",
+        "Towel Bicep Curl",
+        "Seated Towel Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/towel-isometric-curls",
+      "poster": "https://previews.movekit.com/exercises/towel-isometric-curls/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/towel-isometric-curls/video.mp4"
+    },
+    {
+      "id": "404",
+      "slug": "wide-grip-barbell-curl",
+      "name": "Wide-Grip Barbell Curl",
+      "aliases": [
+        "Wide Grip Curl",
+        "Wide Grip Barbell Curls",
+        "Wide-Grip BB Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-barbell-curl",
+      "poster": "https://previews.movekit.com/exercises/wide-grip-barbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-grip-barbell-curl/video.mp4"
+    },
+    {
+      "id": "412",
+      "slug": "zottman-curl",
+      "name": "Zottman Curl",
+      "aliases": [
+        "Dumbbell Zottman Curl",
+        "Zottman Curls",
+        "DB Zottman Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/zottman-curl",
+      "poster": "https://previews.movekit.com/exercises/zottman-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/zottman-curl/video.mp4"
+    }
+  ]
+}

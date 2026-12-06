@@ -1,0 +1,3099 @@
+{
+  "equipment": "Barbell",
+  "slug": "barbell",
+  "count": 91,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "17",
+      "slug": "barbell-banded-back-squat",
+      "name": "Barbell Banded Back Squat",
+      "aliases": [
+        "Barbell Back Squat with Bands",
+        "Banded Barbell Back Squat",
+        "Band-Resisted Back Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell",
+        "Band",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-banded-back-squat",
+      "poster": "https://previews.movekit.com/exercises/barbell-banded-back-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-banded-back-squat/video.mp4"
+    },
+    {
+      "id": "18",
+      "slug": "barbell-behind-the-back-30-degree-shrug",
+      "name": "Barbell Behind The Back 30 Degree Shrug",
+      "aliases": [
+        "Behind-the-Back Barbell Shrug",
+        "30-Degree Behind-the-Back Shrug",
+        "Barbell Behind-Back Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-behind-the-back-30-degree-shrug",
+      "poster": "https://previews.movekit.com/exercises/barbell-behind-the-back-30-degree-shrug/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-behind-the-back-30-degree-shrug/video.mp4"
+    },
+    {
+      "id": "19",
+      "slug": "barbell-bench-press",
+      "name": "Barbell Bench Press",
+      "aliases": [
+        "Bench Press",
+        "BB Bench Press",
+        "Flat Barbell Bench Press",
+        "Flat Barbell Chest Press",
+        "Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bench-press",
+      "poster": "https://previews.movekit.com/exercises/barbell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-bench-press/video.mp4"
+    },
+    {
+      "id": "20",
+      "slug": "barbell-bent-over-row",
+      "name": "Barbell Bent Over Row",
+      "aliases": [
+        "Bent-Over Barbell Row",
+        "Standing Bent-Over Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bent-over-row",
+      "poster": "https://previews.movekit.com/exercises/barbell-bent-over-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-bent-over-row/video.mp4"
+    },
+    {
+      "id": "219",
+      "slug": "barbell-bent-over-row-overhand",
+      "name": "Barbell Bent Over Row - Overhand",
+      "aliases": [
+        "Barbell Bent Over Row (Overhand Grip)",
+        "Pronated Grip Barbell Row",
+        "Overhand-Grip Bent-Over Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bent-over-row-overhand",
+      "poster": "https://previews.movekit.com/exercises/barbell-bent-over-row-overhand/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-bent-over-row-overhand/video.mp4"
+    },
+    {
+      "id": "584",
+      "slug": "barbell-box-squats",
+      "name": "Box Squats",
+      "aliases": [
+        "Barbell Box Squat",
+        "Box Squat",
+        "Back Squat to Box",
+        "BB Box Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Lower Back",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-box-squats",
+      "poster": "https://previews.movekit.com/exercises/barbell-box-squats/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-box-squats/video.mp4"
+    },
+    {
+      "id": "591",
+      "slug": "barbell-bulgarian-split-squat",
+      "name": "Barbell Bulgarian Split Squat",
+      "aliases": [
+        "BB Bulgarian Split Squat",
+        "Barbell Rear-Foot-Elevated Split Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Adductors"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bulgarian-split-squat",
+      "poster": "https://previews.movekit.com/exercises/barbell-bulgarian-split-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-bulgarian-split-squat/video.mp4"
+    },
+    {
+      "id": "429",
+      "slug": "barbell-clean-and-jerk",
+      "name": "Barbell Clean And Jerk",
+      "aliases": [
+        "Clean and Jerk",
+        "Clean & Jerk",
+        "C&J",
+        "Olympic Clean and Jerk"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Trapezius",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-clean-and-jerk",
+      "poster": "https://previews.movekit.com/exercises/barbell-clean-and-jerk/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-clean-and-jerk/video.mp4"
+    },
+    {
+      "id": "21",
+      "slug": "barbell-clean-and-press",
+      "name": "Barbell Clean And Press",
+      "aliases": [
+        "Barbell Clean & Press",
+        "Clean and Press",
+        "Clean & Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Back",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 12.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-clean-and-press",
+      "poster": "https://previews.movekit.com/exercises/barbell-clean-and-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-clean-and-press/video.mp4"
+    },
+    {
+      "id": "22",
+      "slug": "barbell-close-grip-bench-press",
+      "name": "Barbell Close Grip Bench Press",
+      "aliases": [
+        "Close-Grip Bench Press",
+        "CGBP",
+        "Narrow-Grip Barbell Bench Press",
+        "Close Grip Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-close-grip-bench-press",
+      "poster": "https://previews.movekit.com/exercises/barbell-close-grip-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-close-grip-bench-press/video.mp4"
+    },
+    {
+      "id": "23",
+      "slug": "barbell-curl",
+      "name": "Barbell Curl",
+      "aliases": [
+        "BB Curl",
+        "Standing Barbell Curl",
+        "Barbell Bicep Curl",
+        "Straight Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-curl",
+      "poster": "https://previews.movekit.com/exercises/barbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-curl/video.mp4"
+    },
+    {
+      "id": "24",
+      "slug": "barbell-deadlift",
+      "name": "Barbell Deadlift",
+      "aliases": [
+        "Deadlift",
+        "Conventional Deadlift",
+        "BB Deadlift",
+        "Conventional Barbell Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-deadlift",
+      "poster": "https://previews.movekit.com/exercises/barbell-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-deadlift/video.mp4"
+    },
+    {
+      "id": "25",
+      "slug": "barbell-drag-curl",
+      "name": "Barbell Drag Curl",
+      "aliases": [
+        "Drag Curl",
+        "Barbell Bicep Drag Curl",
+        "BB Drag Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.77,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-drag-curl",
+      "poster": "https://previews.movekit.com/exercises/barbell-drag-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-drag-curl/video.mp4"
+    },
+    {
+      "id": "220",
+      "slug": "barbell-floor-press",
+      "name": "Barbell Floor Press",
+      "aliases": [
+        "BB Floor Press",
+        "Barbell Floor Bench Press",
+        "Floor Barbell Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.83,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-floor-press",
+      "poster": "https://previews.movekit.com/exercises/barbell-floor-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-floor-press/video.mp4"
+    },
+    {
+      "id": "592",
+      "slug": "barbell-forward-lunges",
+      "name": "Barbell Lunges",
+      "aliases": [
+        "Barbell Alternating Forward Lunges",
+        "BB Forward Lunges"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-forward-lunges",
+      "poster": "https://previews.movekit.com/exercises/barbell-forward-lunges/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-forward-lunges/video.mp4"
+    },
+    {
+      "id": "26",
+      "slug": "barbell-front-rack-step-up-knee-drive",
+      "name": "Barbell Front Rack Step Up Knee Drive",
+      "aliases": [
+        "Front-Rack Step-Up with Knee Drive",
+        "Front Rack Barbell Step-Up",
+        "Barbell Front-Rack Step-Up with Knee Drive"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-front-rack-step-up-knee-drive",
+      "poster": "https://previews.movekit.com/exercises/barbell-front-rack-step-up-knee-drive/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-front-rack-step-up-knee-drive/video.mp4"
+    },
+    {
+      "id": "593",
+      "slug": "barbell-front-raise",
+      "name": "Barbell Front Raise",
+      "aliases": [
+        "BB Front Raise",
+        "Standing Barbell Front Delt Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-front-raise",
+      "poster": "https://previews.movekit.com/exercises/barbell-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-front-raise/video.mp4"
+    },
+    {
+      "id": "430",
+      "slug": "barbell-glute-bridge",
+      "name": "Barbell Glute Bridge",
+      "aliases": [
+        "Barbell Hip Bridge",
+        "BB Glute Bridge",
+        "Barbell Floor Glute Bridge"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-glute-bridge",
+      "poster": "https://previews.movekit.com/exercises/barbell-glute-bridge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-glute-bridge/video.mp4"
+    },
+    {
+      "id": "431",
+      "slug": "barbell-hack-squat",
+      "name": "Barbell Hack Squat",
+      "aliases": [
+        "Old-School Hack Squat",
+        "Behind-the-Back Barbell Squat",
+        "Classic Barbell Hack Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.97,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-hack-squat",
+      "poster": "https://previews.movekit.com/exercises/barbell-hack-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-hack-squat/video.mp4"
+    },
+    {
+      "id": "27",
+      "slug": "barbell-high-incline-bench-press",
+      "name": "Barbell High Incline Bench Press",
+      "aliases": [
+        "Steep Incline Barbell Bench Press",
+        "High-Incline Barbell Press",
+        "60-Degree Incline Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-high-incline-bench-press",
+      "poster": "https://previews.movekit.com/exercises/barbell-high-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-high-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "221",
+      "slug": "barbell-hip-thrust",
+      "name": "Barbell Hip Thrust",
+      "aliases": [
+        "Hip Thrust",
+        "BB Hip Thrust",
+        "Barbell Glute Thrust"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-hip-thrust",
+      "poster": "https://previews.movekit.com/exercises/barbell-hip-thrust/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-hip-thrust/video.mp4"
+    },
+    {
+      "id": "28",
+      "slug": "barbell-incline-bench-press",
+      "name": "Barbell Incline Bench Press",
+      "aliases": [
+        "Incline Bench Press",
+        "Incline Barbell Press",
+        "Incline BB Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-incline-bench-press",
+      "poster": "https://previews.movekit.com/exercises/barbell-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "432",
+      "slug": "barbell-landmine-row",
+      "name": "Barbell Landmine Row",
+      "aliases": [
+        "Single-Arm Barbell Landmine Row",
+        "Single-Arm Landmine Row",
+        "Landmine Row One Arm"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-landmine-row",
+      "poster": "https://previews.movekit.com/exercises/barbell-landmine-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-landmine-row/video.mp4"
+    },
+    {
+      "id": "433",
+      "slug": "barbell-lunge",
+      "name": "Barbell Lunge",
+      "aliases": [
+        "BB Lunge",
+        "Barbell Forward Lunge",
+        "Standing Barbell Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-lunge",
+      "poster": "https://previews.movekit.com/exercises/barbell-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-lunge/video.mp4"
+    },
+    {
+      "id": "29",
+      "slug": "barbell-muscle-snatch",
+      "name": "Barbell Muscle Snatch",
+      "aliases": [
+        "Muscle Snatch",
+        "Strict Muscle Snatch",
+        "BB Muscle Snatch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.23,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-muscle-snatch",
+      "poster": "https://previews.movekit.com/exercises/barbell-muscle-snatch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-muscle-snatch/video.mp4"
+    },
+    {
+      "id": "30",
+      "slug": "barbell-overhead-press",
+      "name": "Barbell Overhead Press",
+      "aliases": [
+        "OHP",
+        "Overhead Press",
+        "Military Press",
+        "Standing Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/barbell-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-overhead-press/video.mp4"
+    },
+    {
+      "id": "31",
+      "slug": "barbell-power-snatch",
+      "name": "Barbell Power Snatch",
+      "aliases": [
+        "Power Snatch",
+        "BB Power Snatch",
+        "Olympic Power Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-power-snatch",
+      "poster": "https://previews.movekit.com/exercises/barbell-power-snatch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-power-snatch/video.mp4"
+    },
+    {
+      "id": "32",
+      "slug": "barbell-pullover",
+      "name": "Barbell Pullover",
+      "aliases": [
+        "BB Pullover",
+        "Straight-Bar Pullover",
+        "Lying Barbell Pullover"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-pullover",
+      "poster": "https://previews.movekit.com/exercises/barbell-pullover/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-pullover/video.mp4"
+    },
+    {
+      "id": "33",
+      "slug": "barbell-rack-pull",
+      "name": "Barbell Rack Pull",
+      "aliases": [
+        "Rack Pull",
+        "Rack Pulls",
+        "Barbell Rack Pulls"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-rack-pull",
+      "poster": "https://previews.movekit.com/exercises/barbell-rack-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-rack-pull/video.mp4"
+    },
+    {
+      "id": "434",
+      "slug": "barbell-rear-delt-row",
+      "name": "Barbell Rear Delt Row",
+      "aliases": [
+        "Wide-Grip Rear Delt Row",
+        "High Rear Delt Barbell Row",
+        "Rear Delt Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back",
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-rear-delt-row",
+      "poster": "https://previews.movekit.com/exercises/barbell-rear-delt-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-rear-delt-row/video.mp4"
+    },
+    {
+      "id": "222",
+      "slug": "barbell-reverse-lunge",
+      "name": "Barbell Reverse Lunge",
+      "aliases": [
+        "BB Reverse Lunge",
+        "Barbell Lunge Reverse",
+        "Backward Barbell Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-reverse-lunge",
+      "poster": "https://previews.movekit.com/exercises/barbell-reverse-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-reverse-lunge/video.mp4"
+    },
+    {
+      "id": "223",
+      "slug": "barbell-romanian-deadlift",
+      "name": "Barbell Romanian Deadlift",
+      "aliases": [
+        "Romanian Deadlift",
+        "RDL",
+        "Barbell RDL",
+        "BB Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Back",
+        "Lower Back",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-romanian-deadlift",
+      "poster": "https://previews.movekit.com/exercises/barbell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-romanian-deadlift/video.mp4"
+    },
+    {
+      "id": "34",
+      "slug": "barbell-shrug",
+      "name": "Barbell Shrug",
+      "aliases": [
+        "BB Shrug",
+        "Standing Barbell Shrug",
+        "Barbell Trap Shrug",
+        "Barbell Shoulder Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 11.83,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-shrug",
+      "poster": "https://previews.movekit.com/exercises/barbell-shrug/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-shrug/video.mp4"
+    },
+    {
+      "id": "435",
+      "slug": "barbell-skullcrusher",
+      "name": "Barbell Skullcrusher",
+      "aliases": [
+        "Barbell Skullcrusher on a Flat Bench",
+        "Barbell Skull Crusher",
+        "Flat Bench Barbell Skullcrusher",
+        "Barbell Lying Triceps Extension",
+        "Barbell Lying Triceps Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.83,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-skullcrusher",
+      "poster": "https://previews.movekit.com/exercises/barbell-skullcrusher/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-skullcrusher/video.mp4"
+    },
+    {
+      "id": "35",
+      "slug": "barbell-snatch",
+      "name": "Barbell Snatch",
+      "aliases": [
+        "Snatch",
+        "Squat Snatch",
+        "Full Snatch",
+        "Olympic Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Core",
+        "Trapezius",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-snatch",
+      "poster": "https://previews.movekit.com/exercises/barbell-snatch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-snatch/video.mp4"
+    },
+    {
+      "id": "36",
+      "slug": "barbell-spinal-jefferson-curl",
+      "name": "Barbell Spinal Jefferson Curl",
+      "aliases": [
+        "Barbell Jefferson Curl",
+        "BB Spinal Jefferson Curl",
+        "Jefferson Curl with Barbell"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-spinal-jefferson-curl",
+      "poster": "https://previews.movekit.com/exercises/barbell-spinal-jefferson-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-spinal-jefferson-curl/video.mp4"
+    },
+    {
+      "id": "37",
+      "slug": "barbell-split-squat",
+      "name": "Barbell Split Squat",
+      "aliases": [
+        "BB Split Squat",
+        "Barbell Static Lunge",
+        "Barbell Stationary Lunge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-split-squat",
+      "poster": "https://previews.movekit.com/exercises/barbell-split-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-split-squat/video.mp4"
+    },
+    {
+      "id": "38",
+      "slug": "barbell-squat",
+      "name": "Barbell Squat",
+      "aliases": [
+        "Back Squat",
+        "BB Squat",
+        "Barbell Back Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-squat",
+      "poster": "https://previews.movekit.com/exercises/barbell-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-squat/video.mp4"
+    },
+    {
+      "id": "39",
+      "slug": "barbell-step-up-knee-drive",
+      "name": "Barbell Step Up Knee Drive",
+      "aliases": [
+        "Back-Rack Step-Up with Knee Drive",
+        "Barbell Back-Rack Step-Up Knee Drive",
+        "Back Rack Barbell Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-step-up-knee-drive",
+      "poster": "https://previews.movekit.com/exercises/barbell-step-up-knee-drive/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-step-up-knee-drive/video.mp4"
+    },
+    {
+      "id": "40",
+      "slug": "barbell-stiff-leg-deadlifts",
+      "name": "Barbell Stiff Leg Deadlifts",
+      "aliases": [
+        "Barbell Stiff Leg Deadlift",
+        "Stiff-Legged Barbell Deadlift",
+        "SLDL Barbell"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-stiff-leg-deadlifts",
+      "poster": "https://previews.movekit.com/exercises/barbell-stiff-leg-deadlifts/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-stiff-leg-deadlifts/video.mp4"
+    },
+    {
+      "id": "41",
+      "slug": "barbell-thruster",
+      "name": "Barbell Thruster",
+      "aliases": [
+        "Thruster",
+        "BB Thruster",
+        "Barbell Front Squat to Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-thruster",
+      "poster": "https://previews.movekit.com/exercises/barbell-thruster/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-thruster/video.mp4"
+    },
+    {
+      "id": "42",
+      "slug": "barbell-upright-row",
+      "name": "Barbell Upright Row",
+      "aliases": [
+        "BB Upright Row",
+        "Barbell Row to Chin",
+        "Standing Barbell Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-upright-row",
+      "poster": "https://previews.movekit.com/exercises/barbell-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-upright-row/video.mp4"
+    },
+    {
+      "id": "436",
+      "slug": "barbell-walking-lunge",
+      "name": "Barbell Walking Lunge",
+      "aliases": [
+        "BB Walking Lunge",
+        "Barbell Walking Lunges",
+        "Walking Barbell Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-walking-lunge",
+      "poster": "https://previews.movekit.com/exercises/barbell-walking-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-walking-lunge/video.mp4"
+    },
+    {
+      "id": "43",
+      "slug": "barbell-wrist-curl",
+      "name": "Barbell Wrist Curl",
+      "aliases": [
+        "BB Wrist Curl",
+        "Barbell Forearm Curl",
+        "Palms-Up Barbell Wrist Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-wrist-curl",
+      "poster": "https://previews.movekit.com/exercises/barbell-wrist-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-wrist-curl/video.mp4"
+    },
+    {
+      "id": "226",
+      "slug": "behind-the-neck-press",
+      "name": "Behind-the-Neck Press",
+      "aliases": [
+        "BTN Press",
+        "Barbell Behind-the-Neck Press",
+        "Behind-Neck Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/behind-the-neck-press",
+      "poster": "https://previews.movekit.com/exercises/behind-the-neck-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/behind-the-neck-press/video.mp4"
+    },
+    {
+      "id": "442",
+      "slug": "bradford-press",
+      "name": "Bradford/Rocky Presses",
+      "aliases": [
+        "Bradford Press",
+        "Rocky Press",
+        "Standing Bradford Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bradford-press",
+      "poster": "https://previews.movekit.com/exercises/bradford-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bradford-press/video.mp4"
+    },
+    {
+      "id": "247",
+      "slug": "close-grip-barbell-curl",
+      "name": "Close-Grip Barbell Curl",
+      "aliases": [
+        "Close-Grip Curl",
+        "Narrow-Grip Barbell Curl",
+        "Close-Grip Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/close-grip-barbell-curl",
+      "poster": "https://previews.movekit.com/exercises/close-grip-barbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/close-grip-barbell-curl/video.mp4"
+    },
+    {
+      "id": "257",
+      "slug": "decline-barbell-bench-press",
+      "name": "Decline Barbell Bench Press",
+      "aliases": [
+        "Decline Bench Press",
+        "Decline BB Bench Press",
+        "Decline Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/decline-barbell-bench-press",
+      "poster": "https://previews.movekit.com/exercises/decline-barbell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/decline-barbell-bench-press/video.mp4"
+    },
+    {
+      "id": "454",
+      "slug": "deficit-barbell-romanian-deadlift",
+      "name": "Romanian Deadlift from Deficit",
+      "aliases": [
+        "Deficit Barbell RDL",
+        "Barbell Deficit Romanian Deadlift",
+        "Barbell RDL from a Deficit"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Trapezius",
+        "Forearms",
+        "Adductors",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/deficit-barbell-romanian-deadlift",
+      "poster": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/video.mp4"
+    },
+    {
+      "id": "261",
+      "slug": "deficit-deadlift",
+      "name": "Deficit Deadlift",
+      "aliases": [
+        "Deadlift from a Deficit",
+        "Deficit Barbell Deadlift",
+        "Conventional Deficit Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Back",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/deficit-deadlift",
+      "poster": "https://previews.movekit.com/exercises/deficit-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/deficit-deadlift/video.mp4"
+    },
+    {
+      "id": "145",
+      "slug": "ez-bar-preacher-curl",
+      "name": "EZ Bar Preacher Curl",
+      "aliases": [
+        "EZ Bar Preacher",
+        "EZ-Curl Bar Preacher Curl",
+        "Preacher Curl with EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-preacher-curl",
+      "poster": "https://previews.movekit.com/exercises/ez-bar-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ez-bar-preacher-curl/video.mp4"
+    },
+    {
+      "id": "146",
+      "slug": "ez-bar-reverse-preacher-curl",
+      "name": "EZ Bar Reverse Preacher Curl",
+      "aliases": [
+        "Reverse-Grip EZ Bar Preacher Curl",
+        "EZ Bar Pronated Preacher Curl",
+        "Reverse Preacher Curl EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-reverse-preacher-curl",
+      "poster": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/video.mp4"
+    },
+    {
+      "id": "478",
+      "slug": "ez-bar-skullcrusher",
+      "name": "EZ Bar Skullcrusher",
+      "aliases": [
+        "EZ-Bar Lying Triceps Extension",
+        "EZ Curl Bar Skullcrusher",
+        "Skull Crusher EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-skullcrusher",
+      "poster": "https://previews.movekit.com/exercises/ez-bar-skullcrusher/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ez-bar-skullcrusher/video.mp4"
+    },
+    {
+      "id": "606",
+      "slug": "ez-bar-upright-row",
+      "name": "EZ-Bar Upright Row",
+      "aliases": [
+        "EZ-Curl Bar Upright Row",
+        "Cambered-Bar Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-upright-row",
+      "poster": "https://previews.movekit.com/exercises/ez-bar-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ez-bar-upright-row/video.mp4"
+    },
+    {
+      "id": "681",
+      "slug": "foot-assisted-pull-up",
+      "name": "Foot-Assisted Pull-Up",
+      "aliases": [
+        "Self-Assisted Pull-Up",
+        "Box Foot-Assisted Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/foot-assisted-pull-up",
+      "poster": "https://previews.movekit.com/exercises/foot-assisted-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/foot-assisted-pull-up/video.mp4"
+    },
+    {
+      "id": "279",
+      "slug": "front-squat",
+      "name": "Front Squat",
+      "aliases": [
+        "Barbell Front Squat",
+        "BB Front Squat",
+        "Barbell Front-Rack Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core",
+        "Trapezius",
+        "Hamstrings",
+        "Adductors"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/front-squat",
+      "poster": "https://previews.movekit.com/exercises/front-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/front-squat/video.mp4"
+    },
+    {
+      "id": "285",
+      "slug": "hang-clean",
+      "name": "Hang Clean",
+      "aliases": [
+        "Hang Squat Clean",
+        "Full Hang Clean",
+        "Barbell Hang Clean"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/hang-clean",
+      "poster": "https://previews.movekit.com/exercises/hang-clean/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hang-clean/video.mp4"
+    },
+    {
+      "id": "286",
+      "slug": "hang-power-clean",
+      "name": "Hang Power Clean",
+      "aliases": [
+        "Power Clean from the Hang",
+        "Hang Clean Power",
+        "HPC"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Shoulders",
+        "Core",
+        "Calves",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/hang-power-clean",
+      "poster": "https://previews.movekit.com/exercises/hang-power-clean/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hang-power-clean/video.mp4"
+    },
+    {
+      "id": "287",
+      "slug": "hang-snatch",
+      "name": "Hang Snatch",
+      "aliases": [
+        "Snatch from the Hang",
+        "Hang Power Snatch",
+        "Barbell Hang Power Snatch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/hang-snatch",
+      "poster": "https://previews.movekit.com/exercises/hang-snatch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hang-snatch/video.mp4"
+    },
+    {
+      "id": "152",
+      "slug": "inverted-row",
+      "name": "Inverted Row",
+      "aliases": [
+        "Inverted Rows",
+        "Fixed-Bar Inverted Row",
+        "Bar Inverted Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/inverted-row",
+      "poster": "https://previews.movekit.com/exercises/inverted-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/inverted-row/video.mp4"
+    },
+    {
+      "id": "295",
+      "slug": "jm-press",
+      "name": "JM Press",
+      "aliases": [
+        "Barbell JM Press",
+        "JM Triceps Press",
+        "Close-Grip JM Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Isolation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/jm-press",
+      "poster": "https://previews.movekit.com/exercises/jm-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/jm-press/video.mp4"
+    },
+    {
+      "id": "302",
+      "slug": "landmine-press",
+      "name": "Landmine Press",
+      "aliases": [
+        "Two-Hand Landmine Press",
+        "Two-Handed Landmine Press",
+        "Bilateral Landmine Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/landmine-press",
+      "poster": "https://previews.movekit.com/exercises/landmine-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/landmine-press/video.mp4"
+    },
+    {
+      "id": "177",
+      "slug": "landmine-t-bar-rows",
+      "name": "Landmine T Bar Rows",
+      "aliases": [
+        "Landmine T-Bar Row",
+        "T-Bar Row Landmine",
+        "Barbell Landmine T-Bar Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/landmine-t-bar-rows",
+      "poster": "https://previews.movekit.com/exercises/landmine-t-bar-rows/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/landmine-t-bar-rows/video.mp4"
+    },
+    {
+      "id": "500",
+      "slug": "lying-cambered-barbell-row",
+      "name": "Lying Cambered Barbell Row",
+      "aliases": [
+        "Cambered Bar Row",
+        "Prone Cambered Bar Row",
+        "Chest-Supported Cambered Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.43,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/lying-cambered-barbell-row",
+      "poster": "https://previews.movekit.com/exercises/lying-cambered-barbell-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/lying-cambered-barbell-row/video.mp4"
+    },
+    {
+      "id": "318",
+      "slug": "meadows-row",
+      "name": "Meadows Row",
+      "aliases": [
+        "Meadows Landmine Row",
+        "One-Arm Meadows Row",
+        "Meadows Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/meadows-row",
+      "poster": "https://previews.movekit.com/exercises/meadows-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/meadows-row/video.mp4"
+    },
+    {
+      "id": "324",
+      "slug": "nordic-hamstring-curl",
+      "name": "Nordic Hamstring Curl",
+      "aliases": [
+        "Nordic Curl",
+        "Nordic Hamstring Raise",
+        "Russian Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/nordic-hamstring-curl",
+      "poster": "https://previews.movekit.com/exercises/nordic-hamstring-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/nordic-hamstring-curl/video.mp4"
+    },
+    {
+      "id": "327",
+      "slug": "pendlay-row",
+      "name": "Pendlay Row",
+      "aliases": [
+        "Dead-Stop Barbell Row",
+        "Explosive Barbell Row",
+        "Pendlay-Style Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/pendlay-row",
+      "poster": "https://previews.movekit.com/exercises/pendlay-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pendlay-row/video.mp4"
+    },
+    {
+      "id": "331",
+      "slug": "power-clean",
+      "name": "Power Clean - no overhead press",
+      "aliases": [
+        "Power Clean",
+        "Below-Knee Hang Power Clean",
+        "Below-Knee Hang Clean",
+        "Low Hang Power Clean"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Shoulders",
+        "Back",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/power-clean",
+      "poster": "https://previews.movekit.com/exercises/power-clean/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/power-clean/video.mp4"
+    },
+    {
+      "id": "510",
+      "slug": "press-sit-up",
+      "name": "Press Sit-Up",
+      "aliases": [
+        "Sit-Up to Press",
+        "Barbell Sit-Up Press",
+        "Sit-Up Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/press-sit-up",
+      "poster": "https://previews.movekit.com/exercises/press-sit-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/press-sit-up/video.mp4"
+    },
+    {
+      "id": "332",
+      "slug": "push-jerk",
+      "name": "Push Jerk",
+      "aliases": [
+        "Barbell Push Jerk",
+        "Power Jerk",
+        "Olympic Push Jerk"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/push-jerk",
+      "poster": "https://previews.movekit.com/exercises/push-jerk/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/push-jerk/video.mp4"
+    },
+    {
+      "id": "333",
+      "slug": "reverse-grip-barbell-bench-press",
+      "name": "Reverse-Grip Barbell Bench Press",
+      "aliases": [
+        "Reverse Grip Bench Press",
+        "Underhand-Grip Bench Press",
+        "Reverse-Grip Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-barbell-bench-press",
+      "poster": "https://previews.movekit.com/exercises/reverse-grip-barbell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-barbell-bench-press/video.mp4"
+    },
+    {
+      "id": "334",
+      "slug": "reverse-grip-barbell-curl",
+      "name": "Reverse Grip Barbell Curl",
+      "aliases": [
+        "Reverse Curl",
+        "Reverse-Grip Curl",
+        "Overhand Grip Barbell Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-barbell-curl",
+      "poster": "https://previews.movekit.com/exercises/reverse-grip-barbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-barbell-curl/video.mp4"
+    },
+    {
+      "id": "345",
+      "slug": "seal-row",
+      "name": "Seal Row",
+      "aliases": [
+        "Chest-Supported Barbell Row",
+        "Prone Barbell Row",
+        "Bench Seal Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/seal-row",
+      "poster": "https://previews.movekit.com/exercises/seal-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seal-row/video.mp4"
+    },
+    {
+      "id": "519",
+      "slug": "seated-barbell-military-press",
+      "name": "Seated Barbell Military Press",
+      "aliases": [
+        "Seated Barbell Overhead Press",
+        "Seated BB Shoulder Press",
+        "BB Seated Military Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-barbell-military-press",
+      "poster": "https://previews.movekit.com/exercises/seated-barbell-military-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-barbell-military-press/video.mp4"
+    },
+    {
+      "id": "352",
+      "slug": "single-arm-landmine-press",
+      "name": "Single-Arm Landmine Press",
+      "aliases": [
+        "One-Arm Landmine Press",
+        "Single-Arm Landmine Shoulder Press",
+        "Unilateral Landmine Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-landmine-press",
+      "poster": "https://previews.movekit.com/exercises/single-arm-landmine-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-landmine-press/video.mp4"
+    },
+    {
+      "id": "532",
+      "slug": "single-arm-landmine-row",
+      "name": "Bent Over One-Arm Long Bar Row",
+      "aliases": [
+        "One-Arm Long Bar Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-landmine-row",
+      "poster": "https://previews.movekit.com/exercises/single-arm-landmine-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-landmine-row/video.mp4"
+    },
+    {
+      "id": "575",
+      "slug": "single-leg-barbell-squat",
+      "name": "One Leg Barbell Squat",
+      "aliases": [
+        "Single-Leg Barbell Squat",
+        "One-Leg Squat with Barbell",
+        "Barbell Single-Leg Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Adductors",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-barbell-squat",
+      "poster": "https://previews.movekit.com/exercises/single-leg-barbell-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-barbell-squat/video.mp4"
+    },
+    {
+      "id": "374",
+      "slug": "snatch-grip-deadlift",
+      "name": "Snatch-Grip Deadlift",
+      "aliases": [
+        "SGDL",
+        "Snatch Deadlift",
+        "Wide-Grip Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Forearms",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/snatch-grip-deadlift",
+      "poster": "https://previews.movekit.com/exercises/snatch-grip-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/snatch-grip-deadlift/video.mp4"
+    },
+    {
+      "id": "375",
+      "slug": "snatch-grip-high-pull",
+      "name": "Snatch-Grip High Pull",
+      "aliases": [
+        "High Pull",
+        "Snatch High Pull",
+        "Wide-Grip High Pull"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps",
+        "Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/snatch-grip-high-pull",
+      "poster": "https://previews.movekit.com/exercises/snatch-grip-high-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/snatch-grip-high-pull/video.mp4"
+    },
+    {
+      "id": "376",
+      "slug": "snatch-pull",
+      "name": "Snatch Pull",
+      "aliases": [
+        "Snatch Pulls",
+        "Barbell Snatch Pull",
+        "Oly Snatch Pull"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/snatch-pull",
+      "poster": "https://previews.movekit.com/exercises/snatch-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/snatch-pull/video.mp4"
+    },
+    {
+      "id": "378",
+      "slug": "split-jerk",
+      "name": "Split Jerk",
+      "aliases": [
+        "Barbell Split Jerk",
+        "Olympic Split Jerk",
+        "Full Split Jerk"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Glutes",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/split-jerk",
+      "poster": "https://previews.movekit.com/exercises/split-jerk/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/split-jerk/video.mp4"
+    },
+    {
+      "id": "550",
+      "slug": "straight-bar-bench-mid-row",
+      "name": "Straight Bar Bench Mid Rows",
+      "aliases": [
+        "Standing Barbell Row on Bench"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Lower Back",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.75,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/straight-bar-bench-mid-row",
+      "poster": "https://previews.movekit.com/exercises/straight-bar-bench-mid-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/straight-bar-bench-mid-row/video.mp4"
+    },
+    {
+      "id": "582",
+      "slug": "sumo-deadlift",
+      "name": "Sumo Deadlift",
+      "aliases": [
+        "Barbell Sumo Deadlift",
+        "Sumo DL",
+        "Sumo Pull"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Lower Back",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/sumo-deadlift",
+      "poster": "https://previews.movekit.com/exercises/sumo-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sumo-deadlift/video.mp4"
+    },
+    {
+      "id": "554",
+      "slug": "trap-bar-carry",
+      "name": "Trap Bar Carry",
+      "aliases": [
+        "Hex Bar Carry",
+        "Hex Bar Walk",
+        "Trap Bar Farmer Walk"
+      ],
+      "primaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.42,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trap-bar-carry",
+      "poster": "https://previews.movekit.com/exercises/trap-bar-carry/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trap-bar-carry/video.mp4"
+    },
+    {
+      "id": "395",
+      "slug": "trap-bar-deadlift",
+      "name": "Trap Bar Deadlift",
+      "aliases": [
+        "Hex Bar Deadlift",
+        "Hex Bar DL",
+        "Trap Bar DL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/trap-bar-deadlift",
+      "poster": "https://previews.movekit.com/exercises/trap-bar-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trap-bar-deadlift/video.mp4"
+    },
+    {
+      "id": "396",
+      "slug": "trap-bar-shrug",
+      "name": "Trap Bar Shrug",
+      "aliases": [
+        "Hex Bar Shrug",
+        "Trap Bar Shrugs",
+        "Neutral-Grip Trap Bar Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/trap-bar-shrug",
+      "poster": "https://previews.movekit.com/exercises/trap-bar-shrug/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/trap-bar-shrug/video.mp4"
+    },
+    {
+      "id": "398",
+      "slug": "underhand-barbell-row",
+      "name": "Underhand Barbell Row",
+      "aliases": [
+        "Underhand-Grip Barbell Row",
+        "Supinated-Grip Barbell Row",
+        "Reverse-Grip Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/underhand-barbell-row",
+      "poster": "https://previews.movekit.com/exercises/underhand-barbell-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/underhand-barbell-row/video.mp4"
+    },
+    {
+      "id": "403",
+      "slug": "wide-grip-barbell-bench-press",
+      "name": "Wide-Grip Barbell Bench Press",
+      "aliases": [
+        "Wide Grip Bench Press",
+        "Wide-Grip Bench",
+        "Wide Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.46,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-barbell-bench-press",
+      "poster": "https://previews.movekit.com/exercises/wide-grip-barbell-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-grip-barbell-bench-press/video.mp4"
+    },
+    {
+      "id": "404",
+      "slug": "wide-grip-barbell-curl",
+      "name": "Wide-Grip Barbell Curl",
+      "aliases": [
+        "Wide Grip Curl",
+        "Wide Grip Barbell Curls",
+        "Wide-Grip BB Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-barbell-curl",
+      "poster": "https://previews.movekit.com/exercises/wide-grip-barbell-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-grip-barbell-curl/video.mp4"
+    },
+    {
+      "id": "409",
+      "slug": "yates-row",
+      "name": "Yates Row",
+      "aliases": [
+        "Yates Rows",
+        "Dorian Yates Row",
+        "Yates-Style Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/yates-row",
+      "poster": "https://previews.movekit.com/exercises/yates-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/yates-row/video.mp4"
+    },
+    {
+      "id": "411",
+      "slug": "zercher-squat",
+      "name": "Zercher Squat",
+      "aliases": [
+        "Zercher Squats",
+        "Elbow Squat",
+        "Barbell Zercher Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Back",
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/zercher-squat",
+      "poster": "https://previews.movekit.com/exercises/zercher-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/zercher-squat/video.mp4"
+    }
+  ]
+}

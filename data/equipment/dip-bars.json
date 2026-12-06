@@ -1,0 +1,223 @@
+{
+  "equipment": "Dip Bars",
+  "slug": "dip-bars",
+  "count": 6,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "244",
+      "slug": "captains-chair-knee-raise",
+      "name": "Captain's Chair Knee Raise",
+      "aliases": [
+        "Chair Knee Raise",
+        "Vertical Knee Raise",
+        "VKR"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/captains-chair-knee-raise",
+      "poster": "https://previews.movekit.com/exercises/captains-chair-knee-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/captains-chair-knee-raise/video.mp4"
+    },
+    {
+      "id": "604",
+      "slug": "dip-bar-knee-raise",
+      "name": "Dip-Bar Knee Raise",
+      "aliases": [
+        "Parallel Bar Knee Raise",
+        "Parallel Dip Bar Knee Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dip-bar-knee-raise",
+      "poster": "https://previews.movekit.com/exercises/dip-bar-knee-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dip-bar-knee-raise/video.mp4"
+    },
+    {
+      "id": "685",
+      "slug": "l-sit-hold-parallel-bars",
+      "name": "L-Sit Hold (parallel bars)",
+      "aliases": [
+        "Parallel Bars L-Sit",
+        "Dip Bar L-Sit Hold"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/l-sit-hold-parallel-bars",
+      "poster": "https://previews.movekit.com/exercises/l-sit-hold-parallel-bars/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/l-sit-hold-parallel-bars/video.mp4"
+    },
+    {
+      "id": "619",
+      "slug": "parallel-bar-support-hold",
+      "name": "Parallel Support Hold (chairs or parallel bars)",
+      "aliases": [
+        "Dip Bar Support Hold",
+        "Straight-Arm Parallel Bar Hold"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/parallel-bar-support-hold",
+      "poster": "https://previews.movekit.com/exercises/parallel-bar-support-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/parallel-bar-support-hold/video.mp4"
+    },
+    {
+      "id": "195",
+      "slug": "parralel-bar-dips",
+      "name": "Parallel Bar Dips",
+      "aliases": [
+        "Parallel Dips",
+        "Bar Dips",
+        "Parallel Bar Dip"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/parralel-bar-dips",
+      "poster": "https://previews.movekit.com/exercises/parralel-bar-dips/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/parralel-bar-dips/video.mp4"
+    },
+    {
+      "id": "561",
+      "slug": "weighted-parallel-bar-straight-leg-raise",
+      "name": "Weighted Parallel-Bar Straight-Leg Raise",
+      "aliases": [
+        "Parallel Bar Straight-Leg Raise",
+        "Weighted Dip-Station Leg Raise",
+        "Straight-Leg Raise on Parallel Bars",
+        "Weighted Parallel Bar Leg Lift"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Dip Bars"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/weighted-parallel-bar-straight-leg-raise",
+      "poster": "https://previews.movekit.com/exercises/weighted-parallel-bar-straight-leg-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/weighted-parallel-bar-straight-leg-raise/video.mp4"
+    }
+  ]
+}

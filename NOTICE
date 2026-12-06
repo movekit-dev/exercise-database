@@ -1,0 +1,33 @@
+MoveKit Exercise Database - License Boundary Notice
+
+1. Structured Data (`data/`, `schema/`)
+   Licensed under CC BY 4.0 (see LICENSE). Safe to use in commercial and
+   non-commercial production apps with attribution (pin a release tag like
+   `@v1.0.20261204` for immutable snapshots).
+   Attribution: Exercise data by MoveKit (https://movekit.com), CC BY 4.0.
+
+2. Scripts (`scripts/`)
+   Licensed under the MIT License (see LICENSE-CODE).
+
+3. Excluded Media and Licensed Content (NOT under CC BY 4.0 or MIT)
+   This repository contains metadata ONLY. No video or poster binary files are
+   distributed here. MoveKit 3D exercise animation videos (.mp4), poster images
+   (.webp, .png, .jpg), preview thumbnails, promotional README preview images,
+   and commercial coaching instructions are excluded from CC BY 4.0 and MIT.
+
+   Preview URLs (`poster` and `preview` fields in the JSON/CSV) point to
+   watermarked previews hosted on https://previews.movekit.com for local
+   development, staging, and evaluation only. They are served on a best-effort
+   basis with no uptime SLA and may change or be rate-limited. Do not ship
+   watermarked previews in production apps, mirror or redistribute raw MoveKit
+   media, remove watermarks, or train AI models on MoveKit animations.
+
+   Coaching text readable on movekit.com or via MoveKit's catalogue MCP server
+   is for interactive display and evaluation only; shipping MoveKit coaching
+   instructions in an app or dataset requires a MoveKit license.
+
+   To license clean, high-resolution H.264 MP4 clips, exact first-frame posters,
+   and audited coaching instructions for your app, see:
+   - License Agreement: https://movekit.com/license
+   - Developer API Docs: https://movekit.com/docs
+   - Packs & Pricing: https://movekit.com/packs

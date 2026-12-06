@@ -1,0 +1,2224 @@
+{
+  "equipment": "Cable Machine",
+  "slug": "cable-machine",
+  "count": 69,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "225",
+      "slug": "bayesian-curl",
+      "name": "Bayesian Curl",
+      "aliases": [
+        "Cable Bayesian Curl",
+        "Behind-the-Body Cable Curl",
+        "Stretch-Position Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bayesian-curl",
+      "poster": "https://previews.movekit.com/exercises/bayesian-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bayesian-curl/video.mp4"
+    },
+    {
+      "id": "60",
+      "slug": "cable-30-degree-shrug",
+      "name": "Cable 30 Degree Shrug",
+      "aliases": [
+        "Cable Shrug",
+        "Angled Cable Shrug",
+        "Low Pulley Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-30-degree-shrug",
+      "poster": "https://previews.movekit.com/exercises/cable-30-degree-shrug/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-30-degree-shrug/video.mp4"
+    },
+    {
+      "id": "61",
+      "slug": "cable-bar-curl",
+      "name": "Cable Bar Curl",
+      "aliases": [
+        "Low Pulley Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bar-curl",
+      "poster": "https://previews.movekit.com/exercises/cable-bar-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bar-curl/video.mp4"
+    },
+    {
+      "id": "62",
+      "slug": "cable-bar-face-pull",
+      "name": "Cable Bar Face Pull",
+      "aliases": [
+        "Bar Face Pull",
+        "Angled Bar Face Pull",
+        "Standing Bar Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bar-face-pull",
+      "poster": "https://previews.movekit.com/exercises/cable-bar-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bar-face-pull/video.mp4"
+    },
+    {
+      "id": "63",
+      "slug": "cable-bar-pushdown",
+      "name": "Cable Bar Pushdown",
+      "aliases": [
+        "Straight Bar Pushdown",
+        "Straight Bar Tricep Pushdown",
+        "Bar Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bar-pushdown",
+      "poster": "https://previews.movekit.com/exercises/cable-bar-pushdown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bar-pushdown/video.mp4"
+    },
+    {
+      "id": "597",
+      "slug": "cable-bar-reverse-grip-curl",
+      "name": "Cable Bar Reverse Grip Curl",
+      "aliases": [
+        "Reverse-Grip Cable Bar Curl",
+        "Cable Straight-Bar Reverse Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bar-reverse-grip-curl",
+      "poster": "https://previews.movekit.com/exercises/cable-bar-reverse-grip-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bar-reverse-grip-curl/video.mp4"
+    },
+    {
+      "id": "64",
+      "slug": "cable-bench-chest-fly",
+      "name": "Cable Bench Chest Fly",
+      "aliases": [
+        "Bench Cable Fly",
+        "Flat Bench Cable Fly",
+        "Seated Cable Chest Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bench-chest-fly",
+      "poster": "https://previews.movekit.com/exercises/cable-bench-chest-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bench-chest-fly/video.mp4"
+    },
+    {
+      "id": "65",
+      "slug": "cable-bench-press",
+      "name": "Cable Bench Press",
+      "aliases": [
+        "Bench Cable Press",
+        "Seated Cable Chest Press",
+        "Seated Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bench-press",
+      "poster": "https://previews.movekit.com/exercises/cable-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bench-press/video.mp4"
+    },
+    {
+      "id": "66",
+      "slug": "cable-bench-straight-leg-kickback",
+      "name": "Cable Bench Straight Leg Kickback",
+      "aliases": [
+        "Bench Cable Kickback",
+        "Straight-Leg Cable Kickback",
+        "Kneeling Bench Cable Kickback"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-bench-straight-leg-kickback",
+      "poster": "https://previews.movekit.com/exercises/cable-bench-straight-leg-kickback/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-bench-straight-leg-kickback/video.mp4"
+    },
+    {
+      "id": "67",
+      "slug": "cable-chest-press",
+      "name": "Cable Chest Press",
+      "aliases": [
+        "Standing Cable Chest Press",
+        "Standing Cable Press",
+        "Upright Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-chest-press",
+      "poster": "https://previews.movekit.com/exercises/cable-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-chest-press/video.mp4"
+    },
+    {
+      "id": "444",
+      "slug": "cable-chop",
+      "name": "Cable Chop",
+      "aliases": [
+        "High Cable Chop",
+        "Diagonal Cable Chop",
+        "High-to-Low Cable Chop"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-chop",
+      "poster": "https://previews.movekit.com/exercises/cable-chop/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-chop/video.mp4"
+    },
+    {
+      "id": "598",
+      "slug": "cable-crossover-rear-delt-fly",
+      "name": "Cable Rear Delt Fly (crossover, shoulder height)",
+      "aliases": [
+        "High-Pulley Cable Rear Delt Crossover",
+        "Standing Cable Crossover Reverse Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-crossover-rear-delt-fly",
+      "poster": "https://previews.movekit.com/exercises/cable-crossover-rear-delt-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-crossover-rear-delt-fly/video.mp4"
+    },
+    {
+      "id": "68",
+      "slug": "cable-decline-bench-press",
+      "name": "Seated Cable Decline Press",
+      "aliases": [
+        "Decline Cable Press",
+        "Cable Decline Press",
+        "Decline Cable Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-decline-bench-press",
+      "poster": "https://previews.movekit.com/exercises/cable-decline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-decline-bench-press/video.mp4"
+    },
+    {
+      "id": "231",
+      "slug": "cable-external-rotation",
+      "name": "Cable External Rotation",
+      "aliases": [
+        "External Rotation (Cable)",
+        "Cable Rotator Cuff ER",
+        "Standing Cable External Rotation"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-external-rotation",
+      "poster": "https://previews.movekit.com/exercises/cable-external-rotation/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-external-rotation/video.mp4"
+    },
+    {
+      "id": "232",
+      "slug": "cable-front-raise",
+      "name": "Cable Front Raise",
+      "aliases": [
+        "Cable Front Delt Raise",
+        "Low Pulley Front Raise",
+        "Two-Handed Cable Front Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-front-raise",
+      "poster": "https://previews.movekit.com/exercises/cable-front-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-front-raise/video.mp4"
+    },
+    {
+      "id": "233",
+      "slug": "cable-high-to-low-fly",
+      "name": "Cable High-to-Low Fly",
+      "aliases": [
+        "High-to-Low Cable Fly",
+        "High Cable Crossover",
+        "Downward Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.23,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-high-to-low-fly",
+      "poster": "https://previews.movekit.com/exercises/cable-high-to-low-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-high-to-low-fly/video.mp4"
+    },
+    {
+      "id": "234",
+      "slug": "cable-hip-abduction",
+      "name": "Cable Hip Abduction",
+      "aliases": [
+        "Cable Glute Medius Abduction",
+        "Side Cable Hip Abduction",
+        "Cable Leg Abduction"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-hip-abduction",
+      "poster": "https://previews.movekit.com/exercises/cable-hip-abduction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-hip-abduction/video.mp4"
+    },
+    {
+      "id": "69",
+      "slug": "cable-incline-bench-press",
+      "name": "Cable Incline Bench Press",
+      "aliases": [
+        "Incline Cable Press",
+        "Cable Incline Press",
+        "Upper Chest Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-incline-bench-press",
+      "poster": "https://previews.movekit.com/exercises/cable-incline-bench-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-incline-bench-press/video.mp4"
+    },
+    {
+      "id": "235",
+      "slug": "cable-kickback",
+      "name": "Cable Kickback",
+      "aliases": [
+        "Standing Cable Kickback",
+        "Cable Glute Kickback",
+        "Low Cable Kickback"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-kickback",
+      "poster": "https://previews.movekit.com/exercises/cable-kickback/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-kickback/video.mp4"
+    },
+    {
+      "id": "236",
+      "slug": "cable-low-single-arm-lateral-raise",
+      "name": "Cable Low Single Arm Lateral Raise",
+      "aliases": [
+        "Cable Lateral Raise",
+        "One-Arm Cable Lateral Raise",
+        "Low Pulley Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-low-single-arm-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/cable-low-single-arm-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-low-single-arm-lateral-raise/video.mp4"
+    },
+    {
+      "id": "237",
+      "slug": "cable-low-to-high-fly",
+      "name": "Cable Low-to-High Fly",
+      "aliases": [
+        "Cable Fly Low-to-High",
+        "Low-to-High Cable Fly",
+        "Upward Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-low-to-high-fly",
+      "poster": "https://previews.movekit.com/exercises/cable-low-to-high-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-low-to-high-fly/video.mp4"
+    },
+    {
+      "id": "70",
+      "slug": "cable-overhead-press",
+      "name": "Cable Overhead Press",
+      "aliases": [
+        "Standing Cable Overhead Press",
+        "Cable Shoulder Press",
+        "Dual Cable Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.3,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-overhead-press",
+      "poster": "https://previews.movekit.com/exercises/cable-overhead-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-overhead-press/video.mp4"
+    },
+    {
+      "id": "445",
+      "slug": "cable-overhead-straight-bar-extensions",
+      "name": "Cable Overhead Straight Bar Extensions",
+      "aliases": [
+        "Straight Bar Overhead Extension",
+        "Straight-Bar Overhead Tricep Extension",
+        "Overhead Straight Bar Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.83,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-overhead-straight-bar-extensions",
+      "poster": "https://previews.movekit.com/exercises/cable-overhead-straight-bar-extensions/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-overhead-straight-bar-extensions/video.mp4"
+    },
+    {
+      "id": "599",
+      "slug": "cable-overhead-tricep-press",
+      "name": "Cable Overhead Tricep Press",
+      "aliases": [
+        "Overhead Cable Triceps Press",
+        "Cable Overhead Triceps Extension Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-overhead-tricep-press",
+      "poster": "https://previews.movekit.com/exercises/cable-overhead-tricep-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-overhead-tricep-press/video.mp4"
+    },
+    {
+      "id": "446",
+      "slug": "cable-pallof-press",
+      "name": "Cable Pallof Press",
+      "aliases": [
+        "Standing Cable Anti-Rotation Press",
+        "Single-Handle Cable Pallof Press"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-pallof-press",
+      "poster": "https://previews.movekit.com/exercises/cable-pallof-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-pallof-press/video.mp4"
+    },
+    {
+      "id": "71",
+      "slug": "cable-pec-fly",
+      "name": "Cable Pec Fly",
+      "aliases": [
+        "Standing Cable Crossover",
+        "Standing Cable Fly",
+        "Standing Cable Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-pec-fly",
+      "poster": "https://previews.movekit.com/exercises/cable-pec-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-pec-fly/video.mp4"
+    },
+    {
+      "id": "238",
+      "slug": "cable-pull-through",
+      "name": "Cable Pull Through",
+      "aliases": [
+        "Cable Pullthrough",
+        "Rope Pull-Through",
+        "Glute Pull-Through"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-pull-through",
+      "poster": "https://previews.movekit.com/exercises/cable-pull-through/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-pull-through/video.mp4"
+    },
+    {
+      "id": "239",
+      "slug": "cable-rope-hammer-curl",
+      "name": "Cable Rope Hammer Curl",
+      "aliases": [
+        "Cable Hammer Curl",
+        "Rope Hammer Curl",
+        "Cable Rope Curl",
+        "Standing Cable Hammer Curl",
+        "Neutral-Grip Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-hammer-curl",
+      "poster": "https://previews.movekit.com/exercises/cable-rope-hammer-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-hammer-curl/video.mp4"
+    },
+    {
+      "id": "73",
+      "slug": "cable-rope-kneeling-face-pull",
+      "name": "Cable Rope Kneeling Face Pull",
+      "aliases": [
+        "Kneeling Face Pull",
+        "Kneeling Cable Face Pull",
+        "Kneeling Rope Face Pull",
+        "Half-Kneeling Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-kneeling-face-pull",
+      "poster": "https://previews.movekit.com/exercises/cable-rope-kneeling-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-kneeling-face-pull/video.mp4"
+    },
+    {
+      "id": "240",
+      "slug": "cable-rope-overhead-tricep-extension",
+      "name": "Cable Rope Overhead Tricep Extension",
+      "aliases": [
+        "Overhead Rope Extension",
+        "Rope Overhead Triceps Extension",
+        "High-Pulley Rope Overhead Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-overhead-tricep-extension",
+      "poster": "https://previews.movekit.com/exercises/cable-rope-overhead-tricep-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-overhead-tricep-extension/video.mp4"
+    },
+    {
+      "id": "241",
+      "slug": "cable-rope-pullover",
+      "name": "Cable Rope Pullover",
+      "aliases": [
+        "Rope Pullover",
+        "Straight-Arm Rope Pullover",
+        "Cable Lat Pullover"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-pullover",
+      "poster": "https://previews.movekit.com/exercises/cable-rope-pullover/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-pullover/video.mp4"
+    },
+    {
+      "id": "74",
+      "slug": "cable-rope-pushdown",
+      "name": "Cable Rope Pushdown",
+      "aliases": [
+        "Cable Rope Tricep Pushdown",
+        "Rope Pushdown",
+        "Rope Tricep Pushdown",
+        "Tricep Rope Pushdown",
+        "Cable Rope Triceps Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-pushdown",
+      "poster": "https://previews.movekit.com/exercises/cable-rope-pushdown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-pushdown/video.mp4"
+    },
+    {
+      "id": "600",
+      "slug": "cable-rope-upright-row",
+      "name": "Cable Rope Upright Row",
+      "aliases": [
+        "Rope Cable Upright Row",
+        "Low-Pulley Rope Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-upright-row",
+      "poster": "https://previews.movekit.com/exercises/cable-rope-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-rope-upright-row/video.mp4"
+    },
+    {
+      "id": "75",
+      "slug": "cable-row-bar-standing-row",
+      "name": "Cable Row Bar Standing Row",
+      "aliases": [
+        "Standing Cable Row",
+        "Standing Neutral-Grip Cable Row",
+        "Standing Dual-Handle Cable Row",
+        "Two-Handle Standing Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-row-bar-standing-row",
+      "poster": "https://previews.movekit.com/exercises/cable-row-bar-standing-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-row-bar-standing-row/video.mp4"
+    },
+    {
+      "id": "76",
+      "slug": "cable-seated-rope-face-pull",
+      "name": "Cable Seated Rope Face Pull",
+      "aliases": [
+        "Seated Face Pull",
+        "Seated Cable Face Pull",
+        "Seated Rope Face Pull",
+        "Floor-Seated Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-seated-rope-face-pull",
+      "poster": "https://previews.movekit.com/exercises/cable-seated-rope-face-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-seated-rope-face-pull/video.mp4"
+    },
+    {
+      "id": "601",
+      "slug": "cable-seated-single-arm-row",
+      "name": "Seated Single-Arm Cable Row",
+      "aliases": [
+        "One-Arm Seated Cable Row",
+        "Unilateral Seated Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-seated-single-arm-row",
+      "poster": "https://previews.movekit.com/exercises/cable-seated-single-arm-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-seated-single-arm-row/video.mp4"
+    },
+    {
+      "id": "77",
+      "slug": "cable-side-bend",
+      "name": "Cable Side Bend",
+      "aliases": [
+        "Standing Cable Side Bend",
+        "Cable Oblique Side Bend",
+        "Cable Lateral Flexion",
+        "Oblique Cable Side Bend"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-side-bend",
+      "poster": "https://previews.movekit.com/exercises/cable-side-bend/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-side-bend/video.mp4"
+    },
+    {
+      "id": "602",
+      "slug": "cable-single-arm-high-row-bench-supported",
+      "name": "Single-Arm High Cable Row, Seated on a Bench (chest-supported)",
+      "aliases": [
+        "Chest-Supported Single-Arm High Cable Row",
+        "Bench-Supported One-Arm High Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-single-arm-high-row-bench-supported",
+      "poster": "https://previews.movekit.com/exercises/cable-single-arm-high-row-bench-supported/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-high-row-bench-supported/video.mp4"
+    },
+    {
+      "id": "78",
+      "slug": "cable-single-arm-neutral-grip-row",
+      "name": "Cable Single Arm Neutral Grip Row",
+      "aliases": [
+        "Single-Arm Neutral-Grip Cable Row",
+        "One-Arm Cable Row Neutral Grip",
+        "D-Handle Single-Arm Cable Row",
+        "Neutral-Grip Single-Arm Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-single-arm-neutral-grip-row",
+      "poster": "https://previews.movekit.com/exercises/cable-single-arm-neutral-grip-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-neutral-grip-row/video.mp4"
+    },
+    {
+      "id": "447",
+      "slug": "cable-single-arm-rear-delt-row",
+      "name": "Cable Single Arm Rear Delt Row",
+      "aliases": [
+        "Single-Arm Rear Delt Cable Row",
+        "Standing Cable Rear Delt Row",
+        "Single-Arm Cable Rear Delt Row",
+        "Cable Rear Delt Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-single-arm-rear-delt-row",
+      "poster": "https://previews.movekit.com/exercises/cable-single-arm-rear-delt-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-rear-delt-row/video.mp4"
+    },
+    {
+      "id": "79",
+      "slug": "cable-single-arm-rope-pushdown",
+      "name": "Cable Single Arm Rope Pushdown",
+      "aliases": [
+        "Single-Arm Rope Pushdown",
+        "One-Arm Tricep Pushdown",
+        "Single-Arm Cable Tricep Pushdown",
+        "Single-Arm Cable Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-single-arm-rope-pushdown",
+      "poster": "https://previews.movekit.com/exercises/cable-single-arm-rope-pushdown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-rope-pushdown/video.mp4"
+    },
+    {
+      "id": "80",
+      "slug": "cable-single-arm-underhand-grip-row",
+      "name": "Cable Single Arm Underhand Grip Row",
+      "aliases": [
+        "Single-Arm Underhand Cable Row",
+        "Underhand-Grip Single-Arm Row",
+        "One-Arm Supinated Cable Row",
+        "Single-Arm Cable Row Underhand"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-single-arm-underhand-grip-row",
+      "poster": "https://previews.movekit.com/exercises/cable-single-arm-underhand-grip-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-underhand-grip-row/video.mp4"
+    },
+    {
+      "id": "81",
+      "slug": "cable-standing-low-to-high-wood-chopper",
+      "name": "Cable Standing Low To High Wood Chopper",
+      "aliases": [
+        "Low-to-High Wood Chopper",
+        "Low-to-High Cable Chop",
+        "Reverse Wood Chopper",
+        "Low-to-High Cable Woodchopper"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-standing-low-to-high-wood-chopper",
+      "poster": "https://previews.movekit.com/exercises/cable-standing-low-to-high-wood-chopper/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-standing-low-to-high-wood-chopper/video.mp4"
+    },
+    {
+      "id": "82",
+      "slug": "cable-standing-single-arm-chest-press",
+      "name": "Cable Standing Single Arm Chest Press",
+      "aliases": [
+        "Single-Arm Cable Chest Press",
+        "One-Arm Cable Press",
+        "Unilateral Cable Chest Press",
+        "Single-Arm Standing Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.33,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-standing-single-arm-chest-press",
+      "poster": "https://previews.movekit.com/exercises/cable-standing-single-arm-chest-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-standing-single-arm-chest-press/video.mp4"
+    },
+    {
+      "id": "83",
+      "slug": "cable-supinating-row",
+      "name": "Cable Supinating Row",
+      "aliases": [
+        "Supinating Cable Row",
+        "Rotating-Grip Cable Row",
+        "Pronated-to-Supinated Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-supinating-row",
+      "poster": "https://previews.movekit.com/exercises/cable-supinating-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-supinating-row/video.mp4"
+    },
+    {
+      "id": "448",
+      "slug": "cable-tricep-kickback",
+      "name": "Cable Tricep Kickback",
+      "aliases": [
+        "Single-Arm Bent-Over Cable Triceps Kickback",
+        "Cable Triceps Kickback",
+        "Standing Cable Tricep Kickback",
+        "Bent-Over Cable Tricep Kickback"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-tricep-kickback",
+      "poster": "https://previews.movekit.com/exercises/cable-tricep-kickback/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-tricep-kickback/video.mp4"
+    },
+    {
+      "id": "603",
+      "slug": "cable-upright-row",
+      "name": "Cable Upright Row",
+      "aliases": [
+        "Straight-Bar Cable Upright Row",
+        "Low-Pulley Cable Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-upright-row",
+      "poster": "https://previews.movekit.com/exercises/cable-upright-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-upright-row/video.mp4"
+    },
+    {
+      "id": "84",
+      "slug": "cable-wood-chopper",
+      "name": "Cable Wood Chopper",
+      "aliases": [
+        "Standing Cable Wood Chopper",
+        "Chest-Height Cable Wood Chopper"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-wood-chopper",
+      "poster": "https://previews.movekit.com/exercises/cable-wood-chopper/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-wood-chopper/video.mp4"
+    },
+    {
+      "id": "243",
+      "slug": "cable-wrist-curl",
+      "name": "Cable Wrist Curl",
+      "aliases": [
+        "Standing Cable Wrist Curl",
+        "Low-Pulley Wrist Curl",
+        "Cable Wrist Flexion Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-wrist-curl",
+      "poster": "https://previews.movekit.com/exercises/cable-wrist-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-wrist-curl/video.mp4"
+    },
+    {
+      "id": "452",
+      "slug": "cross-body-cable-tricep-extension",
+      "name": "Cross-Body Cable Tricep Extension",
+      "aliases": [
+        "Cross-Body Triceps Extension",
+        "High Pulley Cross-Body Extension",
+        "Cross-Body Cable Triceps Extension",
+        "Across-Body Cable Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.1,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cross-body-cable-tricep-extension",
+      "poster": "https://previews.movekit.com/exercises/cross-body-cable-tricep-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cross-body-cable-tricep-extension/video.mp4"
+    },
+    {
+      "id": "301",
+      "slug": "kneeling-cable-crunch",
+      "name": "Kneeling Cable Crunch",
+      "aliases": [
+        "Cable Crunch",
+        "Cable Rope Kneeling Crunch",
+        "Kneeling Rope Crunch",
+        "High Cable Crunch",
+        "Rope Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/kneeling-cable-crunch",
+      "poster": "https://previews.movekit.com/exercises/kneeling-cable-crunch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kneeling-cable-crunch/video.mp4"
+    },
+    {
+      "id": "303",
+      "slug": "lat-pulldown",
+      "name": "Lat Pulldown",
+      "aliases": [
+        "Cable Lat Pulldown",
+        "Seated Lat Pulldown",
+        "Standard Lat Pulldown",
+        "Front Lat Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/lat-pulldown",
+      "poster": "https://previews.movekit.com/exercises/lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/lat-pulldown/video.mp4"
+    },
+    {
+      "id": "304",
+      "slug": "leaning-cable-lateral-raise",
+      "name": "Leaning Cable Lateral Raise",
+      "aliases": [
+        "Leaning Single-Arm Cable Lateral Raise",
+        "Cable Lean-Away Lateral Raise",
+        "Low Cable Leaning Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/leaning-cable-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/leaning-cable-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leaning-cable-lateral-raise/video.mp4"
+    },
+    {
+      "id": "179",
+      "slug": "machine-cable-v-bar-push-downs",
+      "name": "Machine Cable V Bar Push Downs",
+      "aliases": [
+        "Parallel-Grip Pushdown",
+        "Cable Neutral-Grip Pushdown",
+        "Parallel-Grip Tricep Pushdown",
+        "Close-Grip Cable Pushdown",
+        "Machine Cable Parallel-Grip Pushdowns"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-cable-v-bar-push-downs",
+      "poster": "https://previews.movekit.com/exercises/machine-cable-v-bar-push-downs/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-cable-v-bar-push-downs/video.mp4"
+    },
+    {
+      "id": "72",
+      "slug": "machine-face-pulls",
+      "name": "Cable Rope Face Pulls",
+      "aliases": [
+        "Standing Cable Face Pull",
+        "Standing Rope Face Pull",
+        "High Cable Face Pull",
+        "Rear Delt Face Pull",
+        "Cable Rope Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-face-pulls",
+      "poster": "https://previews.movekit.com/exercises/machine-face-pulls/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-face-pulls/video.mp4"
+    },
+    {
+      "id": "190",
+      "slug": "machine-pulldown",
+      "name": "Machine Pulldown",
+      "aliases": [
+        "Seated Machine Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-pulldown",
+      "poster": "https://previews.movekit.com/exercises/machine-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-pulldown/video.mp4"
+    },
+    {
+      "id": "191",
+      "slug": "machine-seated-cable-row",
+      "name": "Machine Seated Cable Row",
+      "aliases": [
+        "Close-Grip Seated Cable Row",
+        "V-Bar Seated Row",
+        "Close-Grip Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-seated-cable-row",
+      "poster": "https://previews.movekit.com/exercises/machine-seated-cable-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-seated-cable-row/video.mp4"
+    },
+    {
+      "id": "194",
+      "slug": "narrow-pulldown",
+      "name": "Narrow Pulldown",
+      "aliases": [
+        "Narrow Lat Pulldown",
+        "Narrow-Grip Cable Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/narrow-pulldown",
+      "poster": "https://previews.movekit.com/exercises/narrow-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/narrow-pulldown/video.mp4"
+    },
+    {
+      "id": "322",
+      "slug": "neutral-grip-lat-pulldown",
+      "name": "Neutral-Grip Lat Pulldown",
+      "aliases": [
+        "Parallel-Grip Lat Pulldown",
+        "V-Bar Lat Pulldown",
+        "Neutral Grip Pulldown",
+        "Hammer-Grip Lat Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/neutral-grip-lat-pulldown",
+      "poster": "https://previews.movekit.com/exercises/neutral-grip-lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neutral-grip-lat-pulldown/video.mp4"
+    },
+    {
+      "id": "335",
+      "slug": "reverse-grip-tricep-pushdown",
+      "name": "Reverse-Grip Tricep Pushdown",
+      "aliases": [
+        "Underhand Tricep Pushdown",
+        "Reverse-Grip Cable Pushdown",
+        "Supinated-Grip Pushdown",
+        "Underhand-Grip Triceps Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-tricep-pushdown",
+      "poster": "https://previews.movekit.com/exercises/reverse-grip-tricep-pushdown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-tricep-pushdown/video.mp4"
+    },
+    {
+      "id": "350",
+      "slug": "single-arm-cable-fly",
+      "name": "Single-Arm Cable Fly",
+      "aliases": [
+        "One-Arm Cable Fly",
+        "Single-Arm Cable Chest Fly",
+        "Unilateral Cable Fly",
+        "One-Arm Standing Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-cable-fly",
+      "poster": "https://previews.movekit.com/exercises/single-arm-cable-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-cable-fly/video.mp4"
+    },
+    {
+      "id": "353",
+      "slug": "single-arm-lat-pulldown",
+      "name": "Single-Arm Lat Pulldown",
+      "aliases": [
+        "One-Arm Lat Pulldown",
+        "Single-Arm Cable Pulldown",
+        "Unilateral Lat Pulldown",
+        "One-Arm Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-lat-pulldown",
+      "poster": "https://previews.movekit.com/exercises/single-arm-lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-lat-pulldown/video.mp4"
+    },
+    {
+      "id": "354",
+      "slug": "single-arm-overhead-cable-extension",
+      "name": "Single-Arm Overhead Cable Extension",
+      "aliases": [
+        "One-Arm Overhead Cable Extension",
+        "Unilateral Overhead Cable Extension",
+        "One-Arm Overhead Tricep Cable Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-overhead-cable-extension",
+      "poster": "https://previews.movekit.com/exercises/single-arm-overhead-cable-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-overhead-cable-extension/video.mp4"
+    },
+    {
+      "id": "692",
+      "slug": "standing-cable-chop",
+      "name": "Standing Cable Chop",
+      "aliases": [
+        "High-to-Low Standing Cable Wood Chop",
+        "Standing High-Pulley Cable Chop"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-cable-chop",
+      "poster": "https://previews.movekit.com/exercises/standing-cable-chop/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-cable-chop/video.mp4"
+    },
+    {
+      "id": "382",
+      "slug": "standing-cable-hip-abduction",
+      "name": "Standing Cable Hip Abduction",
+      "aliases": [
+        "Standing Low-Pulley Hip Abduction"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-cable-hip-abduction",
+      "poster": "https://previews.movekit.com/exercises/standing-cable-hip-abduction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-cable-hip-abduction/video.mp4"
+    },
+    {
+      "id": "385",
+      "slug": "straight-arm-lat-pulldown",
+      "name": "Straight-Arm Lat Pulldown",
+      "aliases": [
+        "Cable Straight Arm Pulldown",
+        "Straight-Arm Pulldown",
+        "Standing Straight-Arm Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/straight-arm-lat-pulldown",
+      "poster": "https://previews.movekit.com/exercises/straight-arm-lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/straight-arm-lat-pulldown/video.mp4"
+    },
+    {
+      "id": "549",
+      "slug": "straight-arm-rope-pulldown-light",
+      "name": "Straight Arm Rope Pulldown (Light)",
+      "aliases": [
+        "Light Straight-Arm Pulldown",
+        "Light Straight-Arm Rope Pulldown",
+        "Light-Load Straight-Arm Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/straight-arm-rope-pulldown-light",
+      "poster": "https://previews.movekit.com/exercises/straight-arm-rope-pulldown-light/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/straight-arm-rope-pulldown-light/video.mp4"
+    },
+    {
+      "id": "405",
+      "slug": "wide-grip-lat-pulldown",
+      "name": "Wide-Grip Lat Pulldown",
+      "aliases": [
+        "Wide-Grip Cable Lat Pulldown",
+        "Wide-Grip Cable Pulldown",
+        "Wide-Bar Lat Pulldown",
+        "Wide-Bar Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-lat-pulldown",
+      "poster": "https://previews.movekit.com/exercises/wide-grip-lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-grip-lat-pulldown/video.mp4"
+    },
+    {
+      "id": "407",
+      "slug": "wide-grip-seated-cable-row",
+      "name": "Wide-Grip Seated Cable Row",
+      "aliases": [
+        "Wide-Grip Cable Row",
+        "Wide Bar Seated Row",
+        "Wide-Grip Seated Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-seated-cable-row",
+      "poster": "https://previews.movekit.com/exercises/wide-grip-seated-cable-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wide-grip-seated-cable-row/video.mp4"
+    }
+  ]
+}

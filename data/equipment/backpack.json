@@ -1,0 +1,79 @@
+{
+  "equipment": "Backpack",
+  "slug": "backpack",
+  "count": 2,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "419",
+      "slug": "backpack-curls",
+      "name": "Backpack Curls",
+      "aliases": [
+        "Backpack Bicep Curl",
+        "Book Bag Curl",
+        "Loaded Backpack Curl",
+        "Weighted Backpack Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Backpack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/backpack-curls",
+      "poster": "https://previews.movekit.com/exercises/backpack-curls/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/backpack-curls/video.mp4"
+    },
+    {
+      "id": "420",
+      "slug": "backpack-row",
+      "name": "Backpack Row",
+      "aliases": [
+        "Backpack Bent-Over Row",
+        "Book Bag Row",
+        "Loaded Backpack Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Backpack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/backpack-row",
+      "poster": "https://previews.movekit.com/exercises/backpack-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/backpack-row/video.mp4"
+    }
+  ]
+}

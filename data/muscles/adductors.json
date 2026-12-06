@@ -1,0 +1,437 @@
+{
+  "muscle": "Adductors",
+  "slug": "adductors",
+  "count": 12,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "414",
+      "slug": "adductor-groin-stretch",
+      "name": "Adductor / Groin Stretch",
+      "aliases": [
+        "Seated Straddle Stretch",
+        "Wide-Leg Straddle Stretch",
+        "Seated Wide-Leg Groin Stretch",
+        "Seated Pancake Stretch"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/adductor-groin-stretch",
+      "poster": "https://previews.movekit.com/exercises/adductor-groin-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/adductor-groin-stretch/video.mp4"
+    },
+    {
+      "id": "440",
+      "slug": "bodyweight-squat-to-stand",
+      "name": "Bodyweight Squat to Stand",
+      "aliases": [
+        "Squat to Stand",
+        "Deep Squat to Stand",
+        "Toe Touch Squat"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Calves",
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-squat-to-stand",
+      "poster": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/video.mp4"
+    },
+    {
+      "id": "229",
+      "slug": "breaststroke-swim",
+      "name": "Breaststroke Swim",
+      "aliases": [
+        "Breaststroke",
+        "Breast Stroke",
+        "Swimming Breaststroke"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Hamstrings",
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/breaststroke-swim",
+      "poster": "https://previews.movekit.com/exercises/breaststroke-swim/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/breaststroke-swim/video.mp4"
+    },
+    {
+      "id": "451",
+      "slug": "copenhagen-plank",
+      "name": "Copenhagen Plank",
+      "aliases": [
+        "Copenhagen Side Plank",
+        "Copenhagen Adductor Plank",
+        "Bench Copenhagen Plank"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.71,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/copenhagen-plank",
+      "poster": "https://previews.movekit.com/exercises/copenhagen-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/copenhagen-plank/video.mp4"
+    },
+    {
+      "id": "248",
+      "slug": "cossack-squat",
+      "name": "Cossack Squat",
+      "aliases": [
+        "Cossack Squats",
+        "Bodyweight Cossack Squat",
+        "Deep Side Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/cossack-squat",
+      "poster": "https://previews.movekit.com/exercises/cossack-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cossack-squat/video.mp4"
+    },
+    {
+      "id": "264",
+      "slug": "dumbbell-cossack-squat",
+      "name": "Dumbbell Cossack Squat",
+      "aliases": [
+        "Loaded Cossack Squat",
+        "DB Cossack Squat",
+        "Weighted Cossack Squat",
+        "Double-Dumbbell Cossack Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Squat",
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-cossack-squat",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-cossack-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-cossack-squat/video.mp4"
+    },
+    {
+      "id": "268",
+      "slug": "dumbbell-lateral-lunge",
+      "name": "Dumbbell Lateral Lunge",
+      "aliases": [
+        "DB Lateral Lunge",
+        "Dumbbell Side Lunge",
+        "Weighted Lateral Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-lateral-lunge",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-lateral-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-lateral-lunge/video.mp4"
+    },
+    {
+      "id": "480",
+      "slug": "frog-rock-backs",
+      "name": "Frog Rock-Backs",
+      "aliases": [
+        "Frog Rock Back",
+        "Frog Rocks",
+        "Frog Stretch"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility",
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/frog-rock-backs",
+      "poster": "https://previews.movekit.com/exercises/frog-rock-backs/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/frog-rock-backs/video.mp4"
+    },
+    {
+      "id": "571",
+      "slug": "goblet-squat-prying-hold",
+      "name": "Goblet Squat Prying Hold",
+      "aliases": [
+        "Kettlebell Goblet Squat Hold with Hip Pry",
+        "Kettlebell Hip-Opener Squat Hold",
+        "Goblet Squat Pry Hold"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Squat",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/goblet-squat-prying-hold",
+      "poster": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/video.mp4"
+    },
+    {
+      "id": "310",
+      "slug": "machine-hip-adduction",
+      "name": "Machine Hip Adduction",
+      "aliases": [
+        "Hip Adduction",
+        "Leg Adduction Machine",
+        "Adductor Machine",
+        "Inner Thigh Machine"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-hip-adduction",
+      "poster": "https://previews.movekit.com/exercises/machine-hip-adduction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-hip-adduction/video.mp4"
+    },
+    {
+      "id": "625",
+      "slug": "slider-adductor-slide",
+      "name": "Adductor Slide (slider adduction test)",
+      "aliases": [
+        "Standing Slider Adduction",
+        "Floor Slider Groin Adductor Slide"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/slider-adductor-slide",
+      "poster": "https://previews.movekit.com/exercises/slider-adductor-slide/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/slider-adductor-slide/video.mp4"
+    },
+    {
+      "id": "582",
+      "slug": "sumo-deadlift",
+      "name": "Sumo Deadlift",
+      "aliases": [
+        "Barbell Sumo Deadlift",
+        "Sumo DL",
+        "Sumo Pull"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Lower Back",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/sumo-deadlift",
+      "poster": "https://previews.movekit.com/exercises/sumo-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sumo-deadlift/video.mp4"
+    }
+  ]
+}

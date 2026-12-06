@@ -1,0 +1,50 @@
+{
+  "equipment": "Battle Ropes",
+  "slug": "battle-ropes",
+  "count": 1,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "224",
+      "slug": "battle-ropes",
+      "name": "Battle Ropes",
+      "aliases": [
+        "Battle Rope",
+        "Battling Ropes",
+        "Rope Waves"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Glutes",
+        "Quadriceps",
+        "Triceps"
+      ],
+      "equipment": [
+        "Battle Ropes"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/battle-ropes",
+      "poster": "https://previews.movekit.com/exercises/battle-ropes/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/battle-ropes/video.mp4"
+    }
+  ]
+}

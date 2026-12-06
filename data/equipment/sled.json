@@ -1,0 +1,85 @@
+{
+  "equipment": "Sled",
+  "slug": "sled",
+  "count": 2,
+  "source": "https://movekit.com/catalog.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoveKit, https://movekit.com",
+    "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
+  },
+  "exercises": [
+    {
+      "id": "366",
+      "slug": "sled-pull",
+      "name": "Sled Pull",
+      "aliases": [
+        "Rope Sled Pull",
+        "Rope Sled Drag",
+        "Sled Rope Pull"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Forearms",
+        "Calves"
+      ],
+      "equipment": [
+        "Sled"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/sled-pull",
+      "poster": "https://previews.movekit.com/exercises/sled-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sled-pull/video.mp4"
+    },
+    {
+      "id": "367",
+      "slug": "sled-push",
+      "name": "Sled Push",
+      "aliases": [
+        "Prowler Push",
+        "Prowler Sled",
+        "Sled Drive"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Sled"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 1.97,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/sled-push",
+      "poster": "https://previews.movekit.com/exercises/sled-push/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sled-push/video.mp4"
+    }
+  ]
+}
