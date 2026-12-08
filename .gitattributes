@@ -1,2 +1,3 @@
+*.html linguist-detectable=true
 scripts/*.mjs linguist-vendored
 data/** linguist-generated=true
