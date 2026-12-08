@@ -40,7 +40,11 @@
       ],
       "url": "https://movekit.com/exercises/bent-knee-soleus-raise",
       "poster": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "49",
@@ -73,7 +77,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-donkey-calf-raise",
       "poster": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "679",
@@ -101,7 +109,11 @@
       ],
       "url": "https://movekit.com/exercises/calf-raise-seated",
       "poster": "https://previews.movekit.com/exercises/calf-raise-seated/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/calf-raise-seated/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/calf-raise-seated/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "131",
@@ -135,7 +147,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-single-leg-calf-raise",
       "poster": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "477",
@@ -167,7 +183,11 @@
       ],
       "url": "https://movekit.com/exercises/eccentric-calf-lowers",
       "poster": "https://previews.movekit.com/exercises/eccentric-calf-lowers/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/eccentric-calf-lowers/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/eccentric-calf-lowers/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "483",
@@ -199,7 +219,11 @@
       ],
       "url": "https://movekit.com/exercises/heel-and-toe-walks",
       "poster": "https://previews.movekit.com/exercises/heel-and-toe-walks/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/heel-and-toe-walks/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/heel-and-toe-walks/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "610",
@@ -235,7 +259,11 @@
       ],
       "url": "https://movekit.com/exercises/high-knees-running",
       "poster": "https://previews.movekit.com/exercises/high-knees-running/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/high-knees-running/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/high-knees-running/video.mp4",
+      "met": 8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "288",
@@ -274,7 +302,11 @@
       ],
       "url": "https://movekit.com/exercises/hiking",
       "poster": "https://previews.movekit.com/exercises/hiking/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hiking/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hiking/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "291",
@@ -306,7 +338,11 @@
       ],
       "url": "https://movekit.com/exercises/horizontal-leg-press-calf-press",
       "poster": "https://previews.movekit.com/exercises/horizontal-leg-press-calf-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/horizontal-leg-press-calf-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/horizontal-leg-press-calf-press/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "296",
@@ -342,7 +378,11 @@
       ],
       "url": "https://movekit.com/exercises/jump-rope",
       "poster": "https://previews.movekit.com/exercises/jump-rope/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/jump-rope/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/jump-rope/video.mp4",
+      "met": 8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "157",
@@ -373,7 +413,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-calf-raise",
       "poster": "https://previews.movekit.com/exercises/kettlebell-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-calf-raise/video.mp4",
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "684",
@@ -406,7 +450,11 @@
       ],
       "url": "https://movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test",
       "poster": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true
     },
     {
       "id": "581",
@@ -434,7 +482,11 @@
       ],
       "url": "https://movekit.com/exercises/leg-press-calf-raise",
       "poster": "https://previews.movekit.com/exercises/leg-press-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/leg-press-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/leg-press-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "305",
@@ -469,7 +521,11 @@
       ],
       "url": "https://movekit.com/exercises/long-run",
       "poster": "https://previews.movekit.com/exercises/long-run/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/long-run/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/long-run/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "617",
@@ -497,7 +553,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-seated-calf-raises",
       "poster": "https://previews.movekit.com/exercises/machine-seated-calf-raises/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-seated-calf-raises/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-seated-calf-raises/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "509",
@@ -530,7 +590,11 @@
       ],
       "url": "https://movekit.com/exercises/pogo-hops",
       "poster": "https://previews.movekit.com/exercises/pogo-hops/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/pogo-hops/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/pogo-hops/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "343",
@@ -565,7 +629,11 @@
       ],
       "url": "https://movekit.com/exercises/running-cooldown",
       "poster": "https://previews.movekit.com/exercises/running-cooldown/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/running-cooldown/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/running-cooldown/video.mp4",
+      "met": 4.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "344",
@@ -601,7 +669,11 @@
       ],
       "url": "https://movekit.com/exercises/running-intervals",
       "poster": "https://previews.movekit.com/exercises/running-intervals/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/running-intervals/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/running-intervals/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "574",
@@ -634,7 +706,11 @@
       ],
       "url": "https://movekit.com/exercises/seated-ankle-circles",
       "poster": "https://previews.movekit.com/exercises/seated-ankle-circles/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/seated-ankle-circles/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/seated-ankle-circles/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "346",
@@ -667,7 +743,11 @@
       ],
       "url": "https://movekit.com/exercises/seated-calf-raise",
       "poster": "https://previews.movekit.com/exercises/seated-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/seated-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/seated-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "362",
@@ -698,7 +778,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-standing-calf-raise",
       "poster": "https://previews.movekit.com/exercises/single-leg-standing-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-standing-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-standing-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "370",
@@ -728,7 +812,11 @@
       ],
       "url": "https://movekit.com/exercises/smith-machine-calf-raise",
       "poster": "https://previews.movekit.com/exercises/smith-machine-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/smith-machine-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/smith-machine-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "628",
@@ -763,7 +851,11 @@
       ],
       "url": "https://movekit.com/exercises/squat-to-calf-raise",
       "poster": "https://previews.movekit.com/exercises/squat-to-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/squat-to-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/squat-to-calf-raise/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "383",
@@ -792,7 +884,11 @@
       ],
       "url": "https://movekit.com/exercises/standing-calf-raise-machine",
       "poster": "https://previews.movekit.com/exercises/standing-calf-raise-machine/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/standing-calf-raise-machine/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/standing-calf-raise-machine/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "390",
@@ -827,7 +923,11 @@
       ],
       "url": "https://movekit.com/exercises/tempo-run",
       "poster": "https://previews.movekit.com/exercises/tempo-run/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/tempo-run/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/tempo-run/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "630",
@@ -857,7 +957,11 @@
       ],
       "url": "https://movekit.com/exercises/timed-side-hop-test",
       "poster": "https://previews.movekit.com/exercises/timed-side-hop-test/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/timed-side-hop-test/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/timed-side-hop-test/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "394",
@@ -893,7 +997,11 @@
       ],
       "url": "https://movekit.com/exercises/trail-run",
       "poster": "https://previews.movekit.com/exercises/trail-run/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/trail-run/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/trail-run/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "397",
@@ -927,7 +1035,11 @@
       ],
       "url": "https://movekit.com/exercises/treadmill-run",
       "poster": "https://previews.movekit.com/exercises/treadmill-run/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/treadmill-run/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/treadmill-run/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     }
   ]
 }

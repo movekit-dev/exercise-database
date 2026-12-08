@@ -1,0 +1,2875 @@
+{
+  "locale": "ko",
+  "nativeName": "한국어",
+  "englishName": "Korean",
+  "rtl": false,
+  "license": "CC BY 4.0",
+  "source": "https://movekit.com/catalog.json",
+  "coverage": {
+    "exercises": 697,
+    "muscles": 16,
+    "equipment": 29,
+    "movementPatterns": 14,
+    "difficulties": 3
+  },
+  "muscles": {
+    "Adductors": "내전근",
+    "Back": "등",
+    "Biceps": "이두근",
+    "Calves": "종아리",
+    "Chest": "가슴",
+    "Core": "코어",
+    "Forearms": "전완근",
+    "Glutes": "둔근",
+    "Hamstrings": "햄스트링",
+    "Lower Back": "허리",
+    "Neck": "목",
+    "Quadriceps": "대퇴사두근",
+    "Shoulders": "어깨",
+    "Tibialis": "전경골근",
+    "Trapezius": "승모근",
+    "Triceps": "삼두근"
+  },
+  "equipment": {
+    "Backpack": "백팩",
+    "Band": "저항 밴드",
+    "Barbell": "바벨",
+    "Battle Ropes": "배틀 로프",
+    "Bench": "벤치",
+    "Bicycle": "자전거",
+    "Bodyweight": "맨몸",
+    "Box": "박스",
+    "Cable Machine": "케이블 머신",
+    "Chair": "의자",
+    "Dip Bars": "딥 바",
+    "Dowel": "막대 봉",
+    "Dumbbell": "덤벨",
+    "Foam Roller": "폼롤러",
+    "Kettlebell": "케틀벨",
+    "Landmine": "랜드마인",
+    "Machine": "머신",
+    "Medicine Ball": "메디신볼",
+    "Pole": "지지봉",
+    "Pull-up Bar": "풀업 바",
+    "Sled": "슬레드",
+    "Slider": "슬라이더",
+    "Squat Rack": "스쿼트 랙",
+    "Stability Ball": "짐볼",
+    "Suspension Straps": "서스펜션 스트랩",
+    "Towel": "수건",
+    "Wall": "벽",
+    "Weight Plate": "중량 원판",
+    "Wrist Roller": "리스트 롤러"
+  },
+  "movementPatterns": {
+    "Cardio": "유산소",
+    "Carry": "중량 운반",
+    "Core": "코어",
+    "Hinge": "힌지",
+    "Hip Abduction": "고관절 외전",
+    "Isolation": "고립",
+    "Lunge": "런지",
+    "Mobility": "가동성",
+    "Plyometric": "플라이오메트릭",
+    "Pull": "당기기",
+    "Push": "밀기",
+    "Rotation": "회전",
+    "Squat": "스쿼트",
+    "Stretch": "스트레칭"
+  },
+  "difficulties": {
+    "beginner": "초급",
+    "intermediate": "중급",
+    "advanced": "고급"
+  },
+  "exercises": {
+    "2-to-1-landing": {
+      "name": "2대1 착지",
+      "description": "양발로 도약해 한발로 착지하며 대퇴사두근과 하체 충격 흡수력, 관절 안정성을 기르는 플라이오메트릭 운동입니다."
+    },
+    "90-90-hip-switches": {
+      "name": "90/90 힙 스위치",
+      "description": "앉은 자세에서 양쪽 고관절을 번갈아 내회전과 외회전하며 둔근과 내전근의 가동성을 높이는 맨몸 운동입니다."
+    },
+    "abdominals-stretch-variation-four": {
+      "name": "복부 스트레칭 (짐볼 변형)",
+      "description": "짐볼 위에 등을 대고 척추를 부드럽게 신전해 복부와 코어 전면의 긴장을 풀어주는 스트레칭입니다."
+    },
+    "abdominals-stretch-variation-one": {
+      "name": "복부 스트레칭 (코브라 변형)",
+      "description": "엎드린 자세에서 상체를 들어 올려 복근 전면과 척추 신전 가동성을 부드럽게 늘려주는 맨몸 운동입니다."
+    },
+    "abdominals-stretch-variation-three": {
+      "name": "복부 스트레칭 (스탠딩 측면 변형)",
+      "description": "선 자세에서 상체를 옆으로 기울여 복사근과 옆구리 코어 근육을 시원하게 늘려주는 맨몸 스트레칭입니다."
+    },
+    "abdominals-stretch-variation-two": {
+      "name": "복부 스트레칭 (스탠딩 오버헤드 변형)",
+      "description": "선 자세에서 팔을 머리 위로 뻗어 복부 전면과 상체 가동성을 부드럽게 열어주는 맨몸 운동입니다."
+    },
+    "adductor-groin-stretch": {
+      "name": "내전근 서혜부 스트레칭",
+      "description": "허벅지 안쪽 내전근과 서혜부, 햄스트링의 유연성을 높이고 고관절 긴장을 완화하는 맨몸 스트레칭입니다."
+    },
+    "alternating-hammer-curl": {
+      "name": "얼터네이팅 해머 컬",
+      "description": "덤벨을 뉴트럴 그립으로 잡고 양팔을 번갈아 굽혀 이두근과 전완근을 고립 단련하는 상체 운동입니다."
+    },
+    "anti-gravity-press": {
+      "name": "안티 그래비티 프레스",
+      "description": "인클라인 벤치에 엎드려 덤벨을 앞쪽으로 밀어 올리며 어깨와 삼두근, 등 상부를 단련하는 밀기 운동입니다."
+    },
+    "arc-trainer": {
+      "name": "아크 트레이너",
+      "description": "관절 충격이 적은 호 모양 궤적의 머신으로 대퇴사두근과 둔근, 하체 지구력을 기르는 유산소 운동입니다."
+    },
+    "archer-push-up": {
+      "name": "아처 푸시업",
+      "description": "한쪽 팔에 체중을 집중해 밀어 올리며 가슴, 어깨, 삼두근과 코어 근력을 강하게 기르는 고급 맨몸 운동입니다."
+    },
+    "arm-circles-front-back": {
+      "name": "암 서클 (앞뒤 회전)",
+      "description": "양팔을 앞뒤로 크게 돌리며 어깨 관절을 풀고 가동 범위를 넓혀주는 초급자용 맨몸 가동성 운동입니다."
+    },
+    "arnold-press": {
+      "name": "아놀드 프레스",
+      "description": "벤치에서 덤벨을 회전시키며 머리 위로 밀어 올려 전면과 측면 어깨, 삼두근을 고루 자극하는 프레스 운동입니다."
+    },
+    "assault-bike": {
+      "name": "어썰트 바이크",
+      "description": "팔과 다리의 공기 저항을 동시에 활용해 하체, 어깨, 코어와 심폐 지구력을 끌어올리는 전신 유산소 운동입니다."
+    },
+    "assisted-pistol-squat": {
+      "name": "어시스트 피스톨 스쿼트",
+      "description": "지지봉을 잡아 균형을 보조하며 한발로 앉았다 일어나는 대퇴사두근과 둔근 중심의 편측 스쿼트 운동입니다."
+    },
+    "b-stance-hip-thrust": {
+      "name": "비스탠스 힙 쓰러스트",
+      "description": "벤치에 등을 기대고 양발을 앞뒤로 배치해 한쪽 둔근과 햄스트링에 집중 자극을 주는 맨몸 힌지 운동입니다."
+    },
+    "back-extension": {
+      "name": "백 익스텐션",
+      "description": "벤치에서 상체를 숙였다 펴며 허리 척추기립근과 둔근, 햄스트링을 강화하는 맨몸 후면 사슬 운동입니다."
+    },
+    "backpack-curls": {
+      "name": "백팩 컬",
+      "description": "무게를 채운 백팩을 양손으로 들어 올리며 이두근과 전완근을 고립 자극하는 홈트레이닝 팔 운동입니다."
+    },
+    "backpack-row": {
+      "name": "백팩 로우",
+      "description": "상체를 숙인 자세에서 백팩을 몸쪽으로 당겨 등 근육과 이두근, 어깨 후면을 단련하는 당기기 운동입니다."
+    },
+    "backstroke-swim": {
+      "name": "배영 수영",
+      "description": "등을 대고 누워 양팔과 다리를 교차 추진하며 등, 어깨, 코어와 전신 심폐 지구력을 기르는 수중 유산소 운동입니다."
+    },
+    "band-assisted-pull-up": {
+      "name": "밴드 어시스트 풀업",
+      "description": "풀업 바에 저항 밴드를 걸어 체중 부담을 덜고 등, 이두근, 승모근을 단련하는 초급자용 당기기 운동입니다."
+    },
+    "band-curl": {
+      "name": "밴드 컬",
+      "description": "저항 밴드의 탄성을 이용해 팔꿈치를 굽히며 이두근을 집중 자극하는 초급자용 상체 고립 운동입니다."
+    },
+    "band-external-rotation": {
+      "name": "밴드 외회전",
+      "description": "저항 밴드를 바깥쪽으로 당기며 어깨 회전근개와 등 상부의 안정성을 강화하는 고립 재활 운동입니다."
+    },
+    "band-glute-bridge": {
+      "name": "밴드 글루트 브릿지",
+      "description": "저항 밴드의 장력을 더해 골반을 들어 올리며 둔근과 햄스트링, 코어를 단련하는 초급자용 힌지 운동입니다."
+    },
+    "band-good-morning": {
+      "name": "밴드 굿모닝",
+      "description": "저항 밴드를 걸고 고관절을 접었다 펴며 둔근, 햄스트링, 허리 근육을 강화하는 후면 사슬 힌지 운동입니다."
+    },
+    "band-high-face-pull": {
+      "name": "밴드 하이 페이스 풀",
+      "description": "높은 위치에 고정한 저항 밴드를 얼굴 쪽으로 당겨 후면 어깨와 승모근을 자극하는 당기기 운동입니다."
+    },
+    "band-hip-abduction": {
+      "name": "밴드 힙 어브덕션",
+      "description": "스쿼트 랙을 지지하며 저항 밴드에 맞서 다리를 옆으로 벌려 중둔근을 집중 단련하는 고관절 외전 운동입니다."
+    },
+    "band-internal-rotation-endurance-test": {
+      "name": "회전근개 내회전 지구력 테스트 (저항 밴드)",
+      "description": "저항 밴드로 어깨 내회전을 반복해 회전근개와 가슴, 등 주변의 근지구력을 점검하는 회전 평가 운동입니다."
+    },
+    "band-kneeling-pulldown": {
+      "name": "밴드 닐링 풀다운",
+      "description": "무릎을 꿇은 자세에서 위쪽의 저항 밴드를 아래로 당겨 광배근과 등, 이두근을 단련하는 당기기 운동입니다."
+    },
+    "band-lateral-raise": {
+      "name": "밴드 래터럴 레이즈",
+      "description": "저항 밴드를 밟고 팔을 양옆으로 들어 올려 측면 어깨를 집중 자극하는 초급자용 고립 운동입니다."
+    },
+    "band-leg-curl": {
+      "name": "밴드 레그 컬",
+      "description": "벤치에 엎드려 발목에 건 저항 밴드를 당겨 햄스트링과 종아리, 둔근을 집중 자극하는 하체 고립 운동입니다."
+    },
+    "band-overhead-press": {
+      "name": "밴드 오버헤드 프레스",
+      "description": "저항 밴드를 밟고 머리 위로 밀어 올려 어깨, 삼두근, 코어와 승모근을 강화하는 상체 밀기 운동입니다."
+    },
+    "band-pull-through": {
+      "name": "밴드 풀 스루",
+      "description": "다리 사이로 잡은 저항 밴드를 고관절 신전으로 당겨 둔근, 햄스트링, 허리를 강화하는 힌지 운동입니다."
+    },
+    "band-pullover": {
+      "name": "밴드 풀오버",
+      "description": "고정된 저항 밴드를 팔을 편 채 아래로 당겨 광배근과 등 근육을 집중 자극하는 초급자용 당기기 운동입니다."
+    },
+    "band-romanian-deadlift": {
+      "name": "밴드 루마니안 데드리프트",
+      "description": "저항 밴드의 장력을 이용해 고관절을 접었다 펴며 둔근, 햄스트링, 코어를 강화하는 힌지 운동입니다."
+    },
+    "band-row": {
+      "name": "밴드 로우",
+      "description": "고정된 저항 밴드를 몸통 쪽으로 당겨 등 근육과 이두근을 고루 단련하는 초급자용 수평 당기기 운동입니다."
+    },
+    "band-seated-pulldown": {
+      "name": "밴드 시티드 풀다운",
+      "description": "앉은 자세에서 저항 밴드를 위에서 아래로 당겨 등 근육과 이두근, 전완근을 자극하는 수직 당기기 운동입니다."
+    },
+    "band-shoulder-dislocates": {
+      "name": "밴드 숄더 디스로케이트",
+      "description": "저항 밴드를 넓게 잡고 머리 위 앞뒤로 넘기며 어깨와 가슴의 유연성을 높이는 가동성 운동입니다."
+    },
+    "band-shrug": {
+      "name": "밴드 슈러그",
+      "description": "저항 밴드를 밟고 어깨를 위로 으쓱여 상부 승모근을 집중적으로 자극하는 초급자용 고립 운동입니다."
+    },
+    "band-single-arm-lateral-raise": {
+      "name": "밴드 원암 래터럴 레이즈",
+      "description": "저항 밴드를 한 손으로 옆으로 들어 올려 편측 측면 어깨의 균형과 근력을 기르는 고립 운동입니다."
+    },
+    "band-squat": {
+      "name": "밴드 스쿼트",
+      "description": "저항 밴드를 밟고 어깨에 걸어 앉았다 일어나며 대퇴사두근, 둔근, 햄스트링을 단련하는 스쿼트 운동입니다."
+    },
+    "band-straight-arm-pulldown": {
+      "name": "밴드 스트레이트 암 풀다운",
+      "description": "팔을 곧게 편 채 저항 밴드를 아래로 당겨 광배근과 후면 어깨, 삼두근을 자극하는 당기기 운동입니다."
+    },
+    "band-tricep-kickbacks": {
+      "name": "밴드 트라이셉스 킥백",
+      "description": "상체를 숙이고 저항 밴드를 뒤로 밀어내며 삼두근을 집중 수축시키는 초급자용 팔 고립 운동입니다."
+    },
+    "band-wood-chopper": {
+      "name": "밴드 우드 찹",
+      "description": "저항 밴드를 대각선 궤적으로 당기며 몸통 회전력과 코어 복사근 근력을 강하게 기르는 회전 운동입니다."
+    },
+    "banded-ankle-dorsiflexion-mobilization": {
+      "name": "밴드 발목 배측굴곡 가동성 운동",
+      "description": "박스와 저항 밴드의 견인력을 활용해 발목 배측굴곡 가동 범위를 넓혀주는 초급자용 하체 가동성 운동입니다."
+    },
+    "banded-clamshell": {
+      "name": "밴드 클램쉘",
+      "description": "옆으로 누워 저항 밴드의 저항을 이겨내며 무릎을 벌려 둔근과 고관절 안정성을 기르는 외전 운동입니다."
+    },
+    "banded-eccentric-tibialis-raise": {
+      "name": "밴드 신장성 티비알리스 레이즈",
+      "description": "저항 밴드를 발등에 걸고 천천히 저항하며 발목을 조절해 전경골근을 강화하는 정강이 고립 운동입니다."
+    },
+    "banded-monster-walk": {
+      "name": "밴드 몬스터 워크",
+      "description": "다리에 저항 밴드를 감고 자세를 낮춰 이동하며 둔근과 하체 전반, 코어를 활성화하는 고관절 외전 운동입니다."
+    },
+    "barbell-banded-back-squat": {
+      "name": "바벨 밴드 백 스쿼트",
+      "description": "스쿼트 랙의 바벨에 저항 밴드를 추가해 상승 구간의 부하를 높여 대퇴사두근과 둔근을 단련하는 스쿼트입니다."
+    },
+    "barbell-behind-the-back-30-degree-shrug": {
+      "name": "바벨 비하인드 백 30도 슈러그",
+      "description": "바벨을 등 뒤로 잡고 약 30도 각도로 어깨를 끌어올려 승모근을 집중 자극하는 고립 운동입니다."
+    },
+    "barbell-bench-press": {
+      "name": "바벨 벤치 프레스",
+      "description": "플랫 벤치에서 바벨을 가슴 위로 밀어 올려 가슴 근육과 삼두근, 전면 어깨를 단련하는 대표적인 상체 밀기 운동입니다."
+    },
+    "barbell-bent-over-row": {
+      "name": "바벨 벤트오버 로우",
+      "description": "상체를 숙인 채 바벨을 복부 쪽으로 당겨 등 근육 전반과 이두근의 근력을 기르는 대표적인 당기기 운동입니다."
+    },
+    "barbell-bent-over-row-overhand": {
+      "name": "바벨 벤트오버 로우 (오버핸드 그립)",
+      "description": "바벨을 오버핸드 그립으로 잡고 상체를 숙여 당기며 등과 승모근, 후면 어깨를 집중 단련하는 당기기 운동입니다."
+    },
+    "barbell-box-squats": {
+      "name": "바벨 박스 스쿼트",
+      "description": "바벨을 메고 박스에 닿았다 폭발적으로 일어나며 대퇴사두근과 둔근, 후면 사슬 근력을 기르는 스쿼트 운동입니다."
+    },
+    "barbell-bulgarian-split-squat": {
+      "name": "바벨 불가리안 스플릿 스쿼트",
+      "description": "뒷발을 벤치에 올리고 바벨을 멘 채 한 다리로 앉았다 일어나는 고급 편측 대퇴사두근 및 둔근 운동입니다."
+    },
+    "barbell-clean-and-jerk": {
+      "name": "바벨 클린 앤 저크",
+      "description": "바벨을 어깨로 끌어올린 뒤 머리 위로 폭발적으로 밀어 올리는 전신 파워 및 역도 복합 운동입니다."
+    },
+    "barbell-clean-and-press": {
+      "name": "바벨 클린 앤 프레스",
+      "description": "바벨을 클린 동작으로 받아 머리 위로 밀어 올리며 하체, 어깨, 코어, 삼두근을 함께 단련하는 복합 운동입니다."
+    },
+    "barbell-close-grip-bench-press": {
+      "name": "바벨 클로즈 그립 벤치 프레스",
+      "description": "벤치에서 바벨을 좁게 잡고 밀어 올려 삼두근과 안쪽 가슴 근력을 집중적으로 키우는 밀기 운동입니다."
+    },
+    "barbell-curl": {
+      "name": "바벨 컬",
+      "description": "선 자세에서 바벨을 양손으로 들어 올려 이두근과 전완근의 근력과 근비대를 돕는 대표적인 팔 고립 운동입니다."
+    },
+    "barbell-deadlift": {
+      "name": "바벨 데드리프트",
+      "description": "바닥의 바벨을 고관절 신전으로 들어 올리며 둔근, 햄스트링, 허리와 전신 근력을 기르는 핵심 힌지 운동입니다."
+    },
+    "barbell-drag-curl": {
+      "name": "바벨 드래그 컬",
+      "description": "바벨을 몸통 가까이 끌어올리며 어깨 개입을 줄이고 이두근 장두를 집중 자극하는 팔 고립 운동입니다."
+    },
+    "barbell-floor-press": {
+      "name": "바벨 플로어 프레스",
+      "description": "바닥에 누워 제한된 가동 범위로 바벨을 밀어 올려 가슴과 삼두근의 락아웃 파워를 강화하는 밀기 운동입니다."
+    },
+    "barbell-forward-lunges": {
+      "name": "바벨 포워드 런지",
+      "description": "바벨을 등 상단에 얹고 앞으로 번갈아 내디뎌 대퇴사두근과 둔근, 햄스트링을 단련하는 하체 런지 운동입니다."
+    },
+    "barbell-front-rack-step-up-knee-drive": {
+      "name": "바벨 프론트 랙 스텝 업 니 드라이브",
+      "description": "바벨을 프론트 랙 자세로 잡고 박스에 오르며 무릎을 끌어올려 대퇴사두근과 둔근을 강화하는 런지 운동입니다."
+    },
+    "barbell-front-raise": {
+      "name": "바벨 프론트 레이즈",
+      "description": "바벨을 허벅지 앞에서 어깨 높이까지 들어 올려 전면 어깨와 상부 가슴, 승모근을 자극하는 고립 운동입니다."
+    },
+    "barbell-glute-bridge": {
+      "name": "바벨 글루트 브릿지",
+      "description": "바닥에 누워 골반 위에 바벨을 올리고 엉덩이를 들어 올려 둔근과 햄스트링을 집중 강화하는 힌지 운동입니다."
+    },
+    "barbell-hack-squat": {
+      "name": "바벨 핵 스쿼트",
+      "description": "바벨을 다리 뒤쪽에 두고 들어 올리며 대퇴사두근과 둔근, 하체 전면 근력을 집중 단련하는 스쿼트 운동입니다."
+    },
+    "barbell-high-incline-bench-press": {
+      "name": "바벨 하이 인클라인 벤치 프레스",
+      "description": "각도를 높인 인클라인 벤치에서 바벨을 밀어 올려 상부 가슴, 전면 어깨, 삼두근을 집중 자극하는 밀기 운동입니다."
+    },
+    "barbell-hip-thrust": {
+      "name": "바벨 힙 쓰러스트",
+      "description": "벤치에 등을 기대고 골반에 바벨을 얹어 밀어 올리며 둔근의 최대 근력과 근비대를 기르는 핵심 힌지 운동입니다."
+    },
+    "barbell-incline-bench-press": {
+      "name": "바벨 인클라인 벤치 프레스",
+      "description": "경사진 인클라인 벤치에서 바벨을 밀어 올려 상부 가슴과 전면 어깨, 삼두근을 균형 있게 단련하는 밀기 운동입니다."
+    },
+    "barbell-landmine-row": {
+      "name": "바벨 랜드마인 로우",
+      "description": "랜드마인에 고정한 바벨을 양손으로 당겨 등 근육과 이두근, 승모근, 코어를 안정적으로 단련하는 당기기 운동입니다."
+    },
+    "barbell-lunge": {
+      "name": "바벨 런지",
+      "description": "바벨을 어깨 뒤에 얹고 앞뒤로 보폭을 벌려 앉았다 일어나며 대퇴사두근과 둔근을 강화하는 하체 운동입니다."
+    },
+    "barbell-muscle-snatch": {
+      "name": "바벨 머슬 스내치",
+      "description": "하체 반동 없이 바벨을 머리 위로 단번에 끌어올리며 어깨, 둔근, 대퇴사두근의 당기기 파워를 기르는 역도 운동입니다."
+    },
+    "barbell-overhead-press": {
+      "name": "바벨 오버헤드 프레스",
+      "description": "선 자세에서 바벨을 머리 위로 수직 밀어 올려 어깨 전반과 삼두근 근력을 키우는 대표적인 상체 밀기 운동입니다."
+    },
+    "barbell-power-snatch": {
+      "name": "바벨 파워 스내치",
+      "description": "바닥의 바벨을 폭발적인 고관절 신전으로 머리 위에서 받아내는 둔근, 하체, 어깨 중심의 역도 당기기 운동입니다."
+    },
+    "barbell-pullover": {
+      "name": "바벨 풀오버",
+      "description": "벤치에 누워 바벨을 머리 뒤에서 가슴 위로 끌어당겨 광배근과 가슴, 흉곽 가동성을 함께 자극하는 당기기 운동입니다."
+    },
+    "barbell-rack-pull": {
+      "name": "바벨 랙 풀",
+      "description": "스쿼트 랙 위 높은 위치에서 바벨을 들어 올려 승모근, 등, 둔근과 데드리프트 상단 근력을 강화하는 힌지 운동입니다."
+    },
+    "barbell-rear-delt-row": {
+      "name": "바벨 리어 델트 로우",
+      "description": "상체를 숙이고 바벨을 가슴 상단 쪽으로 넓게 당겨 후면 어깨와 승모근, 등 상부를 집중 자극하는 당기기 운동입니다."
+    },
+    "barbell-reverse-lunge": {
+      "name": "바벨 리버스 런지",
+      "description": "바벨을 메고 한 발을 뒤로 빼며 앉았다 일어나 대퇴사두근과 둔근, 하체 안정성을 기르는 런지 운동입니다."
+    },
+    "barbell-romanian-deadlift": {
+      "name": "바벨 루마니안 데드리프트",
+      "description": "무릎을 살짝 굽힌 채 바벨을 따라 고관절을 접었다 펴며 햄스트링과 둔근을 강하게 자극하는 힌지 운동입니다."
+    },
+    "barbell-shrug": {
+      "name": "바벨 슈러그",
+      "description": "바벨을 허벅지 앞에 잡고 어깨를 수직으로 끌어올려 상부 승모근의 두께와 근력을 키우는 고립 운동입니다."
+    },
+    "barbell-skullcrusher": {
+      "name": "바벨 스컬크러셔",
+      "description": "벤치에 누워 바벨을 이마 쪽으로 내렸다 밀어 올리며 삼두근을 집중적으로 자극하는 팔 고립 운동입니다."
+    },
+    "barbell-snatch": {
+      "name": "바벨 스내치",
+      "description": "바닥의 바벨을 한 번의 폭발적인 동작으로 머리 위 풀 스쿼트 자세로 받아내는 고급 역도 전신 당기기 운동입니다."
+    },
+    "barbell-spinal-jefferson-curl": {
+      "name": "바벨 제퍼슨 컬",
+      "description": "가벼운 바벨을 들고 척추를 분절하며 숙였다 펴서 허리와 햄스트링, 둔근의 유연성과 근력을 기르는 스트레칭입니다."
+    },
+    "barbell-split-squat": {
+      "name": "바벨 스플릿 스쿼트",
+      "description": "바벨을 메고 앞뒤 보폭을 고정한 채 앉았다 일어나며 둔근과 대퇴사두근을 균형 있게 단련하는 하체 운동입니다."
+    },
+    "barbell-squat": {
+      "name": "바벨 스쿼트",
+      "description": "바벨을 등 상단에 얹고 앉았다 일어나며 대퇴사두근, 둔근, 햄스트링 등 하체 전반을 강화하는 핵심 복합 운동입니다."
+    },
+    "barbell-step-up-knee-drive": {
+      "name": "바벨 스텝 업 니 드라이브",
+      "description": "바벨을 메고 박스에 올라 반대쪽 무릎을 힘차게 들어 올려 대퇴사두근과 둔근의 편측 파워를 기르는 런지 운동입니다."
+    },
+    "barbell-stiff-leg-deadlifts": {
+      "name": "바벨 스티프 레그 데드리프트",
+      "description": "다리를 거의 편 상태로 바벨을 들어 올리며 햄스트링과 둔근, 허리에 깊은 신장 자극을 주는 힌지 운동입니다."
+    },
+    "barbell-thruster": {
+      "name": "바벨 쓰러스터",
+      "description": "프론트 스쿼트에서 일어나는 추진력으로 바벨을 머리 위까지 밀어 올리는 하체, 둔근, 어깨 복합 전신 운동입니다."
+    },
+    "barbell-upright-row": {
+      "name": "바벨 업라이트 로우",
+      "description": "바벨을 몸 앞을 따라 가슴 상단까지 수직으로 끌어올려 측면 어깨와 승모근을 단련하는 당기기 운동입니다."
+    },
+    "barbell-walking-lunge": {
+      "name": "바벨 워킹 런지",
+      "description": "바벨을 등 뒤에 메고 앞으로 걸으며 런지를 연속 수행해 대퇴사두근, 둔근, 하체 지구력을 기르는 고급 런지입니다."
+    },
+    "barbell-wrist-curl": {
+      "name": "바벨 리스트 컬",
+      "description": "벤치에 팔뚝을 지지하고 손목을 굽혀 바벨을 말아 올리며 전완근 굴곡근을 집중 단련하는 고립 운동입니다."
+    },
+    "battle-ropes": {
+      "name": "배틀 로프",
+      "description": "굵은 로프를 양팔로 힘차게 흔들어 어깨와 코어, 전완근 근지구력과 심폐 능력을 동시에 끌어올리는 유산소 운동입니다."
+    },
+    "bayesian-curl": {
+      "name": "베이지안 컬",
+      "description": "케이블을 등 뒤에서 앞으로 당겨 올려 신장 구간에서 이두근과 전완근에 지속적인 장력을 주는 고립 운동입니다."
+    },
+    "bear-crawl": {
+      "name": "베어 크롤",
+      "description": "손과 발로 바닥을 지지한 채 무릎을 띄우고 기어 이동하며 코어, 어깨, 하체 협응력을 기르는 맨몸 운동입니다."
+    },
+    "behind-the-neck-press": {
+      "name": "비하인드 넥 프레스",
+      "description": "바벨을 목 뒤에서 머리 위로 밀어 올려 측면과 전면 어깨, 삼두근, 승모근을 강하게 단련하는 고급 밀기 운동입니다."
+    },
+    "belt-squat": {
+      "name": "벨트 스쿼트",
+      "description": "허리 벨트에 하중을 걸어 척추 부담 없이 대퇴사두근과 둔근, 하체 근력을 집중적으로 기르는 머신 스쿼트입니다."
+    },
+    "bench-dips": {
+      "name": "벤치 딥스",
+      "description": "등 뒤 벤치에 양손을 짚고 체중을 내렸다 밀어 올리며 삼두근을 집중 자극하는 초급자용 맨몸 밀기 운동입니다."
+    },
+    "bench-dragon-flag": {
+      "name": "드래곤 플래그 (벤치 고정)",
+      "description": "벤치 상단을 양손으로 단단히 잡고 몸통을 일자로 유지한 채 오르내리며 코어와 등을 강하게 단련하는 고급 운동입니다."
+    },
+    "bent-knee-soleus-raise": {
+      "name": "벤트 니 솔레우스 레이즈",
+      "description": "박스 위에서 무릎을 굽힌 상태로 뒤꿈치를 들어 올려 종아리 깊숙한 가자미근을 집중 단련하는 고립 운동입니다."
+    },
+    "bicycle-crunches": {
+      "name": "바이시클 크런치",
+      "description": "누워서 다리를 교차하고 상체를 비틀며 복직근과 복사근 등 코어 전반을 고루 자극하는 맨몸 회전 운동입니다."
+    },
+    "bird-dog": {
+      "name": "버드독",
+      "description": "네발기기 자세에서 반대쪽 팔과 다리를 번갈아 뻗어 코어와 허리 안정성, 둔근 활성화를 돕는 초급 맨몸 운동입니다."
+    },
+    "body-saw": {
+      "name": "바디 쏘우",
+      "description": "발끝에 슬라이더를 대고 플랭크 자세에서 몸을 앞뒤로 밀며 코어와 어깨 버티기 근력을 극대화하는 고급 운동입니다."
+    },
+    "bodyweight-alternating-lateral-lunge": {
+      "name": "맨몸 얼터네이팅 사이드 런지",
+      "description": "양옆으로 번갈아 크게 내디뎌 앉았다 일어나며 둔근과 대퇴사두근, 좌우 하체 가동성을 기르는 맨몸 런지입니다."
+    },
+    "bodyweight-alternating-reverse-lunges": {
+      "name": "맨몸 얼터네이팅 리버스 런지",
+      "description": "양발을 번갈아 뒤로 빼며 앉았다 일어나 둔근과 대퇴사두근의 균형과 근지구력을 키우는 맨몸 런지 운동입니다."
+    },
+    "bodyweight-box-squat": {
+      "name": "맨몸 박스 스쿼트",
+      "description": "뒤쪽 박스에 엉덩이를 가볍게 터치하고 일어나며 둔근과 대퇴사두근, 스쿼트 깊이를 익히는 초급 맨몸 운동입니다."
+    },
+    "bodyweight-deadlift": {
+      "name": "맨몸 데드리프트",
+      "description": "장비 없이 고관절 힌지 패턴을 반복해 둔근, 햄스트링, 허리 후면 사슬의 움직임을 익히는 초급 힌지 운동입니다."
+    },
+    "bodyweight-deficit-reverse-lunge": {
+      "name": "맨몸 데피싯 리버스 런지",
+      "description": "박스 위에서 뒷발을 아래로 내려 가동 범위를 넓혀 둔근과 대퇴사두근, 햄스트링을 깊게 자극하는 런지입니다."
+    },
+    "bodyweight-donkey-calf-raise": {
+      "name": "맨몸 동키 카프 레이즈",
+      "description": "벤치에 상체를 기대고 박스 위에서 뒤꿈치를 들어 올려 종아리 근육을 크게 신장 및 수축하는 고립 운동입니다."
+    },
+    "bodyweight-elevated-push-up": {
+      "name": "맨몸 엘리베이티드 푸시업",
+      "description": "박스 위에 발을 올리고 푸시업을 수행해 상부 가슴과 삼두근의 자극 강도를 높이는 중급 맨몸 밀기 운동입니다."
+    },
+    "bodyweight-hip-abduction": {
+      "name": "맨몸 힙 어브덕션",
+      "description": "장비 없이 다리를 옆으로 들어 올려 둔근 측면과 고관절 외전 근력을 집중적으로 강화하는 초급 맨몸 운동입니다."
+    },
+    "bodyweight-knee-push-ups": {
+      "name": "맨몸 니 푸시업",
+      "description": "무릎을 바닥에 대고 체중 부하를 낮춰 가슴과 삼두근의 기초 밀기 근력을 기르는 초급자용 맨몸 운동입니다."
+    },
+    "bodyweight-reverse-lunge": {
+      "name": "맨몸 리버스 런지",
+      "description": "한 발을 뒤로 빼며 무릎 부담을 줄이고 둔근과 대퇴사두근, 햄스트링을 안정적으로 단련하는 초급 런지입니다."
+    },
+    "bodyweight-russian-twist": {
+      "name": "맨몸 러시안 트위스트",
+      "description": "앉아서 상체를 약간 뒤로 기울인 채 좌우로 회전하며 복사근과 코어 전반을 단련하는 초급 맨몸 회전 운동입니다."
+    },
+    "bodyweight-spinal-jefferson-curl": {
+      "name": "맨몸 제퍼슨 컬",
+      "description": "체중만으로 척추를 천천히 말았다 펴며 허리와 후면 사슬의 분절 유연성을 기르는 초급자용 스트레칭입니다."
+    },
+    "bodyweight-squat": {
+      "name": "맨몸 스쿼트",
+      "description": "별도 장비 없이 앉았다 일어나며 둔근과 대퇴사두근 등 하체 기초 근력을 다지는 대표적인 초급 스쿼트 운동입니다."
+    },
+    "bodyweight-squat-to-stand": {
+      "name": "맨몸 스쿼트 투 스탠드",
+      "description": "발끝을 잡고 쪼그려 앉았다 엉덩이를 들어 올리며 햄스트링, 둔근, 내전근을 풀어주는 하체 가동성 운동입니다."
+    },
+    "bodyweight-step-up": {
+      "name": "맨몸 스텝 업",
+      "description": "박스에 한 발씩 번갈아 오르내리며 대퇴사두근, 둔근, 종아리와 편측 하체 근력을 키우는 초급 런지 운동입니다."
+    },
+    "bounds": {
+      "name": "바운드",
+      "description": "한 발씩 힘차게 차고 앞으로 길게 도약하며 대퇴사두근, 둔근, 햄스트링의 폭발력을 기르는 플라이오메트릭 운동입니다."
+    },
+    "box-jump": {
+      "name": "박스 점프",
+      "description": "양발로 박스에 힘차게 뛰어 올라 둔근, 대퇴사두근, 햄스트링의 하체 순발력과 탄력을 기르는 플라이오메트릭 운동입니다."
+    },
+    "bradford-press": {
+      "name": "브래드포드 프레스",
+      "description": "바벨을 머리 앞뒤로 번갈아 넘기며 지속적인 긴장으로 어깨와 삼두근, 승모근을 단련하는 상체 밀기 운동입니다."
+    },
+    "breaststroke-swim": {
+      "name": "평영 수영",
+      "description": "양팔을 벌려 모으고 개구리 발차기로 나아가며 등, 가슴, 내전근과 심폐 지구력을 기르는 수중 유산소 운동입니다."
+    },
+    "broad-jump": {
+      "name": "브로드 점프",
+      "description": "제자리에서 양발로 앞을 향해 최대한 멀리 뛰며 대퇴사두근, 둔근, 코어의 수평 폭발력을 기르는 플라이오메트릭 운동입니다."
+    },
+    "broomstick-pass-throughs": {
+      "name": "막대 봉 패스 스루",
+      "description": "막대 봉을 넓게 잡고 머리 위 앞뒤로 넘기며 어깨 관절과 가슴 앞쪽의 가동 범위를 넓혀주는 초급 가동성 운동입니다."
+    },
+    "bulgarian-split-squat": {
+      "name": "불가리안 스플릿 스쿼트",
+      "description": "뒷발을 벤치에 올리고 맨몸으로 앉았다 일어나며 둔근, 대퇴사두근, 하체 균형감을 기르는 편측 런지 운동입니다."
+    },
+    "burpee": {
+      "name": "버피",
+      "description": "스쿼트, 플랭크, 점프를 하나로 연결해 코어와 가슴, 하체 근지구력과 심폐 능력을 강하게 높이는 맨몸 유산소 운동입니다."
+    },
+    "butterfly-swim": {
+      "name": "접영 수영",
+      "description": "양팔 동시 스트로크와 돌핀 킥으로 추진하며 등, 가슴, 어깨, 코어와 고강도 심폐 지구력을 기르는 고급 수영 운동입니다."
+    },
+    "cable-30-degree-shrug": {
+      "name": "케이블 30도 슈러그",
+      "description": "낮은 케이블의 사선 장력을 이용해 어깨를 약 30도 각도로 끌어올리며 승모근을 집중 자극하는 고립 운동입니다."
+    },
+    "cable-bar-curl": {
+      "name": "케이블 바 컬",
+      "description": "케이블 머신의 스트레이트 바를 이용해 전 가동 범위에서 일정한 장력으로 이두근을 단련하는 팔 고립 운동입니다."
+    },
+    "cable-bar-face-pull": {
+      "name": "케이블 바 페이스 풀",
+      "description": "케이블 바를 얼굴 높이로 당겨 후면 어깨와 등 상부의 근력과 어깨 안정성을 기르는 당기기 운동입니다."
+    },
+    "cable-bar-pushdown": {
+      "name": "케이블 바 푸시다운",
+      "description": "케이블 머신의 바를 아래로 밀어내며 삼두근의 근력과 선명도를 집중적으로 높이는 초급 팔 고립 운동입니다."
+    },
+    "cable-bar-reverse-grip-curl": {
+      "name": "케이블 바 리버스 그립 컬",
+      "description": "케이블 바를 오버핸드 그립으로 잡고 말아 올려 전완근 상부와 이두근을 함께 강화하는 고립 당기기 운동입니다."
+    },
+    "cable-bench-chest-fly": {
+      "name": "케이블 벤치 체스트 플라이",
+      "description": "벤치에 누워 양쪽 케이블을 가슴 앞으로 모아 가슴 근육에 지속적인 수축 자극을 주는 고립 운동입니다."
+    },
+    "cable-bench-press": {
+      "name": "케이블 벤치 프레스",
+      "description": "케이블 머신의 일정한 저항을 활용해 가슴 앞으로 밀어내며 가슴과 삼두근을 안정적으로 단련하는 밀기 운동입니다."
+    },
+    "cable-bench-straight-leg-kickback": {
+      "name": "케이블 벤치 스트레이트 레그 킥백",
+      "description": "벤치에 기대어 다리를 곧게 편 채 케이블을 뒤로 차 올려 둔근과 햄스트링을 집중 자극하는 하체 고립 운동입니다."
+    },
+    "cable-chest-press": {
+      "name": "케이블 체스트 프레스",
+      "description": "서서 양쪽 케이블을 앞으로 밀어내며 가슴, 어깨, 삼두근을 일정한 장력으로 단련하는 초급 상체 밀기 운동입니다."
+    },
+    "cable-chop": {
+      "name": "케이블 찹",
+      "description": "케이블을 대각선 아래로 당겨 내리며 몸통 회전 근력과 코어 복사근을 강화하는 중급 회전 운동입니다."
+    },
+    "cable-crossover-rear-delt-fly": {
+      "name": "케이블 크로스오버 리어 델트 플라이",
+      "description": "어깨 높이의 케이블을 교차해 잡아 양옆으로 벌리며 후면 어깨와 승모근을 집중 자극하는 고립 운동입니다."
+    },
+    "cable-decline-bench-press": {
+      "name": "시티드 케이블 디클라인 프레스",
+      "description": "벤치에 앉아 높은 케이블을 아래 사선 방향으로 밀어내며 하부 가슴과 삼두근을 단련하는 밀기 운동입니다."
+    },
+    "cable-external-rotation": {
+      "name": "케이블 외회전",
+      "description": "케이블 머신의 수평 저항에 맞서 팔을 바깥쪽으로 회전해 어깨 회전근개 안정성을 높이는 고립 운동입니다."
+    },
+    "cable-front-raise": {
+      "name": "케이블 프론트 레이즈",
+      "description": "낮은 케이블을 앞쪽으로 들어 올려 전면 어깨와 승모근, 코어에 일정한 저항을 전달하는 고립 운동입니다."
+    },
+    "cable-high-to-low-fly": {
+      "name": "케이블 하이 투 로우 플라이",
+      "description": "높은 위치의 케이블을 아래쪽 중앙으로 모아 하부 가슴과 전면 어깨를 집중 수축하는 고립 밀기 운동입니다."
+    },
+    "cable-hip-abduction": {
+      "name": "케이블 힙 어브덕션",
+      "description": "발목 스트랩에 케이블을 연결해 다리를 옆으로 벌리며 둔근 측면과 고관절 안정성을 기르는 외전 고립 운동입니다."
+    },
+    "cable-incline-bench-press": {
+      "name": "케이블 인클라인 벤치 프레스",
+      "description": "인클라인 벤치에서 케이블을 위로 밀어 올려 상부 가슴, 삼두근, 어깨를 일정한 장력으로 단련하는 밀기 운동입니다."
+    },
+    "cable-kickback": {
+      "name": "케이블 킥백",
+      "description": "서서 발목에 연결한 케이블을 뒤로 차 올리며 둔근과 햄스트링을 집중적으로 고립 자극하는 하체 운동입니다."
+    },
+    "cable-low-single-arm-lateral-raise": {
+      "name": "케이블 로우 원암 래터럴 레이즈",
+      "description": "낮은 케이블을 한 손으로 옆으로 들어 올려 측면 어깨에 전 구간 일정한 장력을 주는 고립 운동입니다."
+    },
+    "cable-low-to-high-fly": {
+      "name": "케이블 로우 투 하이 플라이",
+      "description": "낮은 위치의 케이블을 위쪽 중앙으로 끌어올려 상부 가슴과 전면 어깨를 집중 수축하는 고립 밀기 운동입니다."
+    },
+    "cable-overhead-press": {
+      "name": "케이블 오버헤드 프레스",
+      "description": "케이블 머신으로 양손을 머리 위로 밀어 올려 어깨와 삼두근에 부드럽고 일정한 저항을 주는 밀기 운동입니다."
+    },
+    "cable-overhead-straight-bar-extensions": {
+      "name": "케이블 오버헤드 스트레이트 바 익스텐션",
+      "description": "케이블 스트레이트 바를 머리 위에서 앞으로 펴며 삼두근 장두를 깊게 신장 및 수축하는 팔 고립 운동입니다."
+    },
+    "cable-overhead-tricep-press": {
+      "name": "케이블 오버헤드 트라이셉스 프레스",
+      "description": "케이블 저항을 머리 위에서 전방으로 밀어내며 삼두근의 근력과 근비대를 집중 단련하는 팔 고립 운동입니다."
+    },
+    "cable-pallof-press": {
+      "name": "케이블 팔로프 프레스",
+      "description": "측면 케이블의 회전력을 버티며 가슴 앞으로 밀어내 코어의 항회전 안정성을 기르는 핵심 코어 운동입니다."
+    },
+    "cable-pec-fly": {
+      "name": "케이블 펙 플라이",
+      "description": "서서 양쪽 케이블을 가슴 높이에서 모아 대흉근 중앙과 전면 어깨를 집중 자극하는 고립 운동입니다."
+    },
+    "cable-pull-through": {
+      "name": "케이블 풀 스루",
+      "description": "다리 사이로 잡은 케이블 로프를 고관절 신전으로 당겨 둔근, 햄스트링, 허리를 강화하는 힌지 운동입니다."
+    },
+    "cable-rope-hammer-curl": {
+      "name": "케이블 로프 해머 컬",
+      "description": "케이블 로프를 뉴트럴 그립으로 잡고 말아 올려 이두근과 상완요골근, 전완근을 집중 단련하는 고립 운동입니다."
+    },
+    "cable-rope-kneeling-face-pull": {
+      "name": "케이블 로프 닐링 페이스 풀",
+      "description": "무릎을 꿇고 케이블 로프를 얼굴 쪽으로 당겨 하체 반동을 줄이고 후면 어깨와 승모근을 자극하는 당기기 운동입니다."
+    },
+    "cable-rope-overhead-tricep-extension": {
+      "name": "케이블 로프 오버헤드 트라이셉스 익스텐션",
+      "description": "케이블 로프를 머리 위로 넘겨 팔꿈치를 펴며 삼두근 장두와 코어 안정성을 함께 기르는 팔 고립 운동입니다."
+    },
+    "cable-rope-pullover": {
+      "name": "케이블 로프 풀오버",
+      "description": "팔을 곧게 편 채 케이블 로프를 허벅지 쪽으로 끌어내려 광배근과 등 근육, 코어를 자극하는 당기기 운동입니다."
+    },
+    "cable-rope-pushdown": {
+      "name": "케이블 로프 푸시다운",
+      "description": "케이블 로프를 아래로 밀며 끝에서 양옆으로 벌려 삼두근을 강하게 수축시키는 대표적인 팔 고립 운동입니다."
+    },
+    "cable-rope-upright-row": {
+      "name": "케이블 로프 업라이트 로우",
+      "description": "낮은 케이블 로프를 턱 아래까지 수직으로 끌어올려 어깨와 승모근, 이두근을 부드럽게 자극하는 당기기 운동입니다."
+    },
+    "cable-row-bar-standing-row": {
+      "name": "케이블 로우 바 스탠딩 로우",
+      "description": "선 자세에서 케이블 바를 복부 쪽으로 당겨 등 근육 전반과 이두근을 단련하는 수평 당기기 운동입니다."
+    },
+    "cable-seated-rope-face-pull": {
+      "name": "케이블 시티드 로프 페이스 풀",
+      "description": "앉아서 케이블 로프를 얼굴 방향으로 당겨 안정적으로 후면 어깨와 승모근을 자극하는 당기기 운동입니다."
+    },
+    "cable-seated-single-arm-row": {
+      "name": "시티드 원암 케이블 로우",
+      "description": "앉아서 한 손씩 케이블을 당겨 등과 승모근, 이두근의 좌우 균형을 맞추며 집중 자극하는 당기기 운동입니다."
+    },
+    "cable-side-bend": {
+      "name": "케이블 사이드 벤드",
+      "description": "한 손에 낮은 케이블을 잡고 반대쪽으로 상체를 굽혀 옆구리 복사근과 코어 측면을 강화하는 코어 운동입니다."
+    },
+    "cable-single-arm-high-row-bench-supported": {
+      "name": "체스트 서포트 시티드 원암 하이 케이블 로우",
+      "description": "벤치에 가슴을 기대고 높은 케이블을 한 손으로 당겨 등 상부와 후면 어깨, 승모근을 고립 자극하는 당기기 운동입니다."
+    },
+    "cable-single-arm-neutral-grip-row": {
+      "name": "케이블 원암 뉴트럴 그립 로우",
+      "description": "케이블 핸들을 뉴트럴 그립으로 한 손씩 당겨 광배근과 등 중앙, 이두근을 안정적으로 단련하는 당기기 운동입니다."
+    },
+    "cable-single-arm-rear-delt-row": {
+      "name": "케이블 원암 리어 델트 로우",
+      "description": "한 손으로 케이블을 팔꿈치를 벌려 당겨 후면 어깨와 승모근, 등 상부를 집중 자극하는 편측 당기기 운동입니다."
+    },
+    "cable-single-arm-rope-pushdown": {
+      "name": "케이블 원암 로프 푸시다운",
+      "description": "케이블 로프를 한 손으로 아래로 밀어내며 양팔 삼두근의 근력 불균형을 교정하는 편측 팔 고립 운동입니다."
+    },
+    "cable-single-arm-underhand-grip-row": {
+      "name": "케이블 원암 언더핸드 그립 로우",
+      "description": "손바닥이 위를 향하게 케이블을 한 손씩 당겨 하부 광배근과 등, 이두근을 깊게 자극하는 당기기 운동입니다."
+    },
+    "cable-single-leg-laying-leg-curl": {
+      "name": "머신 원레그 라잉 레그 컬",
+      "description": "머신에 엎드려 한 다리씩 번갈아 패드를 당겨 햄스트링과 종아리의 좌우 근력 균형을 키우는 하체 고립 운동입니다."
+    },
+    "cable-standing-low-to-high-wood-chopper": {
+      "name": "케이블 스탠딩 로우 투 하이 우드 찹",
+      "description": "선 자세에서 낮은 케이블을 대각선 위로 끌어올리며 복사근과 코어 회전 파워를 강화하는 회전 운동입니다."
+    },
+    "cable-standing-single-arm-chest-press": {
+      "name": "케이블 스탠딩 원암 체스트 프레스",
+      "description": "서서 한 손으로 케이블을 앞으로 밀어내며 가슴, 어깨, 삼두근과 코어 안정성을 동시에 기르는 밀기 운동입니다."
+    },
+    "cable-supinating-row": {
+      "name": "케이블 수피네이팅 로우",
+      "description": "케이블을 당기며 손목을 바깥으로 회전해 등 근육과 후면 어깨, 이두근 수축을 극대화하는 당기기 운동입니다."
+    },
+    "cable-tricep-kickback": {
+      "name": "케이블 트라이셉스 킥백",
+      "description": "상체를 숙이고 케이블을 뒤로 곧게 밀어내며 전 구간 일정한 저항으로 삼두근을 집중 자극하는 고립 운동입니다."
+    },
+    "cable-upright-row": {
+      "name": "케이블 업라이트 로우",
+      "description": "낮은 케이블을 몸 앞을 따라 수직으로 끌어올려 측면 어깨와 승모근, 이두근을 자극하는 당기기 운동입니다."
+    },
+    "cable-wood-chopper": {
+      "name": "케이블 우드 찹",
+      "description": "케이블 머신의 저항을 대각선으로 가로질러 당기며 복사근과 코어 회전 근력을 기르는 초급 회전 운동입니다."
+    },
+    "cable-wrist-curl": {
+      "name": "케이블 리스트 컬",
+      "description": "케이블 머신의 일정한 장력에 맞서 손목을 말아 올리며 전완근 굴곡근을 집중 단련하는 고립 운동입니다."
+    },
+    "calf-raise-seated": {
+      "name": "머신 시티드 카프 레이즈",
+      "description": "머신에 앉아 무릎을 굽힌 상태로 뒤꿈치를 들어 올려 종아리 가자미근을 집중 단련하는 하체 고립 운동입니다."
+    },
+    "captains-chair-knee-raise": {
+      "name": "캡틴스 체어 니 레이즈",
+      "description": "딥 바 팔걸이에 상체를 지지하고 무릎을 가슴 쪽으로 끌어올려 하복부와 코어를 집중 단련하는 운동입니다."
+    },
+    "cat-camel": {
+      "name": "캣 카멜 스트레칭",
+      "description": "네발기기 자세에서 척추를 둥글게 말았다 오목하게 펴며 허리와 코어, 척추 분절 가동성을 높이는 맨몸 운동입니다."
+    },
+    "chest-supported-dumbbell-row": {
+      "name": "체스트 서포트 덤벨 로우",
+      "description": "인클라인 벤치에 가슴을 대고 덤벨을 당겨 허리 부담 없이 등과 승모근, 후면 어깨를 집중 단련하는 운동입니다."
+    },
+    "chest-supported-t-bar-row": {
+      "name": "체스트 서포트 티바 로우",
+      "description": "패드에 가슴을 기대고 티바 머신을 당겨 반동을 줄이고 등 중앙과 승모근을 강하게 자극하는 당기기 운동입니다."
+    },
+    "chin-ups": {
+      "name": "친업",
+      "description": "풀업 바를 언더핸드 그립으로 잡고 몸을 끌어올려 광배근과 등 근육, 이두근을 강하게 단련하는 맨몸 당기기 운동입니다."
+    },
+    "close-grip-barbell-curl": {
+      "name": "클로즈 그립 바벨 컬",
+      "description": "바벨을 어깨보다 좁게 잡고 말아 올려 이두근 장두와 전완근을 집중적으로 자극하는 팔 고립 운동입니다."
+    },
+    "close-grip-incline-push-up": {
+      "name": "클로즈 그립 인클라인 푸시업",
+      "description": "벤치에 두 손을 좁게 짚고 푸시업을 수행해 가슴 안쪽, 삼두근, 전면 어깨를 부담 없이 단련하는 초급 밀기 운동입니다."
+    },
+    "controlled-forearm-pronation-supination": {
+      "name": "덤벨 전완 회내 및 회외 운동",
+      "description": "덤벨을 쥐고 전완을 천천히 안팎으로 회전시키며 전완근 회전 근력과 손목 안정성을 기르는 고립 운동입니다."
+    },
+    "copenhagen-plank": {
+      "name": "코펜하겐 플랭크",
+      "description": "위쪽 다리를 벤치에 올리고 측면으로 버티며 내전근과 코어 측면의 등척성 근력을 극대화하는 고급 코어 운동입니다."
+    },
+    "cossack-squat": {
+      "name": "코삭 스쿼트",
+      "description": "발을 넓게 벌리고 한쪽 다리로 깊게 앉으며 대퇴사두근, 내전근, 고관절 가동성을 동시에 기르는 맨몸 스쿼트입니다."
+    },
+    "cross-body-cable-tricep-extension": {
+      "name": "크로스 바디 케이블 트라이셉스 익스텐션",
+      "description": "높은 케이블을 몸통 앞 대각선 방향으로 뻗어내며 삼두근을 관절 부담 적게 집중 수축하는 고립 운동입니다."
+    },
+    "cross-body-hammer-curl": {
+      "name": "크로스 바디 해머 컬",
+      "description": "덤벨을 뉴트럴 그립으로 반대쪽 가슴을 향해 대각선으로 들어 올려 이두근과 상완근, 전완근을 자극하는 운동입니다."
+    },
+    "crunches": {
+      "name": "크런치",
+      "description": "바닥에 누워 상체 상단을 가볍게 말아 올리며 상복부와 코어를 집중적으로 자극하는 대표적인 초급 맨몸 운동입니다."
+    },
+    "cuban-press": {
+      "name": "쿠반 프레스",
+      "description": "덤벨을 업라이트 로우, 외회전, 오버헤드 프레스로 연결해 어깨와 회전근개, 승모근을 함께 강화하는 밀기 운동입니다."
+    },
+    "cycling-cooldown": {
+      "name": "사이클링 쿨다운",
+      "description": "운동 후 자전거를 가벼운 강도로 페달링하며 대퇴사두근과 하체 피로를 풀고 심박수를 안정시키는 유산소 회복 운동입니다."
+    },
+    "cycling-intervals": {
+      "name": "사이클링 인터벌",
+      "description": "자전거로 고강도 질주와 저강도 회복을 반복해 대퇴사두근, 둔근, 하체 지구력과 심폐 능력을 높이는 유산소 운동입니다."
+    },
+    "cycling-sprint": {
+      "name": "사이클링 스프린트",
+      "description": "자전거 페달을 최대 출력으로 빠르게 밟아 대퇴사두근과 둔근, 종아리의 무산소 파워를 키우는 고강도 유산소 운동입니다."
+    },
+    "cycling-warmup": {
+      "name": "사이클링 워밍업",
+      "description": "본 운동 전 자전거를 부드럽게 타며 대퇴사두근과 하체 관절을 예열하고 혈류를 높여주는 초급 유산소 운동입니다."
+    },
+    "dead-bug": {
+      "name": "데드버그",
+      "description": "누워서 반대쪽 팔과 다리를 번갈아 뻗으며 허리를 안정적으로 고정해 심부 코어를 강화하는 초급 맨몸 운동입니다."
+    },
+    "dead-bug-weighted": {
+      "name": "중량 데드버그",
+      "description": "덤벨을 들고 데드버그 동작을 수행해 코어 전반의 저항력과 척추 안정화 근력을 한 단계 높이는 중급 코어 운동입니다."
+    },
+    "dead-hang": {
+      "name": "데드 행",
+      "description": "풀업 바에 양손으로 매달려 버티며 전완근 악력을 키우고 어깨와 등, 척추의 긴장을 풀어주는 고립 스트레칭입니다."
+    },
+    "decline-barbell-bench-press": {
+      "name": "디클라인 바벨 벤치 프레스",
+      "description": "머리가 낮아지는 디클라인 벤치에서 바벨을 밀어 올려 하부 가슴과 삼두근, 전면 어깨를 집중 단련하는 밀기 운동입니다."
+    },
+    "decline-crunch": {
+      "name": "디클라인 크런치",
+      "description": "디클라인 벤치에 발을 고정하고 경사에 맞서 상체를 말아 올리며 복근과 코어 자극을 높이는 맨몸 운동입니다."
+    },
+    "decline-machine-chest-press": {
+      "name": "디클라인 머신 체스트 프레스",
+      "description": "고정된 궤적의 디클라인 머신을 앞으로 밀어내며 하부 가슴과 삼두근을 안전하게 집중 자극하는 초급 밀기 운동입니다."
+    },
+    "decline-push-up": {
+      "name": "디클라인 푸시업",
+      "description": "박스 위에 발을 올려 상체에 하중을 더한 상태로 밀어 올리며 상부 가슴, 어깨, 삼두근을 단련하는 맨몸 운동입니다."
+    },
+    "decline-sit-up": {
+      "name": "디클라인 싯업",
+      "description": "디클라인 벤치의 중력 저항을 활용해 상체를 일으키며 복근과 코어, 고관절 굴곡근을 강화하는 맨몸 운동입니다."
+    },
+    "deficit-barbell-romanian-deadlift": {
+      "name": "데피싯 바벨 루마니안 데드리프트",
+      "description": "원판 위에 올라서 가동 범위를 넓힌 채 바벨 루마니안 데드리프트를 수행해 햄스트링과 둔근을 깊게 자극하는 운동입니다."
+    },
+    "deficit-deadlift": {
+      "name": "데피싯 데드리프트",
+      "description": "박스 위에 서서 바닥의 바벨을 더 긴 거리로 들어 올려 둔근, 햄스트링, 대퇴사두근의 하단 파워를 기르는 고급 힌지입니다."
+    },
+    "deficit-dumbbell-romanian-deadlift": {
+      "name": "데피싯 덤벨 루마니안 데드리프트",
+      "description": "박스 위에서 덤벨을 더 깊게 내렸다 올리며 햄스트링과 둔근의 신장성 자극을 극대화하는 중급 힌지 운동입니다."
+    },
+    "devil-press": {
+      "name": "데빌 프레스",
+      "description": "양손 덤벨 버피와 오버헤드 스내치를 연결해 어깨, 가슴, 둔근과 전신 체력을 강하게 단련하는 고급 복합 운동입니다."
+    },
+    "diamond-push-ups": {
+      "name": "클로즈 그립 푸시업",
+      "description": "양손을 가슴 중앙 가까이 좁게 짚고 밀어 올려 삼두근과 안쪽 가슴을 집중적으로 단련하는 맨몸 밀기 운동입니다."
+    },
+    "dip-bar-knee-raise": {
+      "name": "딥 바 니 레이즈",
+      "description": "딥 바에 양손으로 몸을 지지한 채 무릎을 끌어올려 하복부 코어와 어깨, 삼두근 지지력을 함께 기르는 운동입니다."
+    },
+    "double-kettlebell-clean-and-press": {
+      "name": "더블 케틀벨 클린 앤 프레스",
+      "description": "양손 케틀벨을 동시에 클린해 머리 위로 밀어 올리며 어깨, 둔근, 코어의 전신 파워를 기르는 고급 복합 운동입니다."
+    },
+    "dumbbell-alternating-forward-lunge": {
+      "name": "덤벨 얼터네이팅 포워드 런지",
+      "description": "양손에 덤벨을 들고 앞으로 번갈아 내디디며 둔근과 대퇴사두근의 근력과 하체 균형을 키우는 런지 운동입니다."
+    },
+    "dumbbell-back-extension": {
+      "name": "덤벨 백 익스텐션",
+      "description": "벤치에서 덤벨을 안고 상체를 숙였다 펴며 허리 척추기립근과 둔근, 햄스트링에 추가 저항을 주는 힌지 운동입니다."
+    },
+    "dumbbell-bench-press": {
+      "name": "덤벨 벤치 프레스",
+      "description": "플랫 벤치에서 양손 덤벨을 밀어 올려 자연스러운 가동 범위로 가슴, 삼두근, 어깨를 균형 있게 단련하는 운동입니다."
+    },
+    "dumbbell-bulgarian-split-squat": {
+      "name": "덤벨 불가리안 스플릿 스쿼트",
+      "description": "뒷발을 박스에 올리고 덤벨을 든 채 한 다리로 앉았다 일어나며 둔근과 대퇴사두근을 강하게 자극하는 편측 운동입니다."
+    },
+    "dumbbell-chest-fly": {
+      "name": "덤벨 체스트 플라이",
+      "description": "플랫 벤치에 누워 덤벨을 호를 그리며 벌렸다 모아 대흉근을 깊게 신장하고 수축시키는 대표적인 가슴 고립 운동입니다."
+    },
+    "dumbbell-close-grip-push-up": {
+      "name": "덤벨 클로즈 그립 푸시업",
+      "description": "바닥에 놓은 덤벨 하나를 양손으로 좁게 짚고 푸시업을 수행해 가슴 중앙과 삼두근을 집중 자극하는 밀기 운동입니다."
+    },
+    "dumbbell-concentration-curl": {
+      "name": "덤벨 컨센트레이션 컬",
+      "description": "벤치에 앉아 팔꿈치를 허벅지 안쪽에 고정하고 덤벨을 말아 올려 이두근을 강하게 고립 자극하는 팔 운동입니다."
+    },
+    "dumbbell-cossack-squat": {
+      "name": "덤벨 코삭 스쿼트",
+      "description": "덤벨로 하중을 더해 좌우로 깊게 앉으며 대퇴사두근, 내전근 근력과 고관절 가동성을 함께 키우는 스쿼트 운동입니다."
+    },
+    "dumbbell-cross-body-romanian-deadlift": {
+      "name": "덤벨 크로스 바디 루마니안 데드리프트",
+      "description": "덤벨을 반대쪽 다리 방향으로 교차해 내리며 둔근과 햄스트링, 코어 회전 안정성을 자극하는 편측 힌지 운동입니다."
+    },
+    "dumbbell-curl": {
+      "name": "덤벨 컬",
+      "description": "양손에 덤벨을 쥐고 팔꿈치를 굽혀 들어 올리며 이두근과 전완근을 균형 있게 단련하는 기본 팔 고립 운동입니다."
+    },
+    "dumbbell-deadlift": {
+      "name": "덤벨 데드리프트",
+      "description": "양손 덤벨을 다리 옆을 따라 내렸다 들어 올리며 햄스트링, 둔근, 허리 후면 사슬을 익히는 초급 힌지 운동입니다."
+    },
+    "dumbbell-decline-bench-press": {
+      "name": "덤벨 디클라인 벤치 프레스",
+      "description": "디클라인 벤치에서 덤벨을 밀어 올려 하부 가슴과 삼두근, 전면 어깨를 자연스러운 궤적으로 단련하는 밀기 운동입니다."
+    },
+    "dumbbell-decline-chest-fly": {
+      "name": "덤벨 디클라인 체스트 플라이",
+      "description": "디클라인 벤치에 누워 덤벨을 좌우로 벌렸다 모아 하부 가슴을 집중적으로 신장 및 수축하는 고립 운동입니다."
+    },
+    "dumbbell-decline-crunch-behind-head": {
+      "name": "덤벨 디클라인 크런치 (머리 뒤 중량)",
+      "description": "디클라인 벤치에서 덤벨을 머리 뒤에 받치고 상체를 말아 올려 복근과 코어에 강한 저항을 주는 중급 운동입니다."
+    },
+    "dumbbell-decline-skullcrusher": {
+      "name": "덤벨 디클라인 스컬크러셔",
+      "description": "디클라인 벤치에 누워 덤벨을 머리 옆으로 내렸다 밀어 올리며 삼두근 장두를 깊게 자극하는 팔 고립 운동입니다."
+    },
+    "dumbbell-farmer-carry": {
+      "name": "덤벨 파머스 캐리",
+      "description": "양손에 무거운 덤벨을 들고 걸으며 전완근 악력, 승모근, 어깨와 코어 지지력을 키우는 초급 중량 운반 운동입니다."
+    },
+    "dumbbell-feet-elevated-glute-bridge": {
+      "name": "덤벨 발 올린 글루트 브릿지",
+      "description": "박스 위에 발을 올리고 골반에 덤벨을 얹어 엉덩이를 밀어 올리며 둔근 가동 범위와 자극을 높이는 힌지 운동입니다."
+    },
+    "dumbbell-figure-four-heels-elevated-hip-thrust": {
+      "name": "덤벨 피겨 포 뒤꿈치 올린 힙 쓰러스트",
+      "description": "한쪽 발을 반대 무릎에 얹고 지지발 뒤꿈치를 높여 덤벨로 수행하는 편측 둔근 집중 힌지 운동입니다."
+    },
+    "dumbbell-front-raise": {
+      "name": "덤벨 프론트 레이즈",
+      "description": "양손 덤벨을 몸 앞쪽에서 어깨 높이까지 들어 올려 전면 어깨를 집중적으로 단련하는 초급 상체 고립 운동입니다."
+    },
+    "dumbbell-front-squat": {
+      "name": "덤벨 프론트 스쿼트",
+      "description": "덤벨을 양쪽 어깨 앞에 얹고 앉았다 일어나며 대퇴사두근, 둔근, 코어 지지력을 함께 기르는 초급 스쿼트 운동입니다."
+    },
+    "dumbbell-front-squat-tempo": {
+      "name": "덤벨 프론트 스쿼트 (템포)",
+      "description": "덤벨을 어깨 앞에 얹고 느린 템포로 조절하며 앉았다 일어나 대퇴사두근과 둔근의 긴장 시간을 높이는 스쿼트입니다."
+    },
+    "dumbbell-goblet-alternating-curtsy-lunge": {
+      "name": "덤벨 고블릿 얼터네이팅 커시 런지",
+      "description": "덤벨을 가슴 앞에 안고 다리를 대각선 뒤로 번갈아 교차해 앉으며 둔근 측면과 대퇴사두근을 단련하는 런지입니다."
+    },
+    "dumbbell-goblet-bulgarian-split-squat": {
+      "name": "덤벨 고블릿 불가리안 스플릿 스쿼트",
+      "description": "덤벨 하나를 가슴 앞에 안고 뒷발을 벤치에 올려 수행하는 둔근과 대퇴사두근 중심의 안정적인 편측 런지 운동입니다."
+    },
+    "dumbbell-goblet-forward-lunge": {
+      "name": "덤벨 고블릿 포워드 런지",
+      "description": "덤벨을 가슴 앞에 안고 앞으로 내디디며 상체 균형을 유지해 둔근과 대퇴사두근을 단련하는 초급 런지 운동입니다."
+    },
+    "dumbbell-goblet-reverse-lunge": {
+      "name": "덤벨 고블릿 리버스 런지",
+      "description": "덤벨을 가슴 앞에 들고 한 발을 뒤로 빼며 앉았다 일어나 둔근, 대퇴사두근, 코어를 안정적으로 강화하는 런지입니다."
+    },
+    "dumbbell-goblet-split-squat": {
+      "name": "덤벨 고블릿 스플릿 스쿼트",
+      "description": "덤벨을 가슴 앞에 안고 앞뒤 보폭을 유지한 채 앉았다 일어나며 둔근과 대퇴사두근을 단련하는 초급 런지 운동입니다."
+    },
+    "dumbbell-goblet-squat": {
+      "name": "덤벨 고블릿 스쿼트",
+      "description": "덤벨 하나를 가슴 앞에 세로로 안고 앉았다 일어나며 둔근과 대퇴사두근, 스쿼트 자세를 익히는 초급 스쿼트입니다."
+    },
+    "dumbbell-good-morning": {
+      "name": "덤벨 굿모닝",
+      "description": "덤벨을 어깨나 등 상단에 받치고 고관절을 접었다 펴며 햄스트링, 둔근, 허리를 강화하는 후면 사슬 힌지 운동입니다."
+    },
+    "dumbbell-halo": {
+      "name": "덤벨 헤일로",
+      "description": "덤벨을 머리 주위로 천천히 회전시키며 어깨 가동성과 코어, 승모근, 등 상부 안정성을 함께 기르는 운동입니다."
+    },
+    "dumbbell-hammer-curl": {
+      "name": "덤벨 해머 컬",
+      "description": "덤벨을 손바닥이 마주 보게 잡고 들어 올려 이두근과 상완근, 전완근을 두껍게 단련하는 대표적인 팔 고립 운동입니다."
+    },
+    "dumbbell-hammer-preacher-curl": {
+      "name": "덤벨 해머 프리처 컬",
+      "description": "프리처 벤치에 팔을 고정하고 뉴트럴 그립으로 덤벨을 말아 올려 이두근과 전완근을 철저히 고립 자극하는 운동입니다."
+    },
+    "dumbbell-heels-elevated-hip-thrust": {
+      "name": "덤벨 발 올린 힙 쓰러스트",
+      "description": "벤치에 등을 기대고 원판으로 발을 높인 채 덤벨 힙 쓰러스트를 수행해 둔근과 햄스트링을 집중 단련하는 운동입니다."
+    },
+    "dumbbell-incline-bench-press": {
+      "name": "덤벨 인클라인 벤치 프레스",
+      "description": "인클라인 벤치에서 덤벨을 위로 밀어 올려 상부 가슴, 전면 어깨, 삼두근을 균형 있게 단련하는 초급 밀기 운동입니다."
+    },
+    "dumbbell-incline-chest-fly": {
+      "name": "덤벨 인클라인 체스트 플라이",
+      "description": "인클라인 벤치에 누워 덤벨을 좌우로 벌렸다 모아 상부 가슴의 신장과 수축을 극대화하는 고립 운동입니다."
+    },
+    "dumbbell-incline-curl": {
+      "name": "덤벨 인클라인 컬",
+      "description": "인클라인 벤치에 기대어 팔을 뒤로 늘린 상태에서 덤벨을 말아 올려 이두근 장두를 깊게 자극하는 팔 고립 운동입니다."
+    },
+    "dumbbell-incline-front-raise": {
+      "name": "덤벨 인클라인 프론트 레이즈",
+      "description": "인클라인 벤치에 등을 기대고 덤벨을 앞쪽으로 들어 올려 반동 없이 전면 어깨를 집중 단련하는 고립 운동입니다."
+    },
+    "dumbbell-incline-hammer-curl": {
+      "name": "덤벨 인클라인 해머 컬",
+      "description": "인클라인 벤치에 기대어 뉴트럴 그립으로 덤벨을 들어 올리며 이두근 장두와 상완요골근을 깊게 자극하는 고립 운동입니다."
+    },
+    "dumbbell-incline-row": {
+      "name": "덤벨 인클라인 로우",
+      "description": "인클라인 벤치에 엎드려 양손 덤벨을 당기며 등 전반과 이두근, 후면 어깨, 승모근을 안정적으로 단련하는 운동입니다."
+    },
+    "dumbbell-lateral-lunge": {
+      "name": "덤벨 사이드 런지",
+      "description": "양손에 덤벨을 들고 옆으로 크게 내디뎌 앉았다 일어나며 대퇴사두근, 내전근, 둔근을 단련하는 측면 런지 운동입니다."
+    },
+    "dumbbell-lateral-raise": {
+      "name": "덤벨 래터럴 레이즈",
+      "description": "양손의 덤벨을 몸 양옆으로 들어 올려 측면 어깨의 넓이와 선명도를 키우는 대표적인 초급 고립 운동입니다."
+    },
+    "dumbbell-laying-reverse-fly": {
+      "name": "체스트 서포트 덤벨 리어 델트 로우",
+      "description": "벤치에 가슴을 대고 덤벨을 넓게 당겨 후면 어깨와 등 상부, 이두근을 안정적으로 자극하는 당기기 운동입니다."
+    },
+    "dumbbell-leg-curl": {
+      "name": "덤벨 레그 컬",
+      "description": "벤치에 엎드려 양발 사이에 덤벨을 끼우고 무릎을 굽혀 햄스트링을 집중 단련하는 프리웨이트 하체 고립 운동입니다."
+    },
+    "dumbbell-lying-single-arm-rear-lateral-raise": {
+      "name": "덤벨 라잉 원암 리어 래터럴 레이즈",
+      "description": "벤치에 옆으로 누워 한 손 덤벨을 들어 올려 후면 어깨와 승모근을 중력에 맞서 집중 자극하는 고립 운동입니다."
+    },
+    "dumbbell-neutral-grip-bent-over-row": {
+      "name": "뉴트럴 그립 덤벨 벤트오버 로우",
+      "description": "손바닥이 마주 보게 덤벨을 잡고 상체를 숙여 당기며 광배근과 등, 승모근, 이두근을 단련하는 당기기 운동입니다."
+    },
+    "dumbbell-neutral-high-incline-bench-press": {
+      "name": "덤벨 뉴트럴 그립 하이 인클라인 벤치 프레스",
+      "description": "높은 인클라인 벤치에서 뉴트럴 그립으로 덤벨을 밀어 올려 어깨 부담을 줄이고 상부 가슴과 전면 어깨를 단련합니다."
+    },
+    "dumbbell-overhead-squat": {
+      "name": "덤벨 오버헤드 스쿼트",
+      "description": "양손 덤벨을 머리 위로 뻗어 고정한 채 스쿼트를 수행해 하체 근력, 어깨 안정성, 전신 가동성을 기르는 고급 운동입니다."
+    },
+    "dumbbell-preacher-curl": {
+      "name": "덤벨 프리처 컬",
+      "description": "프리처 벤치 패드에 팔을 지지하고 덤벨을 말아 올려 반동을 차단하고 이두근과 전완근을 집중 자극하는 운동입니다."
+    },
+    "dumbbell-pullover": {
+      "name": "덤벨 풀오버",
+      "description": "벤치에 누워 덤벨을 머리 뒤로 넘겼다 가슴 위로 당겨 광배근과 가슴, 삼두근, 코어를 함께 단련하는 당기기 운동입니다."
+    },
+    "dumbbell-push-press": {
+      "name": "덤벨 푸시 프레스",
+      "description": "무릎의 가벼운 반동을 이용해 덤벨을 머리 위로 힘차게 밀어 올리며 어깨와 삼두근의 폭발적인 밀기 힘을 기릅니다."
+    },
+    "dumbbell-rear-delt-fly": {
+      "name": "덤벨 리어 델트 플라이",
+      "description": "상체를 숙인 채 양손 덤벨을 좌우로 넓게 벌려 후면 어깨와 승모근을 집중적으로 강화하는 초급 고립 운동입니다."
+    },
+    "dumbbell-reverse-lunge": {
+      "name": "덤벨 리버스 런지",
+      "description": "양손에 덤벨을 들고 한 발을 뒤로 빼며 앉았다 일어나 대퇴사두근, 둔근, 햄스트링을 단련하는 런지 운동입니다."
+    },
+    "dumbbell-row-bilateral": {
+      "name": "덤벨 양팔 로우",
+      "description": "상체를 숙이고 양손 덤벨을 동시에 몸통 쪽으로 당겨 승모근과 등 근육, 이두근을 고루 단련하는 당기기 운동입니다."
+    },
+    "dumbbell-row-unilateral": {
+      "name": "덤벨 편측 로우",
+      "description": "벤치에 한 손과 무릎을 지지하고 반대쪽 팔로 덤벨을 당겨 승모근과 등 근육의 좌우 균형을 키우는 당기기 운동입니다."
+    },
+    "dumbbell-russian-twist": {
+      "name": "덤벨 러시안 트위스트",
+      "description": "앉아서 덤벨을 양손에 쥐고 몸통을 좌우로 회전시키며 복사근과 코어 전반의 회전 근력을 기르는 중급 운동입니다."
+    },
+    "dumbbell-seated-full-lateral-raise": {
+      "name": "덤벨 시티드 풀 래터럴 레이즈",
+      "description": "벤치에 앉아 덤벨을 머리 위 높은 가동 범위까지 양옆으로 들어 올려 측면 어깨와 승모근을 고립 자극하는 운동입니다."
+    },
+    "dumbbell-seated-lateral-raises": {
+      "name": "덤벨 시티드 래터럴 레이즈",
+      "description": "벤치에 앉아 하체 반동을 줄인 채 덤벨을 양옆으로 들어 올려 측면 어깨와 승모근을 정밀하게 자극하는 고립 운동입니다."
+    },
+    "dumbbell-seated-overhead-press": {
+      "name": "덤벨 시티드 오버헤드 프레스",
+      "description": "벤치에 앉아 양손 덤벨을 머리 위로 밀어 올려 어깨 전반과 삼두근의 근력을 안정적으로 기르는 밀기 운동입니다."
+    },
+    "dumbbell-seated-overhead-tricep-extension": {
+      "name": "덤벨 시티드 오버헤드 트라이셉스 익스텐션",
+      "description": "벤치에 앉아 덤벨을 머리 뒤로 내렸다 위로 펴며 삼두근 장두를 깊게 신장 및 수축하는 팔 고립 운동입니다."
+    },
+    "dumbbell-seated-rear-delt-fly": {
+      "name": "덤벨 시티드 리어 델트 플라이",
+      "description": "박스에 앉아 상체를 숙이고 덤벨을 옆으로 벌려 후면 어깨와 승모근을 반동 없이 고립 자극하는 운동입니다."
+    },
+    "dumbbell-seated-shrug": {
+      "name": "덤벨 시티드 슈러그",
+      "description": "벤치에 앉아 양손에 덤벨을 들고 어깨를 수직으로 끌어올려 상부 승모근을 집중적으로 단련하는 고립 운동입니다."
+    },
+    "dumbbell-shrug": {
+      "name": "덤벨 슈러그",
+      "description": "선 자세에서 양손에 덤벨을 쥐고 어깨를 위로 으쓱여 상부 승모근을 간단하고 효과적으로 자극하는 고립 운동입니다."
+    },
+    "dumbbell-side-bend": {
+      "name": "덤벨 사이드 벤드",
+      "description": "한 손에 덤벨을 들고 상체를 옆으로 기울였다 세우며 옆구리 복사근과 코어 측면을 강화하는 초급 코어 운동입니다."
+    },
+    "dumbbell-side-plank": {
+      "name": "덤벨 사이드 플랭크",
+      "description": "사이드 플랭크 자세에서 위쪽 팔에 덤벨을 들어 올려 코어 측면과 어깨 안정성, 둔근 지지력을 높이는 중급 운동입니다."
+    },
+    "dumbbell-single-arm-chest-press": {
+      "name": "덤벨 원암 체스트 프레스",
+      "description": "벤치에 누워 한 손으로 덤벨을 밀어 올려 가슴, 삼두근, 어깨의 편측 근력과 몸통 균형을 함께 단련하는 운동입니다."
+    },
+    "dumbbell-single-arm-clean-and-press": {
+      "name": "덤벨 원암 클린 앤 프레스",
+      "description": "한 손 덤벨을 바닥에서 어깨로 클린한 뒤 머리 위로 밀어 올려 하체, 둔근, 어깨의 폭발력을 기르는 고급 운동입니다."
+    },
+    "dumbbell-single-arm-incline-bench-preacher-curl": {
+      "name": "인클라인 벤치 원암 덤벨 프리처 컬",
+      "description": "인클라인 벤치 등받이에 한 팔을 고정하고 덤벨을 말아 올려 이두근과 전완근을 정밀하게 고립 자극하는 운동입니다."
+    },
+    "dumbbell-single-arm-neutral-overhead-press": {
+      "name": "덤벨 원암 뉴트럴 오버헤드 프레스",
+      "description": "한 손 덤벨을 뉴트럴 그립으로 머리 위로 밀어 올려 어깨 부담을 줄이고 삼두근과 코어를 단련하는 밀기 운동입니다."
+    },
+    "dumbbell-single-arm-row": {
+      "name": "원암 덤벨 로우",
+      "description": "벤치에 몸을 지지하고 한 손으로 덤벨을 당겨 광배근과 등 전반, 이두근을 깊고 정확하게 자극하는 대표적인 당기기 운동입니다."
+    },
+    "dumbbell-single-arm-upright-row": {
+      "name": "덤벨 원암 업라이트 로우",
+      "description": "한 손으로 덤벨을 몸 앞을 따라 수직으로 끌어올려 측면 어깨와 승모근의 좌우 균형을 맞추는 당기기 운동입니다."
+    },
+    "dumbbell-single-leg-calf-raise": {
+      "name": "덤벨 원레그 카프 레이즈",
+      "description": "원판 위에서 덤벨을 들고 한 발로 뒤꿈치를 들어 올려 종아리 편측 근력을 키우는 하체 고립 운동입니다."
+    },
+    "dumbbell-single-leg-hip-thrust": {
+      "name": "덤벨 원레그 힙 쓰러스트",
+      "description": "벤치에 등을 기대고 덤벨을 얹은 채 한 다리로 골반을 밀어 올려 둔근과 햄스트링을 강하게 자극하는 편측 힌지입니다."
+    },
+    "dumbbell-situp": {
+      "name": "덤벨 싯업",
+      "description": "덤벨을 안거나 들고 상체를 완전히 일으켜 복직근과 코어 근력을 강하게 단련하는 중급 저항 코어 운동입니다."
+    },
+    "dumbbell-skullcrusher": {
+      "name": "덤벨 스컬크러셔",
+      "description": "벤치에 누워 양손 덤벨을 머리 옆으로 내렸다 밀어 올리며 삼두근을 좌우 독립적으로 자극하는 팔 고립 운동입니다."
+    },
+    "dumbbell-spinal-jefferson-curl": {
+      "name": "덤벨 제퍼슨 컬",
+      "description": "가벼운 덤벨을 들고 척추를 천천히 말았다 펴며 허리와 후면 사슬의 분절 가동성과 유연성을 기르는 스트레칭입니다."
+    },
+    "dumbbell-squat": {
+      "name": "덤벨 스쿼트",
+      "description": "양손에 덤벨을 들고 앉았다 일어나며 대퇴사두근, 둔근, 햄스트링과 코어 안정성을 고루 키우는 중급 스쿼트 운동입니다."
+    },
+    "dumbbell-standing-single-arm-curl": {
+      "name": "덤벨 스탠딩 원암 컬",
+      "description": "선 자세에서 한 팔씩 덤벨을 말아 올려 집중력을 높이고 양쪽 이두근의 근력 균형을 맞추는 초급 고립 운동입니다."
+    },
+    "dumbbell-standing-single-arm-hammer-curl": {
+      "name": "덤벨 스탠딩 원암 해머 컬",
+      "description": "선 자세에서 한 팔씩 뉴트럴 그립으로 덤벨을 들어 올려 이두근과 전완근을 편측으로 고립 자극하는 운동입니다."
+    },
+    "dumbbell-step-up-high": {
+      "name": "덤벨 하이 스텝 업",
+      "description": "양손에 덤벨을 들고 높은 박스에 오르내리며 대퇴사두근과 둔근을 넓은 가동 범위로 강하게 단련하는 런지 운동입니다."
+    },
+    "dumbbell-step-up-low": {
+      "name": "덤벨 로우 스텝 업",
+      "description": "양손에 덤벨을 들고 낮은 박스에 오르내리며 관절 부담을 줄이고 대퇴사두근과 둔근을 단련하는 초급 런지 운동입니다."
+    },
+    "dumbbell-stiff-leg-deadlift": {
+      "name": "덤벨 스티프 레그 데드리프트",
+      "description": "무릎을 거의 편 상태로 덤벨을 내렸다 들어 올리며 햄스트링과 둔근, 허리에 깊은 신장 자극을 주는 힌지 운동입니다."
+    },
+    "dumbbell-suitcase-carry": {
+      "name": "덤벨 수트케이스 캐리",
+      "description": "한 손에만 무거운 덤벨을 들고 똑바로 걸으며 코어 측면의 항측굴 근력과 전완근, 승모근을 기르는 중량 운반 운동입니다."
+    },
+    "dumbbell-sumo-squat": {
+      "name": "덤벨 스모 스쿼트",
+      "description": "발을 넓게 벌리고 다리 사이에 덤벨을 들어 앉았다 일어나며 둔근, 대퇴사두근, 내전근을 단련하는 초급 스쿼트입니다."
+    },
+    "dumbbell-superman": {
+      "name": "덤벨 슈퍼맨",
+      "description": "엎드려 가벼운 덤벨을 들고 상체와 하체를 들어 올리며 허리 척추기립근과 둔근 후면을 강화하는 코어 운동입니다."
+    },
+    "dumbbell-thruster": {
+      "name": "덤벨 쓰러스터",
+      "description": "덤벨 스쿼트에서 일어나는 탄력으로 머리 위까지 밀어 올려 둔근, 대퇴사두근, 어깨, 삼두근을 단련하는 복합 운동입니다."
+    },
+    "dumbbell-tibialis-raise": {
+      "name": "덤벨 티비알리스 레이즈",
+      "description": "벤치에 앉아 발끝 사이에 덤벨을 끼우고 발등을 당겨 올려 정강이 앞쪽 전경골근을 집중 단련하는 고립 운동입니다."
+    },
+    "dumbbell-tricep-kickback": {
+      "name": "덤벨 트라이셉스 킥백",
+      "description": "상체를 숙이고 덤벨을 뒤로 뻗어 팔꿈치를 완전히 펴며 삼두근을 집중 수축시키는 초급 팔 고립 운동입니다."
+    },
+    "dumbbell-turkish-get-up": {
+      "name": "덤벨 터키쉬 겟업",
+      "description": "한 손에 덤벨을 수직으로 유지한 채 누운 자세에서 일어났다 돌아오며 어깨 안정성, 코어, 전신 협응력을 기르는 운동입니다."
+    },
+    "dumbbell-upright-row": {
+      "name": "덤벨 업라이트 로우",
+      "description": "양손 덤벨을 몸 앞을 따라 자연스러운 궤적으로 끌어올려 측면 어깨와 승모근을 단련하는 초급 당기기 운동입니다."
+    },
+    "dumbbell-walking-lunges": {
+      "name": "덤벨 워킹 런지",
+      "description": "양손에 덤벨을 들고 앞으로 걸으며 연속 런지를 수행해 대퇴사두근, 둔근, 내전근과 하체 지구력을 기르는 고급 운동입니다."
+    },
+    "dumbbell-windmill": {
+      "name": "덤벨 윈드밀",
+      "description": "한 손 덤벨을 머리 위에 고정한 채 고관절을 옆으로 빼며 숙였다 일어나 코어, 어깨, 햄스트링을 단련하는 회전 힌지입니다."
+    },
+    "dumbbell-wrist-curl": {
+      "name": "덤벨 리스트 컬",
+      "description": "벤치에 전완을 지지하고 손바닥이 위를 향하게 덤벨을 말아 올려 전완근 굴곡근을 집중 단련하는 고립 운동입니다."
+    },
+    "dumbbell-wrist-extension": {
+      "name": "덤벨 리스트 익스텐션",
+      "description": "벤치에 전완을 얹고 손등이 위를 향하게 덤벨을 들어 올려 전완근 신전근과 손목 안정성을 강화하는 고립 운동입니다."
+    },
+    "eccentric-calf-lowers": {
+      "name": "신장성 카프 로워",
+      "description": "박스 끝에서 뒤꿈치를 천천히 아래로 내리며 종아리 근육과 아킬레스건의 신장성 근력을 강화하는 고립 운동입니다."
+    },
+    "eccentric-nordic-assisted": {
+      "name": "어시스트 신장성 노르딕 컬",
+      "description": "발목을 고정하고 천천히 상체를 앞으로 버티며 내려와 햄스트링의 강한 신장성 근력을 기르는 고급 하체 고립 운동입니다."
+    },
+    "elbow-side-plank": {
+      "name": "엘보 사이드 플랭크",
+      "description": "한쪽 팔꿈치로 바닥을 지지하고 몸통을 일자로 버티며 복사근과 코어 측면 안정성을 키우는 초급 맨몸 운동입니다."
+    },
+    "elliptical": {
+      "name": "일립티컬",
+      "description": "팔과 다리를 타원 궤적으로 동시에 움직여 관절 충격을 줄이고 대퇴사두근, 둔근과 심폐 지구력을 높이는 머신 유산소입니다."
+    },
+    "ez-bar-preacher-curl": {
+      "name": "이지바 프리처 컬",
+      "description": "프리처 벤치에 팔을 고정하고 손목 부담이 적은 이지바로 말아 올려 이두근을 집중 단련하는 팔 고립 운동입니다."
+    },
+    "ez-bar-reverse-preacher-curl": {
+      "name": "이지바 리버스 프리처 컬",
+      "description": "프리처 벤치에서 이지바를 오버핸드 그립으로 잡고 말아 올려 전완근 상완요골근과 이두근을 함께 강화하는 고립 운동입니다."
+    },
+    "ez-bar-skullcrusher": {
+      "name": "이지바 스컬크러셔",
+      "description": "벤치에 누워 손목 각도가 편안한 이지바를 이마 쪽으로 내렸다 펴며 삼두근을 집중 단련하는 대표적인 팔 고립 운동입니다."
+    },
+    "ez-bar-upright-row": {
+      "name": "이지바 업라이트 로우",
+      "description": "이지바를 몸 앞을 따라 수직으로 끌어올려 손목 부담을 줄이고 어깨와 승모근을 효과적으로 자극하는 당기기 운동입니다."
+    },
+    "fire-hydrants": {
+      "name": "파이어 하이드런트",
+      "description": "네발기기 자세에서 무릎을 굽힌 채 다리를 옆으로 들어 올려 중둔근과 고관절 외전 근력을 활성화하는 맨몸 운동입니다."
+    },
+    "floor-press": {
+      "name": "덤벨 플로어 프레스",
+      "description": "바닥에 누워 덤벨을 위로 밀어 올려 어깨 부담을 줄이고 가슴과 삼두근의 밀기 근력을 집중 단련하는 초급 운동입니다."
+    },
+    "foot-assisted-pull-up": {
+      "name": "풋 어시스트 풀업",
+      "description": "스쿼트 랙의 낮은 바벨에 발로 하중을 분산하며 몸을 끌어올려 등과 이두근의 풀업 기초 근력을 기르는 초급 운동입니다."
+    },
+    "forward-lunge": {
+      "name": "포워드 런지",
+      "description": "맨몸으로 한 발을 앞으로 내디뎌 앉았다 돌아오며 둔근, 대퇴사두근, 햄스트링과 하체 균형을 기르는 초급 런지 운동입니다."
+    },
+    "freestyle-swim": {
+      "name": "자유형 수영",
+      "description": "양팔 교차 스트로크와 플러터 킥으로 추진하며 등, 가슴, 삼두근, 어깨와 전신 심폐 지구력을 기르는 수중 유산소 운동입니다."
+    },
+    "frog-pump": {
+      "name": "프로그 펌프",
+      "description": "양 발바닥을 맞대고 무릎을 벌린 자세에서 골반을 들어 올려 둔근을 강하게 고립 자극하는 초급 맨몸 힌지 운동입니다."
+    },
+    "frog-rock-backs": {
+      "name": "프로그 락백",
+      "description": "개구리 자세로 엎드려 엉덩이를 앞뒤로 부드럽게 움직이며 내전근과 고관절 가동성을 넓혀주는 맨몸 스트레칭입니다."
+    },
+    "front-foot-elevated-split-squat": {
+      "name": "앞발 올린 스플릿 스쿼트",
+      "description": "앞발을 박스에 올리고 덤벨을 든 채 깊게 앉았다 일어나 대퇴사두근과 둔근의 가동 범위를 극대화하는 런지 운동입니다."
+    },
+    "front-plank": {
+      "name": "엘보 프론트 플랭크",
+      "description": "양 팔꿈치와 발끝으로 몸을 곧게 지지해 복근과 심부 코어, 어깨, 둔근의 버티기 근력을 기르는 대표적인 맨몸 운동입니다."
+    },
+    "front-raise-and-pullover": {
+      "name": "덤벨 프론트 레이즈 앤 풀오버",
+      "description": "덤벨 프론트 레이즈와 풀오버 동작을 결합해 전면 어깨, 가슴, 등, 삼두근을 연속적으로 자극하는 중급 고립 운동입니다."
+    },
+    "front-squat": {
+      "name": "프론트 스쿼트",
+      "description": "바벨을 쇄골 앞쪽에 얹고 상체를 세워 앉았다 일어나며 대퇴사두근, 둔근, 코어 지지력을 집중 강화하는 스쿼트입니다."
+    },
+    "glute-bridge": {
+      "name": "글루트 브릿지",
+      "description": "바닥에 누워 무릎을 세우고 엉덩이를 들어 올려 둔근과 햄스트링, 코어를 활성화하는 초급자용 맨몸 힌지 운동입니다."
+    },
+    "glute-kickback-machine": {
+      "name": "글루트 킥백 머신",
+      "description": "전용 머신 패드를 다리로 뒤로 밀어내며 둔근과 햄스트링을 안정적인 궤적으로 집중 자극하는 하체 고립 운동입니다."
+    },
+    "goblet-squat-prying-hold": {
+      "name": "고블릿 스쿼트 프라잉 홀드",
+      "description": "케틀벨을 안고 깊게 앉은 하단 자세에서 무릎을 좌우로 열어 대퇴사두근, 내전근, 고관절 가동성을 넓히는 운동입니다."
+    },
+    "good-mornings": {
+      "name": "맨몸 굿모닝",
+      "description": "장비 없이 고관절을 접어 상체를 숙였다 펴며 둔근, 햄스트링, 허리 후면 사슬과 힌지 패턴을 익히는 초급 운동입니다."
+    },
+    "half-kneeling-hip-flexor-rock": {
+      "name": "하프 닐링 고관절 굴곡근 락킹",
+      "description": "한쪽 무릎을 꿇고 골반을 앞뒤로 부드럽게 이동시켜 대퇴사두근과 장요근을 이완하는 맨몸 가동성 스트레칭입니다."
+    },
+    "hammer-strength-high-row": {
+      "name": "해머 스트렝스 하이 로우",
+      "description": "해머 스트렝스 하이 로우 머신을 위에서 아래 사선으로 당겨 등 상부와 광배근, 이두근, 승모근을 단련하는 운동입니다."
+    },
+    "hammer-strength-iso-lateral-bench-press": {
+      "name": "해머 스트렝스 아이소 래터럴 벤치 프레스",
+      "description": "좌우 독립 구동 해머 스트렝스 머신을 밀어 올려 가슴, 삼두근, 어깨를 균형 있게 단련하는 초급 밀기 운동입니다."
+    },
+    "hammer-strength-iso-lateral-row": {
+      "name": "해머 스트렝스 아이소 래터럴 로우",
+      "description": "좌우가 독립적으로 움직이는 해머 스트렝스 로우 머신을 당겨 등과 승모근, 후면 어깨를 안정적으로 단련하는 운동입니다."
+    },
+    "hammer-strength-single-arm-high-row": {
+      "name": "원암 해머 스트렝스 하이 로우",
+      "description": "해머 스트렝스 하이 로우 머신을 한 팔씩 당겨 등 근육과 이두근의 좌우 근력 균형과 깊은 수축을 이끌어내는 운동입니다."
+    },
+    "hammer-strength-single-arm-iso-lateral-row": {
+      "name": "원암 해머 스트렝스 아이소 래터럴 로우",
+      "description": "해머 스트렝스 아이소 래터럴 로우 머신을 한 손씩 당겨 등과 승모근의 편측 자극을 극대화하는 당기기 운동입니다."
+    },
+    "hamstring-curl": {
+      "name": "덤벨 햄스트링 컬",
+      "description": "바닥에 엎드려 양발 사이에 덤벨을 끼우고 무릎을 굽혀 햄스트링과 종아리를 집중 자극하는 프리웨이트 고립 운동입니다."
+    },
+    "hand-plank": {
+      "name": "하이 플랭크",
+      "description": "양손바닥을 바닥에 짚고 팔을 편 채 몸을 일자로 버티며 코어, 어깨, 둔근의 등척성 근력을 기르는 초급 맨몸 운동입니다."
+    },
+    "hang-clean": {
+      "name": "행 클린",
+      "description": "무릎 위에서 바벨을 폭발적인 고관절 신전으로 어깨 앞에 받아 대퇴사두근, 둔근, 승모근 파워를 기르는 역도 운동입니다."
+    },
+    "hang-power-clean": {
+      "name": "행 파워 클린",
+      "description": "행 자세에서 바벨을 빠르게 당겨 높은 스쿼트 자세로 받아내며 하체, 둔근, 승모근의 순발력을 높이는 역도 운동입니다."
+    },
+    "hang-snatch": {
+      "name": "행 스내치",
+      "description": "허벅지 앞 행 자세에서 바벨을 한 번에 머리 위 스쿼트 자세로 끌어올리는 고급 전신 파워 역도 당기기 운동입니다."
+    },
+    "hanging-knee-raises": {
+      "name": "행잉 니 레이즈",
+      "description": "풀업 바에 매달려 양 무릎을 가슴 쪽으로 끌어올리며 하복부와 코어 전반의 근력을 기르는 초급 맨몸 운동입니다."
+    },
+    "hanging-leg-raise": {
+      "name": "행잉 레그 레이즈",
+      "description": "풀업 바에 매달려 다리를 곧게 편 채 들어 올려 복직근과 심부 코어, 전완근 악력을 강하게 단련하는 중급 운동입니다."
+    },
+    "heel-and-toe-walks": {
+      "name": "뒤꿈치 및 발끝 걷기",
+      "description": "뒤꿈치와 발끝으로 번갈아 걸으며 종아리와 정강이 전경골근, 발목 관절의 근력과 가동성을 높이는 맨몸 운동입니다."
+    },
+    "heel-elevated-dumbbell-front-squat": {
+      "name": "뒤꿈치 올린 덤벨 프론트 스쿼트",
+      "description": "원판 위에 뒤꿈치를 올리고 덤벨을 어깨 앞에 얹어 깊게 앉으며 대퇴사두근을 집중 단련하는 중급 스쿼트 운동입니다."
+    },
+    "high-knees-running": {
+      "name": "하이 니 러닝",
+      "description": "제자리에서 무릎을 높고 빠르게 번갈아 끌어올리며 대퇴사두근, 종아리, 코어와 심폐 지구력을 끌어올리는 유산소 운동입니다."
+    },
+    "hiking": {
+      "name": "하이킹",
+      "description": "지지봉을 활용해 경사진 지형을 걸으며 대퇴사두근, 둔근, 종아리와 전신 심폐 지구력을 기르는 아웃도어 유산소 운동입니다."
+    },
+    "hill-climb-repeats": {
+      "name": "힐 클라임 리피트",
+      "description": "자전거로 오르막 구간을 반복 주행하며 대퇴사두근, 둔근, 종아리 근지구력과 심폐 능력을 강화하는 유산소 운동입니다."
+    },
+    "hip-circles": {
+      "name": "힙 서클",
+      "description": "골반을 크고 부드럽게 원을 그리며 돌려 고관절, 둔근, 내전근과 코어 주변의 긴장을 풀어주는 초급 가동성 운동입니다."
+    },
+    "hip-hinge-drill": {
+      "name": "힙 힌지 드릴",
+      "description": "장비 없이 척추 중립을 유지하며 고관절을 뒤로 접는 기본 움직임을 익혀 둔근과 햄스트링을 활성화하는 초급 운동입니다."
+    },
+    "hip-hinge-speed-romanian-deadlift": {
+      "name": "덤벨 스피드 루마니안 데드리프트",
+      "description": "덤벨을 들고 빠르고 탄력 있는 고관절 신전으로 수행해 햄스트링과 둔근의 순발력을 기르는 중급 힌지 운동입니다."
+    },
+    "hollow-body-hold": {
+      "name": "할로우 바디 홀드",
+      "description": "바닥에 누워 팔과 다리를 살짝 띄워 몸을 오목하게 고정하며 코어 전반의 긴장력과 체조 기초 근력을 기르는 운동입니다."
+    },
+    "horizontal-leg-press-calf-press": {
+      "name": "카프 프레스",
+      "description": "수평 레그 프레스 머신 발판에 앞발을 대고 밀어내며 종아리 근육을 안정적이고 강하게 고립 자극하는 하체 운동입니다."
+    },
+    "incline-dumbbell-fly-with-twist": {
+      "name": "인클라인 덤벨 트위스트 플라이",
+      "description": "인클라인 벤치에서 덤벨을 모으며 손목을 회전해 상부 가슴의 최대 수축과 전면 어깨 자극을 높이는 중급 운동입니다."
+    },
+    "incline-machine-chest-press": {
+      "name": "인클라인 머신 체스트 프레스",
+      "description": "인클라인 각도의 체스트 프레스 머신을 밀어 올려 상부 가슴, 전면 어깨, 삼두근을 안전하게 단련하는 초급 운동입니다."
+    },
+    "incline-push-up": {
+      "name": "인클라인 푸시업",
+      "description": "박스 위에 양손을 짚어 체중 부담을 줄이고 가슴과 삼두근, 어깨를 단련하는 초급 맨몸 밀기 운동입니다."
+    },
+    "incline-push-up-depth-jump": {
+      "name": "디클라인 푸시업 뎁스 점프",
+      "description": "박스에서 바닥으로 내려온 반동으로 폭발적으로 밀어 올리며 가슴과 삼두근 순발력을 기르는 고급 플라이오메트릭 운동입니다."
+    },
+    "incline-treadmill-walk": {
+      "name": "인클라인 트레드밀 걷기",
+      "description": "경사를 높인 트레드밀 위를 걸으며 관절 충격을 줄이고 둔근, 대퇴사두근, 심폐 지구력을 높이는 유산소 운동입니다."
+    },
+    "indoor-cycling-spin": {
+      "name": "실내 사이클링 (스핀 바이크)",
+      "description": "스핀 바이크의 저항과 속도를 조절해 페달링하며 대퇴사두근, 둔근과 심폐 지구력을 기르는 실내 유산소 운동입니다."
+    },
+    "inverted-row": {
+      "name": "인버티드 로우",
+      "description": "스쿼트 랙에 거치한 낮은 바벨 아래에 매달려 가슴을 당겨 올리며 승모근, 등, 이두근을 단련하는 초급 당기기 운동입니다."
+    },
+    "jm-press": {
+      "name": "제이엠 프레스",
+      "description": "클로즈 그립 벤치 프레스와 스컬크러셔를 결합한 바벨 동작으로 삼두근의 최대 근력을 집중 강화하는 고급 운동입니다."
+    },
+    "jump-rope": {
+      "name": "줄넘기",
+      "description": "리듬감 있게 반복 점프하며 종아리 탄력과 하체 지구력, 심폐 능력을 효율적으로 끌어올리는 플라이오메트릭 유산소입니다."
+    },
+    "jump-squats": {
+      "name": "점프 스쿼트",
+      "description": "맨몸 스쿼트에서 수직으로 힘차게 도약하며 둔근, 대퇴사두근, 햄스트링의 하체 폭발력을 키우는 플라이오메트릭 운동입니다."
+    },
+    "jumping-jack": {
+      "name": "점핑 잭",
+      "description": "양팔과 다리를 동시에 벌렸다 모으며 전신 혈류를 높이고 하체, 어깨, 심폐 지구력을 기르는 초급 유산소 운동입니다."
+    },
+    "kettlebell-alternating-curtsy-lunge": {
+      "name": "케틀벨 얼터네이팅 커시 런지",
+      "description": "케틀벨을 들고 다리를 대각선 뒤로 번갈아 교차해 앉으며 둔근 측면과 대퇴사두근을 단련하는 런지 운동입니다."
+    },
+    "kettlebell-assisted-bulgarian-split-squat": {
+      "name": "케틀벨 어시스트 불가리안 스플릿 스쿼트",
+      "description": "지지봉으로 균형을 잡으며 케틀벨을 들고 벤치에 뒷발을 올려 둔근과 대퇴사두근을 안정적으로 단련하는 런지입니다."
+    },
+    "kettlebell-bench-press": {
+      "name": "케틀벨 벤치 프레스",
+      "description": "벤치에 누워 케틀벨을 위로 밀어 올려 가슴과 삼두근의 근력과 어깨 안정성을 함께 기르는 초급 밀기 운동입니다."
+    },
+    "kettlebell-calf-raise": {
+      "name": "케틀벨 카프 레이즈",
+      "description": "케틀벨을 들고 뒤꿈치를 들어 올려 종아리 근육의 근력과 하체 지지력을 간단히 강화하는 초급 고립 운동입니다."
+    },
+    "kettlebell-curl": {
+      "name": "케틀벨 컬",
+      "description": "케틀벨 손잡이를 쥐고 팔꿈치를 굽혀 올리며 이두근과 전완 안정화 근육을 함께 자극하는 팔 고립 운동입니다."
+    },
+    "kettlebell-farmers-carry": {
+      "name": "케틀벨 파머스 캐리",
+      "description": "양손에 케틀벨을 들고 똑바로 걸으며 전완근 악력과 상체 자세 유지력을 기르는 초급 중량 운반 운동입니다."
+    },
+    "kettlebell-floor-press": {
+      "name": "더블 케틀벨 플로어 프레스",
+      "description": "바닥에 누워 양손 케틀벨을 밀어 올려 어깨 부담을 줄이고 가슴, 전면 어깨, 삼두근을 단련하는 밀기 운동입니다."
+    },
+    "kettlebell-front-raise": {
+      "name": "케틀벨 프론트 레이즈",
+      "description": "케틀벨을 몸 앞쪽에서 어깨 높이까지 들어 올려 전면 어깨를 집중적으로 자극하는 초급 상체 고립 운동입니다."
+    },
+    "kettlebell-goblet-curl": {
+      "name": "케틀벨 고블릿 컬",
+      "description": "케틀벨 하나를 양손으로 쥐고 가슴 쪽으로 말아 올려 이두근에 일정한 저항을 전달하는 팔 고립 운동입니다."
+    },
+    "kettlebell-goblet-squat": {
+      "name": "케틀벨 고블릿 스쿼트",
+      "description": "케틀벨을 가슴 앞에 안고 앉았다 일어나며 대퇴사두근, 둔근, 내전근과 바른 스쿼트 자세를 익히는 초급 스쿼트입니다."
+    },
+    "kettlebell-gorilla-row": {
+      "name": "케틀벨 고릴라 로우",
+      "description": "넓은 스탠스로 상체를 숙여 바닥의 양쪽 케틀벨을 번갈아 당기며 등과 이두근, 코어 지지력을 기르는 당기기 운동입니다."
+    },
+    "kettlebell-halo": {
+      "name": "케틀벨 헤일로",
+      "description": "케틀벨을 머리 주위로 천천히 회전시키며 어깨 가동성과 승모근, 코어 안정성을 동시에 강화하는 중급 운동입니다."
+    },
+    "kettlebell-hip-thrust": {
+      "name": "케틀벨 힙 쓰러스트",
+      "description": "벤치에 등을 기대고 골반 위에 케틀벨을 올려 밀어 올리며 둔근을 집중적으로 강화하는 초급 힌지 운동입니다."
+    },
+    "kettlebell-incline-bench-press": {
+      "name": "케틀벨 인클라인 벤치 프레스",
+      "description": "인클라인 벤치에서 케틀벨을 밀어 올려 상부 가슴, 전면 어깨, 삼두근과 손목 안정성을 단련하는 밀기 운동입니다."
+    },
+    "kettlebell-push-press": {
+      "name": "케틀벨 푸시 프레스",
+      "description": "하체의 짧은 반동으로 케틀벨을 머리 위로 힘차게 밀어 올려 어깨와 삼두근의 폭발적인 힘을 기르는 밀기 운동입니다."
+    },
+    "kettlebell-renegade-rows": {
+      "name": "케틀벨 레니게이드 로우",
+      "description": "양손 케틀벨 위 플랭크 자세에서 한 팔씩 번갈아 당겨 등 근육과 코어 항회전 근력을 함께 강화하는 운동입니다."
+    },
+    "kettlebell-romanian-deadlift": {
+      "name": "케틀벨 루마니안 데드리프트",
+      "description": "케틀벨을 들고 고관절을 접었다 펴며 둔근과 햄스트링, 허리 후면 사슬을 탄탄하게 기르는 초급 힌지 운동입니다."
+    },
+    "kettlebell-row": {
+      "name": "케틀벨 로우",
+      "description": "상체를 숙이고 케틀벨을 몸통 쪽으로 당겨 등 전반과 이두근의 근력을 기르는 초급 수평 당기기 운동입니다."
+    },
+    "kettlebell-row-single": {
+      "name": "케틀벨 원암 로우 (벤치 지지)",
+      "description": "벤치에 한 손을 지지하고 반대쪽 손으로 케틀벨을 당겨 등 근육과 이두근, 전완근을 안정적으로 단련하는 운동입니다."
+    },
+    "kettlebell-seated-overhead-press": {
+      "name": "케틀벨 시티드 오버헤드 프레스",
+      "description": "벤치에 앉아 케틀벨을 머리 위로 밀어 올려 하체 반동 없이 어깨와 삼두근, 등 상부를 단련하는 밀기 운동입니다."
+    },
+    "kettlebell-shrug": {
+      "name": "케틀벨 슈러그",
+      "description": "양손에 케틀벨을 쥐고 어깨를 수직으로 끌어올려 상부 승모근을 집중적으로 단련하는 초급 고립 운동입니다."
+    },
+    "kettlebell-single-arm-row": {
+      "name": "케틀벨 스탠딩 원암 로우",
+      "description": "벤치 없이 서서 상체를 숙인 채 한 손으로 케틀벨을 당겨 광배근과 등 근육, 이두근을 단련하는 당기기 운동입니다."
+    },
+    "kettlebell-spinal-jefferson-curl": {
+      "name": "케틀벨 제퍼슨 컬",
+      "description": "케틀벨을 들고 척추를 천천히 분절하며 숙였다 펴서 허리와 후면 사슬의 유연성과 근력을 기르는 스트레칭입니다."
+    },
+    "kettlebell-suitcase-carry": {
+      "name": "케틀벨 수트케이스 캐리",
+      "description": "한 손에만 케틀벨을 들고 몸통을 곧게 세워 걸으며 측면 코어, 전완근, 승모근을 강화하는 중량 운반 운동입니다."
+    },
+    "kettlebell-sumo-deadlift": {
+      "name": "케틀벨 스모 데드리프트",
+      "description": "발을 넓게 벌리고 다리 사이의 케틀벨을 들어 올리며 둔근과 내전근, 대퇴사두근을 단련하는 초급 힌지 운동입니다."
+    },
+    "kettlebell-swing": {
+      "name": "케틀벨 스윙",
+      "description": "강력한 고관절 신전으로 케틀벨을 앞뒤로 스윙하며 둔근, 햄스트링, 코어 폭발력과 심폐 지구력을 기르는 힌지 운동입니다."
+    },
+    "kettlebell-thruster": {
+      "name": "케틀벨 쓰러스터",
+      "description": "케틀벨 스쿼트와 오버헤드 프레스를 연속으로 연결해 둔근, 대퇴사두근, 어깨, 삼두근을 단련하는 전신 복합 운동입니다."
+    },
+    "kettlebell-turkish-get-up": {
+      "name": "케틀벨 터키쉬 겟업",
+      "description": "케틀벨을 머리 위로 곧게 든 채 바닥에서 완전히 일어났다 돌아오며 코어, 어깨, 둔근과 전신 협응력을 기르는 운동입니다."
+    },
+    "kettlebell-walking-lunges": {
+      "name": "케틀벨 워킹 런지",
+      "description": "양손에 케틀벨을 들고 앞으로 걸으며 연속 런지를 수행해 대퇴사두근, 둔근, 악력과 하체 지구력을 기르는 고급 운동입니다."
+    },
+    "kettlebell-windmill": {
+      "name": "케틀벨 윈드밀",
+      "description": "한 손 케틀벨을 수직으로 유지한 채 몸통을 기울였다 일으키며 코어, 어깨 안정성과 고관절 가동성을 기르는 고급 운동입니다."
+    },
+    "kickstand-dumbbell-romanian-deadlift": {
+      "name": "킥스탠드 덤벨 루마니안 데드리프트",
+      "description": "뒷발 끝으로 가볍게 균형을 잡은 채 덤벨로 힌지를 수행해 한쪽 햄스트링과 둔근에 집중 자극을 주는 운동입니다."
+    },
+    "knee-flexion-extension-range-of-motion": {
+      "name": "무릎 굴곡 및 신전 가동 범위 운동",
+      "description": "의자에 앉아 무릎을 부드럽게 굽혔다 펴며 대퇴사두근 활성화와 무릎 관절 가동 범위를 회복하는 초급 운동입니다."
+    },
+    "knee-to-wall-ankle-dorsiflexion-test": {
+      "name": "무릎-벽 발목 배측굴곡 테스트",
+      "description": "벽을 마주 보고 체중을 실어 무릎을 앞으로 밀어 종아리와 전경골근, 발목 배측굴곡 가동 범위를 평가하는 운동입니다."
+    },
+    "kneeling-cable-crunch": {
+      "name": "닐링 케이블 크런치",
+      "description": "무릎을 꿇고 케이블 로프를 당겨 몸통을 말아내리며 복직근과 코어 전반에 강한 저항을 전달하는 고립 운동입니다."
+    },
+    "l-sit-hold-parallel-bars": {
+      "name": "엘싯 홀드 (평행봉)",
+      "description": "딥 바에 양손으로 몸을 지탱하고 두 다리를 수평으로 들어 버티며 코어, 대퇴사두근, 어깨 지지력을 기르는 운동입니다."
+    },
+    "l-sit-pull-up": {
+      "name": "엘싯 풀업",
+      "description": "다리를 수평으로 곧게 든 엘싯 자세를 유지하며 풀업을 수행해 등과 코어, 이두근을 동시에 강하게 단련하는 고급 운동입니다."
+    },
+    "landmine-press": {
+      "name": "랜드마인 프레스",
+      "description": "랜드마인에 끼운 바벨을 앞쪽 사선 위로 밀어 올려 어깨 부담을 줄이고 어깨, 상부 가슴, 삼두근을 단련하는 운동입니다."
+    },
+    "landmine-t-bar-rows": {
+      "name": "랜드마인 티바 로우",
+      "description": "랜드마인 바벨 끝을 양손으로 잡고 복부 쪽으로 당겨 등 근육 두께와 이두근 근력을 키우는 대표적인 당기기 운동입니다."
+    },
+    "lat-pulldown": {
+      "name": "랫 풀다운",
+      "description": "케이블 머신의 와이드 바를 위에서 가슴 상단으로 당겨 광배근과 등 넓이, 이두근을 단련하는 대표적인 수직 당기기입니다."
+    },
+    "lateral-raise-to-front-raise": {
+      "name": "사이드 래터럴 투 프론트 레이즈",
+      "description": "덤벨을 옆으로 들어 올린 뒤 앞으로 모아 내리며 측면과 전면 어깨를 연속적으로 자극하는 초급 고립 운동입니다."
+    },
+    "leaning-cable-lateral-raise": {
+      "name": "리닝 케이블 래터럴 레이즈",
+      "description": "케이블 기둥을 잡고 몸을 옆으로 기울여 팔을 들어 올리며 측면 어깨에 깊은 신장과 지속 장력을 주는 고립 운동입니다."
+    },
+    "leaning-single-arm-dumbbell-lateral-raise": {
+      "name": "리닝 원암 덤벨 래터럴 레이즈",
+      "description": "지지봉을 잡고 몸을 기울인 채 한 손 덤벨을 들어 올려 측면 어깨 하단 구간부터 강하게 자극하는 고립 운동입니다."
+    },
+    "leg-press-calf-raise": {
+      "name": "레그 프레스 카프 레이즈",
+      "description": "레그 프레스 머신 발판 끝에 앞발을 대고 밀어내며 종아리 근육을 안전하고 강하게 단련하는 하체 고립 운동입니다."
+    },
+    "leg-swings": {
+      "name": "레그 스윙",
+      "description": "벽을 지지하고 다리를 리듬감 있게 흔들어 햄스트링, 둔근, 고관절의 동적 유연성을 높이는 초급 가동성 운동입니다."
+    },
+    "leg-swings-front-to-back": {
+      "name": "앞뒤 레그 스윙",
+      "description": "벽에 손을 대고 한 다리를 앞뒤로 크게 흔들며 햄스트링과 고관절 굴곡근을 풀어주는 초급 동적 가동성 운동입니다."
+    },
+    "lever-incline-single-arm-chest-press": {
+      "name": "레버 인클라인 원암 체스트 프레스",
+      "description": "인클라인 레버 머신을 한 팔씩 밀어 올려 상부 가슴, 전면 어깨, 삼두근의 좌우 균형을 맞추는 초급 밀기 운동입니다."
+    },
+    "lever-lateral-wide-pulldown": {
+      "name": "레버 와이드 랫 풀다운",
+      "description": "넓은 궤적의 레버 풀다운 머신을 아래로 당겨 광배근과 등 상부, 이두근을 안정적으로 자극하는 당기기 운동입니다."
+    },
+    "lever-lying-chest-press-plate-loaded": {
+      "name": "플레이트 로드 레버 라잉 체스트 프레스",
+      "description": "원판을 끼우는 라잉 레버 머신에 누워 가슴 위로 밀어 올리며 가슴과 삼두근, 어깨를 단련하는 밀기 운동입니다."
+    },
+    "lever-romanian-deadlift-plate-loaded": {
+      "name": "플레이트 로드 레버 루마니안 데드리프트 머신",
+      "description": "원판식 레버 머신으로 안정된 궤적에서 고관절 힌지를 수행해 햄스트링과 둔근, 허리를 집중 단련하는 운동입니다."
+    },
+    "loaded-wrist-extensor-eccentric": {
+      "name": "중량 손목 신전근 신장성 운동",
+      "description": "의자에 앉아 덤벨을 쥔 손목을 천천히 아래로 버티며 내려 전완근 신전근의 신장성 근력을 강화하는 고립 운동입니다."
+    },
+    "loaded-wrist-flexor-eccentric": {
+      "name": "중량 손목 굴곡근 신장성 운동",
+      "description": "의자에 앉아 덤벨을 쥔 손바닥 쪽 손목을 천천히 펴며 전완근 굴곡근의 신장성 근력과 건 안정성을 기르는 운동입니다."
+    },
+    "long-run": {
+      "name": "장거리 러닝",
+      "description": "트레드밀에서 일정한 페이스로 오래 달리며 종아리, 대퇴사두근, 햄스트링과 유산소 심폐 지구력을 키우는 운동입니다."
+    },
+    "lunge-sprint": {
+      "name": "런지 스프린트",
+      "description": "낮은 런지 자세에서 힘차게 차고 나아가며 대퇴사두근, 둔근, 종아리의 가속력과 하체 순발력을 기르는 런지 운동입니다."
+    },
+    "lunge-walking": {
+      "name": "워킹 런지",
+      "description": "맨몸으로 앞으로 걸으며 연속 런지를 수행해 둔근과 대퇴사두근의 하체 근지구력과 보행 균형을 기르는 운동입니다."
+    },
+    "lying-cambered-barbell-row": {
+      "name": "라잉 캠버드 바벨 로우",
+      "description": "높은 벤치에 엎드려 휘어진 캠버드 바벨을 넓은 가동 범위로 당겨 등과 승모근, 이두근을 강하게 자극하는 운동입니다."
+    },
+    "lying-leg-curl": {
+      "name": "라잉 레그 컬",
+      "description": "머신에 엎드려 발목 패드를 엉덩이 쪽으로 당겨 올리며 햄스트링과 종아리를 집중 단련하는 대표적인 하체 고립 운동입니다."
+    },
+    "lying-single-arm-lateral-raise": {
+      "name": "라잉 원암 래터럴 레이즈",
+      "description": "바닥에 옆으로 누워 한 손 덤벨을 천장 방향으로 들어 올려 측면 어깨 하단 구간을 집중 자극하는 고립 운동입니다."
+    },
+    "lying-straight-leg-raise": {
+      "name": "라잉 스트레이트 레그 레이즈",
+      "description": "바닥에 누워 다리를 곧게 편 채 들어 올렸다 내리며 하복부와 코어, 고관절 굴곡근을 단련하는 초급 맨몸 운동입니다."
+    },
+    "machine-45-degree-back-extension": {
+      "name": "45도 백 익스텐션",
+      "description": "45도 경사 벤치에 골반을 지지하고 상체를 숙였다 펴며 허리와 둔근, 햄스트링을 단련하는 초급 후면 사슬 운동입니다."
+    },
+    "machine-45-degree-single-leg-press": {
+      "name": "45도 원레그 레그 프레스",
+      "description": "45도 레그 프레스 머신을 한 다리씩 밀어내며 대퇴사두근과 둔근의 좌우 근력 균형을 맞추는 하체 밀기 운동입니다."
+    },
+    "machine-assisted-pull-up": {
+      "name": "머신 어시스트 풀업",
+      "description": "보조 패드가 체중을 덜어주는 머신에서 풀업을 수행해 초급자도 등, 이두근, 승모근을 안전하게 단련하는 운동입니다."
+    },
+    "machine-back-extension": {
+      "name": "머신 백 익스텐션",
+      "description": "앉아서 등받이 패드를 뒤로 밀어내며 허리 척추기립근과 둔근을 안전하고 정밀하게 고립 자극하는 초급 머신 운동입니다."
+    },
+    "machine-cable-v-bar-push-downs": {
+      "name": "케이블 브이바 푸시다운",
+      "description": "케이블 머신의 브이바를 아래로 밀어내며 손목 부담을 줄이고 삼두근 전반을 강하게 수축하는 팔 고립 운동입니다."
+    },
+    "machine-chest-press": {
+      "name": "머신 체스트 프레스",
+      "description": "앉아서 체스트 프레스 머신 핸들을 앞으로 밀어내며 가슴, 삼두근, 어깨를 안정된 궤적으로 단련하는 초급 운동입니다."
+    },
+    "machine-crunch": {
+      "name": "머신 크런치",
+      "description": "웨이트 저항이 걸린 머신에 앉아 상체를 말아 내리며 복직근과 코어를 체계적으로 강화하는 초급 머신 운동입니다."
+    },
+    "machine-dips": {
+      "name": "머신 딥스",
+      "description": "앉아서 딥스 머신 핸들을 아래로 밀어내며 가슴 하부와 삼두근을 체중 부담 없이 집중 단련하는 초급 밀기 운동입니다."
+    },
+    "machine-face-pulls": {
+      "name": "케이블 로프 페이스 풀",
+      "description": "서서 케이블 로프를 얼굴 높이로 당기며 후면 어깨, 등 상부, 승모근과 어깨 건강을 챙기는 대표적인 당기기 운동입니다."
+    },
+    "machine-front-military-press": {
+      "name": "플레이트 로드 프론트 밀리터리 프레스 머신",
+      "description": "원판식 프론트 프레스 머신을 머리 위로 밀어 올려 전면과 측면 어깨, 삼두근을 안정적으로 단련하는 밀기 운동입니다."
+    },
+    "machine-goblet-sissy-squat": {
+      "name": "머신 고블릿 시시 스쿼트",
+      "description": "시시 스쿼트 머신에 발목을 고정하고 덤벨을 가슴에 안은 채 앉았다 일어나 대퇴사두근을 강하게 자극하는 스쿼트입니다."
+    },
+    "machine-hack-squat": {
+      "name": "머신 핵 스쿼트",
+      "description": "경사진 핵 스쿼트 머신에 등을 대고 앉았다 일어나며 대퇴사두근과 둔근에 집중적인 하체 자극을 주는 스쿼트입니다."
+    },
+    "machine-hip-abduction": {
+      "name": "머신 힙 어브덕션",
+      "description": "앉아서 다리를 바깥쪽으로 벌려 머신 패드를 밀어내며 중둔근과 고관절 외전 근력을 집중 단련하는 초급 운동입니다."
+    },
+    "machine-hip-adduction": {
+      "name": "머신 힙 어덕션",
+      "description": "앉아서 벌린 다리를 안쪽으로 모아 머신 패드를 밀며 허벅지 안쪽 내전근을 정밀하게 자극하는 하체 고립 운동입니다."
+    },
+    "machine-hip-thrust": {
+      "name": "머신 힙 쓰러스트",
+      "description": "전용 힙 쓰러스트 머신에서 골반을 위로 밀어 올려 둔근과 햄스트링을 간편하고 안전하게 집중 단련하는 힌지 운동입니다."
+    },
+    "machine-horizontal-leg-press": {
+      "name": "머신 수평 레그 프레스",
+      "description": "수평형 레그 프레스 머신에 앉아 발판을 앞으로 밀어내며 대퇴사두근과 둔근을 안전하게 단련하는 초급 하체 운동입니다."
+    },
+    "machine-lat-pullover": {
+      "name": "머신 랫 풀오버",
+      "description": "풀오버 머신 패드를 팔꿈치로 아래로 당겨 내려 이두근 개입을 줄이고 광배근을 강하게 고립 자극하는 당기기 운동입니다."
+    },
+    "machine-lateral-raise": {
+      "name": "머신 래터럴 레이즈",
+      "description": "전용 머신에 앉아 팔꿈치 패드를 양옆으로 들어 올려 측면 어깨에 일정한 저항을 전달하는 초급 고립 운동입니다."
+    },
+    "machine-leg-extension": {
+      "name": "머신 레그 익스텐션",
+      "description": "앉아서 발목 패드를 위로 들어 무릎을 펴며 대퇴사두근을 단독으로 집중 수축하는 대표적인 하체 고립 운동입니다."
+    },
+    "machine-leg-press": {
+      "name": "머신 레그 프레스",
+      "description": "레그 프레스 머신에서 두 발로 발판을 밀어 올려 척추 부담을 줄이고 둔근과 대퇴사두근을 강하게 단련하는 운동입니다."
+    },
+    "machine-neutral-row": {
+      "name": "머신 뉴트럴 로우",
+      "description": "로우 머신 핸들을 손바닥이 마주 보는 뉴트럴 그립으로 당겨 광배근과 등 중앙, 이두근을 단련하는 당기기 운동입니다."
+    },
+    "machine-pec-fly": {
+      "name": "머신 펙 덱 플라이",
+      "description": "펙 덱 머신에 앉아 양팔을 가슴 앞으로 모아 대흉근을 전 구간 일정한 장력으로 수축시키는 대표적인 가슴 고립 운동입니다."
+    },
+    "machine-plate-loaded-leg-extension": {
+      "name": "플레이트 로드 레그 익스텐션 머신",
+      "description": "원판으로 중량을 조절하는 레그 익스텐션 머신에서 무릎을 펴며 대퇴사두근을 강하게 고립 자극하는 하체 운동입니다."
+    },
+    "machine-plate-loaded-t-bar-row": {
+      "name": "플레이트 로드 티바 로우 머신",
+      "description": "원판식 티바 로우 머신을 몸통 쪽으로 당겨 등 중앙과 광배근의 두께와 근력을 효과적으로 키우는 당기기 운동입니다."
+    },
+    "machine-preacher-curl": {
+      "name": "머신 프리처 컬",
+      "description": "프리처 컬 머신 패드에 팔을 고정하고 핸들을 당겨 반동 없이 이두근과 전완근을 고립 단련하는 초급 팔 운동입니다."
+    },
+    "machine-pulldown": {
+      "name": "머신 풀다운",
+      "description": "케이블 풀다운 머신에 앉아 위쪽 바를 아래로 당겨 광배근과 등 근육, 이두근을 안정적으로 단련하는 당기기 운동입니다."
+    },
+    "machine-seated-cable-row": {
+      "name": "시티드 케이블 로우",
+      "description": "케이블 로우 머신에 앉아 핸들을 복부 쪽으로 수평 당기며 등 중앙, 광배근, 이두근을 단련하는 대표적인 등 운동입니다."
+    },
+    "machine-seated-calf-raises": {
+      "name": "시티드 머신 카프 레이즈",
+      "description": "앉아서 무릎 패드 저항에 맞서 뒤꿈치를 반복해 들어 올리며 종아리 가자미근을 집중 단련하는 초급 고립 운동입니다."
+    },
+    "machine-tricep-extension": {
+      "name": "머신 트라이셉스 익스텐션",
+      "description": "트라이셉스 익스텐션 머신에 팔꿈치를 지지하고 팔을 펴며 삼두근을 안전하고 일정하게 고립 자극하는 초급 팔 운동입니다."
+    },
+    "machine-underhand-row": {
+      "name": "머신 언더핸드 로우",
+      "description": "로우 머신 핸들을 손바닥이 위를 향하게 잡아 당기며 하부 광배근과 등 근육, 이두근을 집중 단련하는 당기기 운동입니다."
+    },
+    "man-maker": {
+      "name": "맨 메이커",
+      "description": "덤벨 푸시업, 레니게이드 로우, 클린 앤 쓰러스터를 하나로 묶어 하체, 어깨, 등, 코어를 단련하는 고급 전신 복합 운동입니다."
+    },
+    "meadows-row": {
+      "name": "메도우즈 로우",
+      "description": "랜드마인 바벨 옆에 서서 한 손으로 두꺼운 바 끝을 당겨 광배근과 승모근, 등 상부를 강하게 자극하는 편측 로우입니다."
+    },
+    "medicine-ball-throw": {
+      "name": "메디신볼 스로우",
+      "description": "벽을 향해 메디신볼을 가슴에서 폭발적으로 던지며 가슴, 삼두근, 코어의 상체 탄력과 파워를 기르는 플라이오메트릭 운동입니다."
+    },
+    "mountain-climber": {
+      "name": "마운틴 클라이머",
+      "description": "하이 플랭크 자세에서 양 무릎을 가슴 쪽으로 빠르게 번갈아 당겨 코어 근지구력과 심폐 능력을 높이는 맨몸 유산소입니다."
+    },
+    "muscle-up": {
+      "name": "머슬업",
+      "description": "풀업 바에서 폭발적인 풀업과 바 위 딥스를 매끄럽게 연결해 등, 가슴, 삼두근, 코어를 총동원하는 고급 체조 운동입니다."
+    },
+    "narrow-pulldown": {
+      "name": "내로우 그립 랫 풀다운",
+      "description": "케이블 머신의 좁은 그립 핸들을 가슴으로 당겨 내려 광배근 하부와 등 중앙, 이두근을 깊게 자극하는 당기기 운동입니다."
+    },
+    "neck-curl": {
+      "name": "넥 컬",
+      "description": "벤치에 누워 이마 위에 중량 원판을 받치고 고개를 굽혀 올리며 목 전면 굴곡근을 강화하는 초급 목 고립 운동입니다."
+    },
+    "neck-extension": {
+      "name": "넥 익스텐션",
+      "description": "벤치에 엎드려 머리를 들어 올리며 목 뒤쪽 신전근과 상부 승모근의 근력과 안정성을 기르는 초급 고립 운동입니다."
+    },
+    "neutral-grip-dumbbell-bench-press": {
+      "name": "뉴트럴 그립 덤벨 벤치 프레스",
+      "description": "벤치에서 손바닥이 마주 보게 덤벨을 밀어 올려 어깨 부담을 줄이고 가슴과 삼두근을 효과적으로 단련하는 밀기 운동입니다."
+    },
+    "neutral-grip-lat-pulldown": {
+      "name": "뉴트럴 그립 랫 풀다운",
+      "description": "손바닥이 마주 보는 케이블 그립을 아래로 당겨 어깨에 편안한 각도로 광배근과 등, 이두근을 자극하는 당기기 운동입니다."
+    },
+    "neutral-grip-pull-up": {
+      "name": "뉴트럴 그립 풀업",
+      "description": "풀업 바의 평행 그립을 잡고 몸을 끌어올려 손목과 어깨 부담을 줄이고 등, 이두근, 전완근을 단련하는 당기기 운동입니다."
+    },
+    "nordic-hamstring-curl": {
+      "name": "노르딕 햄스트링 컬",
+      "description": "바벨 등으로 발목을 고정하고 무릎을 꿇은 채 상체를 앞뒤로 버티며 햄스트링의 극강 신장성 근력을 기르는 고급 운동입니다."
+    },
+    "open-book-rotation": {
+      "name": "오픈 북 회전 스트레칭",
+      "description": "옆으로 누워 수건으로 무릎이나 머리를 지지하고 팔을 크게 열어 흉추 회전 가동성과 가슴, 어깨 유연성을 높이는 운동입니다."
+    },
+    "open-book-rotations": {
+      "name": "오픈 북 반복 회전 운동",
+      "description": "수건을 받치고 옆으로 누워 상체를 반복적으로 열어젖히며 코어와 흉추 회전 가동성, 가슴과 어깨 유연성을 기르는 운동입니다."
+    },
+    "overhead-hold-with-load": {
+      "name": "중량 오버헤드 홀드",
+      "description": "덤벨을 머리 위로 곧게 뻗어 고정하고 버티며 어깨 안정성, 삼두근, 승모근, 코어 지지력을 강화하는 등척성 운동입니다."
+    },
+    "pallof-press": {
+      "name": "밴드 팔로프 프레스",
+      "description": "측면에서 당기는 저항 밴드의 회전력을 버티며 가슴 앞으로 밀어내 심부 코어의 항회전 안정성을 기르는 초급 운동입니다."
+    },
+    "parallel-bar-support-hold": {
+      "name": "평행봉 서포트 홀드",
+      "description": "딥 바에서 팔을 곧게 펴고 체중을 지탱해 삼두근, 가슴, 어깨 하강 근력과 코어 안정성을 기르는 초급 운동입니다."
+    },
+    "parralel-bar-dips": {
+      "name": "평행봉 딥스",
+      "description": "딥 바에서 몸을 내렸다 밀어 올리며 하부 가슴과 삼두근, 전면 어깨 근력을 키우는 대표적인 맨몸 밀기 운동입니다."
+    },
+    "pause-squat": {
+      "name": "포즈 스쿼트",
+      "description": "맨몸 스쿼트 최하단에서 잠시 멈췄다 반동 없이 일어나며 대퇴사두근, 둔근과 하단 자세 안정성을 키우는 초급 스쿼트입니다."
+    },
+    "pendlay-row": {
+      "name": "펜들레이 로우",
+      "description": "상체를 지면과 평행하게 숙이고 바닥의 바벨을 매 반복 폭발적으로 당겨 등과 승모근, 후면 파워를 기르는 로우 운동입니다."
+    },
+    "pendulum-squat-v-squat": {
+      "name": "펜듈럼 스쿼트",
+      "description": "진자 궤적의 전용 머신에서 깊게 앉았다 일어나며 척추 부담을 줄이고 대퇴사두근과 둔근을 강하게 자극하는 스쿼트입니다."
+    },
+    "pike-push-up": {
+      "name": "파이크 푸시업",
+      "description": "엉덩이를 높게 든 역브이 자세로 상체를 수직에 가깝게 밀어 올려 어깨와 삼두근 근력을 기르는 맨몸 밀기 운동입니다."
+    },
+    "pilates-mermaid": {
+      "name": "필라테스 머메이드 스트레칭",
+      "description": "앉아서 상체를 우아하게 옆으로 길게 늘려 옆구리 코어와 등, 어깨 측면의 유연성과 척추 가동성을 높이는 운동입니다."
+    },
+    "pistol-squat": {
+      "name": "피스톨 스쿼트",
+      "description": "한 다리를 앞으로 뻗고 다른 한 다리로 끝까지 앉았다 일어나는 대퇴사두근, 둔근, 균형감 중심의 고급 맨몸 스쿼트입니다."
+    },
+    "plate-forward-lunge": {
+      "name": "원판 포워드 런지",
+      "description": "중량 원판을 들고 앞으로 내디뎌 앉았다 돌아오며 대퇴사두근과 둔근을 단련하는 초급자용 프리웨이트 런지 운동입니다."
+    },
+    "plate-front-raise": {
+      "name": "원판 프론트 레이즈",
+      "description": "양손으로 중량 원판의 양옆을 잡고 눈높이까지 들어 올려 전면 어깨와 코어 안정성을 함께 자극하는 고립 운동입니다."
+    },
+    "plate-pinch": {
+      "name": "원핸드 원판 핀치 홀드",
+      "description": "중량 원판을 한 손 손가락으로 집어 들고 버티며 전완근과 엄지 손가락 악력을 집중적으로 강화하는 고립 운동입니다."
+    },
+    "plyometric-kettlebell-push-up": {
+      "name": "플라이오메트릭 케틀벨 푸시업",
+      "description": "케틀벨 손잡이와 바닥을 오가며 폭발적으로 밀어 올려 가슴, 어깨, 삼두근의 상체 순발력을 기르는 고급 밀기 운동입니다."
+    },
+    "plyometric-push-up-test": {
+      "name": "플라이오메트릭 푸시업 테스트",
+      "description": "양손이 바닥에서 떨어지도록 힘차게 밀어 올리며 가슴, 삼두근, 어깨의 상체 폭발력과 파워를 평가하는 고급 운동입니다."
+    },
+    "pogo-hops": {
+      "name": "포고 홉",
+      "description": "무릎을 거의 편 채 발목 탄성으로 연속 짧게 점프하며 종아리와 아킬레스건의 탄력성과 반응력을 기르는 플라이오메트릭입니다."
+    },
+    "power-clean": {
+      "name": "파워 클린",
+      "description": "바닥의 바벨을 폭발적인 삼중 신전으로 어깨 앞에 받아내며 둔근, 햄스트링, 대퇴사두근, 승모근 파워를 기르는 고급 역도입니다."
+    },
+    "press-sit-up": {
+      "name": "프레스 싯업",
+      "description": "바벨이나 원판을 위로 밀어 올리며 상체를 일으켜 복근 코어와 어깨, 삼두근 안정성을 동시에 단련하는 중급 운동입니다."
+    },
+    "prone-lateral-raises": {
+      "name": "프론 래터럴 레이즈",
+      "description": "인클라인 벤치에 엎드려 덤벨을 양옆으로 들어 올려 반동을 차단하고 측면과 후면 어깨, 승모근을 고립 자극하는 운동입니다."
+    },
+    "prone-press-up-spinal-extension": {
+      "name": "엎드려 상체 들기 척추 신전 운동",
+      "description": "바닥에 엎드려 팔로 상체를 부드럽게 밀어 올려 허리와 요추 신전 가동 범위를 회복하는 초급 맨몸 가동성 운동입니다."
+    },
+    "prone-y-t-raises": {
+      "name": "프론 와이-티 레이즈",
+      "description": "엎드린 자세에서 양팔을 와이자와 티자 모양으로 들어 올려 하부 승모근, 후면 어깨, 등 상부 안정성을 기르는 고립 운동입니다."
+    },
+    "prying-goblet-squat": {
+      "name": "프라잉 고블릿 스쿼트",
+      "description": "케틀벨을 안고 깊게 앉아 고관절을 좌우로 부드럽게 열어주며 대퇴사두근, 둔근 근력과 하체 가동성을 높이는 운동입니다."
+    },
+    "pull-ups": {
+      "name": "풀업",
+      "description": "풀업 바를 오버핸드 그립으로 잡고 턱이 바 위로 올라오게 당겨 광배근, 승모근, 이두근을 단련하는 대표적인 맨몸 등 운동입니다."
+    },
+    "push-jerk": {
+      "name": "푸시 저크",
+      "description": "하체 추진력으로 바벨을 밀어 올린 뒤 살짝 낮춰 머리 위에서 받아 어깨, 대퇴사두근, 삼두근 폭발력을 기르는 역도 밀기입니다."
+    },
+    "push-up": {
+      "name": "푸시업",
+      "description": "바닥에 양손을 짚고 몸을 곧게 유지한 채 밀어 올리며 가슴, 전면 어깨, 삼두근을 단련하는 대표적인 초급 맨몸 운동입니다."
+    },
+    "push-up-plus": {
+      "name": "푸시업 플러스",
+      "description": "푸시업 상단에서 견갑골을 한 번 더 앞으로 밀어내 전거근, 가슴, 어깨 안정성과 견갑 제어력을 기르는 중급 운동입니다."
+    },
+    "quadruped-bent-knee-hip-extension": {
+      "name": "네발기기 벤트 니 힙 익스텐션",
+      "description": "네발기기 자세에서 무릎을 굽힌 채 발바닥을 천장으로 밀어 올려 둔근과 햄스트링을 집중 활성화하는 초급 맨몸 운동입니다."
+    },
+    "quadruped-thoracic-rotation": {
+      "name": "네발기기 흉추 회전 운동",
+      "description": "네발기기 자세에서 한쪽 팔과 흉추를 크게 회전시켜 상체 회전 가동성과 코어, 등, 어깨 유연성을 높이는 운동입니다."
+    },
+    "reverse-crunch": {
+      "name": "리버스 크런치",
+      "description": "바닥에 누워 골반과 무릎을 가슴 쪽으로 말아 올리며 하복부와 복직근 하단을 집중적으로 자극하는 중급 맨몸 운동입니다."
+    },
+    "reverse-grip-barbell-bench-press": {
+      "name": "리버스 그립 바벨 벤치 프레스",
+      "description": "벤치에서 바벨을 언더핸드 그립으로 잡고 밀어 올려 어깨 부담을 줄이고 상부 가슴과 삼두근을 강하게 자극하는 운동입니다."
+    },
+    "reverse-grip-barbell-curl": {
+      "name": "리버스 그립 바벨 컬",
+      "description": "바벨을 오버핸드 그립으로 잡고 말아 올려 전완근 상완요골근과 손목 신전근, 이두근을 함께 강화하는 팔 고립 운동입니다."
+    },
+    "reverse-grip-incline-push-up": {
+      "name": "리버스 그립 인클라인 푸시업",
+      "description": "높은 바나 박스를 언더핸드 그립으로 짚고 밀어 올려 상부 가슴, 삼두근, 어깨를 색다른 각도로 자극하는 밀기 운동입니다."
+    },
+    "reverse-grip-tricep-pushdown": {
+      "name": "리버스 그립 트라이셉스 푸시다운",
+      "description": "케이블 바를 언더핸드 그립으로 잡고 아래로 밀어내며 삼두근 내측두를 정밀하게 고립 자극하는 팔 운동입니다."
+    },
+    "reverse-hack-squat": {
+      "name": "리버스 핵 스쿼트",
+      "description": "핵 스쿼트 머신을 마주 보고 서서 앉았다 일어나며 둔근과 대퇴사두근, 햄스트링을 강하게 단련하는 스쿼트 운동입니다."
+    },
+    "reverse-hyperextension": {
+      "name": "리버스 하이퍼익스텐션",
+      "description": "벤치에 상체를 엎드려 고정하고 두 다리를 뒤로 들어 올려 척추 압박 없이 둔근과 햄스트링을 강화하는 힌지 운동입니다."
+    },
+    "reverse-pec-deck": {
+      "name": "리버스 펙 덱 플라이",
+      "description": "펙 덱 머신을 마주 보고 앉아 양팔을 뒤로 벌리며 후면 어깨, 승모근, 등 상부를 정밀하게 고립 자극하는 운동입니다."
+    },
+    "rkc-plank": {
+      "name": "알케이씨 플랭크",
+      "description": "팔꿈치와 발끝을 서로 당기는 전신 최대 긴장으로 버티며 코어와 둔근, 어깨의 등척성 근력을 극대화하는 고급 플랭크입니다."
+    },
+    "roman-chair-45-degree-side-bend": {
+      "name": "45도 로만 체어 사이드 벤드",
+      "description": "45도 백 익스텐션 벤치에 옆으로 기대어 상체를 측면으로 굽혔다 펴며 복사근과 코어 측면, 허리를 강화하는 운동입니다."
+    },
+    "romanian-deadlift-hamstring-sweeps": {
+      "name": "루마니안 데드리프트 햄스트링 스윕",
+      "description": "앞발 뒤꿈치를 세우고 손을 바닥 쪽으로 쓸어내리며 햄스트링과 종아리, 둔근을 동적으로 이완하는 초급 가동성 운동입니다."
+    },
+    "rowing-intervals": {
+      "name": "로잉 머신 인터벌",
+      "description": "로잉 머신에서 고강도 질주와 회복을 번갈아 수행해 하체와 등 근지구력, 심폐 능력을 끌어올리는 전신 유산소 운동입니다."
+    },
+    "rowing-machine-steady-state": {
+      "name": "로잉 머신 지속 유산소",
+      "description": "로잉 머신을 일정한 강도로 꾸준히 당기며 대퇴사두근, 등, 코어와 기초 심폐 지구력을 다지는 초급 전신 유산소 운동입니다."
+    },
+    "rowing-sprint": {
+      "name": "로잉 머신 스프린트",
+      "description": "로잉 머신을 최대 출력으로 짧고 강하게 당겨 하체와 등, 팔의 무산소 폭발력과 전신 파워를 기르는 유산소 운동입니다."
+    },
+    "running-cooldown": {
+      "name": "러닝 쿨다운",
+      "description": "달리기 후 가벼운 조깅과 걷기로 전환해 종아리와 하체 피로를 서서히 풀고 심박수를 안정시키는 초급 유산소 회복입니다."
+    },
+    "running-intervals": {
+      "name": "러닝 인터벌",
+      "description": "빠른 질주와 느린 회복 달리기를 반복하며 대퇴사두근, 둔근, 종아리와 고강도 심폐 지구력을 향상하는 맨몸 유산소입니다."
+    },
+    "scapular-pull-up": {
+      "name": "견갑 풀업",
+      "description": "풀업 바에 매달려 팔꿈치를 편 채 견갑골만 아래로 끌어내리며 광배근과 하부 승모근의 활성도와 안정성을 기르는 운동입니다."
+    },
+    "seal-row": {
+      "name": "씰 로우",
+      "description": "높은 벤치에 완전히 엎드려 바벨을 당겨 허리 반동을 완전히 차단하고 등과 승모근을 순수하게 단련하는 당기기 운동입니다."
+    },
+    "seated-ankle-circles": {
+      "name": "시티드 발목 돌리기",
+      "description": "의자에 앉아 발목을 천천히 크게 회전시키며 종아리와 전경골근, 발목 관절의 유연성과 혈류를 높이는 초급 가동성 운동입니다."
+    },
+    "seated-barbell-military-press": {
+      "name": "시티드 바벨 밀리터리 프레스",
+      "description": "벤치에 앉아 바벨을 머리 위로 밀어 올려 하체 반동 없이 어깨와 삼두근 근력을 키우는 상체 밀기 운동입니다."
+    },
+    "seated-calf-raise": {
+      "name": "덤벨 시티드 카프 레이즈",
+      "description": "박스에 앉아 무릎 위에 덤벨을 얹고 뒤꿈치를 들어 올려 종아리 가자미근을 집중 단련하는 초급 하체 고립 운동입니다."
+    },
+    "seated-chin-tuck-neck-retraction": {
+      "name": "시티드 친 턱 (목 후인 운동)",
+      "description": "의자에 앉아 턱을 부드럽게 뒤로 당겨 거북목 교정과 심부 목 굴곡근 활성화를 돕는 초급 목 가동성 운동입니다."
+    },
+    "seated-dumbbell-curl": {
+      "name": "시티드 덤벨 컬",
+      "description": "벤치에 앉아 하체 반동을 줄이고 양손 덤벨을 말아 올려 이두근과 전완근을 정밀하게 단련하는 초급 팔 고립 운동입니다."
+    },
+    "seated-hip-rotation-range-test": {
+      "name": "시티드 고관절 내외회전 테스트",
+      "description": "앉은 자세에서 양쪽 고관절을 안팎으로 돌려 둔근과 내전근 주변의 고관절 회전 가동 범위를 점검하는 초급 운동입니다."
+    },
+    "seated-lateral-neck-flexion-hold": {
+      "name": "시티드 측면 목 스트레칭",
+      "description": "의자에 앉아 고개를 옆으로 부드럽게 기울여 유지하며 목 측면과 상부 승모근의 뭉친 긴장을 풀어주는 스트레칭입니다."
+    },
+    "seated-leg-curl": {
+      "name": "시티드 레그 컬",
+      "description": "머신에 앉아 다리 패드를 아래 뒤쪽으로 당겨 햄스트링을 길게 신장된 위치에서 강하게 고립 자극하는 하체 운동입니다."
+    },
+    "seated-pelvic-tilt-anterior-posterior": {
+      "name": "시티드 골반 전방 및 후방 경사 운동",
+      "description": "의자에 앉아 골반을 앞뒤로 부드럽게 기울이며 코어, 허리, 둔근의 골반 중립 감각과 요추 가동성을 기르는 운동입니다."
+    },
+    "seated-shoulder-rolls-scapular-retraction": {
+      "name": "시티드 견갑 후인 운동",
+      "description": "의자에 앉아 어깨를 돌리고 날개뼈를 뒤로 모아 승모근과 어깨 주변의 긴장을 풀고 바른 상체 정렬을 익히는 운동입니다."
+    },
+    "seated-thoracic-extension-chest-opener": {
+      "name": "시티드 흉추 신전 스트레칭",
+      "description": "의자에 앉아 가슴을 활짝 열고 흉추를 위로 신전해 굽은 등과 승모근의 유연성과 상체 가동성을 높이는 초급 운동입니다."
+    },
+    "seated-wrist-extensor-stretch": {
+      "name": "시티드 손목 신전근 스트레칭",
+      "description": "의자에 앉아 팔을 뻗고 손등을 아래로 부드럽게 당겨 전완근 바깥쪽 신전근의 피로와 긴장을 풀어주는 스트레칭입니다."
+    },
+    "seated-wrist-flexor-stretch": {
+      "name": "시티드 손목 굴곡근 스트레칭",
+      "description": "의자에 앉아 손바닥이 앞을 향하게 손가락을 당겨 전완근 안쪽 굴곡근을 부드럽게 이완하는 초급 스트레칭입니다."
+    },
+    "selectorized-overhead-press-machine": {
+      "name": "핀 로드 오버헤드 프레스 머신",
+      "description": "핀으로 무게를 조절하는 오버헤드 프레스 머신을 위로 밀어 올려 어깨와 삼두근을 안전하게 단련하는 초급 밀기 운동입니다."
+    },
+    "selectorized-torso-rotation-machine": {
+      "name": "핀 로드 토르소 로테이션 머신",
+      "description": "핀 로드 회전 머신에 앉아 몸통을 좌우로 돌리며 복사근과 코어 회전 근력을 안정적으로 단련하는 초급 회전 운동입니다."
+    },
+    "shadow-boxing": {
+      "name": "섀도우 복싱",
+      "description": "허공을 향해 펀치와 풋워크를 리듬감 있게 구사하며 어깨, 삼두근, 코어 지구력과 심폐 능력을 높이는 맨몸 유산소입니다."
+    },
+    "side-plank-lateral-raise": {
+      "name": "사이드 플랭크 래터럴 레이즈",
+      "description": "사이드 플랭크 자세를 유지하며 위쪽 팔로 덤벨을 들어 올려 측면 어깨와 코어 측면 안정성을 동시에 기르는 중급 운동입니다."
+    },
+    "single-arm-cable-fly": {
+      "name": "원암 케이블 플라이",
+      "description": "한 손으로 케이블을 가슴 중앙을 넘어 모아 대흉근의 최대 수축과 코어 항회전 안정성을 함께 기르는 고립 밀기 운동입니다."
+    },
+    "single-arm-dumbbell-bench-press": {
+      "name": "원암 덤벨 벤치 프레스",
+      "description": "벤치에 누워 한 손으로 덤벨을 밀어 올려 가슴, 어깨, 삼두근과 코어의 항회전 안정성을 기르는 밀기 운동입니다."
+    },
+    "single-arm-dumbbell-overhead-press": {
+      "name": "원암 덤벨 오버헤드 프레스",
+      "description": "선 자세에서 한 손으로 덤벨을 머리 위로 밀어 올려 어깨와 삼두근 근력, 좌우 균형과 코어 지지력을 기릅니다."
+    },
+    "single-arm-dumbbell-snatch": {
+      "name": "원암 덤벨 스내치",
+      "description": "한 손 덤벨을 폭발적인 고관절 신전으로 바닥에서 머리 위까지 단번에 끌어올리는 하체, 둔근, 어깨 파워 운동입니다."
+    },
+    "single-arm-incline-lateral-raise": {
+      "name": "원암 인클라인 래터럴 레이즈",
+      "description": "인클라인 벤치에 옆으로 기대어 한 손 덤벨을 들어 올려 측면 어깨를 길게 신장한 구간부터 자극하는 고립 운동입니다."
+    },
+    "single-arm-kettlebell-military-press-to-side": {
+      "name": "원암 케틀벨 사이드 밀리터리 프레스",
+      "description": "한 손 케틀벨을 옆으로 약간 벌린 궤적으로 머리 위로 밀어 올려 어깨, 삼두근, 승모근을 단련하는 밀기 운동입니다."
+    },
+    "single-arm-landmine-press": {
+      "name": "원암 랜드마인 프레스",
+      "description": "랜드마인 바벨을 한 손으로 사선 위로 밀어 올려 어깨 관절에 부담을 줄이고 어깨, 삼두근, 코어를 단련하는 운동입니다."
+    },
+    "single-arm-landmine-row": {
+      "name": "원암 랜드마인 로우",
+      "description": "상체를 숙이고 랜드마인에 고정한 바벨을 한 손으로 당겨 광배근과 승모근, 등 근육의 편측 발달을 돕는 운동입니다."
+    },
+    "single-arm-lat-pulldown": {
+      "name": "원암 랫 풀다운",
+      "description": "케이블 머신 핸들을 한 손씩 아래로 당겨 광배근과 등 근육의 좌우 불균형을 교정하고 깊은 수축을 유도하는 운동입니다."
+    },
+    "single-arm-overhead-cable-extension": {
+      "name": "원암 오버헤드 케이블 익스텐션",
+      "description": "케이블을 한 손으로 머리 위에서 앞으로 펴며 삼두근 장두에 일정한 신장 저항을 전달하는 팔 고립 운동입니다."
+    },
+    "single-arm-tricep-extension": {
+      "name": "원암 덤벨 트라이셉스 익스텐션",
+      "description": "벤치에서 한 손으로 덤벨을 머리 뒤로 내렸다 위로 펴며 삼두근을 좌우 독립적으로 집중 단련하는 팔 고립 운동입니다."
+    },
+    "single-leg-back-extension": {
+      "name": "원레그 백 익스텐션",
+      "description": "벤치에 한 다리만 고정하고 상체를 숙였다 펴며 둔근, 햄스트링, 허리의 편측 후면 사슬 근력을 기르는 힌지 운동입니다."
+    },
+    "single-leg-balance": {
+      "name": "한발 균형 잡기",
+      "description": "한 발로 서서 흔들림을 제어하며 발목 고유수용감각과 둔근, 대퇴사두근, 종아리 안정성을 기르는 초급 가동성 운동입니다."
+    },
+    "single-leg-balance-reach": {
+      "name": "한발 균형 리치",
+      "description": "한 발로 균형을 잡은 채 반대 발이나 팔을 여러 방향으로 뻗어 하체 안정성과 고관절, 발목 제어력을 높이는 운동입니다."
+    },
+    "single-leg-barbell-squat": {
+      "name": "원레그 바벨 스쿼트",
+      "description": "바벨을 메고 박스 위나 한 다리로 깊게 앉았다 일어나는 대퇴사두근, 둔근, 내전근 중심의 고급 편측 스쿼트 운동입니다."
+    },
+    "single-leg-bound": {
+      "name": "한발 바운드",
+      "description": "같은 발 또는 한 다리로 연속 도약하며 대퇴사두근, 둔근, 종아리의 편측 탄력과 추진력을 기르는 플라이오메트릭 운동입니다."
+    },
+    "single-leg-dumbbell-romanian-deadlift": {
+      "name": "원레그 덤벨 루마니안 데드리프트",
+      "description": "한 발로 균형을 잡고 덤벨을 내렸다 들어 올리며 햄스트링, 둔근, 코어 안정성을 강하게 단련하는 고급 힌지 운동입니다."
+    },
+    "single-leg-glute-bridge": {
+      "name": "원레그 글루트 브릿지",
+      "description": "바닥에 누워 한 다리를 띄우고 나머지 다리로 골반을 밀어 올려 둔근과 햄스트링에 집중 자극을 주는 맨몸 힌지입니다."
+    },
+    "single-leg-hip-thrust": {
+      "name": "원레그 힙 쓰러스트",
+      "description": "한 다리로 지탱해 골반을 들어 올리며 둔근과 햄스트링의 편측 근력과 골반 안정성을 기르는 맨몸 힌지 운동입니다."
+    },
+    "single-leg-hop": {
+      "name": "한발 홉",
+      "description": "한 다리로 제자리나 전방으로 탄력 있게 연속 점프하며 대퇴사두근, 종아리, 발목 반응력을 키우는 플라이오메트릭 운동입니다."
+    },
+    "single-leg-kettlebell-romanian-deadlift-deficit": {
+      "name": "데피싯 원레그 케틀벨 루마니안 데드리프트",
+      "description": "박스 위에서 한 다리로 케틀벨을 깊게 내렸다 올리며 햄스트링과 둔근의 가동 범위와 편측 균형을 기르는 고급 운동입니다."
+    },
+    "single-leg-press": {
+      "name": "원레그 레그 프레스",
+      "description": "레그 프레스 머신 발판을 한 다리씩 밀어내며 대퇴사두근과 둔근의 좌우 근력 차이를 교정하는 초급 하체 스쿼트 운동입니다."
+    },
+    "single-leg-standing-calf-raise": {
+      "name": "원레그 스탠딩 카프 레이즈",
+      "description": "한 손에 덤벨을 들고 한 발로 뒤꿈치를 들어 올려 종아리 비복근을 편측으로 집중 자극하는 하체 고립 운동입니다."
+    },
+    "single-leg-step-down": {
+      "name": "한발 스텝 다운",
+      "description": "박스 끝에서 한 다리로 버티며 반대쪽 발을 천천히 내렸다 올라와 대퇴사두근과 무릎 정렬 안정성을 기르는 운동입니다."
+    },
+    "single-legged-romanian-deadlifts": {
+      "name": "맨몸 원레그 루마니안 데드리프트",
+      "description": "장비 없이 한 다리로 중심을 잡으며 상체를 숙였다 펴서 둔근, 햄스트링, 코어 균형감을 기르는 초급 힌지 운동입니다."
+    },
+    "sissy-squat": {
+      "name": "시시 스쿼트",
+      "description": "시시 스쿼트 기구에 종아리를 고정하고 몸을 뒤로 기울이며 앉아 대퇴사두근에 극강의 신장 자극을 주는 하체 운동입니다."
+    },
+    "sit-up": {
+      "name": "싯업",
+      "description": "바닥에 누워 상체를 무릎 가까이 완전히 일으키며 복직근과 코어, 고관절 굴곡근을 단련하는 대표적인 맨몸 코어 운동입니다."
+    },
+    "skater-bound": {
+      "name": "스케이터 바운드",
+      "description": "스케이트를 타듯 좌우로 크게 도약하고 한 발로 착지하며 대퇴사두근, 둔근, 측면 민첩성을 기르는 플라이오메트릭 운동입니다."
+    },
+    "ski-erg": {
+      "name": "스키 에르그",
+      "description": "크로스컨트리 스키 동작을 구현한 머신 핸들을 아래로 힘차게 당겨 등, 코어, 삼두근과 심폐 지구력을 높이는 유산소입니다."
+    },
+    "sled-pull": {
+      "name": "슬레드 풀",
+      "description": "중량 슬레드를 로프나 스트랩으로 뒤로 당기며 등, 이두근, 대퇴사두근과 전신 근지구력을 강화하는 초급 당기기 운동입니다."
+    },
+    "sled-push": {
+      "name": "슬레드 푸시",
+      "description": "중량 슬레드를 앞으로 힘차게 밀어내며 대퇴사두근, 둔근, 종아리의 수평 추진력과 하체 파워를 기르는 밀기 운동입니다."
+    },
+    "slider-adductor-slide": {
+      "name": "슬라이더 내전근 슬라이드",
+      "description": "발 아래 슬라이더를 두고 다리를 옆으로 밀었다 모으며 허벅지 안쪽 내전근의 신장성과 수축력을 평가 및 강화하는 운동입니다."
+    },
+    "slider-leg-curl": {
+      "name": "슬라이더 레그 컬",
+      "description": "누워서 발뒤꿈치에 슬라이더를 대고 엉덩이를 든 채 다리를 폈다 당겨 햄스트링과 둔근을 강하게 자극하는 고립 운동입니다."
+    },
+    "smith-machine-bench-press": {
+      "name": "스미스 머신 벤치 프레스",
+      "description": "수직 레일이 고정된 스미스 머신에서 바를 밀어 올려 가슴, 삼두근, 어깨를 안정적으로 집중 단련하는 초급 밀기 운동입니다."
+    },
+    "smith-machine-bent-over-row": {
+      "name": "스미스 머신 벤트오버 로우",
+      "description": "고정된 궤적의 스미스 머신 바를 상체를 숙여 복부로 당겨 등과 승모근, 후면 어깨를 집중적으로 자극하는 당기기 운동입니다."
+    },
+    "smith-machine-bulgarian-split-squat": {
+      "name": "스미스 머신 불가리안 스플릿 스쿼트",
+      "description": "뒷발을 벤치에 올리고 스미스 머신으로 중심을 보조받아 대퇴사두근과 둔근에 높은 하중을 싣는 편측 런지 운동입니다."
+    },
+    "smith-machine-calf-raise": {
+      "name": "스미스 머신 카프 레이즈",
+      "description": "박스 위에서 스미스 머신 바를 어깨에 메고 뒤꿈치를 들어 올려 종아리 근육을 안정적이고 강하게 단련하는 고립 운동입니다."
+    },
+    "smith-machine-close-grip-bench-press": {
+      "name": "스미스 머신 클로즈 그립 벤치 프레스",
+      "description": "스미스 머신 바를 좁게 잡고 밀어 올려 균형 부담 없이 삼두근과 안쪽 가슴을 집중적으로 자극하는 초급 밀기 운동입니다."
+    },
+    "smith-machine-decline-bench-press": {
+      "name": "스미스 머신 디클라인 벤치 프레스",
+      "description": "디클라인 벤치와 스미스 머신을 조합해 안정된 궤적으로 하부 가슴, 삼두근, 어깨를 집중 단련하는 초급 밀기 운동입니다."
+    },
+    "smith-machine-front-squat": {
+      "name": "스미스 머신 프론트 스쿼트",
+      "description": "스미스 머신 바를 어깨 앞에 얹고 상체를 세워 앉았다 일어나며 대퇴사두근과 둔근을 집중 자극하는 초급 스쿼트 운동입니다."
+    },
+    "smith-machine-incline-bench-press": {
+      "name": "스미스 머신 인클라인 벤치 프레스",
+      "description": "인클라인 벤치에서 스미스 머신 바를 밀어 올려 상부 가슴과 전면 어깨, 삼두근을 정밀하게 단련하는 초급 밀기 운동입니다."
+    },
+    "smith-machine-overhead-press": {
+      "name": "스미스 머신 오버헤드 프레스",
+      "description": "스미스 머신의 수직 레일을 따라 바를 머리 위로 밀어 올려 어깨와 삼두근을 안정적으로 집중 자극하는 밀기 운동입니다."
+    },
+    "smith-machine-seated-overhead-press": {
+      "name": "스미스 머신 시티드 오버헤드 프레스",
+      "description": "벤치에 앉아 스미스 머신 바를 머리 위로 밀어 올려 하체 반동 없이 어깨와 삼두근을 고립 단련하는 밀기 운동입니다."
+    },
+    "smith-machine-single-arm-shoulder-press-seated-side-on": {
+      "name": "원암 스미스 머신 사이드 시티드 숄더 프레스",
+      "description": "스미스 머신 옆으로 앉아 한 손으로 바를 수직 밀어 올려 어깨 측면과 전면, 삼두근의 좌우 균형을 키우는 운동입니다."
+    },
+    "smith-machine-squat": {
+      "name": "스미스 머신 스쿼트",
+      "description": "스미스 머신 바를 등에 메고 발 위치를 조절해 앉았다 일어나며 대퇴사두근과 둔근을 안전하게 단련하는 스쿼트 운동입니다."
+    },
+    "smith-machine-standing-shrugs": {
+      "name": "스미스 머신 스탠딩 슈러그",
+      "description": "서서 스미스 머신 바를 잡고 어깨를 수직으로 끌어올려 상부 승모근을 흔들림 없이 집중 단련하는 초급 고립 운동입니다."
+    },
+    "smith-machine-sumo-romanian-deadlift": {
+      "name": "스미스 머신 스모 루마니안 데드리프트",
+      "description": "넓은 스모 스탠스로 스미스 머신 바를 내렸다 올리며 둔근과 햄스트링에 안정적이고 깊은 신장 자극을 주는 힌지입니다."
+    },
+    "snap-down-landing": {
+      "name": "스냅 다운 착지",
+      "description": "까치발로 선 자세에서 빠르게 스쿼트 착지 자세로 내려오며 대퇴사두근, 둔근의 감속 능력과 착지 기술을 익히는 운동입니다."
+    },
+    "snatch-grip-deadlift": {
+      "name": "스내치 그립 데드리프트",
+      "description": "바벨을 스내치처럼 매우 넓게 잡고 들어 올려 햄스트링, 둔근, 등과 승모근의 넓은 가동 범위 근력을 기르는 고급 힌지입니다."
+    },
+    "snatch-grip-high-pull": {
+      "name": "스내치 그립 하이 풀",
+      "description": "넓은 그립의 바벨을 고관절 폭발력으로 가슴 높이까지 끌어올려 승모근, 어깨, 둔근의 당기기 파워를 기르는 역도 운동입니다."
+    },
+    "snatch-pull": {
+      "name": "스내치 풀",
+      "description": "스내치 그립으로 바닥의 바벨을 폭발적으로 삼중 신전해 승모근, 둔근, 대퇴사두근의 인상 당기기 파워를 기르는 운동입니다."
+    },
+    "spider-curl": {
+      "name": "스파이더 컬",
+      "description": "인클라인 벤치에 가슴을 대고 엎드려 팔을 수직으로 늘어뜨린 채 덤벨을 말아 올려 이두근을 강하게 고립하는 팔 운동입니다."
+    },
+    "spiderman-stretch": {
+      "name": "스파이더맨 스트레칭",
+      "description": "깊은 런지 자세로 골반을 바닥에 가까이 낮춰 대퇴사두근, 햄스트링과 고관절 굴곡근의 유연성을 넓히는 맨몸 스트레칭입니다."
+    },
+    "split-jerk": {
+      "name": "스플릿 저크",
+      "description": "바벨을 폭발적으로 밀어 올리며 두 발을 앞뒤로 갈라 머리 위에서 받아 어깨와 하체의 최대 출력 파워를 기르는 역도입니다."
+    },
+    "split-squat-isometric-hold": {
+      "name": "스플릿 스쿼트 등척성 홀드",
+      "description": "맨몸 스플릿 스쿼트 하단 자세를 흔들림 없이 버티며 대퇴사두근, 둔근, 하체 지구력과 관절 안정성을 기르는 운동입니다."
+    },
+    "squat-thrusts": {
+      "name": "스쿼트 쓰러스트",
+      "description": "스쿼트와 하이 플랭크 자세를 빠르게 오가며 대퇴사두근, 둔근, 코어 근지구력과 심폐 능력을 높이는 맨몸 유산소 운동입니다."
+    },
+    "squat-to-calf-raise": {
+      "name": "스쿼트 투 카프 레이즈",
+      "description": "맨몸 스쿼트에서 일어나며 곧바로 뒤꿈치를 들어 올려 대퇴사두근, 종아리, 둔근을 연속으로 자극하는 초급 하체 운동입니다."
+    },
+    "stability-ball-feet-elevated-push-up": {
+      "name": "짐볼 발 올린 푸시업",
+      "description": "불안정한 짐볼 위에 두 발을 올리고 푸시업을 수행해 가슴, 어깨, 삼두근과 심부 코어 안정성을 동시에 강화하는 운동입니다."
+    },
+    "stability-ball-leg-curl": {
+      "name": "짐볼 레그 컬",
+      "description": "누워서 짐볼 위에 발뒤꿈치를 올리고 엉덩이를 든 채 공을 당겨 햄스트링, 둔근, 코어를 강하게 자극하는 고립 운동입니다."
+    },
+    "stair-climber": {
+      "name": "스테어 클라이머",
+      "description": "계단 오르기 머신에서 일정한 리듬으로 스텝을 밟아 둔근, 대퇴사두근, 종아리와 심폐 지구력을 끌어올리는 유산소 운동입니다."
+    },
+    "standing-alternating-dumbbell-overhead-press": {
+      "name": "스탠딩 얼터네이팅 덤벨 오버헤드 프레스",
+      "description": "서서 양손 덤벨을 한 팔씩 번갈아 머리 위로 밀어 올려 어깨와 삼두근, 코어 균형을 기르는 초급 운동입니다."
+    },
+    "standing-cable-chop": {
+      "name": "스탠딩 케이블 찹",
+      "description": "서서 높은 케이블을 대각선 아래로 강하게 당겨 내려 복사근과 코어 회전 근력, 하체 지지력을 기르는 회전 운동입니다."
+    },
+    "standing-cable-hip-abduction": {
+      "name": "스탠딩 케이블 힙 어브덕션",
+      "description": "선 자세에서 발목에 연결한 케이블을 옆으로 벌리며 둔근 측면과 지지 다리의 고관절 안정성을 기르는 외전 운동입니다."
+    },
+    "standing-calf-raise-machine": {
+      "name": "스탠딩 카프 레이즈 머신",
+      "description": "어깨 패드 아래에 서서 무릎을 편 채 뒤꿈치를 들어 올려 종아리 비복근을 강하게 고립 단련하는 초급 머신 운동입니다."
+    },
+    "standing-calf-raise-machine-shrug": {
+      "name": "스탠딩 카프 레이즈 머신 슈러그",
+      "description": "스탠딩 카프 레이즈 머신의 어깨 패드를 이용해 어깨를 위로 으쓱여 악력 부담 없이 승모근을 집중 자극하는 고립 운동입니다."
+    },
+    "standing-dumbbell-overhead-press": {
+      "name": "스탠딩 덤벨 오버헤드 프레스",
+      "description": "서서 양손 덤벨을 머리 위로 밀어 올려 어깨 전반과 삼두근, 전신 코어 지지력을 함께 기르는 초급 운동입니다."
+    },
+    "standing-neutral-grip-dumbbell-overhead-press": {
+      "name": "스탠딩 뉴트럴 그립 덤벨 오버헤드 프레스",
+      "description": "선 자세에서 손바닥이 마주 보게 덤벨을 머리 위로 밀어 올려 어깨 관절 부담을 줄이고 어깨와 삼두근을 단련합니다."
+    },
+    "standing-wall-shoulder-opening-stretch": {
+      "name": "스탠딩 벽 어깨 열기 스트레칭",
+      "description": "벽에 양손을 짚고 상체를 부드럽게 낮춰 굳은 어깨 관절과 가슴 앞쪽을 시원하게 열어주는 초급 맨몸 스트레칭입니다."
+    },
+    "steady-state-ride": {
+      "name": "지속 유산소 사이클링",
+      "description": "자전거를 일정한 중저강도로 꾸준히 주행하며 대퇴사두근, 둔근, 종아리와 기초 심폐 지구력을 다지는 초급 유산소 운동입니다."
+    },
+    "step-down-to-balance": {
+      "name": "스텝 다운 밸런스",
+      "description": "박스에서 한 다리로 천천히 내려오며 반대 발을 띄워 균형을 잡아 대퇴사두근과 둔근, 무릎 안정성을 기르는 운동입니다."
+    },
+    "step-up": {
+      "name": "스텝 업",
+      "description": "박스 위로 한 발씩 올라서며 대퇴사두근, 둔근, 햄스트링과 일상적인 계단 오르기 근력을 키우는 초급 맨몸 런지입니다."
+    },
+    "straight-arm-lat-pulldown": {
+      "name": "스트레이트 암 랫 풀다운",
+      "description": "팔을 곧게 편 채 케이블 바를 허벅지 쪽으로 끌어내려 팔 개입을 줄이고 광배근을 집중 고립 자극하는 등 운동입니다."
+    },
+    "straight-arm-rope-pulldown-light": {
+      "name": "스트레이트 암 로프 풀다운 (저중량)",
+      "description": "가벼운 케이블 로프를 팔을 편 채 아래로 당겨 광배근 활성도와 어깨 안정성을 부드럽게 익히는 초급 당기기 운동입니다."
+    },
+    "straight-bar-bench-mid-row": {
+      "name": "스트레이트 바 벤치 미드 로우",
+      "description": "벤치에 엎드려 스트레이트 바벨을 가슴 중간 높이로 당겨 등 중앙과 광배근, 후면 어깨를 반동 없이 단련하는 운동입니다."
+    },
+    "sumo-deadlift": {
+      "name": "스모 데드리프트",
+      "description": "발을 넓게 벌리고 다리 안쪽으로 바벨을 잡아 들어 올리며 둔근, 대퇴사두근, 내전근을 강하게 단련하는 힌지 운동입니다."
+    },
+    "supermans": {
+      "name": "슈퍼맨 운동",
+      "description": "바닥에 엎드려 양팔과 두 다리를 동시에 들어 올리며 허리 척추기립근과 둔근, 햄스트링을 강화하는 초급 맨몸 운동입니다."
+    },
+    "supine-overhead-shoulder-flexion-test": {
+      "name": "바로 누운 어깨 오버헤드 굴곡 테스트",
+      "description": "바닥에 바로 누워 양팔을 머리 위 바닥까지 넘겨보며 등, 광배근, 어깨 굴곡 가동 범위를 점검하는 초급 가동성 운동입니다."
+    },
+    "suspension-assisted-hip-hinge": {
+      "name": "서스펜션 스트랩 어시스트 힙 힌지",
+      "description": "서스펜션 스트랩을 잡고 균형을 보조받으며 고관절을 뒤로 접어 둔근과 햄스트링의 힌지 패턴을 익히는 초급 운동입니다."
+    },
+    "suspension-assisted-jump-squat": {
+      "name": "서스펜션 스트랩 어시스트 점프 스쿼트",
+      "description": "서스펜션 스트랩을 잡아 착지 충격을 완화하며 반복 도약해 대퇴사두근과 둔근의 폭발력을 기르는 플라이오메트릭 운동입니다."
+    },
+    "suspension-assisted-lateral-lunge": {
+      "name": "서스펜션 스트랩 어시스트 사이드 런지",
+      "description": "서스펜션 스트랩으로 상체를 지지하며 옆으로 깊게 앉아 대퇴사두근, 둔근, 내전근을 안정적으로 단련하는 런지 운동입니다."
+    },
+    "suspension-assisted-reverse-lunge": {
+      "name": "서스펜션 스트랩 어시스트 리버스 런지",
+      "description": "서스펜션 스트랩을 잡고 한 발을 뒤로 빼며 앉았다 일어나 대퇴사두근과 둔근의 균형을 익히는 초급 런지 운동입니다."
+    },
+    "suspension-assisted-single-leg-hinge": {
+      "name": "서스펜션 스트랩 어시스트 원레그 힌지",
+      "description": "서스펜션 스트랩으로 균형을 보조하며 한 다리 고관절 힌지를 수행해 둔근과 햄스트링, 허리를 강화하는 편측 운동입니다."
+    },
+    "suspension-assisted-single-leg-squat": {
+      "name": "서스펜션 스트랩 어시스트 원레그 스쿼트",
+      "description": "서스펜션 스트랩을 잡고 한 다리로 깊게 앉았다 일어나며 대퇴사두근과 둔근의 편측 스쿼트 근력을 기르는 운동입니다."
+    },
+    "suspension-atomic-push-up": {
+      "name": "서스펜션 스트랩 아토믹 푸시업",
+      "description": "서스펜션 스트랩에 두 발을 걸고 푸시업과 무릎 당기기를 연속 수행해 가슴과 코어를 강하게 단련하는 고급 운동입니다."
+    },
+    "suspension-biceps-curl": {
+      "name": "서스펜션 스트랩 바이셉스 컬",
+      "description": "서스펜션 스트랩 핸들을 잡고 몸을 기울인 채 팔을 굽혀 체중 저항으로 이두근과 전완근, 코어를 단련하는 운동입니다."
+    },
+    "suspension-body-saw": {
+      "name": "서스펜션 스트랩 바디 쏘우",
+      "description": "서스펜션 스트랩에 발을 걸고 엘보 플랭크에서 몸을 앞뒤로 밀어 코어 전반과 어깨 버티기 근력을 강하게 기르는 운동입니다."
+    },
+    "suspension-burpee": {
+      "name": "서스펜션 스트랩 버피",
+      "description": "한 발을 서스펜션 스트랩에 걸고 푸시업과 원레그 점프를 결합해 하체, 가슴, 코어와 심폐 능력을 끌어올리는 고급 운동입니다."
+    },
+    "suspension-chest-fly": {
+      "name": "서스펜션 스트랩 체스트 플라이",
+      "description": "서스펜션 스트랩을 잡고 양팔을 벌렸다 모으며 체중 저항으로 가슴 근육과 코어 안정성을 강하게 자극하는 고립 운동입니다."
+    },
+    "suspension-chest-press": {
+      "name": "서스펜션 스트랩 체스트 프레스",
+      "description": "서스펜션 스트랩에 기대어 몸을 내렸다 밀어 올리며 가슴, 삼두근, 어깨와 흔들림을 제어하는 코어를 함께 단련합니다."
+    },
+    "suspension-chest-stretch": {
+      "name": "서스펜션 스트랩 가슴 스트레칭",
+      "description": "서스펜션 스트랩을 양손으로 잡고 앞으로 부드럽게 체중을 실어 굳은 가슴과 전면 어깨를 시원하게 열어주는 스트레칭입니다."
+    },
+    "suspension-clock-press": {
+      "name": "서스펜션 스트랩 클락 프레스",
+      "description": "서스펜션 스트랩에서 한 팔을 옆으로 뻗고 반대 팔로 밀어 올리며 가슴과 어깨, 코어에 편측 자극을 주는 밀기 운동입니다."
+    },
+    "suspension-crossing-balance-lunge": {
+      "name": "서스펜션 스트랩 크로싱 밸런스 런지",
+      "description": "서스펜션 스트랩을 잡고 한 다리를 뒤쪽 대각선으로 교차해 앉으며 둔근 측면과 대퇴사두근, 균형감을 기르는 런지입니다."
+    },
+    "suspension-face-pull": {
+      "name": "서스펜션 스트랩 페이스 풀",
+      "description": "서스펜션 스트랩 핸들을 얼굴 쪽으로 당겨 올리며 후면 어깨, 등 상부, 승모근과 어깨 안정성을 강화하는 당기기 운동입니다."
+    },
+    "suspension-feet-elevated-push-up": {
+      "name": "서스펜션 스트랩 발 올린 푸시업",
+      "description": "서스펜션 스트랩에 두 발을 공중으로 걸고 푸시업을 수행해 가슴, 삼두근, 어깨와 코어 제어력을 높이는 고급 운동입니다."
+    },
+    "suspension-half-kneeling-hip-flexor-stretch": {
+      "name": "서스펜션 스트랩 하프 닐링 고관절 굴곡근 스트레칭",
+      "description": "서스펜션 스트랩으로 상체를 안정적으로 지지한 채 반무릎 자세에서 대퇴사두근과 고관절 굴곡근을 늘려주는 스트레칭입니다."
+    },
+    "suspension-hamstring-curl": {
+      "name": "서스펜션 스트랩 햄스트링 컬",
+      "description": "바닥에 누워 서스펜션 스트랩에 발뒤꿈치를 걸고 엉덩이를 든 채 다리를 당겨 햄스트링과 둔근을 강하게 자극하는 운동입니다."
+    },
+    "suspension-hamstring-stretch": {
+      "name": "서스펜션 스트랩 햄스트링 스트레칭",
+      "description": "서스펜션 스트랩을 잡고 상체를 숙여 다리 뒤쪽 햄스트링과 종아리의 긴장을 안전하게 풀어주는 초급 스트레칭입니다."
+    },
+    "suspension-high-plank": {
+      "name": "서스펜션 스트랩 하이 플랭크",
+      "description": "서스펜션 스트랩에 두 발을 걸고 팔을 편 채 버티며 불안정한 환경에서 코어와 어깨 안정성을 높이는 중급 코어 운동입니다."
+    },
+    "suspension-hip-press": {
+      "name": "서스펜션 스트랩 힙 프레스",
+      "description": "누워서 서스펜션 스트랩에 발을 걸고 무릎을 굽힌 채 골반을 수직으로 밀어 올려 둔근과 햄스트링을 단련하는 힌지입니다."
+    },
+    "suspension-i-raise": {
+      "name": "서스펜션 스트랩 아이 레이즈",
+      "description": "서스펜션 스트랩을 잡고 팔을 머리 위 일자로 들어 올리며 전면 어깨와 승모근, 코어 안정성을 기르는 초급 운동입니다."
+    },
+    "suspension-inverted-biceps-curl": {
+      "name": "서스펜션 스트랩 인버티드 바이셉스 컬",
+      "description": "서스펜션 스트랩 아래에 몸을 깊이 기울여 매달린 채 팔을 굽혀 이두근과 전완근에 높은 체중 부하를 주는 운동입니다."
+    },
+    "suspension-inverted-row": {
+      "name": "서스펜션 스트랩 인버티드 로우",
+      "description": "서스펜션 스트랩 아래에 몸을 일자로 눕혀 가슴을 핸들로 당겨 등과 승모근, 이두근을 강하게 단련하는 당기기 운동입니다."
+    },
+    "suspension-inverted-shoulder-press": {
+      "name": "서스펜션 스트랩 인버티드 숄더 프레스",
+      "description": "서스펜션 스트랩에 발을 걸고 엉덩이를 높인 파이크 각도로 밀어 올려 어깨와 삼두근을 강하게 자극하는 고급 밀기 운동입니다."
+    },
+    "suspension-knee-tuck": {
+      "name": "서스펜션 스트랩 니 턱",
+      "description": "서스펜션 스트랩에 발을 건 플랭크 자세에서 양 무릎을 가슴으로 당겨 하복부와 코어, 어깨 지지력을 기르는 고급 운동입니다."
+    },
+    "suspension-kneeling-rollout": {
+      "name": "서스펜션 스트랩 닐링 롤아웃",
+      "description": "무릎을 꿇고 서스펜션 스트랩을 앞으로 밀어 몸을 길게 뻗었다 돌아오며 복근과 심부 코어를 강하게 단련하는 고급 운동입니다."
+    },
+    "suspension-kneeling-triceps-extension": {
+      "name": "서스펜션 스트랩 닐링 트라이셉스 익스텐션",
+      "description": "무릎을 꿇고 서스펜션 스트랩에 체중을 실어 팔꿈치를 굽혔다 펴며 삼두근과 코어를 집중적으로 자극하는 고립 운동입니다."
+    },
+    "suspension-lunge": {
+      "name": "서스펜션 스트랩 런지",
+      "description": "뒷발을 서스펜션 스트랩에 공중으로 걸고 한 다리로 앉았다 일어나 대퇴사두근, 둔근과 균형감을 강하게 기르는 고급 런지입니다."
+    },
+    "suspension-mountain-climber": {
+      "name": "서스펜션 스트랩 마운틴 클라이머",
+      "description": "서스펜션 스트랩에 양발을 걸고 플랭크 자세에서 무릎을 번갈아 당기며 코어와 어깨 안정성을 높이는 중급 운동입니다."
+    },
+    "suspension-pike": {
+      "name": "서스펜션 스트랩 파이크",
+      "description": "서스펜션 스트랩에 발을 걸고 다리를 편 채 엉덩이를 천장으로 높게 끌어올려 코어와 어깨 근력을 극대화하는 고급 운동입니다."
+    },
+    "suspension-power-pull": {
+      "name": "서스펜션 스트랩 파워 풀",
+      "description": "한 손으로 서스펜션 스트랩을 잡고 몸통을 회전하며 힘차게 당겨 등과 승모근, 코어 회전 파워를 함께 기르는 운동입니다."
+    },
+    "suspension-resisted-rotation": {
+      "name": "서스펜션 스트랩 저항 회전 운동",
+      "description": "서스펜션 스트랩의 장력에 맞서 상체를 좌우로 회전시키며 복사근과 코어, 등, 어깨의 회전 제어력을 기르는 운동입니다."
+    },
+    "suspension-reverse-biceps-curl": {
+      "name": "서스펜션 스트랩 리버스 바이셉스 컬",
+      "description": "서스펜션 스트랩을 손등이 보이게 잡고 몸을 끌어올리며 이두근과 전완근 상완요골근을 함께 강화하는 고립 당기기입니다."
+    },
+    "suspension-row": {
+      "name": "서스펜션 스트랩 로우",
+      "description": "서스펜션 스트랩을 잡고 몸을 뒤로 기울여 가슴 쪽으로 당기며 등 근육, 이두근, 후면 어깨와 코어를 단련하는 운동입니다."
+    },
+    "suspension-shoulder-scarecrow": {
+      "name": "서스펜션 스트랩 숄더 스케어크로우",
+      "description": "서스펜션 스트랩을 당겨 올린 뒤 팔을 외회전해 후면 어깨와 회전근개, 승모근, 등 상부를 동시에 강화하는 운동입니다."
+    },
+    "suspension-side-plank": {
+      "name": "서스펜션 스트랩 사이드 플랭크",
+      "description": "서스펜션 스트랩에 두 발을 걸고 측면 플랭크로 버티며 옆구리 코어와 어깨, 둔근의 측면 안정성을 높이는 중급 운동입니다."
+    },
+    "suspension-single-arm-biceps-curl": {
+      "name": "서스펜션 스트랩 원암 바이셉스 컬",
+      "description": "서스펜션 스트랩을 한 손으로 잡고 체중을 당겨 올리며 이두근 편측 근력과 코어의 항회전 버티기 힘을 기르는 운동입니다."
+    },
+    "suspension-single-arm-chest-press": {
+      "name": "서스펜션 스트랩 원암 체스트 프레스",
+      "description": "한 손으로 서스펜션 스트랩에 체중을 싣고 밀어 올리며 가슴, 삼두근과 강한 코어 항회전 근력을 요구하는 고급 운동입니다."
+    },
+    "suspension-single-arm-row": {
+      "name": "서스펜션 스트랩 원암 로우",
+      "description": "서스펜션 스트랩을 한 손으로 당기며 등 근육과 이두근의 편측 근력, 몸통 회전 억제력을 함께 단련하는 당기기 운동입니다."
+    },
+    "suspension-single-leg-chest-press": {
+      "name": "서스펜션 스트랩 원레그 체스트 프레스",
+      "description": "한 다리를 띄운 채 서스펜션 스트랩 체스트 프레스를 수행해 가슴, 어깨, 삼두근과 코어 균형감을 함께 기르는 운동입니다."
+    },
+    "suspension-split-fly": {
+      "name": "서스펜션 스트랩 스플릿 플라이",
+      "description": "서스펜션 스트랩을 잡고 양팔을 위아래 반대 방향으로 벌리며 어깨와 등 상부, 승모근, 코어를 자극하는 당기기 운동입니다."
+    },
+    "suspension-sprinter-start": {
+      "name": "서스펜션 스트랩 스프린터 스타트",
+      "description": "서스펜션 스트랩을 겨드랑이 아래에 두고 몸을 기울여 출발 자세로 무릎을 차 올리며 둔근과 대퇴사두근 추진력을 기릅니다."
+    },
+    "suspension-squat": {
+      "name": "서스펜션 스트랩 스쿼트",
+      "description": "서스펜션 스트랩을 잡고 균형을 보조받으며 깊게 앉았다 일어나 대퇴사두근과 둔근을 안전하게 단련하는 초급 스쿼트입니다."
+    },
+    "suspension-squat-row": {
+      "name": "서스펜션 스트랩 스쿼트 로우",
+      "description": "서스펜션 스트랩 스쿼트와 로우를 연속 결합해 대퇴사두근, 둔근, 등, 이두근을 한 번에 단련하는 초급 전신 운동입니다."
+    },
+    "suspension-standing-triceps-extension": {
+      "name": "서스펜션 스트랩 스탠딩 트라이셉스 익스텐션",
+      "description": "서서 서스펜션 스트랩에 앞으로 기대어 팔꿈치를 굽혔다 펴며 삼두근과 코어를 강하게 자극하는 고립 밀기 운동입니다."
+    },
+    "suspension-t-fly": {
+      "name": "서스펜션 스트랩 티 플라이",
+      "description": "서스펜션 스트랩을 잡고 양팔을 옆으로 티자 모양으로 벌려 후면 어깨와 중부 승모근을 집중 강화하는 당기기 운동입니다."
+    },
+    "suspension-w-fly": {
+      "name": "서스펜션 스트랩 더블유 플라이",
+      "description": "서스펜션 스트랩을 팔꿈치를 굽혀 더블유 모양으로 당겨 벌리며 후면 어깨, 승모근, 회전근개를 강화하는 당기기 운동입니다."
+    },
+    "suspension-y-raise": {
+      "name": "서스펜션 스트랩 와이 레이즈",
+      "description": "서스펜션 스트랩을 잡고 양팔을 와이자 형태로 들어 올려 어깨와 하부 승모근, 상체 자세 안정성을 기르는 초급 운동입니다."
+    },
+    "swim-kick-drill": {
+      "name": "수영 발차기 드릴",
+      "description": "물속에서 하체 킥에 집중해 추진하며 대퇴사두근, 둔근, 햄스트링 근지구력과 발목 유연성을 기르는 수중 유산소 운동입니다."
+    },
+    "swim-pull-drill": {
+      "name": "수영 팔 젓기 드릴",
+      "description": "물속에서 상체 스트로크 추진에 집중해 등과 가슴, 어깨, 삼두근의 수영 당기기 근지구력을 기르는 수중 유산소 운동입니다."
+    },
+    "swim-sprint-intervals": {
+      "name": "수영 스프린트 인터벌",
+      "description": "수영장에서 최대 속도 질주와 짧은 휴식을 반복해 등, 가슴, 어깨, 하체와 고강도 심폐 지구력을 끌어올리는 고급 유산소입니다."
+    },
+    "tate-press": {
+      "name": "테이트 프레스",
+      "description": "벤치에 누워 팔꿈치를 양옆으로 벌린 채 덤벨을 가슴 위로 접었다 밀어 올리며 삼두근을 독특한 각도로 자극하는 고립 운동입니다."
+    },
+    "tempo-run": {
+      "name": "템포 러닝",
+      "description": "트레드밀에서 다소 도전적이지만 유지 가능한 빠른 페이스로 달려 하체 근지구력과 젖산 역치를 높이는 중급 유산소입니다."
+    },
+    "thomas-test-hip-extension": {
+      "name": "고관절 신전 테스트 (토마스 테스트)",
+      "description": "벤치 끝에 누워 한 무릎을 가슴으로 당겨 반대쪽 대퇴사두근과 고관절 굴곡근의 유연성을 평가하는 초급 가동성 운동입니다."
+    },
+    "thoracic-extension-over-foam-roller": {
+      "name": "폼롤러 흉추 신전 운동",
+      "description": "등 상단 아래에 폼롤러를 두고 상체를 부드럽게 젖혀 굽은 등과 흉추의 신전 가동성을 회복하는 초급 가동성 운동입니다."
+    },
+    "tibialis-raise": {
+      "name": "티비알리스 레이즈",
+      "description": "벽에 등을 기대고 서서 발끝을 정강이 쪽으로 들어 올려 전경골근을 강화하고 무릎 및 정강이 부담을 줄이는 고립 운동입니다."
+    },
+    "timed-side-hop-test": {
+      "name": "시간 측정 사이드 홉 테스트",
+      "description": "바닥에 놓은 수건을 사이에 두고 제한 시간 동안 좌우로 빠르게 점프해 종아리와 대퇴사두근의 민첩성을 평가하는 운동입니다."
+    },
+    "toes-to-bar": {
+      "name": "토즈 투 바",
+      "description": "풀업 바에 매달려 양 발끝이 바에 닿도록 다리를 높이 끌어올려 복직근, 코어, 등, 악력을 강하게 단련하는 고급 운동입니다."
+    },
+    "towel-doorframe-row": {
+      "name": "수건 문틀 로우",
+      "description": "문틀이나 기둥에 수건을 걸고 몸을 기울여 당기며 집에서도 등, 이두근, 전완근 악력을 단련하는 초급 당기기 운동입니다."
+    },
+    "towel-hang": {
+      "name": "수건 매달리기",
+      "description": "풀업 바에 수건을 걸어 쥐고 매달려 버티며 전완근과 손가락 악력을 집중적으로 강화하는 중급 당기기 운동입니다."
+    },
+    "towel-isometric-curls": {
+      "name": "수건 등척성 바이셉스 컬",
+      "description": "발로 밟은 수건을 양손으로 힘껏 당겨 버티며 관절 움직임 없이 이두근과 전완근에 강한 수축을 주는 고립 운동입니다."
+    },
+    "towel-slide-leg-curl": {
+      "name": "수건 슬라이드 레그 컬",
+      "description": "매끄러운 바닥에서 수건 위에 발을 대고 엉덩이를 든 채 다리를 당겨 햄스트링과 둔근을 자극하는 홈트 고립 운동입니다."
+    },
+    "trail-run": {
+      "name": "러닝",
+      "description": "별도 기구 없이 일정한 리듬으로 달리며 대퇴사두근, 둔근, 종아리와 전신 심폐 지구력을 다지는 대표적인 맨몸 유산소 운동입니다."
+    },
+    "trap-bar-carry": {
+      "name": "트랩바 캐리",
+      "description": "중량을 얹은 트랩바를 들고 똑바로 걸으며 전완근 악력, 상부 승모근, 코어 지지력과 하체 안정성을 기르는 중량 운반입니다."
+    },
+    "trap-bar-deadlift": {
+      "name": "트랩바 데드리프트",
+      "description": "육각 트랩바 안에 서서 뉴트럴 그립으로 들어 올려 허리 부담을 줄이고 햄스트링, 둔근, 대퇴사두근을 단련하는 힌지입니다."
+    },
+    "trap-bar-shrug": {
+      "name": "트랩바 슈러그",
+      "description": "트랩바 안에 서서 자연스러운 뉴트럴 그립으로 어깨를 수직 끌어올려 상부 승모근을 고중량으로 집중 자극하는 고립 운동입니다."
+    },
+    "treadmill-run": {
+      "name": "트레드밀 러닝",
+      "description": "트레드밀에서 속도와 경사를 조절해 달리며 대퇴사두근, 둔근, 종아리와 심폐 지구력을 체계적으로 기르는 유산소 운동입니다."
+    },
+    "tuck-jump": {
+      "name": "턱 점프",
+      "description": "제자리에서 힘차게 수직 도약하며 공중에서 양 무릎을 가슴으로 끌어당겨 하체 폭발력과 코어 탄력을 기르는 플라이오메트릭입니다."
+    },
+    "turkish-get-up": {
+      "name": "터키쉬 겟업",
+      "description": "한 손에 케틀벨을 수직으로 들고 누운 자세에서 단계적으로 일어났다 돌아오며 코어, 어깨, 둔근의 전신 안정성을 기릅니다."
+    },
+    "two-arm-kettlebell-military-press": {
+      "name": "양손 케틀벨 밀리터리 프레스",
+      "description": "양손의 케틀벨을 랙 포지션에서 머리 위로 동시에 밀어 올려 어깨와 삼두근, 전완근 안정성을 강화하는 밀기 운동입니다."
+    },
+    "underhand-barbell-row": {
+      "name": "언더핸드 바벨 로우",
+      "description": "바벨을 손바닥이 위를 향하게 잡고 상체를 숙여 복부로 당겨 하부 광배근과 승모근, 이두근을 강하게 단련하는 운동입니다."
+    },
+    "v-up": {
+      "name": "브이업",
+      "description": "바닥에 누워 상체와 곧게 편 두 다리를 동시에 브이자 모양으로 들어 올려 상하복부와 코어 전반을 강하게 자극하는 운동입니다."
+    },
+    "versaclimber": {
+      "name": "버사클라이머",
+      "description": "수직 등반 동작의 머신에서 팔과 다리를 교차 구동해 대퇴사두근, 둔근, 등과 고강도 심폐 지구력을 끌어올리는 유산소입니다."
+    },
+    "vertical-jump": {
+      "name": "버티컬 점프",
+      "description": "제자리에서 양발로 최대한 높게 수직 도약하며 대퇴사두근, 둔근, 종아리의 순발력과 하체 탄력을 기르는 플라이오메트릭입니다."
+    },
+    "walking-knee-hugs": {
+      "name": "워킹 무릎 당기기",
+      "description": "앞으로 걸으며 한쪽 무릎을 가슴 쪽으로 번갈아 안아 올려 둔근과 햄스트링을 부드럽게 예열하는 초급 동적 가동성 운동입니다."
+    },
+    "walking-lunge-with-twist": {
+      "name": "트위스트 워킹 런지",
+      "description": "앞으로 걸으며 런지를 수행하고 상체를 회전해 대퇴사두근, 둔근 근력과 코어 회전 가동성을 함께 기르는 복합 런지입니다."
+    },
+    "wall-ball": {
+      "name": "월볼",
+      "description": "메디신볼을 안고 스쿼트한 뒤 일어나는 힘으로 벽 높은 지점에 던져 받아 하체, 둔근, 어깨와 전신 파워를 기르는 운동입니다."
+    },
+    "wall-sit": {
+      "name": "월 싯",
+      "description": "벽에 등을 대고 무릎을 직각으로 굽힌 자세를 버티며 대퇴사두근의 등척성 근지구력을 강하게 기르는 초급 스쿼트 운동입니다."
+    },
+    "weighted-parallel-bar-straight-leg-raise": {
+      "name": "중량 평행봉 스트레이트 레그 레이즈",
+      "description": "딥 바에서 발 사이에 덤벨을 끼우고 곧은 다리를 들어 올려 복직근과 코어 근력을 강하게 기르는 운동입니다."
+    },
+    "weighted-pull-ups": {
+      "name": "중량 풀업",
+      "description": "중량 원판을 몸에 추가한 상태로 풀업 바에 몸을 끌어올려 광배근, 이두근, 승모근의 최대 당기기 근력을 기르는 고급 운동입니다."
+    },
+    "wide-grip-barbell-bench-press": {
+      "name": "와이드 그립 바벨 벤치 프레스",
+      "description": "벤치에서 바벨을 어깨보다 넓게 잡고 밀어 올려 대흉근 바깥쪽과 가슴 전반에 깊은 신장 자극을 주는 중급 밀기 운동입니다."
+    },
+    "wide-grip-barbell-curl": {
+      "name": "와이드 그립 바벨 컬",
+      "description": "바벨을 어깨보다 넓게 잡고 말아 올려 이두근 단두 안쪽과 전완근을 집중적으로 자극하는 초급 팔 고립 운동입니다."
+    },
+    "wide-grip-lat-pulldown": {
+      "name": "와이드 그립 랫 풀다운",
+      "description": "케이블 머신의 긴 바를 넓게 잡고 아래로 당겨 광배근 상부와 등 넓이를 효과적으로 키우는 초급 수직 당기기 운동입니다."
+    },
+    "wide-grip-pull-up": {
+      "name": "와이드 그립 풀업",
+      "description": "풀업 바를 어깨보다 넓게 잡고 몸을 끌어올려 광배근 외측과 등 상부 넓이를 강하게 단련하는 중급 맨몸 당기기 운동입니다."
+    },
+    "wide-grip-seated-cable-row": {
+      "name": "와이드 그립 시티드 케이블 로우",
+      "description": "앉아서 긴 케이블 바를 넓게 당겨 등 상부와 중부 승모근, 후면 어깨를 집중 단련하는 당기기 운동입니다."
+    },
+    "wide-incline-push-up": {
+      "name": "와이드 인클라인 푸시업",
+      "description": "벤치에 두 손을 넓게 짚고 푸시업을 수행해 체중 부담을 낮추며 가슴 외측과 어깨를 단련하는 초급 맨몸 밀기 운동입니다."
+    },
+    "wide-push-up": {
+      "name": "와이드 푸시업",
+      "description": "바닥에 양손을 어깨보다 넓게 짚고 밀어 올리며 가슴 근육의 신장감과 자극 비중을 높이는 초급 맨몸 밀기 운동입니다."
+    },
+    "wide-push-ups": {
+      "name": "와이드 그립 푸시업",
+      "description": "양손 간격을 아주 넓게 벌린 맨몸 푸시업으로 삼두근 개입을 줄이고 대흉근 전반과 전면 어깨를 집중 자극하는 밀기 운동입니다."
+    },
+    "worlds-greatest-stretch": {
+      "name": "월즈 그레이티스트 스트레칭",
+      "description": "깊은 런지와 흉추 회전, 햄스트링 신전을 하나로 연결해 둔근, 고관절, 가슴, 어깨를 한 번에 풀어주는 전신 가동성 운동입니다."
+    },
+    "wrist-roller": {
+      "name": "리스트 롤러",
+      "description": "원판이 매달린 리스트 롤러의 줄을 손목으로 감았다 풀며 전완근 굴곡근과 신전근, 악력을 강하게 단련하는 고립 운동입니다."
+    },
+    "yates-row": {
+      "name": "예이츠 로우",
+      "description": "상체를 비교적 높게 세우고 언더핸드 그립으로 바벨을 당겨 하부 광배근과 승모근, 등 전체에 고중량 자극을 주는 운동입니다."
+    },
+    "z-press": {
+      "name": "제트 프레스",
+      "description": "바닥에 다리를 뻗고 앉아 덤벨을 머리 위로 밀어 올려 하체 반동 없이 어깨, 삼두근, 코어를 강하게 단련합니다."
+    },
+    "zercher-squat": {
+      "name": "저처 스쿼트",
+      "description": "바벨을 양 팔꿈치 안쪽에 걸어 안고 앉았다 일어나며 대퇴사두근, 둔근, 코어와 등 상부 지지력을 기르는 스쿼트 운동입니다."
+    },
+    "zottman-curl": {
+      "name": "조트만 컬",
+      "description": "덤벨을 올릴 때는 언더핸드, 내릴 때는 오버핸드로 회전해 이두근과 전완근을 한 동작으로 고루 단련하는 중급 팔 운동입니다."
+    }
+  }
+}

@@ -39,7 +39,11 @@
       ],
       "url": "https://movekit.com/exercises/banded-eccentric-tibialis-raise",
       "poster": "https://previews.movekit.com/exercises/banded-eccentric-tibialis-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/banded-eccentric-tibialis-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/banded-eccentric-tibialis-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "473",
@@ -72,7 +76,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-tibialis-raise",
       "poster": "https://previews.movekit.com/exercises/dumbbell-tibialis-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-tibialis-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-tibialis-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "483",
@@ -104,7 +112,11 @@
       ],
       "url": "https://movekit.com/exercises/heel-and-toe-walks",
       "poster": "https://previews.movekit.com/exercises/heel-and-toe-walks/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/heel-and-toe-walks/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/heel-and-toe-walks/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "574",
@@ -137,7 +149,11 @@
       ],
       "url": "https://movekit.com/exercises/seated-ankle-circles",
       "poster": "https://previews.movekit.com/exercises/seated-ankle-circles/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/seated-ankle-circles/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/seated-ankle-circles/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "391",
@@ -169,7 +185,11 @@
       ],
       "url": "https://movekit.com/exercises/tibialis-raise",
       "poster": "https://previews.movekit.com/exercises/tibialis-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/tibialis-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/tibialis-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     }
   ]
 }

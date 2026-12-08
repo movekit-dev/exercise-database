@@ -45,7 +45,11 @@
       ],
       "url": "https://movekit.com/exercises/sled-pull",
       "poster": "https://previews.movekit.com/exercises/sled-pull/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/sled-pull/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/sled-pull/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "367",
@@ -79,7 +83,11 @@
       ],
       "url": "https://movekit.com/exercises/sled-push",
       "poster": "https://previews.movekit.com/exercises/sled-push/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/sled-push/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/sled-push/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     }
   ]
 }

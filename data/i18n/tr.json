@@ -1,0 +1,2875 @@
+{
+  "locale": "tr",
+  "nativeName": "Türkçe",
+  "englishName": "Turkish",
+  "rtl": false,
+  "license": "CC BY 4.0",
+  "source": "https://movekit.com/catalog.json",
+  "coverage": {
+    "exercises": 697,
+    "muscles": 16,
+    "equipment": 29,
+    "movementPatterns": 14,
+    "difficulties": 3
+  },
+  "muscles": {
+    "Adductors": "İç Bacak",
+    "Back": "Sırt",
+    "Biceps": "Biseps",
+    "Calves": "Baldır",
+    "Chest": "Göğüs",
+    "Core": "Karın ve Merkez",
+    "Forearms": "Ön Kol",
+    "Glutes": "Kalça",
+    "Hamstrings": "Arka Bacak",
+    "Lower Back": "Alt Sırt",
+    "Neck": "Boyun",
+    "Quadriceps": "Ön Bacak",
+    "Shoulders": "Omuz",
+    "Tibialis": "Ön Kaval Kası",
+    "Trapezius": "Trapez",
+    "Triceps": "Triseps"
+  },
+  "equipment": {
+    "Backpack": "Sırt Çantası",
+    "Band": "Direnç Bandı",
+    "Barbell": "Halter",
+    "Battle Ropes": "Savaş Halatı",
+    "Bench": "Sehpa",
+    "Bicycle": "Bisiklet",
+    "Bodyweight": "Vücut Ağırlığı",
+    "Box": "Antrenman Kutusu",
+    "Cable Machine": "Kablo Makinesi",
+    "Chair": "Sandalye",
+    "Dip Bars": "Paralel Bar",
+    "Dowel": "Antrenman Sopası",
+    "Dumbbell": "Dambıl",
+    "Foam Roller": "Köpük Silindir",
+    "Kettlebell": "Kettlebell",
+    "Landmine": "Landmine Aparatı",
+    "Machine": "Makine",
+    "Medicine Ball": "Sağlık Topu",
+    "Pole": "Destek Direği",
+    "Pull-up Bar": "Barfiks Barı",
+    "Sled": "Antrenman Kızağı",
+    "Slider": "Kaydırma Diski",
+    "Squat Rack": "Squat Kafesi",
+    "Stability Ball": "Denge Topu",
+    "Suspension Straps": "Askı Kayışları",
+    "Towel": "Havlu",
+    "Wall": "Duvar",
+    "Weight Plate": "Ağırlık Plakası",
+    "Wrist Roller": "Bilek Silindiri"
+  },
+  "movementPatterns": {
+    "Cardio": "Kardiyo",
+    "Carry": "Taşıma",
+    "Core": "Merkez Bölge",
+    "Hinge": "Kalça Menteşesi",
+    "Hip Abduction": "Kalça Abdüksiyonu",
+    "Isolation": "İzolasyon",
+    "Lunge": "Hamle",
+    "Mobility": "Mobilite",
+    "Plyometric": "Pliometrik",
+    "Pull": "Çekiş",
+    "Push": "İtiş",
+    "Rotation": "Rotasyon",
+    "Squat": "Çömelme",
+    "Stretch": "Esneme"
+  },
+  "difficulties": {
+    "beginner": "Başlangıç",
+    "intermediate": "Orta",
+    "advanced": "İleri"
+  },
+  "exercises": {
+    "2-to-1-landing": {
+      "name": "Çift Ayaktan Tek Ayağa İniş",
+      "description": "Ön bacak, kalça ve baldır kaslarında darbe emilimini geliştiren vücut ağırlığı pliometrik iniş çalışması."
+    },
+    "90-90-hip-switches": {
+      "name": "90/90 Kalça Geçişi",
+      "description": "Kalça eklemi rotasyonunu, iç bacak esnekliğini ve merkez kontrolünü artıran vücut ağırlığı mobilite egzersizi."
+    },
+    "abdominals-stretch-variation-four": {
+      "name": "Karın Esnetme (Varyasyon 4)",
+      "description": "Denge topu üzerinde gerçekleştirilen, karın ve gövde ön hattını rahatlatan başlangıç düzeyi esneme hareketi."
+    },
+    "abdominals-stretch-variation-one": {
+      "name": "Karın Esnetme (Varyasyon 1)",
+      "description": "Vücut ağırlığıyla uygulanan, karın kaslarını ve gövde ön bölgesini açan temel mobilite çalışması."
+    },
+    "abdominals-stretch-variation-three": {
+      "name": "Karın Esnetme (Varyasyon 3)",
+      "description": "Ekipmansız yapılan, karın ve merkez bölgedeki gerginliği azaltmaya odaklı temel esneme hareketi."
+    },
+    "abdominals-stretch-variation-two": {
+      "name": "Karın Esnetme (Varyasyon 2)",
+      "description": "Vücut ağırlığıyla uygulanan, karın ve gövde hareketliliğini destekleyen başlangıç düzeyi mobilite egzersizi."
+    },
+    "adductor-groin-stretch": {
+      "name": "İç Bacak ve Kasık Esnetme",
+      "description": "Vücut ağırlığıyla yapılan, iç bacak ve arka bacak kaslarındaki gerginliği gideren temel esneme hareketi."
+    },
+    "alternating-hammer-curl": {
+      "name": "Dönüşümlü Çekiç Curl",
+      "description": "Dambılla sırayla yapılan, biseps ve ön kol kaslarını nötr tutuşla hedefleyen izolasyon egzersizi."
+    },
+    "anti-gravity-press": {
+      "name": "Anti-Gravity Omuz Presi",
+      "description": "Sehpada dambılla uygulanan, omuz, triseps ve üst sırt kaslarını birlikte çalıştıran itiş hareketi."
+    },
+    "arc-trainer": {
+      "name": "Arc Trainer Kardiyo",
+      "description": "Düşük darbeli makinede yapılan, ön bacak, kalça, arka bacak ve baldırları çalıştıran kardiyo egzersizi."
+    },
+    "archer-push-up": {
+      "name": "Okçu Şınavı",
+      "description": "Tek tarafa ağırlık aktararak göğüs, omuz, triseps ve karın kaslarını zorlayan ileri düzey şınav varyasyonu."
+    },
+    "arm-circles-front-back": {
+      "name": "Kol Daireleri (İleri ve Geri)",
+      "description": "Vücut ağırlığıyla yapılan, omuz eklemini ısıtan ve hareket açıklığını artıran temel mobilite çalışması."
+    },
+    "arnold-press": {
+      "name": "Arnold Pres",
+      "description": "Sehpada dambılla rotasyonlu yapılan, omuz, triseps ve trapez kaslarını geliştiren çok açılı itiş egzersizi."
+    },
+    "assault-bike": {
+      "name": "Assault Bike",
+      "description": "Hava dirençli kondisyon bisikletinde yapılan, tüm alt vücut, omuz ve merkezi zorlayan yoğun kardiyo çalışması."
+    },
+    "assisted-pistol-squat": {
+      "name": "Destekli Pistol Squat",
+      "description": "Destek direği yardımıyla yapılan, ön bacak, kalça ve dengeyi geliştiren tek bacak çömelme egzersizi."
+    },
+    "b-stance-hip-thrust": {
+      "name": "B-Stance Hip Thrust",
+      "description": "Sehpa desteğiyle tek bacak ağırlıklı uygulanan, kalça ve arka bacak kaslarını hedefleyen kalça menteşesi hareketi."
+    },
+    "back-extension": {
+      "name": "Sehpada Bel Uzatma",
+      "description": "Vücut ağırlığı ve sehpa kullanılarak alt sırt, kalça ve arka bacak kaslarını güçlendiren temel egzersiz."
+    },
+    "backpack-curls": {
+      "name": "Sırt Çantasıyla Biseps Curl",
+      "description": "Ağırlıklı sırt çantasıyla evde uygulanabilen, biseps ve ön kol kaslarını çalıştıran izolasyon egzersizi."
+    },
+    "backpack-row": {
+      "name": "Sırt Çantasıyla Row",
+      "description": "Sırt çantası direnciyle yapılan, sırt, biseps, omuz ve ön kol kaslarını hedefleyen çekiş egzersizi."
+    },
+    "backstroke-swim": {
+      "name": "Sırtüstü Yüzme",
+      "description": "Sırt, omuz, merkez ve bacak kaslarını dengeli biçimde çalıştıran su içi kardiyo egzersizi."
+    },
+    "band-assisted-pull-up": {
+      "name": "Direnç Bandıyla Destekli Barfiks",
+      "description": "Barfiks barı ve direnç bandıyla yapılan, sırt, biseps ve trapez kaslarını geliştiren çekiş egzersizi."
+    },
+    "band-curl": {
+      "name": "Direnç Bandıyla Biseps Curl",
+      "description": "Direnç bandı kullanılarak biseps kaslarını sürekli gerilim altında çalıştıran temel izolasyon hareketi."
+    },
+    "band-external-rotation": {
+      "name": "Direnç Bandıyla Omuz Dış Rotasyonu",
+      "description": "Direnç bandıyla rotator manşet, omuz ve üst sırt stabilitesini güçlendiren temel izolasyon egzersizi."
+    },
+    "band-glute-bridge": {
+      "name": "Direnç Bandıyla Kalça Köprüsü",
+      "description": "Direnç bandı eklenerek kalça, arka bacak ve karın kaslarını aktive eden temel kalça egzersizi."
+    },
+    "band-good-morning": {
+      "name": "Direnç Bandıyla Good Morning",
+      "description": "Direnç bandıyla uygulanan, kalça, arka bacak ve alt sırt kaslarını güçlendiren kalça menteşesi hareketi."
+    },
+    "band-high-face-pull": {
+      "name": "Direnç Bandıyla Yüksek Face Pull",
+      "description": "Yüksek bağlantı noktasından direnç bandıyla yapılan, arka omuz ve trapez kaslarını hedefleyen çekiş egzersizi."
+    },
+    "band-hip-abduction": {
+      "name": "Direnç Bandıyla Kalça Abdüksiyonu",
+      "description": "Squat kafesi desteği ve direnç bandıyla yan kalça kaslarını güçlendiren kalça abdüksiyonu egzersizi."
+    },
+    "band-internal-rotation-endurance-test": {
+      "name": "Rotator Manşet Dayanıklılık Testi (İç Rotasyon, Direnç Bandı)",
+      "description": "Direnç bandıyla omuz iç rotasyon dayanıklılığını değerlendiren, omuz, göğüs ve sırt odaklı rotasyon testi."
+    },
+    "band-kneeling-pulldown": {
+      "name": "Diz Üstü Direnç Bandıyla Pulldown",
+      "description": "Diz üstü pozisyonda direnç bandıyla yapılan, sırt ve biseps kaslarını hedefleyen dikey çekiş egzersizi."
+    },
+    "band-lateral-raise": {
+      "name": "Direnç Bandıyla Yana Açış",
+      "description": "Direnç bandı kullanılarak yan omuz kaslarını hedefleyen, evde ve salonda uygulanabilir izolasyon egzersizi."
+    },
+    "band-leg-curl": {
+      "name": "Direnç Bandıyla Leg Curl",
+      "description": "Sehpa ve direnç bandıyla yapılan, arka bacak, baldır ve kalça kaslarını çalıştıran izolasyon hareketi."
+    },
+    "band-overhead-press": {
+      "name": "Direnç Bandıyla Baş Üstü Pres",
+      "description": "Direnç bandıyla yukarı itiş yapılarak omuz, triseps, trapez ve karın kaslarını çalıştıran egzersiz."
+    },
+    "band-pull-through": {
+      "name": "Direnç Bandıyla Pull-Through",
+      "description": "Direnç bandıyla bacak arasından uygulanan, kalça, arka bacak ve alt sırtı güçlendiren kalça menteşesi egzersizi."
+    },
+    "band-pullover": {
+      "name": "Direnç Bandıyla Pullover",
+      "description": "Direnç bandıyla kollar düz çekilerek sırt kaslarını hedefleyen başlangıç düzeyi çekiş hareketi."
+    },
+    "band-romanian-deadlift": {
+      "name": "Direnç Bandıyla Romen Deadlift",
+      "description": "Direnç bandıyla yapılan, arka bacak, kalça ve merkez bölgeyi çalıştıran kalça menteşesi egzersizi."
+    },
+    "band-row": {
+      "name": "Direnç Bandıyla Row",
+      "description": "Direnç bandı kullanılarak sırt ve biseps kaslarını hedefleyen temel yatay çekiş egzersizi."
+    },
+    "band-seated-pulldown": {
+      "name": "Oturarak Direnç Bandıyla Pulldown",
+      "description": "Oturur pozisyonda direnç bandıyla yapılan, sırt, biseps ve ön kol kaslarını çalıştıran çekiş egzersizi."
+    },
+    "band-shoulder-dislocates": {
+      "name": "Direnç Bandıyla Omuz Açma",
+      "description": "Direnç bandıyla omuz eklemi esnekliğini ve göğüs açılımını artıran başlangıç düzeyi mobilite hareketi."
+    },
+    "band-shrug": {
+      "name": "Direnç Bandıyla Omuz Silkme",
+      "description": "Direnç bandı direnciyle üst trapez kaslarını hedefleyen pratik ve temel izolasyon egzersizi."
+    },
+    "band-single-arm-lateral-raise": {
+      "name": "Direnç Bandıyla Tek Kol Yana Açış",
+      "description": "Tek kolla direnç bandı kullanılarak yan omuz kaslarını dengeli çalıştıran izolasyon egzersizi."
+    },
+    "band-squat": {
+      "name": "Direnç Bandıyla Squat",
+      "description": "Direnç bandı direnci altında ön bacak, kalça, arka bacak ve karın kaslarını çalıştıran çömelme egzersizi."
+    },
+    "band-straight-arm-pulldown": {
+      "name": "Direnç Bandıyla Düz Kol Pulldown",
+      "description": "Direnç bandıyla kollar gergin yapılan, geniş sırt, arka omuz ve triseps kaslarını çalıştıran çekiş hareketi."
+    },
+    "band-tricep-kickbacks": {
+      "name": "Direnç Bandıyla Triseps Kickback",
+      "description": "Direnç bandıyla kolu geriye uzatarak triseps kaslarını hedefleyen temel izolasyon egzersizi."
+    },
+    "band-wood-chopper": {
+      "name": "Direnç Bandıyla Wood Chopper",
+      "description": "Direnç bandıyla çapraz gövde dönüşü yapılarak karın ve oblik kaslarını zorlayan ileri rotasyon egzersizi."
+    },
+    "banded-ankle-dorsiflexion-mobilization": {
+      "name": "Direnç Bandıyla Ayak Bileği Dorsifleksiyon Mobilizasyonu",
+      "description": "Direnç bandı ve antrenman kutusuyla ayak bileği bükülme açıklığını artıran alt vücut mobilite çalışması."
+    },
+    "banded-clamshell": {
+      "name": "Direnç Bandıyla Midye Egzersizi",
+      "description": "Direnç bandıyla yan yatarak yapılan, kalça dış yan kaslarını ve merkezi güçlendiren abdüksiyon egzersizi."
+    },
+    "banded-eccentric-tibialis-raise": {
+      "name": "Direnç Bandıyla Eksantrik Ön Kaval Kaldırma",
+      "description": "Direnç bandıyla kontrollü indirme fazına odaklanarak ön kaval kasını güçlendiren izolasyon çalışması."
+    },
+    "banded-monster-walk": {
+      "name": "Direnç Bandıyla Monster Walk",
+      "description": "Direnç bandıyla yanal ve ileri adımlarla kalça, bacak ve karın kaslarını aktive eden kalça egzersizi."
+    },
+    "barbell-banded-back-squat": {
+      "name": "Direnç Bandlı Halterle Squat",
+      "description": "Squat kafesinde halter ve direnç bandıyla yapılan, ön bacak ve kalça gücünü artıran çömelme egzersizi."
+    },
+    "barbell-behind-the-back-30-degree-shrug": {
+      "name": "Sırt Arkasında 30 Derece Halterle Omuz Silkme",
+      "description": "Halteri vücut arkasında tutarak hafif açıyla üst trapez kaslarını izole eden temel omuz silkme egzersizi."
+    },
+    "barbell-bench-press": {
+      "name": "Halterle Bench Press",
+      "description": "Düz sehpada halterle yapılan, göğüs, triseps ve ön omuz kaslarını geliştiren temel üst vücut itiş egzersizi."
+    },
+    "barbell-bent-over-row": {
+      "name": "Eğilerek Halterle Row",
+      "description": "Halterle öne eğilerek yapılan, sırt ve biseps kaslarında kalınlık ve güç oluşturan temel çekiş egzersizi."
+    },
+    "barbell-bent-over-row-overhand": {
+      "name": "Üstten Tutuş Eğilerek Halterle Row",
+      "description": "Halteri üstten kavrayarak sırt, trapez, arka omuz ve biseps kaslarını çalıştıran bileşik çekiş hareketi."
+    },
+    "barbell-box-squats": {
+      "name": "Halterle Kutu Squat",
+      "description": "Antrenman kutusu ve halterle yapılan, ön bacak, kalça ve arka bacak patlayıcılığını geliştiren çömelme egzersizi."
+    },
+    "barbell-bulgarian-split-squat": {
+      "name": "Halterle Bulgar Split Squat",
+      "description": "Sehpa ve halterle tek bacak üzerinde yapılan, ön bacak, kalça ve iç bacak kaslarını zorlayan hamle egzersizi."
+    },
+    "barbell-clean-and-jerk": {
+      "name": "Halterle Silkme",
+      "description": "Halteri omuzlayıp baş üstüne iterek bacak, kalça, omuz ve tüm vücut gücünü geliştiren olimpik kaldırış."
+    },
+    "barbell-clean-and-press": {
+      "name": "Halterle Omuzlama ve Baş Üstü Pres",
+      "description": "Halterle yapılan, kalça, ön bacak, omuz ve merkez bölgeyi birlikte çalıştıran ileri düzey tüm vücut kaldırışı."
+    },
+    "barbell-close-grip-bench-press": {
+      "name": "Dar Tutuş Halterle Bench Press",
+      "description": "Düz sehpada dar tutuşla halter itilerek triseps ve iç göğüs kaslarını hedefleyen bileşik itiş egzersizi."
+    },
+    "barbell-curl": {
+      "name": "Halterle Biseps Curl",
+      "description": "Halterle ayakta yapılan, biseps ve ön kol kaslarında hacim ve kuvvet geliştiren klasik izolasyon egzersizi."
+    },
+    "barbell-deadlift": {
+      "name": "Halterle Deadlift",
+      "description": "Halteri yerden kaldırarak kalça, arka bacak, alt sırt ve trapez kaslarını geliştiren temel kuvvet hareketi."
+    },
+    "barbell-drag-curl": {
+      "name": "Halterle Drag Curl",
+      "description": "Halteri gövdeye yakın yukarı çekerek biseps kasını yoğun biçimde izole eden orta düzey kol egzersizi."
+    },
+    "barbell-floor-press": {
+      "name": "Yerde Halterle Göğüs Presi",
+      "description": "Yerde sırtüstü halterle yapılan, göğüs, triseps ve omuz kilitleme gücünü geliştiren sınırlı açılı itiş egzersizi."
+    },
+    "barbell-forward-lunges": {
+      "name": "Halterle İleri Lunge",
+      "description": "Sırtta halterle öne adım atılarak ön bacak, kalça, arka bacak ve dengeyi geliştiren hamle egzersizi."
+    },
+    "barbell-front-rack-step-up-knee-drive": {
+      "name": "Ön Rafta Halterle Kutuya Adımlama ve Diz Çekişi",
+      "description": "Halteri ön omuzda taşıyarak antrenman kutusuna çıkılan, ön bacak ve kalça odaklı dinamik hamle çalışması."
+    },
+    "barbell-front-raise": {
+      "name": "Halterle Öne Kaldırış",
+      "description": "Halteri gövde önünden kaldırarak ön omuz, üst göğüs ve trapez kaslarını çalıştıran temel izolasyon egzersizi."
+    },
+    "barbell-glute-bridge": {
+      "name": "Halterle Kalça Köprüsü",
+      "description": "Kalça üzerinde halterle yerde yapılan, kalça, arka bacak ve karın kaslarını güçlendiren kalça menteşesi hareketi."
+    },
+    "barbell-hack-squat": {
+      "name": "Halterle Hack Squat",
+      "description": "Halteri bacak arkasında tutarak ön bacak, kalça ve arka bacak kaslarını hedefleyen çömelme egzersizi."
+    },
+    "barbell-high-incline-bench-press": {
+      "name": "Yüksek Eğimli Halterle Bench Press",
+      "description": "Dik açılı eğimli sehpada halterle yapılan, üst göğüs, ön omuz ve triseps kaslarını geliştiren itiş hareketi."
+    },
+    "barbell-hip-thrust": {
+      "name": "Halterle Hip Thrust",
+      "description": "Sırt sehpa destekliyken halterle yapılan, kalça, arka bacak ve merkez gücünü artıran temel kalça egzersizi."
+    },
+    "barbell-incline-bench-press": {
+      "name": "Eğimli Sehpada Halterle Bench Press",
+      "description": "Eğimli sehpa ve squat kafesiyle halter itilerek üst göğüs, omuz ve triseps kaslarını geliştiren egzersiz."
+    },
+    "barbell-landmine-row": {
+      "name": "Landmine Halterle Row",
+      "description": "Landmine aparatına sabitlenen halterle yapılan, sırt, biseps, trapez ve karın kaslarını çalıştıran çekiş hareketi."
+    },
+    "barbell-lunge": {
+      "name": "Halterle Lunge",
+      "description": "Sırtta halterle uygulanan, ön bacak, kalça, arka bacak ve merkez stabilitesini geliştiren klasik hamle egzersizi."
+    },
+    "barbell-muscle-snatch": {
+      "name": "Halterle Muscle Snatch",
+      "description": "Halteri kesintisiz çekişle baş üstüne taşıyarak omuz, kalça, ön bacak ve trapez kaslarını geliştiren olimpik çalışma."
+    },
+    "barbell-overhead-press": {
+      "name": "Halterle Baş Üstü Pres",
+      "description": "Ayakta halterle yapılan, omuz ve triseps kaslarında saf üst vücut itiş gücü geliştiren temel egzersiz."
+    },
+    "barbell-power-snatch": {
+      "name": "Halterle Güç Koparması",
+      "description": "Halteri yerden patlayıcı biçimde baş üstüne koparan, kalça, ön bacak, omuz ve trapez odaklı olimpik kaldırış."
+    },
+    "barbell-pullover": {
+      "name": "Halterle Pullover",
+      "description": "Sehpada halterle baş arkasına uzanarak sırt ve göğüs kaslarını birlikte çalıştıran klasik çekiş egzersizi."
+    },
+    "barbell-rack-pull": {
+      "name": "Halterle Rack Pull",
+      "description": "Squat kafesinden yükseltilmiş halterle yapılan, trapez, sırt, kalça ve alt sırtı güçlendiren kısmi deadlift."
+    },
+    "barbell-rear-delt-row": {
+      "name": "Halterle Arka Omuz Row",
+      "description": "Halterle üst göğüs hizasına çekilerek arka omuz, trapez, sırt ve biseps kaslarını çalıştıran çekiş egzersizi."
+    },
+    "barbell-reverse-lunge": {
+      "name": "Halterle Geri Lunge",
+      "description": "Halterle geriye adım atılarak uygulanan, ön bacak, kalça, arka bacak ve dengeyi geliştiren hamle hareketi."
+    },
+    "barbell-romanian-deadlift": {
+      "name": "Halterle Romen Deadlift",
+      "description": "Halterle yapılan, arka bacak, kalça, alt sırt ve sırt kaslarını güçlendiren temel kalça menteşesi egzersizi."
+    },
+    "barbell-shrug": {
+      "name": "Halterle Omuz Silkme",
+      "description": "Halteri ayakta tutarak omuzları yukarı kaldıran, üst trapez kaslarını hedefleyen temel izolasyon egzersizi."
+    },
+    "barbell-skullcrusher": {
+      "name": "Halterle Alna İndiriş",
+      "description": "Sehpada sırtüstü halterle yapılan, triseps kasının tüm başlarını yoğun biçimde hedefleyen izolasyon egzersizi."
+    },
+    "barbell-snatch": {
+      "name": "Halterle Koparma",
+      "description": "Halteri yerden tek hamlede baş üstüne kaldıran, kalça, ön bacak, omuz ve sırt odaklı ileri olimpik kaldırış."
+    },
+    "barbell-spinal-jefferson-curl": {
+      "name": "Halterle Jefferson Curl",
+      "description": "Hafif halterle omurga esnekliğini, alt sırtı, arka bacak ve kalça hattını geliştiren kontrollü esneme egzersizi."
+    },
+    "barbell-split-squat": {
+      "name": "Halterle Split Squat",
+      "description": "Sabit adım pozisyonunda halterle yapılan, kalça, ön bacak ve arka bacak kaslarını güçlendiren hamle egzersizi."
+    },
+    "barbell-squat": {
+      "name": "Halterle Squat",
+      "description": "Sırtta halterle yapılan, ön bacak, kalça ve arka bacak kaslarında kuvvet oluşturan temel çömelme egzersizi."
+    },
+    "barbell-step-up-knee-drive": {
+      "name": "Halterle Kutuya Adımlama ve Diz Çekişi",
+      "description": "Halter ve antrenman kutusuyla yapılan, ön bacak ve kalça gücünü artıran tek bacak hamle çalışması."
+    },
+    "barbell-stiff-leg-deadlifts": {
+      "name": "Halterle Düz Bacak Deadlift",
+      "description": "Halterle bacaklar neredeyse düz tutularak arka bacak, kalça ve alt sırtı hedefleyen kalça menteşesi egzersizi."
+    },
+    "barbell-thruster": {
+      "name": "Halterle Thruster",
+      "description": "Ön squat ile baş üstü presi birleştiren, kalça, ön bacak, omuz ve triseps çalıştıran bileşik halter egzersizi."
+    },
+    "barbell-upright-row": {
+      "name": "Halterle Dik Çekiş",
+      "description": "Halteri gövde boyunca yukarı çekerek omuz ve üst trapez kaslarını hedefleyen ileri düzey çekiş hareketi."
+    },
+    "barbell-walking-lunge": {
+      "name": "Halterle Yürüyerek Lunge",
+      "description": "Sırtta halterle ilerleyerek uygulanan, ön bacak, kalça, arka bacak ve merkez gücünü sınayan ileri hamle egzersizi."
+    },
+    "barbell-wrist-curl": {
+      "name": "Halterle Bilek Curl",
+      "description": "Sehpada ön kolları destekleyip halterle yapılan, ön kol fleksör kaslarını güçlendiren temel izolasyon egzersizi."
+    },
+    "battle-ropes": {
+      "name": "Savaş Halatı",
+      "description": "Savaş halatıyla yüksek tempoda yapılan, omuz, merkez, ön kol ve tüm vücut kondisyonunu geliştiren kardiyo egzersizi."
+    },
+    "bayesian-curl": {
+      "name": "Bayesian Kablolu Biseps Curl",
+      "description": "Kablo makinesinde kol gerideyken yapılan, biseps uzun başını maksimum esnemede hedefleyen izolasyon egzersizi."
+    },
+    "bear-crawl": {
+      "name": "Ayı Yürüyüşü",
+      "description": "Vücut ağırlığıyla dört ayak üzerinde ilerlenen, karın, omuz, ön bacak ve kalçayı çalıştıran kondisyon hareketi."
+    },
+    "behind-the-neck-press": {
+      "name": "Ense Arkası Halterle Omuz Presi",
+      "description": "Halteri ense arkasından yukarı iterek omuz, triseps ve trapez kaslarını zorlayan ileri düzey itiş egzersizi."
+    },
+    "belt-squat": {
+      "name": "Belt Squat",
+      "description": "Omurgaya yük bindirmeden makine kemeriyle yapılan, ön bacak, kalça ve arka bacak kaslarını hedefleyen çömelme egzersizi."
+    },
+    "bench-dips": {
+      "name": "Sehpada Dips",
+      "description": "Vücut ağırlığı ve sehpa kullanarak triseps kaslarını hedefleyen başlangıç düzeyi üst vücut itiş egzersizi."
+    },
+    "bench-dragon-flag": {
+      "name": "Sehpada Dragon Flag",
+      "description": "Sehpaya tutunarak vücut ağırlığıyla yapılan, karın ve sırt kaslarını yoğun biçimde zorlayan ileri merkez egzersizi."
+    },
+    "bent-knee-soleus-raise": {
+      "name": "Diz Bükülü Soleus Baldır Kaldırma",
+      "description": "Antrenman kutusu üzerinde dizler bükülü yapılan, derin baldır kasını hedefleyen vücut ağırlığı izolasyon çalışması."
+    },
+    "bicycle-crunches": {
+      "name": "Bisiklet Mekiği",
+      "description": "Vücut ağırlığıyla çapraz gövde dönüşü yapılarak karın ve oblik kaslarını çalıştıran temel merkez egzersizi."
+    },
+    "bird-dog": {
+      "name": "Bird Dog",
+      "description": "Vücut ağırlığıyla çapraz kol ve bacak uzatılarak karın, alt sırt ve kalça stabilitesini geliştiren egzersiz."
+    },
+    "body-saw": {
+      "name": "Kaydırma Diskiyle Body Saw",
+      "description": "Kaydırma diski üzerinde plank pozisyonunda ileri geri kayarak karın ve omuzları zorlayan ileri merkez egzersizi."
+    },
+    "bodyweight-alternating-lateral-lunge": {
+      "name": "Vücut Ağırlığıyla Dönüşümlü Yana Lunge",
+      "description": "Ekipmansız iki yöne dönüşümlü yapılan, kalça ve ön bacak kaslarını güçlendiren yanal hamle egzersizi."
+    },
+    "bodyweight-alternating-reverse-lunges": {
+      "name": "Vücut Ağırlığıyla Dönüşümlü Geri Lunge",
+      "description": "Vücut ağırlığıyla sırayla geriye adım atılarak kalça ve ön bacak kaslarını çalıştıran orta düzey hamle hareketi."
+    },
+    "bodyweight-box-squat": {
+      "name": "Vücut Ağırlığıyla Kutu Squat",
+      "description": "Antrenman kutusu rehberliğinde vücut ağırlığıyla yapılan, kalça ve ön bacak kaslarını geliştiren temel çömelme."
+    },
+    "bodyweight-deadlift": {
+      "name": "Vücut Ağırlığıyla Deadlift",
+      "description": "Ekipmansız kalça menteşesi mekaniğini öğreten, kalça, arka bacak ve alt sırt odaklı başlangıç egzersizi."
+    },
+    "bodyweight-deficit-reverse-lunge": {
+      "name": "Yükseltiden Vücut Ağırlığıyla Geri Lunge",
+      "description": "Antrenman kutusundan geriye adım atarak hareket açıklığını artıran, kalça ve ön bacak odaklı hamle egzersizi."
+    },
+    "bodyweight-donkey-calf-raise": {
+      "name": "Vücut Ağırlığıyla Donkey Baldır Kaldırma",
+      "description": "Sehpa ve antrenman kutusuyla öne eğilerek yapılan, baldır kaslarını güçlü esnemeyle çalıştıran izolasyon egzersizi."
+    },
+    "bodyweight-elevated-push-up": {
+      "name": "Ayaklar Yüksekte Şınav",
+      "description": "Ayaklar antrenman kutusundayken vücut ağırlığıyla yapılan, üst göğüs ve triseps kaslarını çalıştıran şınav varyasyonu."
+    },
+    "bodyweight-hip-abduction": {
+      "name": "Vücut Ağırlığıyla Kalça Abdüksiyonu",
+      "description": "Ekipmansız olarak bacağı yana açarak yan kalça kaslarını güçlendiren başlangıç düzeyi abdüksiyon hareketi."
+    },
+    "bodyweight-knee-push-ups": {
+      "name": "Diz Üstü Şınav",
+      "description": "Dizler yerde vücut ağırlığıyla yapılan, göğüs ve triseps kaslarını geliştiren başlangıç düzeyi şınav egzersizi."
+    },
+    "bodyweight-reverse-lunge": {
+      "name": "Vücut Ağırlığıyla Geri Lunge",
+      "description": "Ekipmansız geriye adım atılarak kalça, ön bacak, arka bacak ve dengeyi çalıştıran temel hamle hareketi."
+    },
+    "bodyweight-russian-twist": {
+      "name": "Vücut Ağırlığıyla Rus Dönüşü",
+      "description": "Oturarak gövdeyi iki yana döndüren, karın ve oblik kaslarını hedefleyen temel rotasyon egzersizi."
+    },
+    "bodyweight-spinal-jefferson-curl": {
+      "name": "Vücut Ağırlığıyla Jefferson Curl",
+      "description": "Ekipmansız omurga esnekliğini ve alt sırt hareketliliğini geliştiren başlangıç düzeyi yavaş esneme hareketi."
+    },
+    "bodyweight-squat": {
+      "name": "Vücut Ağırlığıyla Squat",
+      "description": "Ekipmansız uygulanan, kalça ve ön bacak kaslarını güçlendiren temel alt vücut çömelme egzersizi."
+    },
+    "bodyweight-squat-to-stand": {
+      "name": "Squat'tan Kalkış Mobilite Hareketi",
+      "description": "Vücut ağırlığıyla arka bacak, kalça ve iç bacak esnekliğini artıran dinamik alt vücut mobilite egzersizi."
+    },
+    "bodyweight-step-up": {
+      "name": "Vücut Ağırlığıyla Kutuya Adımlama",
+      "description": "Antrenman kutusuna vücut ağırlığıyla çıkılarak ön bacak, kalça ve arka bacakları çalıştıran temel hamle hareketi."
+    },
+    "bounds": {
+      "name": "İleri Pliometrik Sıçrama",
+      "description": "Vücut ağırlığıyla güçlü adımlarla ileri sıçranan, ön bacak, kalça, arka bacak ve baldırları geliştiren pliometrik çalışma."
+    },
+    "box-jump": {
+      "name": "Kutuya Sıçrama",
+      "description": "Antrenman kutusuna patlayıcı biçimde sıçranan, kalça, ön bacak ve arka bacak gücünü artıran pliometrik egzersiz."
+    },
+    "bradford-press": {
+      "name": "Bradford Omuz Presi",
+      "description": "Halteri baş önü ve arkası arasında geçirerek omuz, triseps ve trapez kaslarını sürekli gerilimde çalıştıran pres."
+    },
+    "breaststroke-swim": {
+      "name": "Kurbağalama Yüzme",
+      "description": "Sırt, göğüs, iç bacak ve merkez kaslarını senkronize biçimde çalıştıran su içi kardiyo egzersizi."
+    },
+    "broad-jump": {
+      "name": "Durarak Uzun Atlama",
+      "description": "Vücut ağırlığıyla yatay patlayıcı güç üreten, ön bacak, kalça, arka bacak ve baldır odaklı pliometrik sıçrama."
+    },
+    "broomstick-pass-throughs": {
+      "name": "Sopayla Omuz Geçişi",
+      "description": "Antrenman sopasıyla kolları baş üzerinden geçirerek omuz ve göğüs esnekliğini artıran temel mobilite çalışması."
+    },
+    "bulgarian-split-squat": {
+      "name": "Bulgar Split Squat",
+      "description": "Arka ayak sehpada vücut ağırlığıyla yapılan, kalça, ön bacak ve arka bacak kaslarını güçlendiren tek bacak hamlesi."
+    },
+    "burpee": {
+      "name": "Burpee",
+      "description": "Şınav ve sıçramayı birleştiren, karın, göğüs ve ön bacak kaslarını çalıştıran yüksek tempolu vücut ağırlığı kardiyosu."
+    },
+    "butterfly-swim": {
+      "name": "Kelebek Yüzme",
+      "description": "Sırt, göğüs, omuz ve merkez kaslarında yüksek güç ve dayanıklılık gerektiren ileri düzey yüzme kardiyosu."
+    },
+    "cable-30-degree-shrug": {
+      "name": "Kablolu 30 Derece Omuz Silkme",
+      "description": "Kablo makinesinde hafif açılı çekiş hattıyla üst trapez kaslarını izole eden temel omuz silkme egzersizi."
+    },
+    "cable-bar-curl": {
+      "name": "Kablo Barıyla Biseps Curl",
+      "description": "Kablo makinesi ve düz barla yapılan, biseps kaslarını hareket boyunca sabit dirençte çalıştıran izolasyon egzersizi."
+    },
+    "cable-bar-face-pull": {
+      "name": "Kablo Barıyla Face Pull",
+      "description": "Kablo makinesinde bar aparatıyla yüz hizasına çekilen, arka omuz ve üst sırt kaslarını güçlendiren egzersiz."
+    },
+    "cable-bar-pushdown": {
+      "name": "Kablo Barıyla Triseps Pushdown",
+      "description": "Kablo makinesinde düz barı aşağı iterek triseps kaslarını izole eden başlangıç düzeyi kol egzersizi."
+    },
+    "cable-bar-reverse-grip-curl": {
+      "name": "Ters Tutuş Kablo Barıyla Curl",
+      "description": "Kablo makinesinde üstten tutuşla yapılan, ön kol ve biseps kaslarını güçlendiren çekiş ve izolasyon egzersizi."
+    },
+    "cable-bench-chest-fly": {
+      "name": "Sehpada Kablolu Göğüs Açış",
+      "description": "Sehpa ve kablo makinesiyle yapılan, göğüs kaslarını sabit gerilim altında izole eden temel açış egzersizi."
+    },
+    "cable-bench-press": {
+      "name": "Kablolu Göğüs Presi (Bench)",
+      "description": "Kablo makinesiyle yatay itiş yapılarak göğüs ve triseps kaslarını çalıştıran temel üst vücut egzersizi."
+    },
+    "cable-bench-straight-leg-kickback": {
+      "name": "Sehpada Kablolu Düz Bacak Kalça İtişi",
+      "description": "Sehpa ve kablo makinesiyle düz bacak geriye itilerek kalça, merkez ve arka bacakları hedefleyen izolasyon hareketi."
+    },
+    "cable-chest-press": {
+      "name": "Kablolu Göğüs Presi",
+      "description": "Kablo makinesinde ayakta veya destekli itişle göğüs, ön omuz ve triseps kaslarını çalıştıran temel egzersiz."
+    },
+    "cable-chop": {
+      "name": "Kablolu Çapraz Gövde Dönüşü",
+      "description": "Kablo makinesinde çapraz çekişle karın ve oblik kaslarında rotasyonel kuvvet geliştiren orta düzey merkez egzersizi."
+    },
+    "cable-crossover-rear-delt-fly": {
+      "name": "Kablolu Çapraz Arka Omuz Açış",
+      "description": "Omuz hizasında çapraz kablolarla yapılan, arka omuz ve trapez kaslarını izole eden başlangıç düzeyi açış hareketi."
+    },
+    "cable-decline-bench-press": {
+      "name": "Oturarak Aşağı Açılı Kablolu Göğüs Presi",
+      "description": "Sehpa ve kablo makinesiyle aşağı doğru itilerek alt göğüs ve triseps kaslarını hedefleyen itiş egzersizi."
+    },
+    "cable-external-rotation": {
+      "name": "Kablolu Omuz Dış Rotasyonu",
+      "description": "Kablo makinesinde sabit dirençle rotator manşet ve omuz stabilitesini güçlendiren temel izolasyon çalışması."
+    },
+    "cable-front-raise": {
+      "name": "Kablolu Öne Kaldırış",
+      "description": "Kablo makinesinde alt makaradan yapılan, ön omuz, trapez ve karın kaslarını çalıştıran izolasyon egzersizi."
+    },
+    "cable-high-to-low-fly": {
+      "name": "Yukarıdan Aşağıya Kablolu Göğüs Açış",
+      "description": "Kablo makinesinde yüksek makaradan aşağı doğru yapılan, alt göğüs ve ön omuz kaslarını hedefleyen açış hareketi."
+    },
+    "cable-hip-abduction": {
+      "name": "Kablolu Kalça Abdüksiyonu",
+      "description": "Ayak bileği kayışı ve kablo makinesiyle bacağı yana açarak yan kalça kaslarını hedefleyen izolasyon egzersizi."
+    },
+    "cable-incline-bench-press": {
+      "name": "Eğimli Sehpada Kablolu Göğüs Presi",
+      "description": "Eğimli sehpa ve kablo makinesiyle yapılan, üst göğüs, triseps ve omuz kaslarını çalıştıran itiş egzersizi."
+    },
+    "cable-kickback": {
+      "name": "Kablolu Kalça Kickback",
+      "description": "Kablo makinesinde bacağı geriye iterek kalça ve arka bacak kaslarını izole eden temel alt vücut egzersizi."
+    },
+    "cable-low-single-arm-lateral-raise": {
+      "name": "Alt Makarada Tek Kol Kablolu Yana Açış",
+      "description": "Kablo makinesinde tek kolla yapılan, yan omuz, trapez ve merkez kaslarını sabit gerilimde çalıştıran izolasyon hareketi."
+    },
+    "cable-low-to-high-fly": {
+      "name": "Aşağıdan Yukarıya Kablolu Göğüs Açış",
+      "description": "Alt makaradan yukarı doğru kablo çekilerek üst göğüs ve ön omuz kaslarını hedefleyen izolasyon egzersizi."
+    },
+    "cable-overhead-press": {
+      "name": "Kablolu Baş Üstü Pres",
+      "description": "Kablo makinesinde sürekli gerilim altında omuz ve triseps kaslarını çalıştıran temel dikey itiş egzersizi."
+    },
+    "cable-overhead-straight-bar-extensions": {
+      "name": "Düz Barla Baş Üstü Kablolu Triseps Uzatma",
+      "description": "Kablo makinesinde düz barla baş üzerinden yapılan, triseps uzun başını hedefleyen temel izolasyon egzersizi."
+    },
+    "cable-overhead-tricep-press": {
+      "name": "Baş Üstü Kablolu Triseps Presi",
+      "description": "Kablo makinesinde baş üstünden ileri itilerek triseps kaslarını yoğun biçimde çalıştıran orta düzey izolasyon hareketi."
+    },
+    "cable-pallof-press": {
+      "name": "Kablolu Pallof Pres",
+      "description": "Kablo makinesinde yanal çekişe karşı direnerek karın, göğüs ve triseps stabilitesini güçlendiren anti-rotasyon egzersizi."
+    },
+    "cable-pec-fly": {
+      "name": "Kablolu Göğüs Açış",
+      "description": "Kablo makinesinde ayakta göğüs hizasında yapılan, göğüs ve ön omuz kaslarını izole eden klasik açış egzersizi."
+    },
+    "cable-pull-through": {
+      "name": "Kablolu Pull-Through",
+      "description": "Alt kablo makarasından bacak arasından çekilerek kalça, arka bacak ve alt sırtı güçlendiren kalça menteşesi hareketi."
+    },
+    "cable-rope-hammer-curl": {
+      "name": "Kablo Halatıyla Çekiç Curl",
+      "description": "Kablo makinesinde halat aparatıyla nötr tutuşta yapılan, biseps ve ön kol kaslarını geliştiren izolasyon egzersizi."
+    },
+    "cable-rope-kneeling-face-pull": {
+      "name": "Diz Üstü Kablo Halatıyla Face Pull",
+      "description": "Diz üstü pozisyonda kablo halatıyla yapılan, arka omuz ve trapez kaslarını güçlendiren kontrollü çekiş hareketi."
+    },
+    "cable-rope-overhead-tricep-extension": {
+      "name": "Kablo Halatıyla Baş Üstü Triseps Uzatma",
+      "description": "Kablo makinesinde halatla baş üzerinden yapılan, triseps ve merkez bölgeyi çalıştıran temel izolasyon egzersizi."
+    },
+    "cable-rope-pullover": {
+      "name": "Kablo Halatıyla Pullover",
+      "description": "Kablo makinesinde halatla kollar düz çekilerek sırt, merkez, omuz ve triseps kaslarını çalıştıran çekiş hareketi."
+    },
+    "cable-rope-pushdown": {
+      "name": "Kablo Halatıyla Triseps Pushdown",
+      "description": "Kablo makinesinde halat aparatıyla aşağı itilerek triseps kaslarını tam kasılmayla izole eden temel kol egzersizi."
+    },
+    "cable-rope-upright-row": {
+      "name": "Kablo Halatıyla Dik Çekiş",
+      "description": "Alt makaradan halatı çene hizasına çekerek omuz, trapez ve biseps kaslarını çalıştıran temel çekiş egzersizi."
+    },
+    "cable-row-bar-standing-row": {
+      "name": "Ayakta Barla Kablolu Row",
+      "description": "Kablo makinesinde ayakta bar aparatıyla yapılan, sırt ve biseps kaslarını hedefleyen yatay çekiş egzersizi."
+    },
+    "cable-seated-rope-face-pull": {
+      "name": "Oturarak Kablo Halatıyla Face Pull",
+      "description": "Oturarak kablo halatıyla yüz hizasına çekilen, arka omuz ve trapez kaslarını izole eden çekiş egzersizi."
+    },
+    "cable-seated-single-arm-row": {
+      "name": "Oturarak Tek Kol Kablolu Row",
+      "description": "Kablo makinesinde oturarak tek kolla yapılan, sırt, trapez, biseps ve arka omuz kaslarını dengeleyen çekiş hareketi."
+    },
+    "cable-side-bend": {
+      "name": "Kablolu Yan Gövde Eğilmesi",
+      "description": "Alt kablo makarasında yan karın ve oblik kaslarını sabit dirençle güçlendiren başlangıç düzeyi merkez egzersizi."
+    },
+    "cable-single-arm-high-row-bench-supported": {
+      "name": "Göğüs Destekli Sehpada Tek Kol Yüksek Kablo Row",
+      "description": "Eğimli sehpa desteğiyle kablo makinesinde tek kolla yapılan, sırt, omuz, trapez ve biseps odaklı çekiş hareketi."
+    },
+    "cable-single-arm-neutral-grip-row": {
+      "name": "Nötr Tutuş Tek Kol Kablolu Row",
+      "description": "Kablo makinesinde nötr tutuşla tek kolla çekilerek sırt ve biseps kaslarını çalıştıran temel çekiş egzersizi."
+    },
+    "cable-single-arm-rear-delt-row": {
+      "name": "Tek Kol Kablolu Arka Omuz Row",
+      "description": "Kablo makinesinde tek kolla uygulanan, arka omuz, trapez ve üst sırt kaslarını hedefleyen orta düzey çekiş."
+    },
+    "cable-single-arm-rope-pushdown": {
+      "name": "Tek Kol Kablo Halatıyla Triseps Pushdown",
+      "description": "Kablo makinesinde tek kol ve halatla yapılan, her iki triseps kasını dengeli geliştiren temel izolasyon egzersizi."
+    },
+    "cable-single-arm-underhand-grip-row": {
+      "name": "Alttan Tutuş Tek Kol Kablolu Row",
+      "description": "Kablo makinesinde alttan tutuşla tek kolla yapılan, alt sırt kanatları ve biseps kaslarını hedefleyen çekiş."
+    },
+    "cable-single-leg-laying-leg-curl": {
+      "name": "Makinede Yatarak Tek Bacak Leg Curl",
+      "description": "Yatarak bacak bükme makinesinde tek bacakla yapılan, arka bacak ve baldır kaslarını hedefleyen izolasyon egzersizi."
+    },
+    "cable-standing-low-to-high-wood-chopper": {
+      "name": "Ayakta Aşağıdan Yukarıya Kablolu Wood Chopper",
+      "description": "Alt makaradan yukarı çapraz çekişle karın ve oblik kaslarını çalıştıran orta düzey gövde rotasyonu egzersizi."
+    },
+    "cable-standing-single-arm-chest-press": {
+      "name": "Ayakta Tek Kol Kablolu Göğüs Presi",
+      "description": "Kablo makinesinde ayakta tek kolla itilerek göğüs, omuz, triseps ve merkez dengesini geliştiren itiş egzersizi."
+    },
+    "cable-supinating-row": {
+      "name": "Kablolu Supinasyonlu Row",
+      "description": "Kablo makinesinde çekiş sırasında bileği çevirerek sırt, omuz ve biseps kaslarını çalıştıran çekiş egzersizi."
+    },
+    "cable-tricep-kickback": {
+      "name": "Kablolu Triseps Kickback",
+      "description": "Kablo makinesinde kolu geriye uzatarak triseps kasını tam gerilimle hedefleyen başlangıç düzeyi izolasyon hareketi."
+    },
+    "cable-upright-row": {
+      "name": "Kablolu Dik Çekiş",
+      "description": "Alt makaradan barı yukarı çekerek omuz, trapez ve biseps kaslarını geliştiren başlangıç düzeyi çekiş egzersizi."
+    },
+    "cable-wood-chopper": {
+      "name": "Kablolu Wood Chopper",
+      "description": "Kablo makinesinde çapraz gövde dönüşüyle karın ve oblik kaslarını çalıştıran temel rotasyon egzersizi."
+    },
+    "cable-wrist-curl": {
+      "name": "Kablolu Bilek Curl",
+      "description": "Kablo makinesinde sabit direnç altında ön kol fleksör kaslarını hedefleyen başlangıç düzeyi izolasyon egzersizi."
+    },
+    "calf-raise-seated": {
+      "name": "Makinede Oturarak Baldır Kaldırma",
+      "description": "Oturarak baldır makinesinde dizler bükülü yapılan, derin baldır kaslarını izole eden temel alt bacak egzersizi."
+    },
+    "captains-chair-knee-raise": {
+      "name": "Sırt Destekli Paralel Barda Diz Çekişi",
+      "description": "Sırt destekli paralel barda dizleri göğse çekerek alt karın ve merkez kaslarını çalıştıran temel egzersiz."
+    },
+    "cat-camel": {
+      "name": "Kedi-Deve Esnemesi",
+      "description": "Dört ayak üzerinde omurgayı büküp uzatarak alt sırt, merkez ve kalça hareketliliğini artıran mobilite egzersizi."
+    },
+    "chest-supported-dumbbell-row": {
+      "name": "Göğüs Destekli Dambıl Row",
+      "description": "Eğimli sehpaya yaslanarak dambılla yapılan, sırt, trapez, biseps ve arka omuz kaslarını çalıştıran çekiş egzersizi."
+    },
+    "chest-supported-t-bar-row": {
+      "name": "Göğüs Destekli T-Bar Row",
+      "description": "Göğüs destekli makinede bel yükünü azaltarak sırt, trapez, biseps ve omuz kaslarını hedefleyen çekiş hareketi."
+    },
+    "chin-ups": {
+      "name": "Ters Tutuş Barfiks",
+      "description": "Barfiks barını alttan kavrayarak vücut ağırlığıyla sırt ve biseps kaslarını geliştiren temel dikey çekiş egzersizi."
+    },
+    "close-grip-barbell-curl": {
+      "name": "Dar Tutuş Halterle Biseps Curl",
+      "description": "Halteri dar tutuşla kavrayarak biseps dış başını ve ön kol kaslarını hedefleyen başlangıç düzeyi izolasyon egzersizi."
+    },
+    "close-grip-incline-push-up": {
+      "name": "Eğimli Dar Tutuş Şınav",
+      "description": "Eller sehpada dar konumlanarak göğüs, triseps ve ön omuz kaslarını çalıştıran başlangıç düzeyi şınav varyasyonu."
+    },
+    "controlled-forearm-pronation-supination": {
+      "name": "Kontrollü Ön Kol Pronasyon ve Supinasyonu",
+      "description": "Dambılla bileği içe ve dışa çevirerek ön kol rotasyon kaslarını güçlendiren temel izolasyon çalışması."
+    },
+    "copenhagen-plank": {
+      "name": "Kopenhag Plank",
+      "description": "Sehpa üzerinde yan plank pozisyonunda iç bacak ve karın kaslarını yoğun biçimde zorlayan ileri merkez egzersizi."
+    },
+    "cossack-squat": {
+      "name": "Kazak Squat",
+      "description": "Vücut ağırlığıyla yana derin çömelerek ön bacak, iç bacak, kalça ve kalça mobilitesini geliştiren egzersiz."
+    },
+    "cross-body-cable-tricep-extension": {
+      "name": "Çapraz Kablolu Triseps Uzatma",
+      "description": "Kablo makinesinde gövde önünden çapraz uzatarak triseps kaslarını doğal eklem açısında izole eden egzersiz."
+    },
+    "cross-body-hammer-curl": {
+      "name": "Gövde Önünde Çapraz Çekiç Curl",
+      "description": "Dambılı gövde önünden çapraz kaldırarak biseps ve ön kol kaslarını nötr tutuşla çalıştıran izolasyon egzersizi."
+    },
+    "crunches": {
+      "name": "Kısa Mekik",
+      "description": "Yerde sırtüstü vücut ağırlığıyla uygulanan, üst karın kaslarını hedefleyen temel başlangıç düzeyi merkez egzersizi."
+    },
+    "cuban-press": {
+      "name": "Cuban Omuz Presi",
+      "description": "Dambılla dış rotasyon ve baş üstü presi birleştiren, omuz, trapez ve triseps kaslarını geliştiren egzersiz."
+    },
+    "cycling-cooldown": {
+      "name": "Bisiklet Soğuma Sürüşü",
+      "description": "Düşük tempoda bisiklet sürülerek nabzı düşüren ve ön bacak, arka bacak, baldır kaslarını rahatlatan soğuma."
+    },
+    "cycling-intervals": {
+      "name": "Bisiklet İnterval Antrenmanı",
+      "description": "Bisiklette yüksek ve düşük yoğunluklu periyotlarla bacak gücü ile kardiyovasküler kapasiteyi geliştiren kondisyon çalışması."
+    },
+    "cycling-sprint": {
+      "name": "Bisiklet Sprinti",
+      "description": "Bisiklette maksimum pedal gücüyle ön bacak, kalça, arka bacak ve baldırlarda patlayıcı kondisyon geliştiren kardiyo."
+    },
+    "cycling-warmup": {
+      "name": "Bisiklet Isınma Sürüşü",
+      "description": "Bisiklette hafif dirençle bacak kaslarını, diz eklemlerini ve dolaşımı antrenmana hazırlayan başlangıç düzeyi ısınma."
+    },
+    "dead-bug": {
+      "name": "Dead Bug",
+      "description": "Sırtüstü vücut ağırlığıyla çapraz kol ve bacak hareketiyle derin karın kaslarını stabilize eden temel merkez egzersizi."
+    },
+    "dead-bug-weighted": {
+      "name": "Ağırlıklı Dead Bug",
+      "description": "Dambıl direnci eklenerek derin karın ve merkez bölgede stabilizasyon kuvvetini artıran orta düzey merkez egzersizi."
+    },
+    "dead-hang": {
+      "name": "Barda Asılı Kalma",
+      "description": "Barfiks barında vücut ağırlığıyla asılı kalarak kavrama, ön kol gücünü ve omuz açılımını geliştiren egzersiz."
+    },
+    "decline-barbell-bench-press": {
+      "name": "Aşağı Eğimli Halterle Bench Press",
+      "description": "Baş aşağı eğimli sehpada halterle yapılan, alt göğüs, triseps ve ön omuz kaslarını geliştiren itiş hareketi."
+    },
+    "decline-crunch": {
+      "name": "Eğimli Sehpada Kısa Mekik",
+      "description": "Aşağı eğimli sehpada vücut ağırlığıyla yerçekimine karşı karın kaslarını çalıştıran temel merkez egzersizi."
+    },
+    "decline-machine-chest-press": {
+      "name": "Makinede Aşağı Eğimli Göğüs Presi",
+      "description": "Aşağı açılı göğüs pres makinesinde alt göğüs, triseps ve ön omuz kaslarını hedefleyen kontrollü itiş egzersizi."
+    },
+    "decline-push-up": {
+      "name": "Ayaklar Yüksekte Ters Eğimli Şınav",
+      "description": "Ayaklar antrenman kutusunda vücut ağırlığıyla yapılan, üst göğüs, triseps ve ön omuzları güçlendiren şınav."
+    },
+    "decline-sit-up": {
+      "name": "Eğimli Sehpada Tam Mekik",
+      "description": "Aşağı eğimli mekik sehpasında vücut ağırlığıyla karın ve kalça fleksör kaslarını çalıştıran temel merkez hareketi."
+    },
+    "deficit-barbell-romanian-deadlift": {
+      "name": "Yükseltiden Halterle Romen Deadlift",
+      "description": "Ağırlık plakası üzerinde halterle hareket açıklığını artırarak arka bacak, kalça ve alt sırtı zorlayan deadlift."
+    },
+    "deficit-deadlift": {
+      "name": "Yükseltiden Halterle Deadlift",
+      "description": "Antrenman kutusu üzerinde halterle yapılan, yerden kopuş gücünü, kalça, arka bacak ve ön bacakları geliştiren deadlift."
+    },
+    "deficit-dumbbell-romanian-deadlift": {
+      "name": "Yükseltiden Dambıl Romen Deadlift",
+      "description": "Antrenman kutusu üzerinde dambılla daha derin esneme sağlayarak arka bacak ve kalçayı çalıştıran kalça menteşesi."
+    },
+    "devil-press": {
+      "name": "Devil Press",
+      "description": "Dambılla burpee ve çift kol koparmayı birleştiren, omuz, göğüs, kalça ve tüm vücudu zorlayan ileri egzersiz."
+    },
+    "diamond-push-ups": {
+      "name": "Dar Tutuş Şınav",
+      "description": "Eller göğüs altında yakın konumlanarak triseps, iç göğüs ve ön omuz kaslarını hedefleyen temel şınav."
+    },
+    "dip-bar-knee-raise": {
+      "name": "Paralel Barda Diz Çekişi",
+      "description": "Paralel barda vücudu destekleyerek dizleri yukarı çeken, karın, omuz ve triseps stabilitesini geliştiren merkez egzersizi."
+    },
+    "double-kettlebell-clean-and-press": {
+      "name": "Çift Kettlebell Omuzlama ve Baş Üstü Pres",
+      "description": "Çift kettlebell ile omuzlayıp baş üstüne iterek omuz, kalça, triseps ve merkezi güçlendiren ileri bileşik hareket."
+    },
+    "dumbbell-alternating-forward-lunge": {
+      "name": "Dambılla Dönüşümlü İleri Lunge",
+      "description": "Ellerde dambılla sırayla öne adım atılarak kalça ve ön bacak kaslarını dengeli geliştiren orta düzey hamle."
+    },
+    "dumbbell-back-extension": {
+      "name": "Dambılla Sehpada Bel Uzatma",
+      "description": "Sehpada dambıl direnciyle yapılan, alt sırt, kalça ve arka bacak kaslarında kuvvet artıran orta düzey hareket."
+    },
+    "dumbbell-bench-press": {
+      "name": "Dambıl Bench Press",
+      "description": "Düz sehpada dambıllarla yapılan, göğüs, triseps ve ön omuz kaslarını geniş açıyla geliştiren temel itiş egzersizi."
+    },
+    "dumbbell-bulgarian-split-squat": {
+      "name": "Dambılla Bulgar Split Squat",
+      "description": "Arka ayak antrenman kutusundayken dambılla yapılan, kalça ve ön bacak kaslarını güçlendiren tek bacak çömelmesi."
+    },
+    "dumbbell-chest-fly": {
+      "name": "Dambıl Göğüs Açış",
+      "description": "Düz sehpada dambıllarla kolları yana açarak göğüs kaslarını izole eden klasik başlangıç düzeyi egzersiz."
+    },
+    "dumbbell-close-grip-push-up": {
+      "name": "Dambıl Üzerinde Dar Tutuş Şınav",
+      "description": "Dambıl tutamaçlarından destek alarak dar tutuşla yapılan, göğüs, triseps ve ön omuz odaklı şınav varyasyonu."
+    },
+    "dumbbell-concentration-curl": {
+      "name": "Dambıl Konsantrasyon Curl",
+      "description": "Sehpada oturup dirseği uyluğa sabitleyerek dambılla biseps kasını tek kolda yoğun biçimde izole eden egzersiz."
+    },
+    "dumbbell-cossack-squat": {
+      "name": "Dambılla Kazak Squat",
+      "description": "Dambıl direnciyle yana derin çömelerek ön bacak, iç bacak, kalça kuvveti ve kalça esnekliğini geliştiren egzersiz."
+    },
+    "dumbbell-cross-body-romanian-deadlift": {
+      "name": "Dambılla Çapraz Romen Deadlift",
+      "description": "Dambılı çapraz bacağa uzatarak kalça, arka bacak ve merkez rotasyon kontrolünü geliştiren tek bacak menteşe hareketi."
+    },
+    "dumbbell-curl": {
+      "name": "Dambıl Biseps Curl",
+      "description": "Ayakta dambıllarla yapılan, biseps ve ön kol kaslarını geliştiren klasik başlangıç düzeyi izolasyon egzersizi."
+    },
+    "dumbbell-deadlift": {
+      "name": "Dambıl Deadlift",
+      "description": "Dambıllarla yerden kaldırış yapılarak arka bacak, kalça, alt sırt ve trapez kaslarını çalıştıran temel menteşe egzersizi."
+    },
+    "dumbbell-decline-bench-press": {
+      "name": "Aşağı Eğimli Dambıl Bench Press",
+      "description": "Aşağı eğimli sehpada dambıllarla yapılan, alt göğüs, triseps ve ön omuz kaslarını hedefleyen temel itiş egzersizi."
+    },
+    "dumbbell-decline-chest-fly": {
+      "name": "Aşağı Eğimli Dambıl Göğüs Açış",
+      "description": "Aşağı eğimli sehpada dambıllarla uygulanan, alt göğüs ve ön omuz kaslarını esnetip kasan izolasyon egzersizi."
+    },
+    "dumbbell-decline-crunch-behind-head": {
+      "name": "Baş Arkasında Dambılla Eğimli Mekik",
+      "description": "Aşağı eğimli sehpada dambıl direnciyle karın kaslarına ek yük bindiren orta düzey merkez egzersizi."
+    },
+    "dumbbell-decline-skullcrusher": {
+      "name": "Aşağı Eğimli Dambıl Alna İndiriş",
+      "description": "Aşağı eğimli sehpada dambıllarla uygulanan, triseps kaslarını sürekli gerilimde izole eden temel kol egzersizi."
+    },
+    "dumbbell-farmer-carry": {
+      "name": "Dambılla Çiftçi Yürüyüşü",
+      "description": "İki elde ağır dambıl taşıyarak yürünülen, ön kol, kavrama, trapez ve merkez kuvvetini geliştiren taşıma egzersizi."
+    },
+    "dumbbell-feet-elevated-glute-bridge": {
+      "name": "Ayaklar Yüksekte Dambıl Kalça Köprüsü",
+      "description": "Ayaklar antrenman kutusunda ve kalçada dambılla yapılan, kalça kaslarını geniş açıyla çalıştıran menteşe egzersizi."
+    },
+    "dumbbell-figure-four-heels-elevated-hip-thrust": {
+      "name": "Topuklar Yüksekte Çapraz Bacak Dambıl Hip Thrust",
+      "description": "Sehpa ve ağırlık plakası üzerinde tek bacak çapraz dambılla yapılan, kalça kaslarını derin çalıştıran egzersiz."
+    },
+    "dumbbell-front-raise": {
+      "name": "Dambıl Öne Kaldırış",
+      "description": "Ayakta dambılları gövde önünden omuz hizasına kaldırarak ön omuz kaslarını izole eden temel omuz egzersizi."
+    },
+    "dumbbell-front-squat": {
+      "name": "Dambıl Ön Squat",
+      "description": "Dambılları omuz önünde tutarak ön bacak, kalça, karın ve üst sırt kaslarını çalıştıran çömelme egzersizi."
+    },
+    "dumbbell-front-squat-tempo": {
+      "name": "Tempolu Dambıl Ön Squat",
+      "description": "Yavaş ve kontrollü tempoda dambılla yapılan, ön bacak, kalça ve merkez kaslarında gerilim süresini artıran squat."
+    },
+    "dumbbell-goblet-alternating-curtsy-lunge": {
+      "name": "Goblet Tutuşla Dönüşümlü Çapraz Geri Lunge",
+      "description": "Göğüste tek dambılla çapraz geriye adım atılarak yan kalça ve ön bacak kaslarını çalıştıran hamle egzersizi."
+    },
+    "dumbbell-goblet-bulgarian-split-squat": {
+      "name": "Goblet Tutuşla Dambıl Bulgar Split Squat",
+      "description": "Göğüste dambıl ve arka ayak sehpada yapılan, kalça, ön bacak ve arka bacak kaslarını güçlendiren hamle."
+    },
+    "dumbbell-goblet-forward-lunge": {
+      "name": "Goblet Tutuşla Dambıl İleri Lunge",
+      "description": "Göğüste tek dambıl tutarak öne adım atılan, kalça ve ön bacak kaslarını çalıştıran temel hamle egzersizi."
+    },
+    "dumbbell-goblet-reverse-lunge": {
+      "name": "Goblet Tutuşla Dambıl Geri Lunge",
+      "description": "Göğüste tek dambılla geriye adım atılarak kalça, ön bacak ve merkez dengesini geliştiren temel hamle."
+    },
+    "dumbbell-goblet-split-squat": {
+      "name": "Goblet Tutuşla Dambıl Split Squat",
+      "description": "Göğüste dambıl ile sabit adım pozisyonunda kalça, ön bacak ve arka bacak kaslarını çalıştıran temel hamle."
+    },
+    "dumbbell-goblet-squat": {
+      "name": "Dambıl Goblet Squat",
+      "description": "Göğüs önünde tek dambıl tutularak yapılan, kalça ve ön bacak kaslarını geliştiren başlangıç dostu çömelme egzersizi."
+    },
+    "dumbbell-good-morning": {
+      "name": "Dambıl Good Morning",
+      "description": "Omuz veya üst sırt hizasında dambılla öne eğilerek arka bacak, kalça ve alt sırtı güçlendiren menteşe hareketi."
+    },
+    "dumbbell-halo": {
+      "name": "Dambıl Halo",
+      "description": "Tek dambılı baş çevresinde dairesel döndürerek omuz mobilitesi, merkez kontrolü ve üst sırt stabilitesini geliştiren egzersiz."
+    },
+    "dumbbell-hammer-curl": {
+      "name": "Dambıl Çekiç Curl",
+      "description": "Dambılları nötr tutuşla kaldırarak biseps, brakiyalis ve ön kol kaslarını birlikte geliştiren klasik izolasyon hareketi."
+    },
+    "dumbbell-hammer-preacher-curl": {
+      "name": "Sehpada Dambıl Çekiç Preacher Curl",
+      "description": "Preacher sehpasında nötr tutuşla dambıl kaldırılarak biseps ve ön kol kaslarını izole eden temel kol egzersizi."
+    },
+    "dumbbell-heels-elevated-hip-thrust": {
+      "name": "Ayaklar Yüksekte Dambıl Hip Thrust",
+      "description": "Sehpa ve ağırlık plakası üzerinde dambılla yapılan, kalça, arka bacak ve ön bacak kaslarını çalıştıran egzersiz."
+    },
+    "dumbbell-incline-bench-press": {
+      "name": "Eğimli Sehpada Dambıl Bench Press",
+      "description": "Eğimli sehpada dambıllarla yapılan, üst göğüs, ön omuz ve triseps kaslarını geliştiren temel itiş egzersizi."
+    },
+    "dumbbell-incline-chest-fly": {
+      "name": "Eğimli Sehpada Dambıl Göğüs Açış",
+      "description": "Eğimli sehpada dambıllarla uygulanan, üst göğüs ve ön omuz kaslarını geniş hareket açıklığıyla izole eden egzersiz."
+    },
+    "dumbbell-incline-curl": {
+      "name": "Eğimli Sehpada Dambıl Biseps Curl",
+      "description": "Eğimli sehpada sırtüstü uzanarak dambılla biseps uzun başını derin esnemede çalıştıran temel izolasyon egzersizi."
+    },
+    "dumbbell-incline-front-raise": {
+      "name": "Eğimli Sehpada Dambıl Öne Kaldırış",
+      "description": "Eğimli sehpada gövde destekliyken dambılla ön omuz kaslarını hilesiz biçimde izole eden başlangıç düzeyi egzersiz."
+    },
+    "dumbbell-incline-hammer-curl": {
+      "name": "Eğimli Sehpada Dambıl Çekiç Curl",
+      "description": "Eğimli sehpada nötr tutuşla dambıl kaldırılarak biseps ve brakiyalis kaslarını derin esnemede izole eden hareket."
+    },
+    "dumbbell-incline-row": {
+      "name": "Eğimli Sehpada Dambıl Row",
+      "description": "Eğimli sehpaya yüzüstü yaslanıp dambılla çekilerek sırt, biseps, trapez ve omuz kaslarını hedefleyen çekiş egzersizi."
+    },
+    "dumbbell-lateral-lunge": {
+      "name": "Dambılla Yana Lunge",
+      "description": "Dambıllarla yana adım atılarak ön bacak, iç bacak, kalça ve yan dengeyi geliştiren alt vücut hamle egzersizi."
+    },
+    "dumbbell-lateral-raise": {
+      "name": "Dambıl Yana Açış",
+      "description": "Ayakta dambılları yanlara kaldırarak yan omuz kaslarını hedefleyen temel ve klasik omuz izolasyon egzersizi."
+    },
+    "dumbbell-laying-reverse-fly": {
+      "name": "Göğüs Destekli Dambıl Arka Omuz Row",
+      "description": "Sehpaya yüzüstü uzanıp dambılla yapılan, arka omuz, üst sırt ve biseps kaslarını izole eden çekiş hareketi."
+    },
+    "dumbbell-leg-curl": {
+      "name": "Dambılla Yatarak Leg Curl",
+      "description": "Sehpada yüzüstü ayaklar arasında dambıl tutularak arka bacak kaslarını izole eden başlangıç düzeyi bacak egzersizi."
+    },
+    "dumbbell-lying-single-arm-rear-lateral-raise": {
+      "name": "Yatarak Tek Kol Dambıl Arka Omuz Açış",
+      "description": "Sehpada yan yatarak tek kolla dambıl kaldırılan, arka omuz ve trapez kaslarını izole eden orta düzey hareket."
+    },
+    "dumbbell-neutral-grip-bent-over-row": {
+      "name": "Nötr Tutuş Eğilerek Çift Dambıl Row",
+      "description": "Avuç içleri birbirine bakacak şekilde dambıllarla eğilerek yapılan, sırt, trapez, biseps ve omuz odaklı çekiş."
+    },
+    "dumbbell-neutral-high-incline-bench-press": {
+      "name": "Nötr Tutuş Yüksek Eğimli Dambıl Pres",
+      "description": "Dik açılı sehpada nötr tutuşla dambıl itilerek üst göğüs, ön omuz ve triseps kaslarını çalıştıran egzersiz."
+    },
+    "dumbbell-overhead-squat": {
+      "name": "Baş Üstü Dambıl Squat",
+      "description": "Dambıllar baş üstünde sabitken çömelinerek ön bacak, kalça, omuz ve merkez stabilitesini sınayan ileri düzey squat."
+    },
+    "dumbbell-preacher-curl": {
+      "name": "Dambıl Preacher Curl",
+      "description": "Preacher sehpasında dambılla yapılan, kolları sabitleyerek biseps ve ön kol kaslarını izole eden temel egzersiz."
+    },
+    "dumbbell-pullover": {
+      "name": "Dambıl Pullover",
+      "description": "Sehpada tek dambılı baş arkasına indirip çekerek sırt, göğüs, triseps ve merkezi çalıştıran klasik çekiş hareketi."
+    },
+    "dumbbell-push-press": {
+      "name": "Dambıl Push Press",
+      "description": "Hafif bacak itişiyle dambılları baş üstüne kaldırarak omuz ve triseps gücünü geliştiren dinamik itiş egzersizi."
+    },
+    "dumbbell-rear-delt-fly": {
+      "name": "Dambıl Arka Omuz Açış",
+      "description": "Öne eğilerek dambılları yanlara açan, arka omuz ve üst trapez kaslarını hedefleyen temel izolasyon egzersizi."
+    },
+    "dumbbell-reverse-lunge": {
+      "name": "Dambılla Geri Lunge",
+      "description": "Ellerde dambılla geriye adım atılarak ön bacak, kalça, arka bacak ve dengeyi geliştiren orta düzey hamle."
+    },
+    "dumbbell-row-bilateral": {
+      "name": "Çift Kol Dambıl Row",
+      "description": "İki elde dambılla aynı anda eğilerek çekilen, trapez, sırt, biseps ve ön kol kaslarını geliştiren çekiş hareketi."
+    },
+    "dumbbell-row-unilateral": {
+      "name": "Sehpada Tek Kol Dambıl Row",
+      "description": "Sehpa desteğiyle tek kol dambıl çekilerek trapez, sırt, biseps ve ön kol kaslarını dengeli çalıştıran egzersiz."
+    },
+    "dumbbell-russian-twist": {
+      "name": "Dambılla Rus Dönüşü",
+      "description": "Oturarak eldeki dambılı iki yana döndüren, karın, oblik ve ön kol kaslarını çalıştıran orta düzey rotasyon."
+    },
+    "dumbbell-seated-full-lateral-raise": {
+      "name": "Oturarak Tam Açılı Dambıl Yana Açış",
+      "description": "Sehpada oturarak dambılları baş üstüne kadar kaldıran, yan omuz ve trapez kaslarını çalıştıran izolasyon hareketi."
+    },
+    "dumbbell-seated-lateral-raises": {
+      "name": "Oturarak Dambıl Yana Açış",
+      "description": "Sehpada oturarak gövde salınımını azaltan, yan omuz ve trapez kaslarını izole eden temel omuz egzersizi."
+    },
+    "dumbbell-seated-overhead-press": {
+      "name": "Oturarak Dambıl Omuz Presi",
+      "description": "Sehpada oturarak dambılları baş üstüne iten, omuz ve triseps kaslarını geliştiren temel dikey itiş egzersizi."
+    },
+    "dumbbell-seated-overhead-tricep-extension": {
+      "name": "Oturarak Baş Üstü Dambıl Triseps Uzatma",
+      "description": "Sehpada oturarak baş arkasından dambıl uzatılan, triseps uzun başını derin esnemeyle hedefleyen izolasyon egzersizi."
+    },
+    "dumbbell-seated-rear-delt-fly": {
+      "name": "Oturarak Dambıl Arka Omuz Açış",
+      "description": "Antrenman kutusunda oturup öne eğilerek dambıllarla arka omuz ve trapez kaslarını izole eden temel omuz hareketi."
+    },
+    "dumbbell-seated-shrug": {
+      "name": "Oturarak Dambıl Omuz Silkme",
+      "description": "Sehpada otururken dambıllarla omuzları yukarı kaldıran, üst trapez kaslarını hedefleyen temel izolasyon egzersizi."
+    },
+    "dumbbell-shrug": {
+      "name": "Dambıl Omuz Silkme",
+      "description": "Ayakta yanlarda dambıl tutularak yapılan, üst trapez kaslarında hacim ve güç oluşturan temel izolasyon hareketi."
+    },
+    "dumbbell-side-bend": {
+      "name": "Dambılla Yan Gövde Eğilmesi",
+      "description": "Ayakta tek elde dambılla yana eğilip doğrularak yan karın ve oblik kaslarını çalıştıran temel merkez egzersizi."
+    },
+    "dumbbell-side-plank": {
+      "name": "Dambıllı Yan Plank",
+      "description": "Yan plank pozisyonunda üst elde dambılla yapılan, karın, oblik, omuz ve kalça stabilitesini artıran merkez hareketi."
+    },
+    "dumbbell-single-arm-chest-press": {
+      "name": "Tek Kol Dambıl Bench Press",
+      "description": "Düz sehpada tek kolla dambıl itilerek göğüs, triseps, omuz ve merkez anti-rotasyon dengesini geliştiren egzersiz."
+    },
+    "dumbbell-single-arm-clean-and-press": {
+      "name": "Tek Kol Dambıl Omuzlama ve Baş Üstü Pres",
+      "description": "Tek dambılı yerden omuzlayıp baş üstüne iten, kalça, ön bacak, omuz ve merkez odaklı ileri tüm vücut hareketi."
+    },
+    "dumbbell-single-arm-incline-bench-preacher-curl": {
+      "name": "Eğimli Sehpa Sırtlığında Tek Kol Dambıl Preacher Curl",
+      "description": "Eğimli sehpa sırtlığına kolu sabitleyerek tek kol dambılla biseps ve ön kol kaslarını izole eden egzersiz."
+    },
+    "dumbbell-single-arm-neutral-overhead-press": {
+      "name": "Nötr Tutuş Tek Kol Dambıl Baş Üstü Pres",
+      "description": "Ayakta nötr tutuşla tek kol dambıl itilerek omuz, triseps, trapez ve karın dengesini çalıştıran egzersiz."
+    },
+    "dumbbell-single-arm-row": {
+      "name": "Tek Kol Dambıl Row",
+      "description": "Sehpa desteğiyle tek kolla dambıl çekilerek sırt ve biseps kaslarında tek taraflı kuvvet geliştiren temel hareket."
+    },
+    "dumbbell-single-arm-upright-row": {
+      "name": "Tek Kol Dambıl Dik Çekiş",
+      "description": "Tek elde dambılı gövde boyunca yukarı çekerek omuz, trapez ve biseps kaslarını çalıştıran temel çekiş egzersizi."
+    },
+    "dumbbell-single-leg-calf-raise": {
+      "name": "Dambılla Tek Bacak Baldır Kaldırma",
+      "description": "Ağırlık plakası üzerinde dambıl ve squat kafesi desteğiyle tek bacakta baldır kaslarını izole eden egzersiz."
+    },
+    "dumbbell-single-leg-hip-thrust": {
+      "name": "Dambılla Tek Bacak Hip Thrust",
+      "description": "Sehpa üzerinde tek bacakla ve dambıl direnciyle yapılan, kalça, arka bacak ve karın kaslarını güçlendiren hareket."
+    },
+    "dumbbell-situp": {
+      "name": "Dambılla Tam Mekik",
+      "description": "Göğüste veya ellerde dambıl tutularak yerden tam doğrulmayla karın kaslarını zorlayan orta düzey merkez egzersizi."
+    },
+    "dumbbell-skullcrusher": {
+      "name": "Dambıl Alna İndiriş",
+      "description": "Düz sehpada sırtüstü dambıllarla yapılan, her iki triseps kasını bağımsız biçimde izole eden temel kol egzersizi."
+    },
+    "dumbbell-spinal-jefferson-curl": {
+      "name": "Dambılla Jefferson Curl",
+      "description": "Hafif dambıl ile omurga segmentlerini kademeli esneten, alt sırt ve arka zincir esnekliğini geliştiren hareket."
+    },
+    "dumbbell-squat": {
+      "name": "Dambıl Squat",
+      "description": "İki elde dambılla yapılan, ön bacak, kalça, arka bacak ve merkez kaslarını çalıştıran orta düzey çömelme egzersizi."
+    },
+    "dumbbell-standing-single-arm-curl": {
+      "name": "Ayakta Tek Kol Dambıl Biseps Curl",
+      "description": "Ayakta tek kolla dambıl kaldırılarak biseps kaslarını dengeli ve kontrollü biçimde izole eden temel egzersiz."
+    },
+    "dumbbell-standing-single-arm-hammer-curl": {
+      "name": "Ayakta Tek Kol Dambıl Çekiç Curl",
+      "description": "Ayakta nötr tutuşla tek kol dambıl kaldırılarak biseps ve ön kol kaslarını güçlendiren temel izolasyon hareketi."
+    },
+    "dumbbell-step-up-high": {
+      "name": "Yüksek Kutuya Dambılla Adımlama",
+      "description": "Yüksek antrenman kutusuna dambıllarla çıkılarak ön bacak, kalça ve arka bacak gücünü zorlayan orta düzey hamle."
+    },
+    "dumbbell-step-up-low": {
+      "name": "Alçak Kutuya Dambılla Adımlama",
+      "description": "Alçak antrenman kutusuna dambıllarla adımlanarak ön bacak, kalça ve dengeyi çalıştıran başlangıç düzeyi hamle."
+    },
+    "dumbbell-stiff-leg-deadlift": {
+      "name": "Dambılla Düz Bacak Deadlift",
+      "description": "Dizler minimal bükülü dambıllarla öne eğilerek arka bacak, kalça ve alt sırt kaslarını hedefleyen menteşe egzersizi."
+    },
+    "dumbbell-suitcase-carry": {
+      "name": "Dambılla Tek El Bavul Taşıma",
+      "description": "Tek elde ağır dambılla dik yürünerek yan karın, ön kol, trapez ve alt sırt stabilitesini güçlendiren egzersiz."
+    },
+    "dumbbell-sumo-squat": {
+      "name": "Dambıl Sumo Squat",
+      "description": "Geniş ayak açıklığında tek dambılla çömelinerek kalça, ön bacak ve iç bacak kaslarını çalıştıran temel squat."
+    },
+    "dumbbell-superman": {
+      "name": "Dambıllı Superman",
+      "description": "Yüzüstü pozisyonda hafif dambılla yapılan, alt sırt ve kalça kaslarını güçlendiren temel arka zincir egzersizi."
+    },
+    "dumbbell-thruster": {
+      "name": "Dambıl Thruster",
+      "description": "Dambıl squat ile baş üstü presi birleştiren, kalça, ön bacak, omuz ve triseps çalıştıran dinamik tüm vücut hareketi."
+    },
+    "dumbbell-tibialis-raise": {
+      "name": "Dambılla Ön Kaval Kaldırma",
+      "description": "Sehpada oturup ayak ucunda dambıl tutarak ön kaval kasını güçlendiren başlangıç düzeyi alt bacak izolasyonu."
+    },
+    "dumbbell-tricep-kickback": {
+      "name": "Dambıl Triseps Kickback",
+      "description": "Öne eğilerek dambılı geriye uzatan, triseps kasını tam kasılmada izole eden başlangıç düzeyi kol egzersizi."
+    },
+    "dumbbell-turkish-get-up": {
+      "name": "Dambılla Türk Kalkışı",
+      "description": "Tek dambılı baş üstünde sabit tutarak yerden ayağa kalkılan, omuz, merkez ve kalça stabilitesi geliştiren hareket."
+    },
+    "dumbbell-upright-row": {
+      "name": "Dambıl Dik Çekiş",
+      "description": "Dambılları gövde önünden yukarı çekerek yan omuz ve üst trapez kaslarını çalıştıran temel çekiş egzersizi."
+    },
+    "dumbbell-walking-lunges": {
+      "name": "Dambılla Yürüyerek Lunge",
+      "description": "Ellerde dambıllarla ileri adımlayarak ön bacak, kalça, arka bacak ve iç bacakları zorlayan ileri düzey hamle."
+    },
+    "dumbbell-windmill": {
+      "name": "Dambıl Yel Değirmeni",
+      "description": "Bir dambıl baş üstündeyken kalçadan yana eğilinerek karın, oblik, omuz ve arka bacak esnekliğini geliştiren hareket."
+    },
+    "dumbbell-wrist-curl": {
+      "name": "Dambıl Bilek Curl",
+      "description": "Sehpada ön kolları destekleyip dambılla bileği bükerek ön kol fleksör kaslarını güçlendiren temel izolasyon egzersizi."
+    },
+    "dumbbell-wrist-extension": {
+      "name": "Dambıl Bilek Uzatma",
+      "description": "Sehpada ön kolları destekleyip dambılı yukarı kaldırarak ön kol ekstansör kaslarını hedefleyen temel izolasyon."
+    },
+    "eccentric-calf-lowers": {
+      "name": "Eksantrik Baldır İndirme",
+      "description": "Antrenman kutusu kenarında vücut ağırlığıyla yavaşça aşağı inerek baldır ve Aşil tendon dayanıklılığını geliştiren egzersiz."
+    },
+    "eccentric-nordic-assisted": {
+      "name": "Destekli Eksantrik Nordic Arka Bacak Bükme",
+      "description": "Vücut ağırlığıyla kontrollü öne inişe odaklanan, arka bacak kaslarında yüksek eksantrik kuvvet geliştiren ileri egzersiz."
+    },
+    "elbow-side-plank": {
+      "name": "Ön Kol Yan Plank",
+      "description": "Dirsek üzerinde yan durarak vücut ağırlığıyla yan karın ve oblik kaslarını güçlendiren temel izometrik egzersiz."
+    },
+    "elliptical": {
+      "name": "Eliptik Bisiklet",
+      "description": "Eklem dostu eliptik makinede yapılan, ön bacak, kalça, arka bacak ve omuzları çalıştıran başlangıç kardiyosu."
+    },
+    "ez-bar-preacher-curl": {
+      "name": "Z-Bar Preacher Curl",
+      "description": "Preacher sehpasında Z-Bar ile bilek konforu sağlayarak biseps kaslarını izole eden temel kol egzersizi."
+    },
+    "ez-bar-reverse-preacher-curl": {
+      "name": "Z-Bar Ters Tutuş Preacher Curl",
+      "description": "Preacher sehpasında Z-Bar'ı üstten kavrayarak biseps, brakiyalis ve ön kol kaslarını güçlendiren izolasyon egzersizi."
+    },
+    "ez-bar-skullcrusher": {
+      "name": "Z-Bar Alna İndiriş",
+      "description": "Düz sehpada Z-Bar ile bilek dostu açıda yapılan, triseps kaslarını hedefleyen temel izolasyon egzersizi."
+    },
+    "ez-bar-upright-row": {
+      "name": "Z-Bar Dik Çekiş",
+      "description": "Z-Bar'ı gövde boyunca yukarı çekerek omuz, trapez, biseps ve ön kol kaslarını çalıştıran orta düzey çekiş."
+    },
+    "fire-hydrants": {
+      "name": "Dört Ayak Yana Kalça Açışı",
+      "description": "Dört ayak üzerinde diz bükülü yana açarak yan kalça ve merkez kaslarını aktive eden temel abdüksiyon egzersizi."
+    },
+    "floor-press": {
+      "name": "Yerde Dambıl Göğüs Presi",
+      "description": "Yerde sırtüstü dambıllarla yapılan, omuz yükünü sınırlayarak göğüs ve triseps gücünü geliştiren temel itiş hareketi."
+    },
+    "foot-assisted-pull-up": {
+      "name": "Ayak Destekli Barfiks",
+      "description": "Squat kafesindeki halterde ayak desteği alarak sırt, biseps ve trapez kaslarını geliştiren başlangıç düzeyi barfiks."
+    },
+    "forward-lunge": {
+      "name": "Vücut Ağırlığıyla İleri Lunge",
+      "description": "Ekipmansız öne adım atılarak kalça, ön bacak ve arka bacak kaslarını çalıştıran temel alt vücut hamlesi."
+    },
+    "freestyle-swim": {
+      "name": "Serbest Stil Yüzme",
+      "description": "Sırt, göğüs, omuz, triseps ve merkez kaslarını ritmik biçimde çalıştıran su içi dayanıklılık kardiyosu."
+    },
+    "frog-pump": {
+      "name": "Kurbağa Kalça İtişi",
+      "description": "Ayak tabanları birleşik halde yerde vücut ağırlığıyla yapılan, kalça ve arka bacak kaslarını yoğun aktive eden hareket."
+    },
+    "frog-rock-backs": {
+      "name": "Kurbağa Pozisyonunda Geriye Esneme",
+      "description": "Geniş diz açıklığında vücut ağırlığıyla geriye salınarak iç bacak ve kalça hareketliliğini artıran temel mobilite çalışması."
+    },
+    "front-foot-elevated-split-squat": {
+      "name": "Ön Ayak Yüksekte Dambıl Split Squat",
+      "description": "Ön ayak antrenman kutusundayken dambılla yapılan, ön bacak ve kalça hareket açıklığını artıran orta düzey hamle."
+    },
+    "front-plank": {
+      "name": "Ön Kol Plank",
+      "description": "Dirsekler üzerinde vücut ağırlığıyla sabit durulan, karın, omuz, kalça ve ön bacakları güçlendiren temel izometrik egzersiz."
+    },
+    "front-raise-and-pullover": {
+      "name": "Dambılla Öne Kaldırış ve Pullover",
+      "description": "Öne kaldırış ile pullover hareketini birleştiren, omuz, göğüs, sırt ve triseps kaslarını çalıştıran orta düzey egzersiz."
+    },
+    "front-squat": {
+      "name": "Halterle Ön Squat",
+      "description": "Halteri ön omuzda taşıyarak yapılan, ön bacak, kalça, merkez ve üst sırt kuvvetini geliştiren temel çömelme."
+    },
+    "glute-bridge": {
+      "name": "Kalça Köprüsü",
+      "description": "Sırtüstü yerde vücut ağırlığıyla kalçayı yukarı kaldırarak kalça, arka bacak ve karın kaslarını çalıştıran temel egzersiz."
+    },
+    "glute-kickback-machine": {
+      "name": "Makinede Kalça Kickback",
+      "description": "Kalça itiş makinesinde bacağı geriye uzatarak kalça ve arka bacak kaslarını izole eden başlangıç düzeyi egzersiz."
+    },
+    "goblet-squat-prying-hold": {
+      "name": "Kettlebell Goblet Squat Kalça Açma Bekleyişi",
+      "description": "Kettlebell ile derin çömelmede bekleyerek ön bacak, iç bacak ve kalça hareketliliğini geliştiren mobilite egzersizi."
+    },
+    "good-mornings": {
+      "name": "Vücut Ağırlığıyla Good Morning",
+      "description": "Ekipmansız kalçadan öne eğilerek arka bacak, kalça, merkez ve alt sırt kaslarını çalıştıran temel menteşe hareketi."
+    },
+    "half-kneeling-hip-flexor-rock": {
+      "name": "Yarım Diz Üstü Kalça Fleksör Esnetme",
+      "description": "Yarım diz üstü pozisyonda öne salınarak ön uyluk ve kalça fleksörlerini esneten temel mobilite çalışması."
+    },
+    "hammer-strength-high-row": {
+      "name": "Hammer Strength Yüksek Row",
+      "description": "Plaka yüklü yüksek çekiş makinesinde sırt, arka omuz, biseps ve trapez kaslarını hedefleyen çekiş egzersizi."
+    },
+    "hammer-strength-iso-lateral-bench-press": {
+      "name": "Hammer Strength İzo-Lateral Göğüs Presi",
+      "description": "Bağımsız kollu plaka yüklü göğüs pres makinesinde göğüs, triseps ve omuz kaslarını dengeli çalıştıran itiş hareketi."
+    },
+    "hammer-strength-iso-lateral-row": {
+      "name": "Hammer Strength İzo-Lateral Row",
+      "description": "Bağımsız kollu sırt makinesinde iki tarafı eşit yükleyerek sırt, trapez, omuz ve biseps kaslarını geliştiren çekiş."
+    },
+    "hammer-strength-single-arm-high-row": {
+      "name": "Tek Kol Hammer Strength Yüksek Row",
+      "description": "Yüksek çekiş makinesinde tek kolla yapılan, sırt, biseps, omuz ve ön kol kaslarını dengeleyen çekiş egzersizi."
+    },
+    "hammer-strength-single-arm-iso-lateral-row": {
+      "name": "Tek Kol Hammer Strength İzo-Lateral Row",
+      "description": "İzo-lateral sırt makinesinde tek kolla uygulanan, sırt, trapez, biseps ve arka omuz kaslarını hedefleyen çekiş."
+    },
+    "hamstring-curl": {
+      "name": "Dambılla Arka Bacak Bükme",
+      "description": "Ayaklar arasında dambıl tutarak diz bükümüyle arka bacak, baldır ve kalça kaslarını çalıştıran orta düzey izolasyon."
+    },
+    "hand-plank": {
+      "name": "Yüksek Plank",
+      "description": "Eller yerde düz kol pozisyonunda vücut ağırlığıyla karın, omuz ve kalça kaslarını güçlendiren temel izometrik egzersiz."
+    },
+    "hang-clean": {
+      "name": "Askıdan Omuzlama",
+      "description": "Halteri diz üstünden patlayıcı biçimde omuzlayarak ön bacak, kalça, trapez ve tüm vücut gücünü geliştiren kaldırış."
+    },
+    "hang-power-clean": {
+      "name": "Askıdan Güç Omuzlaması",
+      "description": "Halteri askı pozisyonundan hızla omuzlara alan, kalça, ön bacak ve trapez patlayıcılığını artıran olimpik hareket."
+    },
+    "hang-snatch": {
+      "name": "Askıdan Koparma",
+      "description": "Halteri askı seviyesinden tek hamlede baş üstüne koparan, ön bacak, kalça, trapez ve omuz odaklı ileri kaldırış."
+    },
+    "hanging-knee-raises": {
+      "name": "Barda Asılarak Diz Çekişi",
+      "description": "Barfiks barında asılıyken dizleri yukarı çekerek alt karın ve merkez kaslarını çalıştıran temel egzersiz."
+    },
+    "hanging-leg-raise": {
+      "name": "Barda Asılarak Düz Bacak Kaldırma",
+      "description": "Barfiks barında asılıyken düz bacakları yukarı kaldırarak karın ve kavrama kuvvetini geliştiren orta düzey hareket."
+    },
+    "heel-and-toe-walks": {
+      "name": "Topuk ve Parmak Ucu Yürüyüşü",
+      "description": "Vücut ağırlığıyla sırayla topuk ve parmak uçlarında yürünerek baldır, ön kaval ve ayak bileği stabilitesini geliştiren çalışma."
+    },
+    "heel-elevated-dumbbell-front-squat": {
+      "name": "Topuklar Yüksekte Dambıl Ön Squat",
+      "description": "Topuklar ağırlık plakası üzerindeyken dambılla yapılan, ön bacak vurgusunu ve çömelme derinliğini artıran squat."
+    },
+    "high-knees-running": {
+      "name": "Yüksek Diz Koşusu",
+      "description": "Vücut ağırlığıyla dizleri hızla yukarı çekerek ön bacak, baldır ve kardiyovasküler dayanıklılığı artıran pliometrik kardiyo."
+    },
+    "hiking": {
+      "name": "Doğa Yürüyüşü",
+      "description": "Destek direğiyle veya serbest tempolu yapılan, ön bacak, kalça, baldır ve dayanıklılığı geliştiren açık hava kardiyosu."
+    },
+    "hill-climb-repeats": {
+      "name": "Bisikletle Yokuş Tırmanış Tekrarları",
+      "description": "Bisiklette tekrarlı yokuş çıkışlarıyla ön bacak, kalça, arka bacak ve baldır dayanıklılığını artıran yoğun kardiyo."
+    },
+    "hip-circles": {
+      "name": "Kalça Daireleri",
+      "description": "Vücut ağırlığıyla kalçayı dairesel hareket ettirerek merkez, kalça ve iç bacak eklemlerini ısıtan temel mobilite çalışması."
+    },
+    "hip-hinge-drill": {
+      "name": "Kalça Menteşesi Alıştırması",
+      "description": "Vücut ağırlığıyla doğru kalça menteşesi mekaniğini öğreten, kalça, arka bacak ve alt sırt odaklı temel egzersiz."
+    },
+    "hip-hinge-speed-romanian-deadlift": {
+      "name": "Hızlı Dambıl Romen Deadlift",
+      "description": "Dambılla dinamik tempoda uygulanan, arka bacak, kalça ve kalça açılım hızını geliştiren orta düzey menteşe egzersizi."
+    },
+    "hollow-body-hold": {
+      "name": "Hollow Body Tutuşu",
+      "description": "Sırtüstü vücut ağırlığıyla gergin çukur gövde pozisyonunda karın ve tüm merkez kaslarını güçlendiren izometrik egzersiz."
+    },
+    "horizontal-leg-press-calf-press": {
+      "name": "Leg Press Makinesinde Baldır İtişi",
+      "description": "Yatay bacak pres makinesinde ayak uçlarıyla itilerek baldır kaslarını izole eden başlangıç düzeyi alt bacak egzersizi."
+    },
+    "incline-dumbbell-fly-with-twist": {
+      "name": "Dönüşlü Eğimli Dambıl Göğüs Açış",
+      "description": "Eğimli sehpada dambılları üst noktada çevirerek üst göğüs, ön omuz ve triseps kasılmasını artıran egzersiz."
+    },
+    "incline-machine-chest-press": {
+      "name": "Makinede Eğimli Göğüs Presi",
+      "description": "Eğimli göğüs pres makinesinde sabit yörüngede üst göğüs, ön omuz ve triseps kaslarını geliştiren itiş egzersizi."
+    },
+    "incline-push-up": {
+      "name": "Eğimli Şınav",
+      "description": "Eller antrenman kutusunda vücut ağırlığıyla yapılan, göğüs, triseps ve omuz kaslarını çalıştıran başlangıç şınavı."
+    },
+    "incline-push-up-depth-jump": {
+      "name": "Ters Eğimli Pliometrik Şınav Sıçraması",
+      "description": "Antrenman kutusundan vücut ağırlığıyla patlayıcı itiş yaparak göğüs, triseps ve omuz gücü geliştiren ileri egzersiz."
+    },
+    "incline-treadmill-walk": {
+      "name": "Eğimli Koşu Bandında Yürüyüş",
+      "description": "Eğimli koşu bandında yapılan, kalça, ön bacak, arka bacak ve baldırları çalıştıran düşük darbeli kardiyo."
+    },
+    "indoor-cycling-spin": {
+      "name": "Salon Bisikleti (Spinning)",
+      "description": "Sabit bisiklet makinesinde tempolu pedal çevrilerek ön bacak, kalça, arka bacak ve baldırları çalıştıran kardiyo."
+    },
+    "inverted-row": {
+      "name": "Ters Row",
+      "description": "Squat kafesindeki halterin altında vücut ağırlığıyla yapılan, trapez, sırt ve biseps kaslarını geliştiren yatay çekiş."
+    },
+    "jm-press": {
+      "name": "JM Pres",
+      "description": "Sehpada halterle dar bench press ve alna indirişi birleştiren, triseps, göğüs ve omuz odaklı ileri egzersiz."
+    },
+    "jump-rope": {
+      "name": "İp Atlama",
+      "description": "Vücut ağırlığıyla ritmik sıçranarak baldır, ön bacak, omuz ve kardiyovasküler dayanıklılığı artıran pliometrik kardiyo."
+    },
+    "jump-squats": {
+      "name": "Sıçramalı Squat",
+      "description": "Çömelmeden patlayıcı biçimde yukarı sıçranan, kalça, ön bacak ve arka bacak gücünü artıran vücut ağırlığı egzersizi."
+    },
+    "jumping-jack": {
+      "name": "Jumping Jack",
+      "description": "Kollar ve bacakları eşzamanlı açıp kapatarak ön bacak, omuz ve kondisyonu geliştiren temel vücut ağırlığı kardiyosu."
+    },
+    "kettlebell-alternating-curtsy-lunge": {
+      "name": "Kettlebell ile Dönüşümlü Çapraz Geri Lunge",
+      "description": "Kettlebell tutarak çapraz geriye dönüşümlü adım atılan, yan kalça ve ön bacak kaslarını güçlendiren hamle egzersizi."
+    },
+    "kettlebell-assisted-bulgarian-split-squat": {
+      "name": "Destekli Kettlebell Bulgar Split Squat",
+      "description": "Sehpa ve destek direği eşliğinde kettlebell ile yapılan, kalça ve ön bacak kaslarını hedefleyen temel hamle."
+    },
+    "kettlebell-bench-press": {
+      "name": "Kettlebell Bench Press",
+      "description": "Düz sehpada kettlebell ile yapılan, göğüs ve triseps kaslarının yanında bilek ve omuz dengesini geliştiren pres."
+    },
+    "kettlebell-calf-raise": {
+      "name": "Kettlebell Baldır Kaldırma",
+      "description": "Elde kettlebell tutularak parmak ucuna yükselinen, baldır kaslarını güçlendiren temel alt bacak izolasyon egzersizi."
+    },
+    "kettlebell-curl": {
+      "name": "Kettlebell Biseps Curl",
+      "description": "Kettlebell tutuş açısıyla biseps ve kavrama kaslarını etkili biçimde çalıştıran başlangıç düzeyi izolasyon egzersizi."
+    },
+    "kettlebell-farmers-carry": {
+      "name": "Kettlebell ile Çiftçi Yürüyüşü",
+      "description": "İki elde ağır kettlebell taşıyarak yürünülen, ön kol ve kavrama dayanıklılığını artıran temel taşıma egzersizi."
+    },
+    "kettlebell-floor-press": {
+      "name": "Çift Kettlebell Yerde Göğüs Presi",
+      "description": "Yerde sırtüstü iki kettlebell ile yapılan, göğüs, ön omuz ve triseps gücünü geliştiren orta düzey itiş hareketi."
+    },
+    "kettlebell-front-raise": {
+      "name": "Kettlebell Öne Kaldırış",
+      "description": "Kettlebell'i gövde önünden omuz hizasına kaldırarak ön omuz kaslarını hedefleyen başlangıç düzeyi izolasyon egzersizi."
+    },
+    "kettlebell-goblet-curl": {
+      "name": "Kettlebell Goblet Biseps Curl",
+      "description": "Kettlebell'i iki elle gövde önünde bükerek biseps kaslarını dengeli biçimde çalıştıran başlangıç düzeyi izolasyon."
+    },
+    "kettlebell-goblet-squat": {
+      "name": "Kettlebell Goblet Squat",
+      "description": "Göğüs önünde kettlebell tutularak yapılan, ön bacak, kalça, merkez ve çömelme mekaniğini geliştiren temel egzersiz."
+    },
+    "kettlebell-gorilla-row": {
+      "name": "Kettlebell Gorilla Row",
+      "description": "Geniş duruşta yerden dönüşümlü kettlebell çekilerek sırt, biseps ve merkez stabilitesini güçlendiren orta düzey çekiş."
+    },
+    "kettlebell-halo": {
+      "name": "Kettlebell Halo",
+      "description": "Kettlebell'i baş çevresinde kontrollü döndürerek omuz mobilitesi, trapez ve merkez stabilitesini geliştiren egzersiz."
+    },
+    "kettlebell-hip-thrust": {
+      "name": "Kettlebell Hip Thrust",
+      "description": "Sırt sehpada ve kalçada kettlebell ile yapılan, kalça kaslarını izole biçimde güçlendiren temel menteşe egzersizi."
+    },
+    "kettlebell-incline-bench-press": {
+      "name": "Eğimli Sehpada Kettlebell Bench Press",
+      "description": "Eğimli sehpada kettlebell ile uygulanan, üst göğüs, ön omuz ve triseps kaslarını çalıştıran temel itiş egzersizi."
+    },
+    "kettlebell-push-press": {
+      "name": "Kettlebell Push Press",
+      "description": "Bacak itişinden destek alarak kettlebell'i baş üstüne iten, omuz, triseps ve ön bacak odaklı dinamik pres."
+    },
+    "kettlebell-renegade-rows": {
+      "name": "Kettlebell Renegade Row",
+      "description": "Plank pozisyonunda kettlebell üzerinden dönüşümlü çekiş yapılarak sırt, karın, biseps ve omuzları zorlayan çekiş."
+    },
+    "kettlebell-romanian-deadlift": {
+      "name": "Kettlebell Romen Deadlift",
+      "description": "Kettlebell ile kalçadan eğilip doğrularak kalça, arka bacak, alt sırt ve merkezi güçlendiren temel menteşe egzersizi."
+    },
+    "kettlebell-row": {
+      "name": "Kettlebell Row",
+      "description": "Öne eğilerek kettlebell çekilen, sırt ve biseps kaslarını güçlendiren başlangıç düzeyi yatay çekiş egzersizi."
+    },
+    "kettlebell-row-single": {
+      "name": "Sehpada Tek Kol Kettlebell Row",
+      "description": "Sehpa desteğiyle tek elle kettlebell çekilerek sırt, biseps, omuz ve ön kol kaslarını çalıştıran temel çekiş."
+    },
+    "kettlebell-seated-overhead-press": {
+      "name": "Oturarak Kettlebell Baş Üstü Pres",
+      "description": "Sehpada oturarak kettlebell'i baş üstüne iten, omuz, triseps ve üst sırt stabilitesini geliştiren itiş egzersizi."
+    },
+    "kettlebell-shrug": {
+      "name": "Kettlebell Omuz Silkme",
+      "description": "Ellerde kettlebell tutularak omuzları yukarı kaldıran, üst trapez kaslarını hedefleyen temel izolasyon hareketi."
+    },
+    "kettlebell-single-arm-row": {
+      "name": "Tek Kol Kettlebell Row",
+      "description": "Desteksiz eğilerek tek elle kettlebell çekilen, sırt ve biseps kaslarını dengeli çalıştıran temel çekiş egzersizi."
+    },
+    "kettlebell-spinal-jefferson-curl": {
+      "name": "Kettlebell Jefferson Curl",
+      "description": "Hafif kettlebell ile omurga hareketliliğini ve alt sırt esnekliğini kademeli artıran orta düzey esneme egzersizi."
+    },
+    "kettlebell-suitcase-carry": {
+      "name": "Kettlebell ile Tek El Bavul Taşıma",
+      "description": "Tek elde ağır kettlebell ile dik yürünerek yan karın, ön kol, trapez ve alt sırt stabilitesini artıran çalışma."
+    },
+    "kettlebell-sumo-deadlift": {
+      "name": "Kettlebell Sumo Deadlift",
+      "description": "Geniş ayak duruşunda kettlebell'i yerden kaldırarak kalça, ön bacak, iç bacak ve merkezi çalıştıran menteşe hareketi."
+    },
+    "kettlebell-swing": {
+      "name": "Kettlebell Swing",
+      "description": "Patlayıcı kalça itişiyle kettlebell savrularak kalça, arka bacak, merkez kuvveti ve kondisyonu geliştiren dinamik hareket."
+    },
+    "kettlebell-thruster": {
+      "name": "Kettlebell Thruster",
+      "description": "Kettlebell ile çömelme ve baş üstü presi birleştiren, kalça, ön bacak, omuz ve triseps çalıştıran bileşik egzersiz."
+    },
+    "kettlebell-turkish-get-up": {
+      "name": "Kettlebell ile Türk Kalkışı",
+      "description": "Kettlebell baş üstünde sabitken yerden ayağa kalkılan, merkez, omuz, kalça ve tüm vücut koordinasyonu geliştiren hareket."
+    },
+    "kettlebell-walking-lunges": {
+      "name": "Kettlebell ile Yürüyerek Lunge",
+      "description": "Kettlebell taşıyarak ileri adım atılan, ön bacak, kalça, arka bacak ve kavrama dayanıklılığını zorlayan ileri hamle."
+    },
+    "kettlebell-windmill": {
+      "name": "Kettlebell Yel Değirmeni",
+      "description": "Kettlebell baş üstündeyken kalçadan yana eğilerek karın, oblik ve omuz stabilitesini sınayan ileri rotasyon hareketi."
+    },
+    "kickstand-dumbbell-romanian-deadlift": {
+      "name": "Yarım Destekli Dambıl Romen Deadlift",
+      "description": "Arka ayak parmak ucu destekli dambılla yapılan, tek bacakta arka bacak ve kalça kuvvetini artıran menteşe egzersizi."
+    },
+    "knee-flexion-extension-range-of-motion": {
+      "name": "Diz Fleksiyon ve Ekstansiyon Hareket Açıklığı",
+      "description": "Sandalyede oturarak vücut ağırlığıyla diz eklemini büküp açan, ön bacak ve diz mobilitesini destekleyen temel çalışma."
+    },
+    "knee-to-wall-ankle-dorsiflexion-test": {
+      "name": "Duvara Diz Değdirme Testi (Ayak Bileği Dorsifleksiyonu)",
+      "description": "Duvar önünde ağırlık aktararak ayak bileği bükülme açıklığını, baldır ve ön kaval hareketliliğini değerlendiren mobilite testi."
+    },
+    "kneeling-cable-crunch": {
+      "name": "Diz Üstü Kablolu Mekik",
+      "description": "Kablo makinesinde diz üstü pozisyonda gövdeyi bükerek karın kaslarını direnç altında izole eden temel merkez egzersizi."
+    },
+    "l-sit-hold-parallel-bars": {
+      "name": "Paralel Barda L-Sit Tutuşu",
+      "description": "Paralel barda bacakları düz ve yatay tutarak karın, ön bacak, triseps ve omuzları zorlayan izometrik egzersiz."
+    },
+    "l-sit-pull-up": {
+      "name": "L-Sit Barfiks",
+      "description": "Bacaklar yatay L pozisyonundayken barfiks çekilerek sırt, karın, biseps ve kavrama gücünü zorlayan ileri hareket."
+    },
+    "landmine-press": {
+      "name": "Landmine Omuz Presi",
+      "description": "Landmine aparatındaki halteri çapraz yukarı iterek omuz, üst göğüs, triseps ve merkezi çalıştıran eklem dostu pres."
+    },
+    "landmine-t-bar-rows": {
+      "name": "Landmine T-Bar Row",
+      "description": "Landmine aparatına sabitlenen halteri göğse çekerek sırt ve biseps kaslarında kalınlık geliştiren temel çekiş egzersizi."
+    },
+    "lat-pulldown": {
+      "name": "Lat Pulldown",
+      "description": "Kablo makinesinde barı göğse çekerek geniş sırt, biseps, trapez ve omuz kaslarını geliştiren temel dikey çekiş."
+    },
+    "lateral-raise-to-front-raise": {
+      "name": "Yana Açıştan Öne Kaldırışa Geçiş",
+      "description": "Dambıllarla yan ve ön omuz kaldırmayı tek akışta birleştiren, omuz, göğüs ve üst sırt odaklı izolasyon egzersizi."
+    },
+    "leaning-cable-lateral-raise": {
+      "name": "Yana Eğilerek Kablolu Yana Açış",
+      "description": "Kablo makinesine tutunup yana eğilerek yan omuz kaslarını tam hareket açıklığında izole eden orta düzey egzersiz."
+    },
+    "leaning-single-arm-dumbbell-lateral-raise": {
+      "name": "Yana Eğilerek Tek Kol Dambıl Yana Açış",
+      "description": "Destek direğine tutunup yana eğilerek dambılla yan omuz kaslarını maksimum gerilimde çalıştıran izolasyon egzersizi."
+    },
+    "leg-press-calf-raise": {
+      "name": "Leg Press Makinesinde Baldır Kaldırma",
+      "description": "Bacak pres makinesinde ayak uçlarıyla itilerek baldır kaslarını ağır dirençte izole eden başlangıç düzeyi egzersiz."
+    },
+    "leg-swings": {
+      "name": "Bacak Salınımı",
+      "description": "Duvar desteğiyle vücut ağırlığında yapılan, arka bacak, kalça ve ön bacak esnekliğini artıran dinamik mobilite çalışması."
+    },
+    "leg-swings-front-to-back": {
+      "name": "İleri Geri Bacak Salınımı",
+      "description": "Duvar desteğiyle bacağı öne ve arkaya savurarak arka bacak, kalça ve kalça eklemini ısıtan temel mobilite egzersizi."
+    },
+    "lever-incline-single-arm-chest-press": {
+      "name": "Kollu Makinede Tek Kol Eğimli Göğüs Presi",
+      "description": "Eğimli kollu göğüs pres makinesinde tek kolla yapılan, üst göğüs, ön omuz ve triseps kaslarını dengeleyen pres."
+    },
+    "lever-lateral-wide-pulldown": {
+      "name": "Kollu Makinede Geniş Tutuş Pulldown",
+      "description": "Kollu dikey çekiş makinesinde geniş tutuşla sırt, biseps ve arka omuz kaslarını hedefleyen temel çekiş egzersizi."
+    },
+    "lever-lying-chest-press-plate-loaded": {
+      "name": "Plaka Yüklü Yatay Göğüs Presi Makinesi",
+      "description": "Plaka yüklü yatay kollu makinede sırtüstü itişle göğüs, triseps ve ön omuz kaslarını geliştiren temel egzersiz."
+    },
+    "lever-romanian-deadlift-plate-loaded": {
+      "name": "Plaka Yüklü Makinede Romen Deadlift",
+      "description": "Plaka yüklü kollu makinede kontrollü kalça menteşesiyle arka bacak, kalça ve alt sırtı hedefleyen temel egzersiz."
+    },
+    "loaded-wrist-extensor-eccentric": {
+      "name": "Ağırlıklı Eksantrik Bilek Ekstansör Çalışması",
+      "description": "Sandalyede dambılla yavaş indirme fazına odaklanarak ön kol ekstansör kaslarını ve tendonları güçlendiren izolasyon."
+    },
+    "loaded-wrist-flexor-eccentric": {
+      "name": "Ağırlıklı Eksantrik Bilek Fleksör Çalışması",
+      "description": "Sandalyede dambılla kontrollü indirmeyle ön kol fleksör kaslarında tendon dayanıklılığı geliştiren temel izolasyon."
+    },
+    "long-run": {
+      "name": "Uzun Mesafe Koşusu",
+      "description": "Koşu bandında sabit tempoda yapılan, baldır, ön bacak, arka bacak ve aerobik dayanıklılığı geliştiren kardiyo."
+    },
+    "lunge-sprint": {
+      "name": "Sprint Hamlesi",
+      "description": "Vücut ağırlığıyla hızlı hamle adımları atılarak ön bacak, kalça, arka bacak ve patlayıcı sürat geliştiren egzersiz."
+    },
+    "lunge-walking": {
+      "name": "Vücut Ağırlığıyla Yürüyerek Lunge",
+      "description": "Ekipmansız ileri adımlayarak kalça ve ön bacak kaslarında dayanıklılık ile denge geliştiren orta düzey hamle."
+    },
+    "lying-cambered-barbell-row": {
+      "name": "Sehpada Kavisli Halterle Yatarak Row",
+      "description": "Yüksek sehpaya yüzüstü uzanıp kavisli halterle geniş hareket açıklığında sırt, trapez ve biseps çalıştıran çekiş."
+    },
+    "lying-leg-curl": {
+      "name": "Makinede Yatarak Leg Curl",
+      "description": "Yüzüstü bacak bükme makinesinde arka bacak, baldır ve kalça kaslarını izole eden temel alt vücut egzersizi."
+    },
+    "lying-single-arm-lateral-raise": {
+      "name": "Yan Yatarak Tek Kol Dambıl Yana Açış",
+      "description": "Yerde yan yatarak tek dambılla yapılan, yan omuz kaslarını hareket başlangıcında yoğun uyaran temel izolasyon."
+    },
+    "lying-straight-leg-raise": {
+      "name": "Yatarak Düz Bacak Kaldırma",
+      "description": "Sırtüstü vücut ağırlığıyla düz bacakları yukarı kaldırarak alt karın ve ön bacak fleksörlerini çalıştıran merkez egzersizi."
+    },
+    "machine-45-degree-back-extension": {
+      "name": "45 Derece Sehpada Bel Uzatma",
+      "description": "45 derece hiper-ekstansiyon sehpasında vücut ağırlığıyla alt sırt, kalça ve arka bacak kaslarını güçlendiren egzersiz."
+    },
+    "machine-45-degree-single-leg-press": {
+      "name": "45 Derece Tek Bacak Leg Press",
+      "description": "45 derece bacak pres makinesinde tek bacakla itilerek ön bacak, kalça ve arka bacak kuvvetini dengeleyen egzersiz."
+    },
+    "machine-assisted-pull-up": {
+      "name": "Makinede Destekli Barfiks",
+      "description": "Ağırlık destekli barfiks makinesinde sırt, biseps, trapez ve omuz kaslarını geliştiren başlangıç düzeyi dikey çekiş."
+    },
+    "machine-back-extension": {
+      "name": "Makinede Bel Uzatma",
+      "description": "Oturarak bel uzatma makinesinde kontrollü dirençle alt sırt ve kalça kaslarını izole eden temel sırt egzersizi."
+    },
+    "machine-cable-v-bar-push-downs": {
+      "name": "V-Bar ile Kablolu Triseps Pushdown",
+      "description": "Kablo makinesinde V-Bar aparatıyla aşağı iterek triseps kaslarını bilek dostu açıda izole eden temel kol egzersizi."
+    },
+    "machine-chest-press": {
+      "name": "Makinede Göğüs Presi",
+      "description": "Oturarak göğüs pres makinesinde sabit yörüngede göğüs, triseps ve ön omuz kaslarını çalıştıran temel itiş egzersizi."
+    },
+    "machine-crunch": {
+      "name": "Makinede Mekik",
+      "description": "Ağırlık ayarlı karın makinesinde gövdeyi öne bükerek karın kaslarını direnç altında çalıştıran temel merkez egzersizi."
+    },
+    "machine-dips": {
+      "name": "Makinede Dips",
+      "description": "Oturarak dips makinesinde kolları aşağı iterek göğüs ve triseps kaslarını kontrollü biçimde güçlendiren temel egzersiz."
+    },
+    "machine-face-pulls": {
+      "name": "Kablo Halatıyla Face Pull",
+      "description": "Kablo makinesinde halatı yüz hizasına çekerek arka omuz, üst sırt ve trapez kaslarını geliştiren temel çekiş."
+    },
+    "machine-front-military-press": {
+      "name": "Plaka Yüklü Makinede Ön Military Press",
+      "description": "Plaka yüklü omuz pres makinesinde kontrollü dikey itişle omuz ve triseps kaslarını güçlendiren temel egzersiz."
+    },
+    "machine-goblet-sissy-squat": {
+      "name": "Makinede Goblet Sissy Squat",
+      "description": "Sissy squat aparatında göğüste dambıl tutularak ön bacak kaslarını maksimum esnemeyle izole eden orta düzey squat."
+    },
+    "machine-hack-squat": {
+      "name": "Makinede Hack Squat",
+      "description": "Sırt destekli hack squat makinesinde bel yükünü azaltarak ön bacak, kalça ve arka bacakları çalıştıran temel squat."
+    },
+    "machine-hip-abduction": {
+      "name": "Makinede Kalça Abdüksiyonu",
+      "description": "Oturarak bacakları dışa açan makinede yan kalça ve merkez kaslarını hedefleyen başlangıç düzeyi abdüksiyon hareketi."
+    },
+    "machine-hip-adduction": {
+      "name": "Makinede İç Bacak Sıkıştırma",
+      "description": "Oturarak bacakları içe kapatan makinede iç bacak adduktör kaslarını izole eden başlangıç düzeyi alt vücut egzersizi."
+    },
+    "machine-hip-thrust": {
+      "name": "Makinede Hip Thrust",
+      "description": "Özel kalça itiş makinesinde pratik kurulumla kalça, arka bacak ve iç bacak kaslarını güçlendiren menteşe egzersizi."
+    },
+    "machine-horizontal-leg-press": {
+      "name": "Makinede Yatay Leg Press",
+      "description": "Yatay bacak pres makinesinde sırt destekli itişle ön bacak ve kalça kaslarını güvenli biçimde çalıştıran temel squat."
+    },
+    "machine-lat-pullover": {
+      "name": "Makinede Lat Pullover",
+      "description": "Pullover makinesinde kolları kavisle aşağı çekerek geniş sırt, göğüs ve triseps kaslarını izole eden temel çekiş."
+    },
+    "machine-lateral-raise": {
+      "name": "Makinede Yana Açış",
+      "description": "Oturarak omuz yana açış makinesinde sabit direnç hattıyla yan omuz kaslarını izole eden başlangıç düzeyi egzersiz."
+    },
+    "machine-leg-extension": {
+      "name": "Makinede Leg Extension",
+      "description": "Oturarak bacak uzatma makinesinde dizleri düzleştirerek ön bacak kaslarını doğrudan izole eden temel bacak egzersizi."
+    },
+    "machine-leg-press": {
+      "name": "Makinede Leg Press",
+      "description": "Ağırlıklı bacak pres makinesinde kalça ve ön bacak kaslarında yüksek kuvvet oluşturan başlangıç düzeyi çömelme hareketi."
+    },
+    "machine-neutral-row": {
+      "name": "Makinede Nötr Tutuş Row",
+      "description": "Göğüs destekli sırt makinesinde nötr tutuşla sırt, biseps ve arka omuz kaslarını çalıştıran temel yatay çekiş."
+    },
+    "machine-pec-fly": {
+      "name": "Makinede Göğüs Açış (Pec Fly)",
+      "description": "Oturarak göğüs kelebek makinesinde göğüs ve ön omuz kaslarını sürekli gerilimde izole eden başlangıç düzeyi egzersiz."
+    },
+    "machine-plate-loaded-leg-extension": {
+      "name": "Plaka Yüklü Makinede Leg Extension",
+      "description": "Plaka yüklü bacak uzatma makinesinde ön bacak kaslarını kontrollü dirençle hedefleyen başlangıç düzeyi izolasyon."
+    },
+    "machine-plate-loaded-t-bar-row": {
+      "name": "Plaka Yüklü Makinede T-Bar Row",
+      "description": "Plaka yüklü T-Bar makinesinde sırt kaslarında yoğun kalınlık ve çekiş kuvveti geliştiren orta düzey sırt egzersizi."
+    },
+    "machine-preacher-curl": {
+      "name": "Makinede Preacher Curl",
+      "description": "Preacher curl makinesinde kolları destekleyerek biseps ve ön kol kaslarını sabit dirençle izole eden temel egzersiz."
+    },
+    "machine-pulldown": {
+      "name": "Makinede Lat Pulldown",
+      "description": "Kablo çekiş makinesinde barı yukarıdan aşağı çekerek sırt ve biseps kaslarını geliştiren temel dikey çekiş."
+    },
+    "machine-seated-cable-row": {
+      "name": "Oturarak Kablolu Row",
+      "description": "Oturarak kablo makinesinde yatay çekiş yapılarak orta sırt ve biseps kaslarını güçlendiren temel sırt egzersizi."
+    },
+    "machine-seated-calf-raises": {
+      "name": "Makinede Oturarak Baldır Kaldırma (Ağırlıklı)",
+      "description": "Oturarak ağırlıklı baldır makinesinde dizler bükülü pozisyonda derin baldır kaslarını izole eden temel egzersiz."
+    },
+    "machine-tricep-extension": {
+      "name": "Makinede Triseps Uzatma",
+      "description": "Oturarak triseps makinesinde dirsekleri sabitleyerek arka kol kaslarını kontrollü biçimde izole eden temel egzersiz."
+    },
+    "machine-underhand-row": {
+      "name": "Makinede Alttan Tutuş Row",
+      "description": "Sırt makinesinde alttan tutuşla çekiş yapılarak alt kanat sırt ve biseps kaslarını vurgulayan temel çekiş hareketi."
+    },
+    "man-maker": {
+      "name": "Man Maker",
+      "description": "Dambılla şınav, renegade row, omuzlama ve thruster hareketlerini birleştiren tüm vücut ileri düzey kondisyon egzersizi."
+    },
+    "meadows-row": {
+      "name": "Meadows Row",
+      "description": "Landmine aparatındaki halteri yandan tek kolla çekerek sırt, trapez, arka omuz ve biseps çalıştıran orta düzey çekiş."
+    },
+    "medicine-ball-throw": {
+      "name": "Sağlık Topu Fırlatma",
+      "description": "Sağlık topunu duvara patlayıcı biçimde fırlatarak göğüs, triseps, omuz ve merkez gücü geliştiren pliometrik egzersiz."
+    },
+    "mountain-climber": {
+      "name": "Dağ Tırmanışı",
+      "description": "Yüksek plank pozisyonunda dizleri hızla göğse çekerek karın kaslarını ve kardiyo dayanıklılığını artıran temel egzersiz."
+    },
+    "muscle-up": {
+      "name": "Muscle-Up",
+      "description": "Barfiks barında patlayıcı çekiş ve dips geçişini birleştiren, sırt, göğüs, triseps ve merkezi zorlayan ileri hareket."
+    },
+    "narrow-pulldown": {
+      "name": "Dar Tutuş Lat Pulldown",
+      "description": "Kablo makinesinde dar tutuşla yapılan, geniş sırt, biseps ve trapez kaslarını tam esnemeyle hedefleyen temel çekiş."
+    },
+    "neck-curl": {
+      "name": "Boyun Fleksiyonu (Neck Curl)",
+      "description": "Sehpada ağırlık plakasıyla başı öne bükerek ön boyun kaslarını kontrollü biçimde güçlendiren temel izolasyon egzersizi."
+    },
+    "neck-extension": {
+      "name": "Boyun Ekstansiyonu",
+      "description": "Sehpada yüzüstü vücut ağırlığıyla başı geriye kaldırarak arka boyun ve üst trapez kaslarını güçlendiren izolasyon."
+    },
+    "neutral-grip-dumbbell-bench-press": {
+      "name": "Nötr Tutuş Dambıl Bench Press",
+      "description": "Düz sehpada avuç içleri birbirine bakarak dambıl itilen, omuz dostu göğüs ve triseps geliştirme egzersizi."
+    },
+    "neutral-grip-lat-pulldown": {
+      "name": "Nötr Tutuş Lat Pulldown",
+      "description": "Kablo makinesinde nötr tutuş aparatıyla çekilerek sırt, biseps, trapez ve omuz kaslarını hedefleyen temel çekiş."
+    },
+    "neutral-grip-pull-up": {
+      "name": "Nötr Tutuş Barfiks",
+      "description": "Paralel tutamaçlı barfiks barında vücut ağırlığıyla yapılan, sırt, biseps, trapez ve ön kolları güçlendiren çekiş."
+    },
+    "nordic-hamstring-curl": {
+      "name": "Nordic Arka Bacak Bükme",
+      "description": "Ayak bilekleri sabitken gövdeyi öne indirip kaldıran, arka bacak kaslarında yüksek kuvvet oluşturan ileri egzersiz."
+    },
+    "open-book-rotation": {
+      "name": "Açık Kitap Gövde Rotasyonu",
+      "description": "Havlu desteğiyle yan yatıp üst kolu açarak omurga rotasyonu, göğüs ve omuz hareketliliğini artıran temel mobilite."
+    },
+    "open-book-rotations": {
+      "name": "Açık Kitap Gövde Rotasyonları",
+      "description": "Havlu desteğiyle tekrarlı uygulanan, torasik omurga dönüşünü, göğüs açılımını ve omuz esnekliğini geliştiren mobilite."
+    },
+    "overhead-hold-with-load": {
+      "name": "Ağırlıklı Baş Üstü Sabit Tutuş",
+      "description": "Dambılı baş üstünde sabit tutarak omuz, triseps, trapez ve merkez stabilitesini artıran orta düzey izometrik çalışma."
+    },
+    "pallof-press": {
+      "name": "Direnç Bandıyla Pallof Pres",
+      "description": "Direnç bandının yan çekişine karşı kolları ileri iterek karın ve gövde anti-rotasyon gücünü artıran temel egzersiz."
+    },
+    "parallel-bar-support-hold": {
+      "name": "Paralel Barda Destek Tutuşu",
+      "description": "Paralel barda kollar düz sabit durularak triseps, göğüs, omuz ve merkez dengesini geliştiren temel izometrik çalışma."
+    },
+    "parralel-bar-dips": {
+      "name": "Paralel Bar Dips",
+      "description": "Paralel barda vücut ağırlığıyla inip kalkılarak alt göğüs ve triseps kaslarını geliştiren orta düzey itiş egzersizi."
+    },
+    "pause-squat": {
+      "name": "Beklemeli Vücut Ağırlığı Squat",
+      "description": "Vücut ağırlığıyla çömelme dibinde kısa duraklayarak ön bacak, kalça ve alt pozisyon kontrolünü geliştiren egzersiz."
+    },
+    "pendlay-row": {
+      "name": "Pendlay Row",
+      "description": "Halteri her tekrarda yerden patlayıcı biçimde çekerek sırt, trapez, biseps ve merkez gücünü artıran orta düzey row."
+    },
+    "pendulum-squat-v-squat": {
+      "name": "Pendulum Squat",
+      "description": "Sarkaç yörüngeli squat makinesinde derin çömelme sağlayarak ön bacak, kalça ve arka bacakları çalıştıran temel squat."
+    },
+    "pike-push-up": {
+      "name": "Pike Şınav",
+      "description": "Kalça yukarıda ters V pozisyonunda vücut ağırlığıyla yapılan, omuz, üst göğüs ve triseps kaslarını güçlendiren şınav."
+    },
+    "pilates-mermaid": {
+      "name": "Pilates Denizkızı Esnemesi",
+      "description": "Oturur pozisyonda gövdeyi yana uzatarak yan karın, sırt ve omuz esnekliğini geliştiren başlangıç düzeyi mobilite."
+    },
+    "pistol-squat": {
+      "name": "Pistol Squat",
+      "description": "Vücut ağırlığıyla tek bacak üzerinde tam çömelme yapılan, ön bacak, kalça, denge ve mobiliteyi sınayan ileri squat."
+    },
+    "plate-forward-lunge": {
+      "name": "Ağırlık Plakasıyla İleri Lunge",
+      "description": "Ağırlık plakası taşıyarak öne adım atılan, ön bacak ve kalça kaslarını güçlendiren başlangıç düzeyi hamle egzersizi."
+    },
+    "plate-front-raise": {
+      "name": "Ağırlık Plakasıyla Öne Kaldırış",
+      "description": "İki elle tutulan ağırlık plakasını omuz hizasına kaldırarak ön omuz ve merkezi çalıştıran temel izolasyon egzersizi."
+    },
+    "plate-pinch": {
+      "name": "Tek El Ağırlık Plakası Kavrama",
+      "description": "Ağırlık plakasını parmaklarla tek elde sıkarak kavrama ve ön kol dayanıklılığını güçlendiren temel izometrik çalışma."
+    },
+    "plyometric-kettlebell-push-up": {
+      "name": "Kettlebell Üzerinde Pliometrik Şınav",
+      "description": "Kettlebell üzerinden patlayıcı itişle uygulanan, göğüs, omuz, triseps ve merkez gücü geliştiren ileri düzey şınav."
+    },
+    "plyometric-push-up-test": {
+      "name": "Pliometrik Şınav Testi (Eller Yerden Kesilerek)",
+      "description": "Eller yerden kesilecek şekilde patlayıcı şınavla üst vücut itiş gücünü ölçen ileri düzey vücut ağırlığı testi."
+    },
+    "pogo-hops": {
+      "name": "Pogo Sıçraması",
+      "description": "Vücut ağırlığıyla dizler neredeyse düz hızlı sıçramalarla baldır esnekliği ve ayak bileği tepkisini artıran pliometrik egzersiz."
+    },
+    "power-clean": {
+      "name": "Halterle Güç Omuzlaması",
+      "description": "Halteri yerden patlayıcı biçimde omuzlara alan, kalça, arka bacak, ön bacak ve trapez gücü geliştiren ileri kaldırış."
+    },
+    "press-sit-up": {
+      "name": "Halterle Presli Tam Mekik",
+      "description": "Halteri baş üstüne iterek doğrulmayla karın, omuz ve triseps kaslarını birlikte çalıştıran orta düzey merkez egzersizi."
+    },
+    "prone-lateral-raises": {
+      "name": "Eğimli Sehpada Yüzüstü Dambıl Yana Açış",
+      "description": "Sehpaya yüzüstü yatarak dambılları yana kaldıran, arka omuz ve trapez kaslarını izole eden temel omuz egzersizi."
+    },
+    "prone-press-up-spinal-extension": {
+      "name": "Yüzüstü Omurga Ekstansiyon Mobilitesi",
+      "description": "Yüzüstü pozisyonda gövdeyi kollarla yukarı kaldırarak alt sırt esnekliğini ve bel hareketliliğini artıran mobilite çalışması."
+    },
+    "prone-y-t-raises": {
+      "name": "Yüzüstü Y-T Omuz Kaldırışı",
+      "description": "Yüzüstü vücut ağırlığıyla kolları Y ve T harfi şeklinde kaldırarak trapez, arka omuz ve üst sırtı güçlendiren egzersiz."
+    },
+    "prying-goblet-squat": {
+      "name": "Kalça Açmalı Goblet Squat",
+      "description": "Kettlebell ile derin çömelmede kalçayı yana açarak ön bacak, kalça kuvveti ve eklem mobilitesini geliştiren egzersiz."
+    },
+    "pull-ups": {
+      "name": "Barfiks",
+      "description": "Barfiks barında üstten tutuşla vücut ağırlığını yukarı çekerek sırt, biseps ve trapez kaslarını geliştiren temel egzersiz."
+    },
+    "push-jerk": {
+      "name": "Halterle Push Jerk",
+      "description": "Bacak ivmesi ve hızlı alt geçişle halteri baş üstüne iten, omuz, ön bacak ve triseps odaklı olimpik itiş."
+    },
+    "push-up": {
+      "name": "Şınav",
+      "description": "Vücut ağırlığıyla yerde yapılan, göğüs, ön omuz ve triseps kaslarını geliştiren klasik başlangıç düzeyi itiş egzersizi."
+    },
+    "push-up-plus": {
+      "name": "Skapular İtişli Şınav (Push-Up Plus)",
+      "description": "Şınavın tepe noktasında kürek kemiklerini ileri iterek göğüs, omuz, serratus ve merkez stabilitesini geliştiren egzersiz."
+    },
+    "quadruped-bent-knee-hip-extension": {
+      "name": "Dört Ayak Diz Bükülü Kalça İtişi",
+      "description": "Dört ayak pozisyonunda dizi bükülü yukarı iterek kalça, arka bacak ve merkezi aktive eden temel izolasyon hareketi."
+    },
+    "quadruped-thoracic-rotation": {
+      "name": "Dört Ayak Torasik Rotasyon",
+      "description": "Dört ayak üzerinde gövdeyi yana döndürerek sırt hareketliliğini, merkez kontrolünü ve omuz açılımını artıran mobilite egzersizi."
+    },
+    "reverse-crunch": {
+      "name": "Ters Mekik",
+      "description": "Sırtüstü vücut ağırlığıyla kalçayı yerden kaldırıp göğse çekerek alt karın kaslarını hedefleyen orta düzey merkez egzersizi."
+    },
+    "reverse-grip-barbell-bench-press": {
+      "name": "Ters Tutuş Halterle Bench Press",
+      "description": "Sehpada halteri alttan kavrayarak yapılan, üst göğüs, triseps ve ön omuz vurgusunu artıran orta düzey pres."
+    },
+    "reverse-grip-barbell-curl": {
+      "name": "Ters Tutuş Halterle Curl",
+      "description": "Halteri üstten kavrayarak ön kol kasları, brakiyoradiyalis ve biseps gücünü geliştiren başlangıç düzeyi izolasyon egzersizi."
+    },
+    "reverse-grip-incline-push-up": {
+      "name": "Ters Tutuş Eğimli Şınav",
+      "description": "Yükseltilmiş bar veya kutuda parmaklar geri dönük yapılan, göğüs, triseps ve omuz kaslarını çalıştıran şınav varyasyonu."
+    },
+    "reverse-grip-tricep-pushdown": {
+      "name": "Ters Tutuş Kablolu Triseps Pushdown",
+      "description": "Kablo makinesinde barı alttan kavrayarak triseps iç başını hedefleyen başlangıç düzeyi izolasyon ve itiş egzersizi."
+    },
+    "reverse-hack-squat": {
+      "name": "Ters Hack Squat",
+      "description": "Hack squat makinesine yüz dönük yapılan, kalça, arka bacak ve ön bacak kaslarını yoğun çalıştıran orta düzey squat."
+    },
+    "reverse-hyperextension": {
+      "name": "Ters Hiper-Ekstansiyon",
+      "description": "Sehpa üzerinde üst gövde sabitken bacakları geriye kaldırarak kalça, arka bacak ve alt sırtı güçlendiren menteşe egzersizi."
+    },
+    "reverse-pec-deck": {
+      "name": "Ters Pec Deck",
+      "description": "Kelebek makinesinde geriye doğru açış yapılarak arka omuz, trapez ve üst sırt kaslarını izole eden temel egzersiz."
+    },
+    "rkc-plank": {
+      "name": "RKC Plank",
+      "description": "Tüm vücudu maksimum gerilimde kasarak karın, kalça ve omuz stabilitesini üst düzeye çıkaran ileri düzey plank."
+    },
+    "roman-chair-45-degree-side-bend": {
+      "name": "45 Derece Roma Sandalyesinde Yan Gövde Eğilmesi",
+      "description": "45 derece sehpada yan pozisyonda vücut ağırlığıyla oblik karın ve alt sırt kaslarını güçlendiren temel merkez egzersizi."
+    },
+    "romanian-deadlift-hamstring-sweeps": {
+      "name": "Romen Deadlift Arka Bacak Süpürme",
+      "description": "Vücut ağırlığıyla adım atıp öne uzanarak arka bacak, kalça ve baldır esnekliğini artıran dinamik ısınma hareketi."
+    },
+    "rowing-intervals": {
+      "name": "Kürek Makinesi İnterval Antrenmanı",
+      "description": "Kürek makinesinde yüksek ve düşük tempolu setlerle bacak, sırt ve tüm vücut kondisyonunu geliştiren kardiyo çalışması."
+    },
+    "rowing-machine-steady-state": {
+      "name": "Sabit Tempolu Kürek Makinesi",
+      "description": "Kürek makinesinde düzenli tempoda yapılan, ön bacak, sırt, kalça ve aerobik dayanıklılığı artıran tüm vücut kardiyosu."
+    },
+    "rowing-sprint": {
+      "name": "Kürek Makinesi Sprinti",
+      "description": "Kürek makinesinde maksimum çekiş gücüyle ön bacak, sırt, kollar ve anaerobik kapasiteyi zorlayan yoğun kardiyo."
+    },
+    "running-cooldown": {
+      "name": "Koşu Soğuma Temposu",
+      "description": "Hafif koşu veya yavaş yürüyüşle nabzı düşüren, baldır, ön bacak ve arka bacak kaslarını rahatlatan soğuma."
+    },
+    "running-intervals": {
+      "name": "İnterval Koşu",
+      "description": "Yüksek hızlı koşu ve dinlenme aralıklarıyla ön bacak, kalça, baldır ve kardiyovasküler performansı geliştiren çalışma."
+    },
+    "scapular-pull-up": {
+      "name": "Skapular Barfiks",
+      "description": "Barfiks barında kollar düzken kürek kemiklerini aşağı çekerek sırt, alt trapez ve omuz stabilitesini güçlendiren hareket."
+    },
+    "seal-row": {
+      "name": "Seal Row",
+      "description": "Yüksek sehpaya yüzüstü yatıp halterle yapılan, ivmesiz biçimde sırt, trapez, biseps ve arka omuzları geliştiren çekiş."
+    },
+    "seated-ankle-circles": {
+      "name": "Oturarak Ayak Bileği Daireleri",
+      "description": "Sandalyede oturarak ayak bileklerini dairesel çeviren, baldır, ön kaval ve bilek hareketliliğini artıran temel mobilite."
+    },
+    "seated-barbell-military-press": {
+      "name": "Oturarak Halterle Military Press",
+      "description": "Sehpa ve squat kafesiyle oturarak halter itilen, omuz, triseps ve trapez kaslarını geliştiren orta düzey pres."
+    },
+    "seated-calf-raise": {
+      "name": "Dambılla Oturarak Baldır Kaldırma",
+      "description": "Antrenman kutusunda oturup dizlerde dambıl tutarak baldır ve soleus kaslarını izole eden temel alt bacak egzersizi."
+    },
+    "seated-chin-tuck-neck-retraction": {
+      "name": "Oturarak Çene Geri Çekme (Boyun Retraksiyonu)",
+      "description": "Sandalyede oturarak başı geriye hizalayan, derin boyun kaslarını ve servikal duruşu destekleyen temel mobilite çalışması."
+    },
+    "seated-dumbbell-curl": {
+      "name": "Oturarak Dambıl Biseps Curl",
+      "description": "Sehpada oturarak gövde salınımını önleyen, biseps ve ön kol kaslarını kontrollü biçimde çalıştıran temel izolasyon."
+    },
+    "seated-hip-rotation-range-test": {
+      "name": "Oturarak Kalça Rotasyon Açıklığı Testi",
+      "description": "Oturur pozisyonda vücut ağırlığıyla kalça iç ve dış rotasyon açıklığını, kalça ve iç bacak hareketliliğini ölçen test."
+    },
+    "seated-lateral-neck-flexion-hold": {
+      "name": "Oturarak Yana Boyun Esnetme Tutuşu",
+      "description": "Sandalyede oturarak başı yana eğip beklenen, yan boyun ve üst trapez gerginliğini azaltan başlangıç düzeyi esneme."
+    },
+    "seated-leg-curl": {
+      "name": "Makinede Oturarak Leg Curl",
+      "description": "Oturarak bacak bükme makinesinde arka bacak kaslarını uzun boyda ve yoğun biçimde izole eden temel egzersiz."
+    },
+    "seated-pelvic-tilt-anterior-posterior": {
+      "name": "Oturarak Pelvik Tilt (Öne ve Arkaya)",
+      "description": "Sandalyede oturarak leğen kemiğini öne ve arkaya eğen, karın, alt sırt ve kalça farkındalığını artıran mobilite."
+    },
+    "seated-shoulder-rolls-scapular-retraction": {
+      "name": "Oturarak Kürek Kemiği Geri Çekme",
+      "description": "Sandalyede oturarak omuzları geriye toplayan, trapez ve omuz kuşağı duruş hareketliliğini destekleyen temel mobilite."
+    },
+    "seated-thoracic-extension-chest-opener": {
+      "name": "Oturarak Torasik Ekstansiyon ve Göğüs Açma",
+      "description": "Sandalyede sırt üst bölgesini geriye açarak sırt, trapez esnekliğini ve dik duruşu destekleyen temel mobilite egzersizi."
+    },
+    "seated-wrist-extensor-stretch": {
+      "name": "Oturarak Bilek Ekstansör Esnetme",
+      "description": "Sandalyede kolu uzatıp bileği aşağı bükerek ön kol üst kaslarındaki gerginliği azaltan başlangıç düzeyi esneme."
+    },
+    "seated-wrist-flexor-stretch": {
+      "name": "Oturarak Bilek Fleksör Esnetme",
+      "description": "Sandalyede kolu uzatıp parmakları geriye çekerek ön kol iç kaslarını rahatlatan başlangıç düzeyi esneme hareketi."
+    },
+    "selectorized-overhead-press-machine": {
+      "name": "Ağırlık Yığınlı Omuz Pres Makinesi",
+      "description": "Pimli ağırlık yığınlı makinede dikey itiş yapılarak omuz ve triseps kaslarını güvenli biçimde çalıştıran temel egzersiz."
+    },
+    "selectorized-torso-rotation-machine": {
+      "name": "Ağırlık Yığınlı Gövde Rotasyon Makinesi",
+      "description": "Oturarak gövde döndürme makinesinde ayarlanabilir dirençle oblik ve karın kaslarını hedefleyen temel rotasyon egzersizi."
+    },
+    "shadow-boxing": {
+      "name": "Gölge Boksu",
+      "description": "Ekipmansız seri yumruk ve ayak hareketleriyle omuz, triseps, merkez ve kardiyovasküler çevikliği artıran kardiyo."
+    },
+    "side-plank-lateral-raise": {
+      "name": "Yan Plankta Dambıl Yana Açış",
+      "description": "Yan plank pozisyonunda üst kolla dambıl kaldırarak yan omuz, karın ve kalça stabilitesini birlikte çalıştıran egzersiz."
+    },
+    "single-arm-cable-fly": {
+      "name": "Tek Kol Kablolu Göğüs Açış",
+      "description": "Kablo makinesinde tek kolla göğüs önüne çekilerek göğüs, ön omuz ve merkez stabilitesini geliştiren izolasyon egzersizi."
+    },
+    "single-arm-dumbbell-bench-press": {
+      "name": "Tek Kol Dambıl Bench Press (Düz Sehpa)",
+      "description": "Düz sehpada tek elle dambıl itilerek göğüs, ön omuz, triseps ve merkez dengesini geliştiren temel itiş hareketi."
+    },
+    "single-arm-dumbbell-overhead-press": {
+      "name": "Tek Kol Dambıl Baş Üstü Pres",
+      "description": "Ayakta tek kolla dambılı yukarı iterek omuz, triseps, trapez ve merkez stabilitesini geliştiren dikey itiş egzersizi."
+    },
+    "single-arm-dumbbell-snatch": {
+      "name": "Tek Kol Dambıl Koparma",
+      "description": "Tek dambılı yerden patlayıcı biçimde baş üstüne koparan, kalça, ön bacak, arka bacak ve omuz odaklı egzersiz."
+    },
+    "single-arm-incline-lateral-raise": {
+      "name": "Eğimli Sehpada Tek Kol Yana Açış",
+      "description": "Eğimli sehpaya yan yaslanarak tek dambılla yan omuz kaslarını tam hareket açıklığında izole eden temel egzersiz."
+    },
+    "single-arm-kettlebell-military-press-to-side": {
+      "name": "Yana Tek Kol Kettlebell Military Press",
+      "description": "Tek kettlebell'i hafif yana açıyla baş üstüne iterek omuz, triseps, trapez ve ön kol kuvvetini geliştiren egzersiz."
+    },
+    "single-arm-landmine-press": {
+      "name": "Tek Kol Landmine Pres",
+      "description": "Landmine aparatındaki halteri tek kolla çapraz yukarı iterek omuz, merkez, trapez ve triseps kaslarını çalıştıran egzersiz."
+    },
+    "single-arm-landmine-row": {
+      "name": "Eğilerek Tek Kol Uzun Bar Row",
+      "description": "Halter ucunu öne eğilerek tek elle çekip sırt, biseps, trapez ve alt sırtı güçlendiren orta düzey çekiş."
+    },
+    "single-arm-lat-pulldown": {
+      "name": "Tek Kol Lat Pulldown",
+      "description": "Kablo makinesinde tek tutamaçla yukarıdan çekiş yapılarak geniş sırt, biseps ve omuz dengesini geliştiren temel egzersiz."
+    },
+    "single-arm-overhead-cable-extension": {
+      "name": "Tek Kol Baş Üstü Kablolu Triseps Uzatma",
+      "description": "Kablo makinesinde baş üzerinden tek kolla uzatılarak triseps kaslarını sabit gerilimde izole eden temel kol egzersizi."
+    },
+    "single-arm-tricep-extension": {
+      "name": "Tek Kol Dambıl Triseps Uzatma",
+      "description": "Sehpada oturarak tek dambılı baş arkasından yukarı uzatan, triseps uzun başını hedefleyen başlangıç düzeyi izolasyon."
+    },
+    "single-leg-back-extension": {
+      "name": "Tek Bacak Sehpada Bel Uzatma",
+      "description": "Sehpada tek bacak sabitlenerek vücut ağırlığıyla kalça, arka bacak ve alt sırtı yoğun çalıştıran orta düzey egzersiz."
+    },
+    "single-leg-balance": {
+      "name": "Tek Ayak Denge (Ayak Bileği Propriyosepsiyonu)",
+      "description": "Vücut ağırlığıyla tek ayak üzerinde durularak ayak bileği propriyosepsiyonu, kalça ve alt bacak stabilitesini geliştiren çalışma."
+    },
+    "single-leg-balance-reach": {
+      "name": "Tek Ayak Dengede Uzanma",
+      "description": "Tek ayak üzerinde dengede kalıp farklı yönlere uzanarak ön bacak, kalça, merkez ve ayak bileği kontrolünü geliştiren egzersiz."
+    },
+    "single-leg-barbell-squat": {
+      "name": "Tek Bacak Halterle Squat",
+      "description": "Antrenman kutusu ve halterle tek bacak üzerinde uygulanan, ön bacak, kalça ve iç bacak gücünü sınayan ileri squat."
+    },
+    "single-leg-bound": {
+      "name": "Tek Bacak İleri Sıçrama",
+      "description": "Tek bacakla ileri doğru patlayıcı sıçramalar yapılarak ön bacak, kalça, arka bacak ve baldır gücünü geliştiren pliometrik çalışma."
+    },
+    "single-leg-dumbbell-romanian-deadlift": {
+      "name": "Tek Bacak Dambıl Romen Deadlift",
+      "description": "Tek bacak üzerinde dambılla kalça menteşesi yaparak arka bacak, kalça, merkez ve dengeyi zorlayan ileri düzey hareket."
+    },
+    "single-leg-glute-bridge": {
+      "name": "Tek Bacak Kalça Köprüsü",
+      "description": "Yerde sırtüstü tek bacakla kalçayı yukarı kaldırarak kalça, arka bacak ve merkez kaslarını güçlendiren temel egzersiz."
+    },
+    "single-leg-hip-thrust": {
+      "name": "Tek Bacak Hip Thrust",
+      "description": "Vücut ağırlığıyla tek bacak üzerinde kalça itişi yapılarak kalça, arka bacak ve merkezi çalıştıran orta düzey hareket."
+    },
+    "single-leg-hop": {
+      "name": "Tek Bacak Zıplama",
+      "description": "Vücut ağırlığıyla tek ayak üzerinde ritmik zıplayarak ön bacak, kalça, baldır tepkisini ve dengeyi geliştiren pliometrik egzersiz."
+    },
+    "single-leg-kettlebell-romanian-deadlift-deficit": {
+      "name": "Yükseltiden Tek Bacak Kettlebell Romen Deadlift",
+      "description": "Antrenman kutusu üzerinde kettlebell ile tek bacakta derin kalça menteşesi yapılan, arka bacak ve kalça odaklı ileri hareket."
+    },
+    "single-leg-press": {
+      "name": "Tek Bacak Leg Press",
+      "description": "Bacak pres makinesinde tek bacakla itiş yapılarak ön bacak, kalça ve arka bacak güç dengesizliklerini gideren egzersiz."
+    },
+    "single-leg-standing-calf-raise": {
+      "name": "Ayakta Tek Bacak Dambılla Baldır Kaldırma",
+      "description": "Tek elde dambılla tek ayak ucunda yükselerek baldır kaslarını izole biçimde güçlendiren başlangıç düzeyi alt bacak egzersizi."
+    },
+    "single-leg-step-down": {
+      "name": "Tek Bacak Kutudan İniş",
+      "description": "Antrenman kutusundan tek bacakla kontrollü aşağı inilerek ön bacak, kalça ve diz hizalama kontrolünü geliştiren egzersiz."
+    },
+    "single-legged-romanian-deadlifts": {
+      "name": "Vücut Ağırlığıyla Tek Bacak Romen Deadlift",
+      "description": "Ekipmansız tek bacak üzerinde öne eğilerek kalça, arka bacak, merkez ve tek ayak dengesini geliştiren temel hareket."
+    },
+    "sissy-squat": {
+      "name": "Sissy Squat",
+      "description": "Sissy squat makinesinde dizler öne uzanarak ön bacak kaslarını yoğun esnemeyle izole eden orta düzey çömelme egzersizi."
+    },
+    "sit-up": {
+      "name": "Tam Mekik",
+      "description": "Sırtüstü yerde vücut ağırlığıyla gövdeyi tamamen kaldırarak karın ve kalça fleksör kaslarını çalıştıran temel merkez egzersizi."
+    },
+    "skater-bound": {
+      "name": "Patenci Sıçraması",
+      "description": "Vücut ağırlığıyla yanlara patlayıcı sıçrayarak ön bacak, kalça, baldır çevikliğini ve yanal dengeyi geliştiren pliometrik egzersiz."
+    },
+    "ski-erg": {
+      "name": "SkiErg Makinesi",
+      "description": "Kuzey kayağı simülasyon makinesinde çift kol çekişle sırt, merkez, triseps ve kardiyovasküler kapasiteyi geliştiren kondisyon çalışması."
+    },
+    "sled-pull": {
+      "name": "Antrenman Kızağı Çekme",
+      "description": "Ağırlıklı antrenman kızağını geriye çekerek sırt, biseps, ön bacak, arka bacak ve kavrama dayanıklılığını artıran temel egzersiz."
+    },
+    "sled-push": {
+      "name": "Antrenman Kızağı İtme",
+      "description": "Ağırlıklı antrenman kızağını ileri iterek ön bacak, kalça, baldır ve alt vücut patlayıcı gücünü geliştiren temel çalışma."
+    },
+    "slider-adductor-slide": {
+      "name": "Kaydırma Diskiyle İç Bacak Kaydırma Testi",
+      "description": "Kaydırma diski üzerinde bacağı yana kaydırıp çekerek iç bacak kuvvetini ve merkez kontrolünü değerlendiren izolasyon egzersizi."
+    },
+    "slider-leg-curl": {
+      "name": "Kaydırma Diskiyle Leg Curl",
+      "description": "Sırtüstü topuklar kaydırma diskindeyken bacakları çekerek arka bacak, kalça ve merkez kaslarını çalıştıran orta düzey egzersiz."
+    },
+    "smith-machine-bench-press": {
+      "name": "Smith Makinesinde Bench Press",
+      "description": "Düz sehpada sabit raylı Smith makinesiyle yapılan, göğüs, triseps ve ön omuz kaslarını hedefleyen temel itiş egzersizi."
+    },
+    "smith-machine-bent-over-row": {
+      "name": "Smith Makinesinde Eğilerek Row",
+      "description": "Smith makinesinde sabit dikey hatta öne eğilerek çekilen, sırt, trapez, biseps ve arka omuz odaklı orta düzey çekiş."
+    },
+    "smith-machine-bulgarian-split-squat": {
+      "name": "Smith Makinesinde Bulgar Split Squat",
+      "description": "Arka ayak sehpada Smith makinesiyle yapılan, denge desteğiyle ön bacak ve kalça kaslarına yoğunlaşan tek bacak hamlesi."
+    },
+    "smith-machine-calf-raise": {
+      "name": "Smith Makinesinde Baldır Kaldırma",
+      "description": "Antrenman kutusu üzerinde Smith makinesi barıyla yükselinerek baldır kaslarını ağır dirençle izole eden temel alt bacak egzersizi."
+    },
+    "smith-machine-close-grip-bench-press": {
+      "name": "Smith Makinesinde Dar Tutuş Bench Press",
+      "description": "Düz sehpada Smith makinesi barını dar kavrayarak triseps ve iç göğüs kaslarını hedefleyen kontrollü itiş egzersizi."
+    },
+    "smith-machine-decline-bench-press": {
+      "name": "Smith Makinesinde Aşağı Eğimli Bench Press",
+      "description": "Aşağı eğimli sehpada Smith makinesiyle yapılan, alt göğüs, ön omuz ve triseps kaslarını çalıştıran temel itiş hareketi."
+    },
+    "smith-machine-front-squat": {
+      "name": "Smith Makinesinde Ön Squat",
+      "description": "Smith makinesi barını ön omuzda taşıyarak ön bacak, kalça ve merkez kaslarını güvenli yörüngede çalıştıran temel squat."
+    },
+    "smith-machine-incline-bench-press": {
+      "name": "Smith Makinesinde Eğimli Bench Press",
+      "description": "Eğimli sehpada Smith makinesi barıyla itilerek üst göğüs, ön omuz ve triseps kaslarını hedefleyen başlangıç düzeyi pres."
+    },
+    "smith-machine-overhead-press": {
+      "name": "Smith Makinesinde Baş Üstü Pres",
+      "description": "Sehpada Smith makinesi barını dikey yukarı iterek omuz ve triseps kaslarını dengeli biçimde çalıştıran temel egzersiz."
+    },
+    "smith-machine-seated-overhead-press": {
+      "name": "Smith Makinesinde Oturarak Baş Üstü Pres",
+      "description": "Dik sehpada oturarak Smith makinesiyle yapılan, omuz, triseps ve merkez stabilitesini destekleyen kontrollü dikey pres."
+    },
+    "smith-machine-single-arm-shoulder-press-seated-side-on": {
+      "name": "Smith Makinesinde Yandan Oturarak Tek Kol Omuz Presi",
+      "description": "Sehpada makineye yan oturup tek kolla barı yukarı iterek omuz ve triseps kaslarını tek taraflı çalıştıran egzersiz."
+    },
+    "smith-machine-squat": {
+      "name": "Smith Makinesinde Squat",
+      "description": "Sabit raylı Smith makinesinde çömelinerek ön bacak, kalça ve arka bacak kaslarını kontrollü biçimde geliştiren temel squat."
+    },
+    "smith-machine-standing-shrugs": {
+      "name": "Smith Makinesinde Ayakta Omuz Silkme",
+      "description": "Smith makinesi barıyla ayakta omuzları yukarı kaldırarak üst trapez kaslarını sabit hatta izole eden temel egzersiz."
+    },
+    "smith-machine-sumo-romanian-deadlift": {
+      "name": "Smith Makinesinde Sumo Romen Deadlift",
+      "description": "Geniş ayak açıklığında Smith makinesiyle yapılan, kalça ve arka bacak kaslarını hedefleyen orta düzey kalça menteşesi egzersizi."
+    },
+    "snap-down-landing": {
+      "name": "Hızlı Çöküş İnişi (Snap-Down)",
+      "description": "Vücut ağırlığıyla parmak ucundan hızla atletik iniş pozisyonuna geçerek ön bacak, kalça ve darbe kontrolünü geliştiren çalışma."
+    },
+    "snatch-grip-deadlift": {
+      "name": "Koparma Tutuşu Halterle Deadlift",
+      "description": "Halteri çok geniş tutarak yerden kaldıran, arka bacak, kalça, üst sırt ve trapez kuvvetini zorlayan ileri deadlift."
+    },
+    "snatch-grip-high-pull": {
+      "name": "Koparma Tutuşu Yüksek Çekiş",
+      "description": "Geniş tutuşla halteri patlayıcı biçimde göğüs hizasına çeken, trapez, omuz, kalça ve bacak gücünü geliştiren egzersiz."
+    },
+    "snatch-pull": {
+      "name": "Koparma Çekişi",
+      "description": "Geniş tutuşlu halterle patlayıcı kalça açılımı yaparak trapez, kalça, ön bacak ve arka bacak hızını artıran olimpik çalışma."
+    },
+    "spider-curl": {
+      "name": "Spider Curl",
+      "description": "Eğimli sehpanın üst kısmına göğsü yaslayıp dambılla biseps kaslarını tam kasılmada izole eden temel kol egzersizi."
+    },
+    "spiderman-stretch": {
+      "name": "Örümcek Adam Esnemesi",
+      "description": "Derin hamle pozisyonunda vücut ağırlığıyla yapılan, ön bacak, arka bacak ve kalça esnekliğini artıran dinamik esneme hareketi."
+    },
+    "split-jerk": {
+      "name": "Halterle Makaslı İtiş",
+      "description": "Halteri bacak makasıyla baş üstüne patlayıcı biçimde iten, ön bacak, omuz, triseps ve denge odaklı olimpik kaldırış."
+    },
+    "split-squat-isometric-hold": {
+      "name": "Split Squat İzometrik Tutuş",
+      "description": "Hamle pozisyonunda vücut ağırlığıyla sabit beklenerek ön bacak, kalça ve diz dayanıklılığını geliştiren başlangıç düzeyi egzersiz."
+    },
+    "squat-thrusts": {
+      "name": "Squat Thrust",
+      "description": "Şınavsız hızlı çömelme ve plank geçişiyle ön bacak, kalça, merkez ve kardiyo kondisyonunu geliştiren vücut ağırlığı egzersizi."
+    },
+    "squat-to-calf-raise": {
+      "name": "Squat ve Baldır Kaldırma",
+      "description": "Vücut ağırlığıyla çömelme çıkışında parmak uçlarına yükselerek ön bacak, baldır ve kalça kaslarını çalıştıran temel kombinasyon."
+    },
+    "stability-ball-feet-elevated-push-up": {
+      "name": "Denge Topunda Ayaklar Yüksekte Şınav",
+      "description": "Ayaklar denge topunun üzerindeyken yapılan, göğüs, omuz, triseps ve karın stabilitesini artıran orta düzey şınav varyasyonu."
+    },
+    "stability-ball-leg-curl": {
+      "name": "Denge Topuyla Leg Curl",
+      "description": "Topuklar denge topunda kalça yukarıdayken dizleri bükerek arka bacak, kalça ve merkezi çalıştıran orta düzey izolasyon."
+    },
+    "stair-climber": {
+      "name": "Merdiven Makinesi",
+      "description": "Döner merdiven makinesinde kesintisiz basamak çıkarak kalça, ön bacak, baldır ve aerobik dayanıklılığı artıran yoğun kardiyo."
+    },
+    "standing-alternating-dumbbell-overhead-press": {
+      "name": "Ayakta Dönüşümlü Dambıl Omuz Presi",
+      "description": "Ayakta dambılları sırayla baş üstüne iterek omuz, triseps ve merkez kontrolünü geliştiren başlangıç düzeyi itiş egzersizi."
+    },
+    "standing-cable-chop": {
+      "name": "Ayakta Kablolu Çapraz Gövde Dönüşü",
+      "description": "Ayakta kablo makinesinde çapraz çekişle karın, oblik, omuz ve alt vücut rotasyon gücünü birleştiren orta düzey egzersiz."
+    },
+    "standing-cable-hip-abduction": {
+      "name": "Ayakta Kablolu Kalça Abdüksiyonu",
+      "description": "Kablo makinesinde ayakta bacağı yana açarak yan kalça kaslarını ve tek ayak dengesini güçlendiren temel egzersiz."
+    },
+    "standing-calf-raise-machine": {
+      "name": "Makinede Ayakta Baldır Kaldırma",
+      "description": "Omuz pedli baldır makinesinde dizler düz yükselerek baldır kaslarında hacim ve kuvvet geliştiren başlangıç düzeyi izolasyon."
+    },
+    "standing-calf-raise-machine-shrug": {
+      "name": "Ayakta Baldır Makinesinde Omuz Silkme",
+      "description": "Ayakta baldır makinesinin omuz pedleriyle kavrama yükü olmadan üst trapez ve sırt kaslarını hedefleyen temel izolasyon."
+    },
+    "standing-dumbbell-overhead-press": {
+      "name": "Ayakta Dambıl Omuz Presi",
+      "description": "Ayakta iki dambılı baş üstüne iterek omuz ve triseps kaslarını geliştiren klasik başlangıç düzeyi dikey itiş egzersizi."
+    },
+    "standing-neutral-grip-dumbbell-overhead-press": {
+      "name": "Ayakta Nötr Tutuş Dambıl Omuz Presi",
+      "description": "Avuç içleri birbirine bakarak ayakta dambıl itilen, omuz eklemi dostu omuz ve triseps güçlendirme egzersizi."
+    },
+    "standing-wall-shoulder-opening-stretch": {
+      "name": "Duvarda Ayakta Omuz ve Göğüs Açma Esnemesi",
+      "description": "Duvar desteğiyle ayakta göğüs önünü ve omuz eklemini nazikçe esneten başlangıç düzeyi üst vücut esneme hareketi."
+    },
+    "steady-state-ride": {
+      "name": "Sabit Tempolu Bisiklet Sürüşü",
+      "description": "Bisiklette orta ve düzenli tempoda sürülerek ön bacak, kalça, baldır ve aerobik dayanıklılığı geliştiren temel kardiyo."
+    },
+    "step-down-to-balance": {
+      "name": "Kutudan Tek Ayak Dengeye İniş",
+      "description": "Antrenman kutusundan aşağı inip tek ayak dengede kalarak ön bacak, kalça ve eklem kontrolünü geliştiren egzersiz."
+    },
+    "step-up": {
+      "name": "Kutuya Adımlama",
+      "description": "Antrenman kutusuna vücut ağırlığıyla adım atılarak ön bacak, kalça, arka bacak ve baldırları çalıştıran temel hamle."
+    },
+    "straight-arm-lat-pulldown": {
+      "name": "Düz Kol Lat Pulldown",
+      "description": "Kablo makinesinde kollar düz şekilde barı kalçaya çekerek geniş sırt, arka omuz ve merkezi izole eden egzersiz."
+    },
+    "straight-arm-rope-pulldown-light": {
+      "name": "Hafif Ağırlıkla Halatlı Düz Kol Pulldown",
+      "description": "Kablo halatıyla düşük dirençte yapılan, geniş sırt aktivasyonunu, omuz ve merkez kontrolünü artıran temel çekiş hareketi."
+    },
+    "straight-bar-bench-mid-row": {
+      "name": "Sehpada Düz Barla Orta Sırt Row",
+      "description": "Sehpada halterle orta sırt hattına çekilerek sırt, biseps, arka omuz ve trapez kaslarını geliştiren orta düzey çekiş."
+    },
+    "sumo-deadlift": {
+      "name": "Halterle Sumo Deadlift",
+      "description": "Geniş ayak duruşu ve dar tutuşla halter kaldırılarak kalça, ön bacak, iç bacak ve arka bacakları güçlendiren deadlift."
+    },
+    "supermans": {
+      "name": "Superman",
+      "description": "Yerde yüzüstü kollar ve bacaklar birlikte kaldırılarak alt sırt, kalça ve arka bacak kaslarını güçlendiren temel egzersiz."
+    },
+    "supine-overhead-shoulder-flexion-test": {
+      "name": "Sırtüstü Baş Üstü Omuz Fleksiyon Testi",
+      "description": "Sırtüstü yatarken kolları baş üzerinden yere uzatarak sırt, omuz hareket açıklığını ve merkez kontrolünü ölçen mobilite testi."
+    },
+    "suspension-assisted-hip-hinge": {
+      "name": "Askı Kayışlarıyla Destekli Kalça Menteşesi",
+      "description": "Askı kayışlarından denge desteği alarak kalça, arka bacak ve alt sırt odaklı menteşe mekaniğini öğreten temel egzersiz."
+    },
+    "suspension-assisted-jump-squat": {
+      "name": "Askı Kayışlarıyla Destekli Sıçramalı Squat",
+      "description": "Askı kayışları desteğiyle kontrollü sıçramalar yapılarak ön bacak, kalça ve baldır patlayıcılığını artıran orta düzey çalışma."
+    },
+    "suspension-assisted-lateral-lunge": {
+      "name": "Askı Kayışlarıyla Destekli Yana Lunge",
+      "description": "Askı kayışlarının dengesiyle yana derin adım atılarak ön bacak, kalça ve iç bacak esnekliğini geliştiren hamle egzersizi."
+    },
+    "suspension-assisted-reverse-lunge": {
+      "name": "Askı Kayışlarıyla Destekli Geri Lunge",
+      "description": "Askı kayışlarına tutunarak geriye adım atılan, ön bacak, kalça ve dengeyi güvenli biçimde geliştiren başlangıç hamlesi."
+    },
+    "suspension-assisted-single-leg-hinge": {
+      "name": "Askı Kayışlarıyla Destekli Tek Bacak Kalça Menteşesi",
+      "description": "Askı kayışlarıyla tek bacak dengede öne eğilerek kalça, arka bacak ve alt sırt kontrolünü geliştiren orta düzey hareket."
+    },
+    "suspension-assisted-single-leg-squat": {
+      "name": "Askı Kayışlarıyla Destekli Tek Bacak Squat",
+      "description": "Askı kayışlarından destek alarak tek bacak çömelme yapılan, ön bacak, kalça ve dengeyi güçlendiren orta düzey egzersiz."
+    },
+    "suspension-atomic-push-up": {
+      "name": "Askı Kayışlarıyla Atomik Şınav",
+      "description": "Ayaklar askı kayışlarındayken şınav ve diz çekişini birleştiren, göğüs, karın, triseps ve omuzları zorlayan ileri hareket."
+    },
+    "suspension-biceps-curl": {
+      "name": "Askı Kayışlarıyla Biseps Curl",
+      "description": "Askı kayışlarına geriye yaslanıp vücut ağırlığını bükerek biseps, ön kol ve merkez kaslarını çalıştıran orta düzey çekiş."
+    },
+    "suspension-body-saw": {
+      "name": "Askı Kayışlarıyla Body Saw",
+      "description": "Ayaklar askı kayışlarında ön kol plankta ileri geri salınarak karın, omuz ve sırt stabilitesini zorlayan merkez egzersizi."
+    },
+    "suspension-burpee": {
+      "name": "Askı Kayışlarıyla Burpee",
+      "description": "Tek ayak askı kayışlarındayken yapılan, ön bacak, kalça, göğüs ve merkezi yüksek tempoda zorlayan ileri pliometrik kardiyo."
+    },
+    "suspension-chest-fly": {
+      "name": "Askı Kayışlarıyla Göğüs Açış",
+      "description": "Askı kayışlarıyla kolları kontrollü yana açıp kapatarak göğüs, ön omuz ve karın kaslarını çalıştıran orta düzey egzersiz."
+    },
+    "suspension-chest-press": {
+      "name": "Askı Kayışlarıyla Göğüs Presi",
+      "description": "Askı kayışlarına öne eğilerek itiş yapılan, göğüs, triseps, omuz ve merkez stabilitesini birleştiren orta düzey pres."
+    },
+    "suspension-chest-stretch": {
+      "name": "Askı Kayışlarıyla Göğüs Esnetme",
+      "description": "Askı kayışlarını geride tutup öne açılarak göğüs ve ön omuz gerginliğini azaltan başlangıç düzeyi esneme hareketi."
+    },
+    "suspension-clock-press": {
+      "name": "Askı Kayışlarıyla Saat Presi",
+      "description": "Askı kayışlarında bir kol itiş yaparken diğerini yana açan, göğüs, omuz, triseps ve merkezi zorlayan egzersiz."
+    },
+    "suspension-crossing-balance-lunge": {
+      "name": "Askı Kayışlarıyla Çapraz Denge Lungesi",
+      "description": "Askı kayışları desteğiyle arka bacağı çapraz geriye uzatan, kalça, ön bacak ve dengeyi güçlendiren orta düzey hamle."
+    },
+    "suspension-face-pull": {
+      "name": "Askı Kayışlarıyla Face Pull",
+      "description": "Askı kayışlarını yüz hizasına çekip dış rotasyonla arka omuz, üst sırt, trapez ve merkezi çalıştıran orta düzey çekiş."
+    },
+    "suspension-feet-elevated-push-up": {
+      "name": "Askı Kayışlarıyla Ayaklar Askıda Şınav",
+      "description": "Ayaklar askı kayışlarında dengesiz zeminde yapılan, göğüs, triseps, omuz ve merkez stabilitesini sınayan ileri şınav."
+    },
+    "suspension-half-kneeling-hip-flexor-stretch": {
+      "name": "Askı Kayışlarıyla Yarım Diz Üstü Kalça Fleksör Esnetme",
+      "description": "Askı kayışları desteğiyle yarım diz üstü pozisyonda ön uyluk ve kalça fleksörlerini rahatlatan başlangıç düzeyi esneme."
+    },
+    "suspension-hamstring-curl": {
+      "name": "Askı Kayışlarıyla Arka Bacak Bükme",
+      "description": "Topuklar askı kayışlarındayken kalçayı kaldırıp dizleri bükerek arka bacak, kalça ve merkezi zorlayan orta düzey izolasyon."
+    },
+    "suspension-hamstring-stretch": {
+      "name": "Askı Kayışlarıyla Arka Bacak Esnetme",
+      "description": "Askı kayışlarından destek alarak öne eğilip arka bacak ve baldır kaslarını nazikçe uzatan temel esneme egzersizi."
+    },
+    "suspension-high-plank": {
+      "name": "Askı Kayışlarıyla Yüksek Plank",
+      "description": "Ayaklar askı kayışlarında eller yerde sabit durularak karın ve omuz stabilitesini güçlendiren orta düzey izometrik plank."
+    },
+    "suspension-hip-press": {
+      "name": "Askı Kayışlarıyla Kalça İtişi",
+      "description": "Topuklar askı kayışlarına yerleştirilip kalçayı yukarı iterek kalça, arka bacak ve merkezi çalıştıran orta düzey menteşe."
+    },
+    "suspension-i-raise": {
+      "name": "Askı Kayışlarıyla I Kaldırışı",
+      "description": "Askı kayışlarıyla kolları düz baş üstüne kaldırarak omuz, üst trapez ve merkez kaslarını çalıştıran temel hareket."
+    },
+    "suspension-inverted-biceps-curl": {
+      "name": "Askı Kayışlarıyla Ters Biseps Curl",
+      "description": "Askı kayışlarının altında gövde yatay açıda bükülerek biseps ve ön kol kaslarını yoğun çalıştıran orta düzey çekiş."
+    },
+    "suspension-inverted-row": {
+      "name": "Askı Kayışlarıyla Ters Row",
+      "description": "Askı kayışlarının altında yatay konumda göğsü çekerek sırt, trapez, biseps ve merkezi güçlendiren orta düzey row."
+    },
+    "suspension-inverted-shoulder-press": {
+      "name": "Askı Kayışlarıyla Ters Omuz Presi",
+      "description": "Ayaklar askı kayışlarında pike açısında yapılan, omuz, triseps, üst göğüs ve merkezi zorlayan ileri düzey dikey itiş."
+    },
+    "suspension-knee-tuck": {
+      "name": "Askı Kayışlarıyla Diz Çekişi",
+      "description": "Ayaklar askı kayışlarında yüksek planktan dizleri göğse çekerek karın ve omuz stabilitesini zorlayan ileri merkez egzersizi."
+    },
+    "suspension-kneeling-rollout": {
+      "name": "Askı Kayışlarıyla Diz Üstü İleri Açılım",
+      "description": "Diz üstünde askı kayışlarıyla gövdeyi öne uzatarak derin karın, sırt ve omuz kontrolünü sınayan ileri merkez hareketi."
+    },
+    "suspension-kneeling-triceps-extension": {
+      "name": "Askı Kayışlarıyla Diz Üstü Triseps Uzatma",
+      "description": "Diz üstü pozisyonda askı kayışlarıyla kolları öne uzatarak triseps, omuz ve merkezi çalıştıran orta düzey izolasyon."
+    },
+    "suspension-lunge": {
+      "name": "Askı Kayışlarıyla Tek Ayak Askıda Lunge",
+      "description": "Arka ayak askı kayışında sabitlenerek uygulanan, ön bacak, kalça, arka bacak ve dengeyi zorlayan ileri hamle egzersizi."
+    },
+    "suspension-mountain-climber": {
+      "name": "Askı Kayışlarıyla Dağ Tırmanışı",
+      "description": "Ayaklar askı kayışlarında plank pozisyonunda dönüşümlü diz çekilerek karın, omuz ve kalça fleksörlerini çalıştıran hareket."
+    },
+    "suspension-pike": {
+      "name": "Askı Kayışlarıyla Pike Karın Çekişi",
+      "description": "Ayaklar askı kayışlarında bacaklar düz şekilde kalçayı yukarı kaldırarak karın, omuz ve triseps gücünü zorlayan ileri hareket."
+    },
+    "suspension-power-pull": {
+      "name": "Askı Kayışlarıyla Rotasyonlu Güç Çekişi",
+      "description": "Tek kolla askı kayışını gövde dönüşüyle çekerek sırt, trapez, biseps ve rotasyonel merkez gücünü geliştiren egzersiz."
+    },
+    "suspension-resisted-rotation": {
+      "name": "Askı Kayışlarıyla Dirençli Gövde Rotasyonu",
+      "description": "Askı kayışlarının gerilimine karşı gövdeyi kontrollü döndürerek karın, oblik, sırt ve omuzları çalıştıran orta düzey rotasyon."
+    },
+    "suspension-reverse-biceps-curl": {
+      "name": "Askı Kayışlarıyla Ters Tutuş Biseps Curl",
+      "description": "Askı kayışlarını üstten tutarak gövdeyi yukarı çeken, ön kol, brakiyoradiyalis ve biseps kaslarını çalıştıran orta düzey çekiş."
+    },
+    "suspension-row": {
+      "name": "Askı Kayışlarıyla Row",
+      "description": "Askı kayışlarına geriye yaslanıp gövdeyi çekerek sırt, biseps, arka omuz ve merkez stabilitesini geliştiren orta düzey row."
+    },
+    "suspension-shoulder-scarecrow": {
+      "name": "Askı Kayışlarıyla Korkuluk Omuz Çekişi",
+      "description": "Askı kayışlarıyla yüksek çekiş ve dış rotasyonu birleştirerek arka omuz, rotator manşet ve trapez kaslarını çalıştıran egzersiz."
+    },
+    "suspension-side-plank": {
+      "name": "Askı Kayışlarıyla Yan Plank",
+      "description": "Ayaklar askı kayışlarında yan plank duruşuyla yan karın, oblik, omuz ve kalça stabilitesini zorlayan orta düzey egzersiz."
+    },
+    "suspension-single-arm-biceps-curl": {
+      "name": "Askı Kayışlarıyla Tek Kol Biseps Curl",
+      "description": "Tek tutamaçlı askı kayışında vücut ağırlığını bükerek biseps, ön kol ve merkez dengesini çalıştıran orta düzey izolasyon."
+    },
+    "suspension-single-arm-chest-press": {
+      "name": "Askı Kayışlarıyla Tek Kol Göğüs Presi",
+      "description": "Tek kolla askı kayışında itiş yapılarak göğüs, triseps, omuz ve yüksek merkez anti-rotasyonu gerektiren ileri egzersiz."
+    },
+    "suspension-single-arm-row": {
+      "name": "Askı Kayışlarıyla Tek Kol Row",
+      "description": "Askı kayışında tek kolla çekiş yapılarak sırt, biseps, trapez ve gövde rotasyon direncini güçlendiren orta düzey çekiş."
+    },
+    "suspension-single-leg-chest-press": {
+      "name": "Askı Kayışlarıyla Tek Bacak Göğüs Presi",
+      "description": "Tek ayak üzerinde askı kayışlarıyla itiş yapılarak göğüs, omuz, triseps ve tam vücut dengesini çalıştıran orta düzey egzersiz."
+    },
+    "suspension-split-fly": {
+      "name": "Askı Kayışlarıyla Çapraz Arka Omuz Açış",
+      "description": "Askı kayışlarında bir kol yukarı diğeri aşağı açılarak arka omuz, sırt, trapez ve merkezi çalıştıran orta düzey çekiş."
+    },
+    "suspension-sprinter-start": {
+      "name": "Askı Kayışlarıyla Sprinter Çıkışı",
+      "description": "Askı kayışları kol altındayken öne eğilip patlayıcı diz çekişiyle kalça, ön bacak ve ivmelenme gücünü geliştiren hamle."
+    },
+    "suspension-squat": {
+      "name": "Askı Kayışlarıyla Squat",
+      "description": "Askı kayışlarının denge desteğiyle yapılan, ön bacak, kalça ve arka bacak kaslarını güvenli açıda çalıştıran temel squat."
+    },
+    "suspension-squat-row": {
+      "name": "Askı Kayışlarıyla Squat ve Row",
+      "description": "Askı kayışlarıyla çömelme ve sırt çekişini tek akışta birleştiren, ön bacak, sırt, kalça ve biseps odaklı temel kombinasyon."
+    },
+    "suspension-standing-triceps-extension": {
+      "name": "Askı Kayışlarıyla Ayakta Triseps Uzatma",
+      "description": "Ayakta öne eğilip askı kayışlarıyla kolları düzleştirerek triseps ve karın stabilitesini çalıştıran orta düzey izolasyon."
+    },
+    "suspension-t-fly": {
+      "name": "Askı Kayışlarıyla T Açışı",
+      "description": "Askı kayışlarıyla kolları T şeklinde yana açarak arka omuz, trapez ve merkez kaslarını güçlendiren orta düzey çekiş."
+    },
+    "suspension-w-fly": {
+      "name": "Askı Kayışlarıyla W Açışı",
+      "description": "Askı kayışlarıyla dirsekler bükülü W formunda açılarak arka omuz, rotator manşet, trapez ve üst sırtı güçlendiren egzersiz."
+    },
+    "suspension-y-raise": {
+      "name": "Askı Kayışlarıyla Y Kaldırışı",
+      "description": "Askı kayışlarıyla kolları Y açısında yukarı kaldırarak omuz, alt trapez ve merkez kaslarını çalıştıran başlangıç çekişi."
+    },
+    "swim-kick-drill": {
+      "name": "Yüzme Ayak Vuruşu Çalışması",
+      "description": "Su içinde bacak itişine odaklanarak ön bacak, kalça, arka bacak ve merkez dayanıklılığını artıran yüzme kardiyo drili."
+    },
+    "swim-pull-drill": {
+      "name": "Yüzme Kulaç Çekiş Çalışması",
+      "description": "Üst vücut çekişine odaklanarak sırt, göğüs, omuz, triseps ve su içi çekiş verimliliğini geliştiren yüzme drili."
+    },
+    "swim-sprint-intervals": {
+      "name": "Yüzme Sprint İntervalleri",
+      "description": "Yüksek hızda kısa yüzme tekrarlarıyla sırt, göğüs, omuz ve anaerobik yüzme performansını zorlayan ileri düzey kardiyo."
+    },
+    "tate-press": {
+      "name": "Tate Pres",
+      "description": "Sehpada sırtüstü dambılları dirsekler dışa dönük uzatarak triseps, omuz ve göğüs destekli izole kol kuvveti geliştiren egzersiz."
+    },
+    "tempo-run": {
+      "name": "Tempo Koşusu",
+      "description": "Koşu bandında sürdürülebilir yüksek tempoda yapılan, ön bacak, kalça, baldır ve laktat eşiğini geliştiren orta düzey kardiyo."
+    },
+    "thomas-test-hip-extension": {
+      "name": "Kalça Ekstansiyon Testi (Thomas Testi)",
+      "description": "Sehpada sırtüstü yatarken kalça fleksörleri ve ön uyluk esnekliğini değerlendiren başlangıç düzeyi vücut ağırlığı mobilite testi."
+    },
+    "thoracic-extension-over-foam-roller": {
+      "name": "Köpük Silindir Üzerinde Torasik Ekstansiyon",
+      "description": "Köpük silindir üzerinde üst sırtı geriye açarak torasik omurga hareketliliğini artıran başlangıç düzeyi mobilite egzersizi."
+    },
+    "tibialis-raise": {
+      "name": "Duvarda Ön Kaval Kaldırma",
+      "description": "Sırt duvara yaslıyken ayak uçlarını yukarı çekerek ön kaval kasını ve diz çevresi dayanıklılığını güçlendiren temel izolasyon."
+    },
+    "timed-side-hop-test": {
+      "name": "Süreli Yana Sıçrama Testi",
+      "description": "Havlu üzerinden belirli sürede yanlara zıplayarak baldır, ön bacak ve ayak bileği çevikliğini ölçen pliometrik test."
+    },
+    "toes-to-bar": {
+      "name": "Bara Ayak Dokundurma (Toes-to-Bar)",
+      "description": "Barfiks barında asılıyken ayak uçlarını bara kaldırarak karın, sırt, ön kol ve omuz gücünü zorlayan ileri merkez hareketi."
+    },
+    "towel-doorframe-row": {
+      "name": "Kapı Kasasında Havluyla Row",
+      "description": "Kapı kasasına sarılan havluyla evde uygulanabilen, sırt, biseps, trapez ve kavrama kaslarını çalıştıran temel çekiş egzersizi."
+    },
+    "towel-hang": {
+      "name": "Havluya Asılma",
+      "description": "Barfiks barına asılan havluları kavrayarak asılı kalınan, ön kol ve tutuş kuvvetini yoğun geliştiren orta düzey egzersiz."
+    },
+    "towel-isometric-curls": {
+      "name": "Havluyla İzometrik Biseps Curl",
+      "description": "Ayak altından geçirilen havluya karşı sabit çekiş yaparak biseps ve ön kol kaslarını güçlendiren temel izometrik çalışma."
+    },
+    "towel-slide-leg-curl": {
+      "name": "Havlu Kaydırmalı Arka Bacak Bükme",
+      "description": "Topuk altındaki havluyu zeminde kaydırarak arka bacak, kalça ve merkez kaslarını çalıştıran ekipmansız izolasyon egzersizi."
+    },
+    "trail-run": {
+      "name": "Açık Hava Koşusu",
+      "description": "Ekipmansız açık alanda yapılan, ön bacak, kalça, baldır ve kardiyovasküler dayanıklılığı geliştiren temel koşu egzersizi."
+    },
+    "trap-bar-carry": {
+      "name": "Trap Bar Taşıma",
+      "description": "Trap Bar ile ağır yük taşıyarak ön kol, trapez, merkez ve kavrama dayanıklılığını artıran taşıma egzersizi."
+    },
+    "trap-bar-deadlift": {
+      "name": "Trap Bar Deadlift",
+      "description": "Altıgen Trap Bar içinde nötr tutuşla kaldırış yapılarak arka bacak, kalça, ön bacak ve sırtı güçlendiren temel deadlift."
+    },
+    "trap-bar-shrug": {
+      "name": "Trap Bar Omuz Silkme",
+      "description": "Trap Bar'ın yan tutamaçlarıyla omuzları yukarı kaldırarak üst trapez ve omuz kaslarını dengeli izole eden temel egzersiz."
+    },
+    "treadmill-run": {
+      "name": "Koşu Bandında Koşu",
+      "description": "Koşu bandında kontrollü hızda yapılan, ön bacak, kalça, baldır ve aerobik kondisyonu geliştiren temel kardiyo egzersizi."
+    },
+    "tuck-jump": {
+      "name": "Diz Çekmeli Sıçrama",
+      "description": "Vücut ağırlığıyla havada dizleri göğse çekerek ön bacak, kalça, arka bacak ve patlayıcı sıçrama gücünü artıran pliometrik hareket."
+    },
+    "turkish-get-up": {
+      "name": "Türk Kalkışı",
+      "description": "Kettlebell baş üstünde dikey tutulurken yerden ayağa kalkılan, merkez, omuz, kalça ve tam vücut stabilitesi geliştiren temel hareket."
+    },
+    "two-arm-kettlebell-military-press": {
+      "name": "Çift Kettlebell Military Press",
+      "description": "Ayakta iki kettlebell'i aynı anda baş üstüne iterek omuz, triseps ve ön kol kuvvetini geliştiren orta düzey pres."
+    },
+    "underhand-barbell-row": {
+      "name": "Alttan Tutuş Halterle Row",
+      "description": "Halteri alttan kavrayarak eğilip çekilen, geniş sırt, alt kanatlar, trapez ve biseps kaslarını vurgulayan orta düzey çekiş."
+    },
+    "v-up": {
+      "name": "V-Up Mekik",
+      "description": "Yerde sırtüstü kollar ve düz bacakları eşzamanlı yukarı kaldırarak üst ve alt karın kaslarını çalıştıran orta düzey hareket."
+    },
+    "versaclimber": {
+      "name": "VersaClimber Tırmanış Makinesi",
+      "description": "Dikey tırmanış makinesinde kollar ve bacaklarla eşzamanlı çalışarak ön bacak, kalça, sırt ve kondisyonu zorlayan kardiyo."
+    },
+    "vertical-jump": {
+      "name": "Dikey Sıçrama",
+      "description": "Vücut ağırlığıyla yerden maksimum yüksekliğe sıçranan, ön bacak, kalça, arka bacak ve baldır patlayıcılığını artıran temel çalışma."
+    },
+    "walking-knee-hugs": {
+      "name": "Yürüyerek Diz Çekme Esnemesi",
+      "description": "İleri yürürken her adımda dizi göğse çekerek kalça, arka bacak ve baldırları ısıtan temel dinamik mobilite egzersizi."
+    },
+    "walking-lunge-with-twist": {
+      "name": "Gövde Dönüşlü Yürüyerek Lunge",
+      "description": "Vücut ağırlığıyla ileri hamle yapıp gövdeyi döndürerek ön bacak, kalça, merkez ve omurga rotasyonunu çalıştıran orta düzey hareket."
+    },
+    "wall-ball": {
+      "name": "Sağlık Topuyla Wall Ball",
+      "description": "Çömelip sağlık topunu duvardaki hedefe fırlatarak ön bacak, kalça, omuz ve kardiyovasküler kondisyonu geliştiren pliometrik egzersiz."
+    },
+    "wall-sit": {
+      "name": "Duvar Oturuşu",
+      "description": "Sırt duvara yaslı çömelme açısında sabit beklenerek ön bacak kaslarında izometrik dayanıklılık geliştiren başlangıç düzeyi egzersiz."
+    },
+    "weighted-parallel-bar-straight-leg-raise": {
+      "name": "Ağırlıklı Paralel Barda Düz Bacak Kaldırma",
+      "description": "Paralel barda ayaklar arasında dambılla düz bacakları kaldırarak alt karın ve merkez gücünü artıran orta düzey egzersiz."
+    },
+    "weighted-pull-ups": {
+      "name": "Ağırlıklı Barfiks",
+      "description": "Ağırlık plakası eklenerek barfiks barında çekiş yapılan, sırt, biseps, trapez ve omuz kuvvetini zorlayan ileri düzey hareket."
+    },
+    "wide-grip-barbell-bench-press": {
+      "name": "Geniş Tutuş Halterle Bench Press",
+      "description": "Düz sehpada halteri geniş kavrayarak göğüs kaslarındaki esnemeyi ve vurgulamayı artıran orta düzey üst vücut itiş egzersizi."
+    },
+    "wide-grip-barbell-curl": {
+      "name": "Geniş Tutuş Halterle Biseps Curl",
+      "description": "Halteri omuz genişliğinden açık tutarak biseps iç başını ve ön kol kaslarını hedefleyen başlangıç düzeyi izolasyon egzersizi."
+    },
+    "wide-grip-lat-pulldown": {
+      "name": "Geniş Tutuş Lat Pulldown",
+      "description": "Kablo makinesinde geniş tutuş barıyla çekilerek sırt genişliğini, biseps ve trapez kaslarını geliştiren temel dikey çekiş."
+    },
+    "wide-grip-pull-up": {
+      "name": "Geniş Tutuş Barfiks",
+      "description": "Barfiks barında geniş tutuşla vücut ağırlığını yukarı çekerek geniş sırt, biseps, trapez ve omuz kaslarını geliştiren egzersiz."
+    },
+    "wide-grip-seated-cable-row": {
+      "name": "Geniş Tutuş Oturarak Kablolu Row",
+      "description": "Oturarak kablo makinesinde geniş barla göğse çekilerek üst sırt, trapez, arka omuz ve biseps kaslarını çalıştıran temel çekiş."
+    },
+    "wide-incline-push-up": {
+      "name": "Geniş Tutuş Eğimli Şınav",
+      "description": "Eller sehpada geniş konumlanarak göğüs, triseps, omuz ve merkez kaslarını çalıştıran başlangıç düzeyi şınav varyasyonu."
+    },
+    "wide-push-up": {
+      "name": "Geniş Tutuş Şınav",
+      "description": "Eller omuz genişliğinden açık yerleştirilerek göğüs kaslarını daha geniş açıyla hedefleyen başlangıç düzeyi vücut ağırlığı şınavı."
+    },
+    "wide-push-ups": {
+      "name": "Geniş Açılı Şınav",
+      "description": "Vücut ağırlığıyla geniş el açıklığında yapılan, göğüs, ön omuz, triseps ve karın kaslarını güçlendiren temel şınav egzersizi."
+    },
+    "worlds-greatest-stretch": {
+      "name": "Dünyanın En İyi Esnemesi",
+      "description": "Derin hamle ve gövde rotasyonunu birleştirerek kalça, arka bacak, göğüs, omuz ve iç bacakları açan kapsamlı mobilite hareketi."
+    },
+    "wrist-roller": {
+      "name": "Bilek Silindiri",
+      "description": "Ağırlık plakası bağlı bilek silindirini sarıp açarak ön kol fleksör, ekstansör ve kavrama dayanıklılığını geliştiren temel izolasyon."
+    },
+    "yates-row": {
+      "name": "Yates Row",
+      "description": "Dik gövde açısı ve alttan tutuşla halter çekilerek sırt, trapez ve biseps kaslarını hedefleyen row."
+    },
+    "z-press": {
+      "name": "Z Pres",
+      "description": "Yerde bacaklar düz oturarak dambılları baş üstüne iten, sırt desteği olmadan omuz, triseps ve merkezi zorlayan pres."
+    },
+    "zercher-squat": {
+      "name": "Zercher Squat",
+      "description": "Halteri dirsek kıvrımında taşıyarak çömelinen, ön bacak, kalça, merkez, üst sırt ve biseps gücünü geliştiren orta düzey squat."
+    },
+    "zottman-curl": {
+      "name": "Zottman Curl",
+      "description": "Dambılı avuç içi yukarı kaldırıp üstten tutuşla indirerek biseps ve ön kol kaslarını birlikte geliştiren orta düzey izolasyon."
+    }
+  }
+}

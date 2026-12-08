@@ -41,7 +41,11 @@
       ],
       "url": "https://movekit.com/exercises/captains-chair-knee-raise",
       "poster": "https://previews.movekit.com/exercises/captains-chair-knee-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/captains-chair-knee-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/captains-chair-knee-raise/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "604",
@@ -76,7 +80,11 @@
       ],
       "url": "https://movekit.com/exercises/dip-bar-knee-raise",
       "poster": "https://previews.movekit.com/exercises/dip-bar-knee-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dip-bar-knee-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dip-bar-knee-raise/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "685",
@@ -112,7 +120,11 @@
       ],
       "url": "https://movekit.com/exercises/l-sit-hold-parallel-bars",
       "poster": "https://previews.movekit.com/exercises/l-sit-hold-parallel-bars/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/l-sit-hold-parallel-bars/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/l-sit-hold-parallel-bars/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "619",
@@ -148,7 +160,11 @@
       ],
       "url": "https://movekit.com/exercises/parallel-bar-support-hold",
       "poster": "https://previews.movekit.com/exercises/parallel-bar-support-hold/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/parallel-bar-support-hold/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/parallel-bar-support-hold/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "195",
@@ -183,7 +199,11 @@
       ],
       "url": "https://movekit.com/exercises/parralel-bar-dips",
       "poster": "https://previews.movekit.com/exercises/parralel-bar-dips/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/parralel-bar-dips/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/parralel-bar-dips/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "561",
@@ -217,7 +237,11 @@
       ],
       "url": "https://movekit.com/exercises/weighted-parallel-bar-straight-leg-raise",
       "poster": "https://previews.movekit.com/exercises/weighted-parallel-bar-straight-leg-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/weighted-parallel-bar-straight-leg-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/weighted-parallel-bar-straight-leg-raise/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     }
   ]
 }

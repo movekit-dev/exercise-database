@@ -45,7 +45,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-landmine-row",
       "poster": "https://previews.movekit.com/exercises/barbell-landmine-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-landmine-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-landmine-row/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "302",
@@ -80,7 +84,11 @@
       ],
       "url": "https://movekit.com/exercises/landmine-press",
       "poster": "https://previews.movekit.com/exercises/landmine-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/landmine-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/landmine-press/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "177",
@@ -113,7 +121,11 @@
       ],
       "url": "https://movekit.com/exercises/landmine-t-bar-rows",
       "poster": "https://previews.movekit.com/exercises/landmine-t-bar-rows/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/landmine-t-bar-rows/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/landmine-t-bar-rows/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "318",
@@ -149,7 +161,11 @@
       ],
       "url": "https://movekit.com/exercises/meadows-row",
       "poster": "https://previews.movekit.com/exercises/meadows-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/meadows-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/meadows-row/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "352",
@@ -183,7 +199,11 @@
       ],
       "url": "https://movekit.com/exercises/single-arm-landmine-press",
       "poster": "https://previews.movekit.com/exercises/single-arm-landmine-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-arm-landmine-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-arm-landmine-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     }
   ]
 }

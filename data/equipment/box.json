@@ -44,7 +44,11 @@
       ],
       "url": "https://movekit.com/exercises/banded-ankle-dorsiflexion-mobilization",
       "poster": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "584",
@@ -81,7 +85,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-box-squats",
       "poster": "https://previews.movekit.com/exercises/barbell-box-squats/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-box-squats/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-box-squats/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "26",
@@ -112,7 +120,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-front-rack-step-up-knee-drive",
       "poster": "https://previews.movekit.com/exercises/barbell-front-rack-step-up-knee-drive/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-front-rack-step-up-knee-drive/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-front-rack-step-up-knee-drive/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "39",
@@ -144,7 +156,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-step-up-knee-drive",
       "poster": "https://previews.movekit.com/exercises/barbell-step-up-knee-drive/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-step-up-knee-drive/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-step-up-knee-drive/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "437",
@@ -176,7 +192,11 @@
       ],
       "url": "https://movekit.com/exercises/bent-knee-soleus-raise",
       "poster": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bent-knee-soleus-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "47",
@@ -209,7 +229,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-box-squat",
       "poster": "https://previews.movekit.com/exercises/bodyweight-box-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-box-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-box-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "439",
@@ -246,7 +270,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-deficit-reverse-lunge",
       "poster": "https://previews.movekit.com/exercises/bodyweight-deficit-reverse-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-deficit-reverse-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-deficit-reverse-lunge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "49",
@@ -279,7 +307,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-donkey-calf-raise",
       "poster": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-donkey-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "50",
@@ -312,7 +344,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-elevated-push-up",
       "poster": "https://previews.movekit.com/exercises/bodyweight-elevated-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-elevated-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-elevated-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "596",
@@ -350,7 +386,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-step-up",
       "poster": "https://previews.movekit.com/exercises/bodyweight-step-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-step-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-step-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "57",
@@ -385,7 +425,11 @@
       ],
       "url": "https://movekit.com/exercises/box-jump",
       "poster": "https://previews.movekit.com/exercises/box-jump/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/box-jump/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/box-jump/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "86",
@@ -421,7 +465,11 @@
       ],
       "url": "https://movekit.com/exercises/decline-push-up",
       "poster": "https://previews.movekit.com/exercises/decline-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/decline-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/decline-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "261",
@@ -458,7 +506,11 @@
       ],
       "url": "https://movekit.com/exercises/deficit-deadlift",
       "poster": "https://previews.movekit.com/exercises/deficit-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/deficit-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/deficit-deadlift/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "262",
@@ -498,7 +550,11 @@
       ],
       "url": "https://movekit.com/exercises/deficit-dumbbell-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/deficit-dumbbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/deficit-dumbbell-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/deficit-dumbbell-romanian-deadlift/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "90",
@@ -533,7 +589,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-bulgarian-split-squat",
       "poster": "https://previews.movekit.com/exercises/dumbbell-bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-bulgarian-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-bulgarian-split-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "98",
@@ -566,7 +626,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-feet-elevated-glute-bridge",
       "poster": "https://previews.movekit.com/exercises/dumbbell-feet-elevated-glute-bridge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-feet-elevated-glute-bridge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-feet-elevated-glute-bridge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "124",
@@ -601,7 +665,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-seated-rear-delt-fly",
       "poster": "https://previews.movekit.com/exercises/dumbbell-seated-rear-delt-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-seated-rear-delt-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-seated-rear-delt-fly/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "586",
@@ -639,7 +707,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-step-up-high",
       "poster": "https://previews.movekit.com/exercises/dumbbell-step-up-high/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-step-up-high/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-step-up-high/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "272",
@@ -678,7 +750,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-step-up-low",
       "poster": "https://previews.movekit.com/exercises/dumbbell-step-up-low/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-step-up-low/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-step-up-low/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "477",
@@ -710,7 +786,11 @@
       ],
       "url": "https://movekit.com/exercises/eccentric-calf-lowers",
       "poster": "https://previews.movekit.com/exercises/eccentric-calf-lowers/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/eccentric-calf-lowers/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/eccentric-calf-lowers/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "277",
@@ -748,7 +828,11 @@
       ],
       "url": "https://movekit.com/exercises/front-foot-elevated-split-squat",
       "poster": "https://previews.movekit.com/exercises/front-foot-elevated-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/front-foot-elevated-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/front-foot-elevated-split-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "151",
@@ -784,7 +868,11 @@
       ],
       "url": "https://movekit.com/exercises/incline-push-up",
       "poster": "https://previews.movekit.com/exercises/incline-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/incline-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/incline-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "488",
@@ -821,7 +909,11 @@
       ],
       "url": "https://movekit.com/exercises/incline-push-up-depth-jump",
       "poster": "https://previews.movekit.com/exercises/incline-push-up-depth-jump/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/incline-push-up-depth-jump/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/incline-push-up-depth-jump/video.mp4",
+      "met": 8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "516",
@@ -858,7 +950,11 @@
       ],
       "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
       "poster": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "346",
@@ -891,7 +987,11 @@
       ],
       "url": "https://movekit.com/exercises/seated-calf-raise",
       "poster": "https://previews.movekit.com/exercises/seated-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/seated-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/seated-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "575",
@@ -926,7 +1026,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-barbell-squat",
       "poster": "https://previews.movekit.com/exercises/single-leg-barbell-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-barbell-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-barbell-squat/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "360",
@@ -964,7 +1068,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit",
       "poster": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "363",
@@ -1001,7 +1109,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-step-down",
       "poster": "https://previews.movekit.com/exercises/single-leg-step-down/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-step-down/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-step-down/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "370",
@@ -1031,7 +1143,11 @@
       ],
       "url": "https://movekit.com/exercises/smith-machine-calf-raise",
       "poster": "https://previews.movekit.com/exercises/smith-machine-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/smith-machine-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/smith-machine-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "548",
@@ -1066,7 +1182,11 @@
       ],
       "url": "https://movekit.com/exercises/step-down-to-balance",
       "poster": "https://previews.movekit.com/exercises/step-down-to-balance/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/step-down-to-balance/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/step-down-to-balance/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "693",
@@ -1102,7 +1222,11 @@
       ],
       "url": "https://movekit.com/exercises/step-up",
       "poster": "https://previews.movekit.com/exercises/step-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/step-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/step-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     }
   ]
 }

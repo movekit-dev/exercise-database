@@ -46,7 +46,11 @@
       ],
       "url": "https://movekit.com/exercises/assisted-pistol-squat",
       "poster": "https://previews.movekit.com/exercises/assisted-pistol-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/assisted-pistol-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/assisted-pistol-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "288",
@@ -85,7 +89,11 @@
       ],
       "url": "https://movekit.com/exercises/hiking",
       "poster": "https://previews.movekit.com/exercises/hiking/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hiking/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hiking/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "155",
@@ -120,7 +128,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat",
       "poster": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "494",
@@ -155,7 +167,11 @@
       ],
       "url": "https://movekit.com/exercises/leaning-single-arm-dumbbell-lateral-raise",
       "poster": "https://previews.movekit.com/exercises/leaning-single-arm-dumbbell-lateral-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/leaning-single-arm-dumbbell-lateral-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/leaning-single-arm-dumbbell-lateral-raise/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     }
   ]
 }

@@ -1,0 +1,2875 @@
+{
+  "locale": "fr",
+  "nativeName": "Français",
+  "englishName": "French",
+  "rtl": false,
+  "license": "CC BY 4.0",
+  "source": "https://movekit.com/catalog.json",
+  "coverage": {
+    "exercises": 697,
+    "muscles": 16,
+    "equipment": 29,
+    "movementPatterns": 14,
+    "difficulties": 3
+  },
+  "muscles": {
+    "Adductors": "Adducteurs",
+    "Back": "Dos",
+    "Biceps": "Biceps",
+    "Calves": "Mollets",
+    "Chest": "Pectoraux",
+    "Core": "Sangle abdominale",
+    "Forearms": "Avant-bras",
+    "Glutes": "Fessiers",
+    "Hamstrings": "Ischio-jambiers",
+    "Lower Back": "Lombaires",
+    "Neck": "Cou",
+    "Quadriceps": "Quadriceps",
+    "Shoulders": "Épaules",
+    "Tibialis": "Tibial antérieur",
+    "Trapezius": "Trapèzes",
+    "Triceps": "Triceps"
+  },
+  "equipment": {
+    "Backpack": "Sac à dos",
+    "Band": "Bande élastique",
+    "Barbell": "Barre",
+    "Battle Ropes": "Cordes ondulatoires",
+    "Bench": "Banc",
+    "Bicycle": "Vélo",
+    "Bodyweight": "Poids du corps",
+    "Box": "Caisson",
+    "Cable Machine": "Poulie",
+    "Chair": "Chaise",
+    "Dip Bars": "Barres parallèles",
+    "Dowel": "Bâton",
+    "Dumbbell": "Haltères",
+    "Foam Roller": "Rouleau de massage",
+    "Kettlebell": "Kettlebell",
+    "Landmine": "Support landmine",
+    "Machine": "Machine",
+    "Medicine Ball": "Médecine-ball",
+    "Pole": "Poteau",
+    "Pull-up Bar": "Barre de traction",
+    "Sled": "Traîneau de force",
+    "Slider": "Patins glissants",
+    "Squat Rack": "Rack à squat",
+    "Stability Ball": "Ballon de gymnastique",
+    "Suspension Straps": "Sangles de suspension",
+    "Towel": "Serviette",
+    "Wall": "Mur",
+    "Weight Plate": "Disque de poids",
+    "Wrist Roller": "Rouleau à poignets"
+  },
+  "movementPatterns": {
+    "Cardio": "Cardio",
+    "Carry": "Porté de charge",
+    "Core": "Gainage",
+    "Hinge": "Charnière de hanche",
+    "Hip Abduction": "Abduction de hanche",
+    "Isolation": "Isolation",
+    "Lunge": "Fente",
+    "Mobility": "Mobilité",
+    "Plyometric": "Pliométrie",
+    "Pull": "Tirage",
+    "Push": "Poussée",
+    "Rotation": "Rotation",
+    "Squat": "Squat",
+    "Stretch": "Étirement"
+  },
+  "difficulties": {
+    "beginner": "Débutant",
+    "intermediate": "Intermédiaire",
+    "advanced": "Avancé"
+  },
+  "exercises": {
+    "2-to-1-landing": {
+      "name": "Réception deux jambes sur une jambe",
+      "description": "Exercice pliométrique au poids du corps travaillant l'absorption d'impact et la stabilité unilatérale des quadriceps."
+    },
+    "90-90-hip-switches": {
+      "name": "Rotations de hanches 90/90",
+      "description": "Exercice de mobilité au sol alternant rotations internes et externes des hanches pour les fessiers et adducteurs."
+    },
+    "abdominals-stretch-variation-four": {
+      "name": "Étirement des abdominaux sur ballon",
+      "description": "Étirement d'extension thoracique et abdominale en appui dorsal sur ballon de gymnastique."
+    },
+    "abdominals-stretch-variation-one": {
+      "name": "Étirement des abdominaux (posture du cobra)",
+      "description": "Mouvement de mobilité au poids du corps étirant la paroi abdominale en extension au sol."
+    },
+    "abdominals-stretch-variation-three": {
+      "name": "Étirement latéral des abdominaux debout",
+      "description": "Étirement debout au poids du corps ciblant les obliques et la chaîne latérale du tronc."
+    },
+    "abdominals-stretch-variation-two": {
+      "name": "Étirement des abdominaux debout bras tendus",
+      "description": "Mouvement de mobilité debout ouvrant l'avant du tronc et étirant la sangle abdominale."
+    },
+    "adductor-groin-stretch": {
+      "name": "Étirement des adducteurs et de l'aine",
+      "description": "Étirement statique au poids du corps assouplissant les adducteurs de la hanche et les ischio-jambiers."
+    },
+    "alternating-hammer-curl": {
+      "name": "Curl marteau alterné aux haltères",
+      "description": "Isolation alternée des biceps et des avant-bras aux haltères en prise neutre."
+    },
+    "anti-gravity-press": {
+      "name": "Développé anti-gravité aux haltères",
+      "description": "Poussée d'épaules aux haltères face contre un banc incliné sollicitant deltoïdes, triceps et haut du dos."
+    },
+    "arc-trainer": {
+      "name": "Arc Trainer",
+      "description": "Exercice cardiovasculaire sur machine à trajectoire elliptique arquée sollicitant quadriceps, fessiers et mollets."
+    },
+    "archer-push-up": {
+      "name": "Pompes archer",
+      "description": "Variante avancée de pompes asymétriques au poids du corps ciblant pectoraux, épaules, triceps et gainage."
+    },
+    "arm-circles-front-back": {
+      "name": "Cercles de bras avant et arrière",
+      "description": "Exercice de mobilité articulaire au poids du corps échauffant les épaules dans les deux sens."
+    },
+    "arnold-press": {
+      "name": "Développé Arnold aux haltères",
+      "description": "Développé épaules assis aux haltères avec rotation des poignets sollicitant deltoïdes, triceps et trapèzes."
+    },
+    "assault-bike": {
+      "name": "Assault Bike (vélo à air)",
+      "description": "Exercice cardio haute intensité sur vélo à résistance d'air mobilisant simultanément jambes, épaules et tronc."
+    },
+    "assisted-pistol-squat": {
+      "name": "Pistol squat assisté",
+      "description": "Squat unilatéral assisté avec un poteau d'appui renforçant quadriceps, fessiers, équilibre et gainage."
+    },
+    "b-stance-hip-thrust": {
+      "name": "Hip thrust en appui décalé",
+      "description": "Extension de hanche sur banc au poids du corps en position décalée ciblant principalement les fessiers."
+    },
+    "back-extension": {
+      "name": "Extension lombaire au banc",
+      "description": "Charnière de hanche au poids du corps sur banc dédiée au renforcement des lombaires, fessiers et ischio-jambiers."
+    },
+    "backpack-curls": {
+      "name": "Curl biceps avec sac à dos",
+      "description": "Flexion des coudes avec sac à dos lesté pour isoler les biceps et les avant-bras à domicile."
+    },
+    "backpack-row": {
+      "name": "Rowing avec sac à dos",
+      "description": "Tirage buste penché avec sac à dos lesté renforçant le dos, les biceps et l'arrière des épaules."
+    },
+    "backstroke-swim": {
+      "name": "Nage sur le dos (dos crawlé)",
+      "description": "Activité cardiovasculaire aquatique sollicitant le dos, les épaules, le gainage et les membres inférieurs."
+    },
+    "band-assisted-pull-up": {
+      "name": "Tractions assistées à l'élastique",
+      "description": "Tirage vertical à la barre de traction assisté par bande élastique pour le dos et les biceps."
+    },
+    "band-curl": {
+      "name": "Curl biceps à l'élastique",
+      "description": "Exercice d'isolation des biceps à résistance progressive réalisé avec une bande élastique."
+    },
+    "band-external-rotation": {
+      "name": "Rotation externe d'épaule à l'élastique",
+      "description": "Exercice d'isolation à la bande élastique renforçant la coiffe des rotateurs et les stabilisateurs d'épaule."
+    },
+    "band-glute-bridge": {
+      "name": "Pont fessier avec élastique",
+      "description": "Extension de hanche au sol avec bande élastique activant les fessiers, les ischio-jambiers et le gainage."
+    },
+    "band-good-morning": {
+      "name": "Good morning à l'élastique",
+      "description": "Mouvement de charnière de hanche à la bande élastique ciblant fessiers, ischio-jambiers et lombaires."
+    },
+    "band-high-face-pull": {
+      "name": "Face pull haut à l'élastique",
+      "description": "Tirage vers le visage en point d'ancrage haut à l'élastique ciblant deltoïdes postérieurs et trapèzes."
+    },
+    "band-hip-abduction": {
+      "name": "Abduction de hanche à l'élastique",
+      "description": "Exercice d'abduction debout à la bande élastique en appui sur rack ciblant les fessiers."
+    },
+    "band-internal-rotation-endurance-test": {
+      "name": "Test d'endurance de la coiffe des rotateurs (rotation interne à l'élastique)",
+      "description": "Test rotatif à la bande élastique évaluant l'endurance des rotateurs internes de l'épaule."
+    },
+    "band-kneeling-pulldown": {
+      "name": "Tirage vertical à genoux à l'élastique",
+      "description": "Tirage vertical en position à genoux avec bande élastique sollicitant le grand dorsal et les biceps."
+    },
+    "band-lateral-raise": {
+      "name": "Élévations latérales à l'élastique",
+      "description": "Isolation des faisceaux latéraux des épaules réalisée debout avec une bande élastique."
+    },
+    "band-leg-curl": {
+      "name": "Leg curl à l'élastique sur banc",
+      "description": "Flexion des genoux sur banc avec bande élastique isolant les ischio-jambiers."
+    },
+    "band-overhead-press": {
+      "name": "Développé épaules à l'élastique",
+      "description": "Poussée verticale debout à la bande élastique sollicitant épaules, triceps, trapèzes et sangle abdominale."
+    },
+    "band-pull-through": {
+      "name": "Pull-through à l'élastique",
+      "description": "Extension de hanche en charnière à la bande élastique renforçant fessiers, ischio-jambiers et lombaires."
+    },
+    "band-pullover": {
+      "name": "Pull-over à l'élastique",
+      "description": "Mouvement de tirage bras tendus à la bande élastique ciblant principalement les muscles du dos."
+    },
+    "band-romanian-deadlift": {
+      "name": "Soulevé de terre roumain à l'élastique",
+      "description": "Charnière de hanche debout à la bande élastique renforçant fessiers, ischio-jambiers et gainage."
+    },
+    "band-row": {
+      "name": "Tirage horizontal à l'élastique",
+      "description": "Mouvement de tirage à la bande élastique ciblant l'épaisseur du dos et les biceps."
+    },
+    "band-seated-pulldown": {
+      "name": "Tirage vertical assis à l'élastique",
+      "description": "Tirage vertical en position assise à la bande élastique sollicitant dos, biceps et avant-bras."
+    },
+    "band-shoulder-dislocates": {
+      "name": "Passages d'épaules à l'élastique",
+      "description": "Exercice de mobilité articulaire à la bande élastique améliorant l'amplitude des épaules et l'ouverture thoracique."
+    },
+    "band-shrug": {
+      "name": "Haussements d'épaules à l'élastique",
+      "description": "Isolation des trapèzes supérieurs réalisée debout avec la tension d'une bande élastique."
+    },
+    "band-single-arm-lateral-raise": {
+      "name": "Élévation latérale unilatérale à l'élastique",
+      "description": "Isolation unilatérale du deltoïde latéral effectuée debout avec une bande élastique."
+    },
+    "band-squat": {
+      "name": "Squat à l'élastique",
+      "description": "Squat debout à résistance élastique sollicitant quadriceps, fessiers, ischio-jambiers et sangle abdominale."
+    },
+    "band-straight-arm-pulldown": {
+      "name": "Tirage bras tendus à l'élastique",
+      "description": "Mouvement de tirage bras tendus à la bande élastique ciblant grand dorsal, épaules et triceps."
+    },
+    "band-tricep-kickbacks": {
+      "name": "Kickback triceps à l'élastique",
+      "description": "Exercice d'isolation des triceps buste penché réalisé avec une bande élastique."
+    },
+    "band-wood-chopper": {
+      "name": "Bûcheron à l'élastique",
+      "description": "Mouvement de rotation diagonale du tronc à la bande élastique renforçant la sangle abdominale et les obliques."
+    },
+    "banded-ankle-dorsiflexion-mobilization": {
+      "name": "Mobilisation de dorsiflexion de cheville à l'élastique",
+      "description": "Exercice de mobilité articulaire sur caisson avec bande élastique améliorant l'amplitude de la cheville."
+    },
+    "banded-clamshell": {
+      "name": "Coquillage (clamshell) avec élastique",
+      "description": "Abduction de hanche allongé sur le côté avec bande élastique ciblant les fessiers et stabilisateurs."
+    },
+    "banded-eccentric-tibialis-raise": {
+      "name": "Flexion excentrique du tibial antérieur à l'élastique",
+      "description": "Isolation excentrique du tibial antérieur avec bande élastique pour renforcer la face avant de la jambe."
+    },
+    "banded-monster-walk": {
+      "name": "Marche du monstre avec élastique",
+      "description": "Déplacement actif avec bande élastique autour des jambes activant fessiers, quadriceps et hanches."
+    },
+    "barbell-banded-back-squat": {
+      "name": "Squat arrière à la barre avec élastiques",
+      "description": "Squat à la barre avec bandes élastiques au rack renforçant la force des quadriceps et fessiers."
+    },
+    "barbell-behind-the-back-30-degree-shrug": {
+      "name": "Haussements d'épaules barre derrière le dos à 30 degrés",
+      "description": "Isolation des trapèzes à la barre tenue derrière le dos avec légère inclinaison du buste."
+    },
+    "barbell-bench-press": {
+      "name": "Développé couché à la barre",
+      "description": "Exercice polyarticulaire de poussée horizontale à la barre sur banc ciblant pectoraux, triceps et épaules."
+    },
+    "barbell-bent-over-row": {
+      "name": "Rowing buste penché à la barre",
+      "description": "Tirage horizontal libre à la barre renforçant l'ensemble du dos et les biceps."
+    },
+    "barbell-bent-over-row-overhand": {
+      "name": "Rowing buste penché à la barre en pronation",
+      "description": "Tirage buste penché à la barre en prise pronation sollicitant dos, trapèzes, biceps et gainage."
+    },
+    "barbell-box-squats": {
+      "name": "Box squat à la barre",
+      "description": "Squat à la barre avec contact sur caisson développant quadriceps, fessiers et puissance de démarrage."
+    },
+    "barbell-bulgarian-split-squat": {
+      "name": "Squat bulgare à la barre",
+      "description": "Fente unilatérale avancée pied arrière sur banc avec barre ciblant quadriceps, fessiers et stabilité."
+    },
+    "barbell-clean-and-jerk": {
+      "name": "Épaulé-jeté à la barre",
+      "description": "Mouvement complet d'haltérophilie à la barre combinant tirage explosif et poussée verticale du corps entier."
+    },
+    "barbell-clean-and-press": {
+      "name": "Épaulé-développé à la barre",
+      "description": "Mouvement polyarticulaire complet à la barre enchaînant épaulé explosif et développé militaire."
+    },
+    "barbell-close-grip-bench-press": {
+      "name": "Développé couché prise serrée à la barre",
+      "description": "Variante de développé couché à la barre mettant l'accent sur les triceps et l'intérieur des pectoraux."
+    },
+    "barbell-curl": {
+      "name": "Curl biceps à la barre",
+      "description": "Exercice classique d'isolation debout à la barre droite développant biceps et avant-bras."
+    },
+    "barbell-deadlift": {
+      "name": "Soulevé de terre à la barre",
+      "description": "Mouvement fondamental de charnière de hanche à la barre sollicitant fessiers, ischio-jambiers, lombaires et dos."
+    },
+    "barbell-drag-curl": {
+      "name": "Drag curl à la barre",
+      "description": "Variante de curl à la barre longeant le buste pour intensifier l'isolation des biceps."
+    },
+    "barbell-floor-press": {
+      "name": "Développé au sol à la barre",
+      "description": "Poussée horizontale allongé au sol à la barre ciblant pectoraux, triceps et épaules en amplitude contrôlée."
+    },
+    "barbell-forward-lunges": {
+      "name": "Fentes avant à la barre",
+      "description": "Enchaînement de fentes avant chargées à la barre sollicitant quadriceps, fessiers, ischio-jambiers et équilibre."
+    },
+    "barbell-front-rack-step-up-knee-drive": {
+      "name": "Montée sur caisson barre devant avec montée de genou",
+      "description": "Montée unilatérale sur caisson barre en position front rack développant quadriceps et fessiers."
+    },
+    "barbell-front-raise": {
+      "name": "Élévations frontales à la barre",
+      "description": "Exercice d'isolation debout à la barre ciblant les deltoïdes antérieurs, le haut des pectoraux et trapèzes."
+    },
+    "barbell-glute-bridge": {
+      "name": "Pont fessier à la barre",
+      "description": "Extension de hanche au sol chargée à la barre ciblant prioritairement les fessiers et ischio-jambiers."
+    },
+    "barbell-hack-squat": {
+      "name": "Hack squat à la barre",
+      "description": "Squat libre barre derrière les jambes mettant fortement l'accent sur les quadriceps et les fessiers."
+    },
+    "barbell-high-incline-bench-press": {
+      "name": "Développé fortement incliné à la barre",
+      "description": "Poussée à la barre sur banc fortement incliné ciblant le haut des pectoraux, les épaules et triceps."
+    },
+    "barbell-hip-thrust": {
+      "name": "Hip thrust à la barre",
+      "description": "Extension de hanche dos en appui sur banc chargée à la barre ciblant puissamment les fessiers."
+    },
+    "barbell-incline-bench-press": {
+      "name": "Développé incliné à la barre",
+      "description": "Poussée à la barre sur banc incliné développant le faisceau supérieur des pectoraux, les épaules et triceps."
+    },
+    "barbell-landmine-row": {
+      "name": "Rowing landmine à la barre",
+      "description": "Tirage en appui sur support landmine avec barre sollicitant dos, trapèzes, biceps et gainage."
+    },
+    "barbell-lunge": {
+      "name": "Fente à la barre",
+      "description": "Mouvement unilatéral de fente à la barre sur les épaules travaillant quadriceps, fessiers et stabilité."
+    },
+    "barbell-muscle-snatch": {
+      "name": "Arraché en force à la barre",
+      "description": "Variante d'arraché à la barre en extension complète sollicitant épaules, fessiers, quadriceps et trapèzes."
+    },
+    "barbell-overhead-press": {
+      "name": "Développé militaire à la barre",
+      "description": "Poussée verticale debout à la barre développant la force des épaules et des triceps."
+    },
+    "barbell-power-snatch": {
+      "name": "Arraché puissance à la barre",
+      "description": "Mouvement explosif d'haltérophilie à la barre avec réception haute mobilisant jambes, fessiers et épaules."
+    },
+    "barbell-pullover": {
+      "name": "Pull-over à la barre sur banc",
+      "description": "Mouvement d'amplitude sur banc à la barre ciblant le grand dorsal et la cage thoracique."
+    },
+    "barbell-rack-pull": {
+      "name": "Soulevé de terre partiel sur rack",
+      "description": "Soulevé de terre en départ surélevé sur rack ciblant trapèzes, dos, fessiers et chaîne postérieure."
+    },
+    "barbell-rear-delt-row": {
+      "name": "Rowing arrière d'épaules à la barre",
+      "description": "Tirage buste penché coudes ouverts à la barre ciblant deltoïdes postérieurs, trapèzes et haut du dos."
+    },
+    "barbell-reverse-lunge": {
+      "name": "Fente arrière à la barre",
+      "description": "Fente reculée chargée à la barre renforçant quadriceps, fessiers, ischio-jambiers et contrôle postural."
+    },
+    "barbell-romanian-deadlift": {
+      "name": "Soulevé de terre roumain à la barre",
+      "description": "Charnière de hanche contrôlée à la barre étirant et renforçant les ischio-jambiers, fessiers et lombaires."
+    },
+    "barbell-shrug": {
+      "name": "Haussements d'épaules à la barre",
+      "description": "Exercice d'isolation debout à la barre ciblant le développement des trapèzes supérieurs."
+    },
+    "barbell-skullcrusher": {
+      "name": "Barre au front sur banc",
+      "description": "Extension des coudes allongé sur banc à la barre dédiée à l'isolation des triceps."
+    },
+    "barbell-snatch": {
+      "name": "Arraché olympique à la barre",
+      "description": "Mouvement olympique complet à la barre mobilisant puissance des jambes, hanches, dos et épaules."
+    },
+    "barbell-spinal-jefferson-curl": {
+      "name": "Jefferson curl à la barre",
+      "description": "Flexion vertébrale segmentée et contrôlée à la barre étirant lombaires, ischio-jambiers et chaîne postérieure."
+    },
+    "barbell-split-squat": {
+      "name": "Fente statique à la barre",
+      "description": "Squat en position fendue fixe à la barre ciblant fessiers, quadriceps et ischio-jambiers."
+    },
+    "barbell-squat": {
+      "name": "Squat à la barre",
+      "description": "Exercice fondamental de flexion des jambes à la barre renforçant quadriceps, fessiers et ischio-jambiers."
+    },
+    "barbell-step-up-knee-drive": {
+      "name": "Montée sur caisson à la barre avec montée de genou",
+      "description": "Montée dynamique sur caisson barre sur le dos sollicitant quadriceps et fessiers."
+    },
+    "barbell-stiff-leg-deadlifts": {
+      "name": "Soulevé de terre jambes tendues à la barre",
+      "description": "Charnière de hanche jambes quasi tendues à la barre ciblant fessiers, ischio-jambiers et lombaires."
+    },
+    "barbell-thruster": {
+      "name": "Thruster à la barre",
+      "description": "Mouvement combiné de squat avant et développé vertical à la barre sollicitant jambes, fessiers et épaules."
+    },
+    "barbell-upright-row": {
+      "name": "Tirage menton à la barre",
+      "description": "Tirage vertical debout à la barre sollicitant intensément les épaules et les trapèzes."
+    },
+    "barbell-walking-lunge": {
+      "name": "Fentes marchées à la barre",
+      "description": "Déplacement en fentes alternées avec barre sur les épaules renforçant quadriceps, fessiers et gainage."
+    },
+    "barbell-wrist-curl": {
+      "name": "Flexion des poignets à la barre",
+      "description": "Exercice d'isolation en appui sur banc à la barre ciblant les fléchisseurs des avant-bras."
+    },
+    "battle-ropes": {
+      "name": "Cordes ondulatoires",
+      "description": "Exercice cardio et d'endurance musculaire aux cordes ondulatoires sollicitant épaules, sangle abdominale et bras."
+    },
+    "bayesian-curl": {
+      "name": "Curl bayésien à la poulie",
+      "description": "Isolation des biceps à la poulie basse bras en arrière du buste pour un étirement maximal."
+    },
+    "bear-crawl": {
+      "name": "Marche de l'ours",
+      "description": "Déplacement quadrupédique au poids du corps développant gainage, coordination, épaules et endurance cardiovasculaire."
+    },
+    "behind-the-neck-press": {
+      "name": "Développé nuque à la barre",
+      "description": "Poussée verticale avancée à la barre derrière la nuque ciblant épaules, triceps et trapèzes."
+    },
+    "belt-squat": {
+      "name": "Squat à la ceinture (Belt squat)",
+      "description": "Squat sur machine guidée avec charge à la taille ciblant quadriceps et fessiers sans pression rachidienne."
+    },
+    "bench-dips": {
+      "name": "Dips sur banc",
+      "description": "Poussée au poids du corps mains en appui derrière soi sur un banc isolant les triceps."
+    },
+    "bench-dragon-flag": {
+      "name": "Dragon flag sur banc",
+      "description": "Exercice avancé de gainage dynamique au poids du corps sur banc sollicitant intensément la sangle abdominale."
+    },
+    "bent-knee-soleus-raise": {
+      "name": "Élévation mollets genoux fléchis",
+      "description": "Extension des chevilles genoux fléchis sur caisson au poids du corps ciblant le muscle soléaire."
+    },
+    "bicycle-crunches": {
+      "name": "Crunch vélo",
+      "description": "Exercice abdominal dynamique avec rotation du buste au poids du corps ciblant grands droits et obliques."
+    },
+    "bird-dog": {
+      "name": "Bird dog (chien d'arrêt)",
+      "description": "Exercice de gainage quadrupédique au poids du corps stabilisant sangle abdominale, lombaires et fessiers."
+    },
+    "body-saw": {
+      "name": "Scie corporelle sur patins glissants",
+      "description": "Gainage avancé en planche sur coudes avec glissement avant-arrière renforçant intensément la sangle abdominale."
+    },
+    "bodyweight-alternating-lateral-lunge": {
+      "name": "Fentes latérales alternées au poids du corps",
+      "description": "Fentes de côté alternées au poids du corps sollicitant fessiers, quadriceps et mobilité de hanche."
+    },
+    "bodyweight-alternating-reverse-lunges": {
+      "name": "Fentes arrière alternées au poids du corps",
+      "description": "Enchaînement de fentes arrière au poids du corps renforçant fessiers et quadriceps."
+    },
+    "bodyweight-box-squat": {
+      "name": "Box squat au poids du corps",
+      "description": "Squat au poids du corps avec assise contrôlée sur caisson ciblant fessiers et quadriceps."
+    },
+    "bodyweight-deadlift": {
+      "name": "Soulevé de terre au poids du corps",
+      "description": "Mouvement d'apprentissage de charnière de hanche au poids du corps mobilisant fessiers, ischio-jambiers et lombaires."
+    },
+    "bodyweight-deficit-reverse-lunge": {
+      "name": "Fente arrière en déficit au poids du corps",
+      "description": "Fente arrière depuis un caisson augmentant l'amplitude de travail des fessiers, quadriceps et ischio-jambiers."
+    },
+    "bodyweight-donkey-calf-raise": {
+      "name": "Extensions mollets buste penché au poids du corps",
+      "description": "Élévation sur pointes buste en appui sur banc et pieds sur caisson ciblant les mollets."
+    },
+    "bodyweight-elevated-push-up": {
+      "name": "Pompes pieds surélevés",
+      "description": "Variante de pompes pieds sur caisson augmentant la charge sur les pectoraux et triceps."
+    },
+    "bodyweight-hip-abduction": {
+      "name": "Abduction de hanche au poids du corps",
+      "description": "Mouvement latéral de la jambe au poids du corps ciblant les muscles fessiers."
+    },
+    "bodyweight-knee-push-ups": {
+      "name": "Pompes sur les genoux",
+      "description": "Variante accessible de pompes au poids du corps ciblant les pectoraux et les triceps."
+    },
+    "bodyweight-reverse-lunge": {
+      "name": "Fente arrière au poids du corps",
+      "description": "Fente reculée au poids du corps renforçant fessiers, quadriceps, ischio-jambiers et stabilité."
+    },
+    "bodyweight-russian-twist": {
+      "name": "Rotation russe au poids du corps",
+      "description": "Exercice assis de rotation du buste au poids du corps ciblant les obliques et la sangle abdominale."
+    },
+    "bodyweight-spinal-jefferson-curl": {
+      "name": "Jefferson curl au poids du corps",
+      "description": "Enroulement vertébral progressif debout au poids du corps mobilisant et étirant les lombaires."
+    },
+    "bodyweight-squat": {
+      "name": "Squat au poids du corps",
+      "description": "Flexion fondamentale des jambes sans matériel sollicitant les fessiers et les quadriceps."
+    },
+    "bodyweight-squat-to-stand": {
+      "name": "Squat vers extension debout",
+      "description": "Exercice de mobilité complet au poids du corps enchaînant squat profond et étirement des ischio-jambiers."
+    },
+    "bodyweight-step-up": {
+      "name": "Montée sur caisson au poids du corps",
+      "description": "Montée unilatérale sur caisson au poids du corps renforçant quadriceps, fessiers et équilibre."
+    },
+    "bounds": {
+      "name": "Foulées bondissantes",
+      "description": "Exercice pliométrique d'enchaînement de sauts amples développant puissance des quadriceps, fessiers et mollets."
+    },
+    "box-jump": {
+      "name": "Saut sur caisson (Box jump)",
+      "description": "Saut explosif à deux pieds sur caisson développant la détente des fessiers, quadriceps et ischio-jambiers."
+    },
+    "bradford-press": {
+      "name": "Développé Bradford à la barre",
+      "description": "Développé à la barre alternant passages devant et derrière la tête pour épaules, triceps et trapèzes."
+    },
+    "breaststroke-swim": {
+      "name": "Brasse (natation)",
+      "description": "Nage cardiovasculaire complète sollicitant le dos, les pectoraux, les adducteurs et la sangle abdominale."
+    },
+    "broad-jump": {
+      "name": "Saut en longueur sans élan",
+      "description": "Exercice pliométrique horizontal au poids du corps développant la puissance explosive des jambes et fessiers."
+    },
+    "broomstick-pass-throughs": {
+      "name": "Passages d'épaules au bâton",
+      "description": "Exercice de mobilité articulaire au bâton améliorant l'amplitude des épaules et l'ouverture des pectoraux."
+    },
+    "bulgarian-split-squat": {
+      "name": "Squat bulgare au poids du corps",
+      "description": "Fente unilatérale pied arrière sur banc au poids du corps ciblant fessiers, quadriceps et ischio-jambiers."
+    },
+    "burpee": {
+      "name": "Burpee",
+      "description": "Exercice cardio polyarticulaire au poids du corps enchaînant planche, pompe et saut vertical."
+    },
+    "butterfly-swim": {
+      "name": "Nage papillon",
+      "description": "Nage athlétique exigeante sollicitant intensément le dos, les pectoraux, les épaules et le gainage."
+    },
+    "cable-30-degree-shrug": {
+      "name": "Haussements d'épaules à la poulie à 30 degrés",
+      "description": "Isolation des trapèzes à la poulie avec légère inclinaison du buste pour un angle de tirage optimal."
+    },
+    "cable-bar-curl": {
+      "name": "Curl biceps à la poulie basse à la barre",
+      "description": "Flexion des bras à la poulie basse avec barre droite offrant une tension continue sur les biceps."
+    },
+    "cable-bar-face-pull": {
+      "name": "Face pull à la poulie à la barre",
+      "description": "Tirage vers le visage à la poulie avec barre droite ciblant deltoïdes postérieurs et haut du dos."
+    },
+    "cable-bar-pushdown": {
+      "name": "Extensions triceps à la poulie haute à la barre",
+      "description": "Exercice d'isolation des triceps à la poulie haute avec barre droite en tension constante."
+    },
+    "cable-bar-reverse-grip-curl": {
+      "name": "Curl prise inversée à la poulie à la barre",
+      "description": "Flexion des bras en pronation à la poulie basse ciblant les avant-bras et les biceps."
+    },
+    "cable-bench-chest-fly": {
+      "name": "Écarté couché à la poulie sur banc",
+      "description": "Isolation des pectoraux allongé sur banc entre deux poulies assurant une tension continue."
+    },
+    "cable-bench-press": {
+      "name": "Développé assis à la poulie",
+      "description": "Poussée horizontale à la poulie ciblant les pectoraux et les triceps avec résistance fluide."
+    },
+    "cable-bench-straight-leg-kickback": {
+      "name": "Extension de hanche jambe tendue à la poulie sur banc",
+      "description": "Isolation des fessiers et ischio-jambiers à la poulie basse en appui sur banc."
+    },
+    "cable-chest-press": {
+      "name": "Développé pectoraux debout à la poulie",
+      "description": "Poussée horizontale debout aux poulies sollicitant pectoraux, épaules, triceps et stabilité du tronc."
+    },
+    "cable-chop": {
+      "name": "Bûcheron diagonal à la poulie haute",
+      "description": "Mouvement de rotation diagonale du tronc à la poulie sollicitant les obliques et la sangle abdominale."
+    },
+    "cable-crossover-rear-delt-fly": {
+      "name": "Oiseau croisé à la poulie à hauteur d'épaules",
+      "description": "Isolation des deltoïdes postérieurs et des trapèzes en tirage croisé aux poulies."
+    },
+    "cable-decline-bench-press": {
+      "name": "Développé décliné assis à la poulie",
+      "description": "Poussée inclinée vers le bas assis sur banc à la poulie ciblant le bas des pectoraux et triceps."
+    },
+    "cable-external-rotation": {
+      "name": "Rotation externe d'épaule à la poulie",
+      "description": "Exercice d'isolation à la poulie renforçant les muscles rotateurs externes de l'épaule."
+    },
+    "cable-front-raise": {
+      "name": "Élévations frontales à la poulie",
+      "description": "Isolation des deltoïdes antérieurs à la poulie basse avec tension continue et engagement du gainage."
+    },
+    "cable-high-to-low-fly": {
+      "name": "Écarté poulie haute vers le bas",
+      "description": "Isolation aux poulies hautes en trajectoire descendante ciblant la partie inférieure des pectoraux."
+    },
+    "cable-hip-abduction": {
+      "name": "Abduction de hanche à la poulie",
+      "description": "Abduction latérale debout à la poulie basse ciblant les fessiers et la stabilité du bassin."
+    },
+    "cable-incline-bench-press": {
+      "name": "Développé incliné à la poulie sur banc",
+      "description": "Poussée sur banc incliné aux poulies basses ciblant le haut des pectoraux, épaules et triceps."
+    },
+    "cable-kickback": {
+      "name": "Kickback fessiers à la poulie",
+      "description": "Extension de hanche vers l'arrière à la poulie basse isolant les fessiers et ischio-jambiers."
+    },
+    "cable-low-single-arm-lateral-raise": {
+      "name": "Élévation latérale unilatérale à la poulie basse",
+      "description": "Isolation d'un bras du deltoïde latéral à la poulie basse pour une tension continue."
+    },
+    "cable-low-to-high-fly": {
+      "name": "Écarté poulie basse vers le haut",
+      "description": "Isolation aux poulies basses en trajectoire ascendante ciblant la partie supérieure des pectoraux."
+    },
+    "cable-overhead-press": {
+      "name": "Développé vertical à la poulie",
+      "description": "Poussée verticale à la poulie basse sollicitant les épaules et les triceps sous tension continue."
+    },
+    "cable-overhead-straight-bar-extensions": {
+      "name": "Extensions triceps au-dessus de la tête à la poulie à la barre",
+      "description": "Isolation des triceps à la poulie avec barre droite en position d'étirement au-dessus de la tête."
+    },
+    "cable-overhead-tricep-press": {
+      "name": "Extension triceps au-dessus de la tête à la poulie",
+      "description": "Mouvement d'isolation à la poulie ciblant la longue portion des triceps."
+    },
+    "cable-pallof-press": {
+      "name": "Presse Pallof à la poulie",
+      "description": "Exercice anti-rotation debout à la poulie renforçant en profondeur la sangle abdominale et la stabilité."
+    },
+    "cable-pec-fly": {
+      "name": "Écarté debout à la poulie vis-à-vis",
+      "description": "Isolation des pectoraux debout entre deux poulies assurant une contraction constante."
+    },
+    "cable-pull-through": {
+      "name": "Pull-through à la poulie basse",
+      "description": "Charnière de hanche à la poulie basse ciblant fessiers, ischio-jambiers et lombaires sans charge axiale."
+    },
+    "cable-rope-hammer-curl": {
+      "name": "Curl marteau à la corde à la poulie basse",
+      "description": "Isolation des biceps et avant-bras en prise neutre avec corde à la poulie basse."
+    },
+    "cable-rope-kneeling-face-pull": {
+      "name": "Face pull à genoux à la corde",
+      "description": "Tirage vers le visage à genoux à la poulie avec corde ciblant deltoïdes postérieurs et trapèzes."
+    },
+    "cable-rope-overhead-tricep-extension": {
+      "name": "Extensions triceps au-dessus de la tête à la corde",
+      "description": "Isolation des triceps à la poulie avec corde en étirement complet au-dessus de la tête."
+    },
+    "cable-rope-pullover": {
+      "name": "Pull-over à la corde à la poulie haute",
+      "description": "Tirage bras tendus à la poulie haute avec corde ciblant le grand dorsal et le gainage."
+    },
+    "cable-rope-pushdown": {
+      "name": "Extensions triceps à la poulie haute à la corde",
+      "description": "Isolation classique des triceps à la poulie haute avec corde pour une contraction complète."
+    },
+    "cable-rope-upright-row": {
+      "name": "Tirage menton à la corde à la poulie basse",
+      "description": "Tirage vertical debout à la poulie basse avec corde sollicitant épaules, trapèzes et biceps."
+    },
+    "cable-row-bar-standing-row": {
+      "name": "Tirage horizontal debout à la poulie à la barre",
+      "description": "Tirage debout à la poulie avec barre droite renforçant les muscles du dos et les biceps."
+    },
+    "cable-seated-rope-face-pull": {
+      "name": "Face pull assis à la corde",
+      "description": "Tirage vers le visage en position assise à la poulie avec corde ciblant deltoïdes postérieurs et trapèzes."
+    },
+    "cable-seated-single-arm-row": {
+      "name": "Tirage horizontal assis unilatéral à la poulie",
+      "description": "Tirage assis d'un bras à la poulie sollicitant dos, trapèzes, biceps et arrière des épaules."
+    },
+    "cable-side-bend": {
+      "name": "Flexion latérale du buste à la poulie",
+      "description": "Exercice de gainage latéral debout à la poulie basse ciblant les obliques."
+    },
+    "cable-single-arm-high-row-bench-supported": {
+      "name": "Tirage haut unilatéral à la poulie avec appui sur banc",
+      "description": "Tirage unilatéral assis poitrine appuyée sur banc à la poulie ciblant le dos et les trapèzes."
+    },
+    "cable-single-arm-neutral-grip-row": {
+      "name": "Tirage unilatéral prise neutre à la poulie",
+      "description": "Tirage d'un bras à la poulie en prise neutre sollicitant le grand dorsal et les biceps."
+    },
+    "cable-single-arm-rear-delt-row": {
+      "name": "Tirage unilatéral arrière d'épaule à la poulie",
+      "description": "Tirage d'un bras coude ouvert à la poulie ciblant deltoïde postérieur, trapèzes et haut du dos."
+    },
+    "cable-single-arm-rope-pushdown": {
+      "name": "Extension triceps unilatérale à la corde à la poulie haute",
+      "description": "Isolation d'un bras des triceps à la poulie haute avec corde pour corriger les déséquilibres."
+    },
+    "cable-single-arm-underhand-grip-row": {
+      "name": "Tirage unilatéral en supination à la poulie",
+      "description": "Tirage unilatéral paume vers le haut à la poulie ciblant le grand dorsal et les biceps."
+    },
+    "cable-single-leg-laying-leg-curl": {
+      "name": "Leg curl allongé unilatéral à la machine",
+      "description": "Flexion unilatérale du genou allongé sur machine dédiée à l'isolation des ischio-jambiers."
+    },
+    "cable-standing-low-to-high-wood-chopper": {
+      "name": "Bûcheron debout poulie basse vers le haut",
+      "description": "Rotation ascendante du tronc debout à la poulie basse renforçant les obliques et la sangle abdominale."
+    },
+    "cable-standing-single-arm-chest-press": {
+      "name": "Développé pectoraux debout unilatéral à la poulie",
+      "description": "Poussée horizontale d'un bras debout à la poulie sollicitant pectoraux, épaules, triceps et stabilité."
+    },
+    "cable-supinating-row": {
+      "name": "Tirage à la poulie avec supination",
+      "description": "Tirage à la poulie intégrant une rotation des poignets pour solliciter dos, épaules et biceps."
+    },
+    "cable-tricep-kickback": {
+      "name": "Kickback triceps à la poulie",
+      "description": "Extension du coude buste penché à la poulie basse offrant une isolation continue des triceps."
+    },
+    "cable-upright-row": {
+      "name": "Tirage menton à la poulie basse",
+      "description": "Tirage vertical debout à la poulie basse ciblant épaules, trapèzes et biceps."
+    },
+    "cable-wood-chopper": {
+      "name": "Bûcheron à la poulie",
+      "description": "Mouvement de rotation horizontale du tronc à la poulie renforçant les obliques et la sangle abdominale."
+    },
+    "cable-wrist-curl": {
+      "name": "Flexion des poignets à la poulie",
+      "description": "Exercice d'isolation à la poulie basse renforçant les muscles fléchisseurs des avant-bras."
+    },
+    "calf-raise-seated": {
+      "name": "Extensions mollets assis à la machine",
+      "description": "Isolation des mollets et du soléaire en position assise sur machine dédiée."
+    },
+    "captains-chair-knee-raise": {
+      "name": "Relevé de genoux à la chaise romaine",
+      "description": "Exercice abdominal en suspension sur barres parallèles ciblant la partie basse de la sangle abdominale."
+    },
+    "cat-camel": {
+      "name": "Dos rond et dos creux (chat-chameau)",
+      "description": "Mouvement doux de mobilité vertébrale à quatre pattes assouplissant lombaires et tronc."
+    },
+    "chest-supported-dumbbell-row": {
+      "name": "Rowing aux haltères buste en appui sur banc",
+      "description": "Tirage poitrine appuyée sur banc incliné aux haltères ciblant dos, trapèzes et biceps sans tension lombaire."
+    },
+    "chest-supported-t-bar-row": {
+      "name": "Rowing barre en T avec appui thoracique",
+      "description": "Tirage guidé sur machine avec appui poitrine renforçant l'épaisseur du dos, trapèzes et biceps."
+    },
+    "chin-ups": {
+      "name": "Tractions en supination",
+      "description": "Tirage vertical à la barre fixe paumes vers soi sollicitant fortement le dos et les biceps."
+    },
+    "close-grip-barbell-curl": {
+      "name": "Curl à la barre prise serrée",
+      "description": "Flexion des coudes à la barre en prise étroite isolant principalement la longue portion des biceps."
+    },
+    "close-grip-incline-push-up": {
+      "name": "Pompes inclinées prise serrée",
+      "description": "Pompes mains rapprochées en appui sur banc ciblant pectoraux, triceps et épaules."
+    },
+    "controlled-forearm-pronation-supination": {
+      "name": "Pronation et supination contrôlées de l'avant-bras",
+      "description": "Rotation contrôlée du poignet avec haltère dédiée à l'isolation et au renforcement des avant-bras."
+    },
+    "copenhagen-plank": {
+      "name": "Planche de Copenhague",
+      "description": "Gainage latéral avancé avec jambe supérieure sur banc renforçant intensément les adducteurs et obliques."
+    },
+    "cossack-squat": {
+      "name": "Squat cosaque",
+      "description": "Squat latéral profond au poids du corps développant quadriceps, adducteurs et mobilité des hanches."
+    },
+    "cross-body-cable-tricep-extension": {
+      "name": "Extension triceps croisée à la poulie",
+      "description": "Isolation des triceps à la poulie haute en trajectoire diagonale devant le buste."
+    },
+    "cross-body-hammer-curl": {
+      "name": "Curl marteau croisé aux haltères",
+      "description": "Flexion en prise neutre traversant le buste aux haltères ciblant brachial, biceps et avant-bras."
+    },
+    "crunches": {
+      "name": "Crunch abdominal",
+      "description": "Exercice classique de flexion du tronc au sol ciblant la sangle abdominale."
+    },
+    "cuban-press": {
+      "name": "Développé cubain aux haltères",
+      "description": "Mouvement combiné de tirage, rotation externe et développé aux haltères renforçant épaules et coiffe des rotateurs."
+    },
+    "cycling-cooldown": {
+      "name": "Retour au calme à vélo",
+      "description": "Pédalage léger à faible intensité favorisant la récupération active des jambes et du système cardiovasculaire."
+    },
+    "cycling-intervals": {
+      "name": "Fractionné à vélo",
+      "description": "Entraînement cardiovasculaire alternant efforts intenses et récupération sur vélo sollicitant quadriceps et fessiers."
+    },
+    "cycling-sprint": {
+      "name": "Sprint à vélo",
+      "description": "Effort maximal de courte durée sur vélo développant puissance anaérobie, quadriceps et fessiers."
+    },
+    "cycling-warmup": {
+      "name": "Échauffement à vélo",
+      "description": "Pédalage progressif à intensité modérée préparant jambes, articulations et cardio à l'effort."
+    },
+    "dead-bug": {
+      "name": "Dead bug",
+      "description": "Exercice de gainage anti-extension sur le dos renforçant la stabilité profonde de la sangle abdominale."
+    },
+    "dead-bug-weighted": {
+      "name": "Dead bug lesté aux haltères",
+      "description": "Variante chargée du dead bug avec haltères intensifiant la résistance de la sangle abdominale."
+    },
+    "dead-hang": {
+      "name": "Suspension passive à la barre",
+      "description": "Maintien suspendu à la barre de traction renforçant la prise des avant-bras tout en décompressant dos et épaules."
+    },
+    "decline-barbell-bench-press": {
+      "name": "Développé décliné à la barre",
+      "description": "Poussée horizontale à la barre sur banc décliné ciblant la portion inférieure des pectoraux et triceps."
+    },
+    "decline-crunch": {
+      "name": "Crunch sur banc décliné",
+      "description": "Flexion du tronc sur banc incliné vers le bas augmentant la difficulté pour la sangle abdominale."
+    },
+    "decline-machine-chest-press": {
+      "name": "Développé décliné à la machine",
+      "description": "Poussée guidée vers le bas sur machine dédiée au faisceau inférieur des pectoraux et aux triceps."
+    },
+    "decline-push-up": {
+      "name": "Pompes déclinées",
+      "description": "Pompes pieds surélevés sur caisson mettant davantage l'accent sur le haut des pectoraux et épaules."
+    },
+    "decline-sit-up": {
+      "name": "Sit-up sur banc décliné",
+      "description": "Relevé complet du buste sur banc décliné sollicitant intensément la sangle abdominale et les fléchisseurs."
+    },
+    "deficit-barbell-romanian-deadlift": {
+      "name": "Soulevé de terre roumain en déficit à la barre",
+      "description": "Soulevé de terre roumain pieds surélevés sur disques augmentant l'étirement des ischio-jambiers et fessiers."
+    },
+    "deficit-deadlift": {
+      "name": "Soulevé de terre en déficit à la barre",
+      "description": "Soulevé de terre avancé debout sur caisson prolongeant l'amplitude pour fessiers, ischio-jambiers et quadriceps."
+    },
+    "deficit-dumbbell-romanian-deadlift": {
+      "name": "Soulevé de terre roumain en déficit aux haltères",
+      "description": "Charnière de hanche aux haltères debout sur caisson intensifiant le travail des ischio-jambiers et fessiers."
+    },
+    "devil-press": {
+      "name": "Devil press aux haltères",
+      "description": "Enchaînement explosif de burpee et arraché aux haltères sollicitant épaules, pectoraux, fessiers et cardio."
+    },
+    "diamond-push-ups": {
+      "name": "Pompes prise serrée",
+      "description": "Variante de pompes mains rapprochées au sol ciblant prioritairement les triceps et le centre des pectoraux."
+    },
+    "dip-bar-knee-raise": {
+      "name": "Relevé de genoux aux barres parallèles",
+      "description": "Flexion des genoux en appui sur barres parallèles ciblant la sangle abdominale et la stabilité des épaules."
+    },
+    "double-kettlebell-clean-and-press": {
+      "name": "Épaulé-développé double kettlebell",
+      "description": "Mouvement complet à deux kettlebells enchaînant épaulé de hanche et poussée verticale d'épaules."
+    },
+    "dumbbell-alternating-forward-lunge": {
+      "name": "Fentes avant alternées aux haltères",
+      "description": "Enchaînement alterné de fentes avant avec haltères renforçant fessiers et quadriceps."
+    },
+    "dumbbell-back-extension": {
+      "name": "Extension lombaire lestée à l'haltère",
+      "description": "Charnière de hanche sur banc à lombaires avec haltère renforçant lombaires, fessiers et ischio-jambiers."
+    },
+    "dumbbell-bench-press": {
+      "name": "Développé couché aux haltères",
+      "description": "Poussée horizontale libre aux haltères sur banc plat développant pectoraux, triceps et stabilité d'épaule."
+    },
+    "dumbbell-bulgarian-split-squat": {
+      "name": "Squat bulgare aux haltères",
+      "description": "Squat unilatéral pied arrière surélevé sur caisson avec haltères ciblant fessiers et quadriceps."
+    },
+    "dumbbell-chest-fly": {
+      "name": "Écarté couché aux haltères",
+      "description": "Exercice d'isolation allongé sur banc plat aux haltères étirant et contractant les pectoraux."
+    },
+    "dumbbell-close-grip-push-up": {
+      "name": "Pompes prise serrée sur haltère",
+      "description": "Pompes mains serrées en appui sur un haltère ciblant pectoraux, triceps et stabilité."
+    },
+    "dumbbell-concentration-curl": {
+      "name": "Curl concentré à l'haltère",
+      "description": "Flexion unilatérale assise coude calé contre la cuisse pour une isolation stricte du biceps."
+    },
+    "dumbbell-cossack-squat": {
+      "name": "Squat cosaque lesté à l'haltère",
+      "description": "Squat latéral profond chargé à l'haltère renforçant quadriceps, adducteurs et mobilité de hanche."
+    },
+    "dumbbell-cross-body-romanian-deadlift": {
+      "name": "Soulevé de terre roumain croisé à l'haltère",
+      "description": "Charnière de hanche unilatérale avec trajectoire croisée à l'haltère ciblant fessiers, ischio-jambiers et gainage."
+    },
+    "dumbbell-curl": {
+      "name": "Curl biceps aux haltères",
+      "description": "Exercice fondamental d'isolation debout aux haltères développant les biceps et avant-bras."
+    },
+    "dumbbell-deadlift": {
+      "name": "Soulevé de terre aux haltères",
+      "description": "Charnière de hanche libre aux haltères renforçant ischio-jambiers, fessiers, lombaires et prise."
+    },
+    "dumbbell-decline-bench-press": {
+      "name": "Développé décliné aux haltères",
+      "description": "Poussée aux haltères sur banc décliné ciblant le bas des pectoraux, les triceps et épaules."
+    },
+    "dumbbell-decline-chest-fly": {
+      "name": "Écarté décliné aux haltères",
+      "description": "Isolation des pectoraux inférieurs aux haltères réalisée allongé sur banc décliné."
+    },
+    "dumbbell-decline-crunch-behind-head": {
+      "name": "Crunch décliné haltère derrière la tête",
+      "description": "Flexion abdominale chargée sur banc décliné avec haltère intensifiant le travail du grand droit."
+    },
+    "dumbbell-decline-skullcrusher": {
+      "name": "Extensions triceps déclinées aux haltères",
+      "description": "Isolation des triceps allongé sur banc décliné aux haltères offrant un étirement accentué."
+    },
+    "dumbbell-farmer-carry": {
+      "name": "Marche du fermier aux haltères",
+      "description": "Porté de charge debout en marchant avec deux haltères renforçant avant-bras, trapèzes et gainage."
+    },
+    "dumbbell-feet-elevated-glute-bridge": {
+      "name": "Pont fessier pieds surélevés à l'haltère",
+      "description": "Extension de hanche chargée à l'haltère avec pieds sur caisson amplifiant le recrutement des fessiers."
+    },
+    "dumbbell-figure-four-heels-elevated-hip-thrust": {
+      "name": "Hip thrust talons surélevés en quatre à l'haltère",
+      "description": "Hip thrust unilatéral jambe croisée en quatre avec talon surélevé ciblant intensément les fessiers."
+    },
+    "dumbbell-front-raise": {
+      "name": "Élévations frontales aux haltères",
+      "description": "Exercice d'isolation debout aux haltères sollicitant directement la portion antérieure des épaules."
+    },
+    "dumbbell-front-squat": {
+      "name": "Squat avant aux haltères",
+      "description": "Squat libre haltères posés sur les épaules sollicitant quadriceps, fessiers et gainage thoracique."
+    },
+    "dumbbell-front-squat-tempo": {
+      "name": "Squat avant aux haltères en tempo contrôlé",
+      "description": "Variante lente et maîtrisée du squat avant aux haltères intensifiant la tension sur quadriceps et fessiers."
+    },
+    "dumbbell-goblet-alternating-curtsy-lunge": {
+      "name": "Fentes révérence alternées en gobelet",
+      "description": "Fentes arrière croisées alternées haltère contre la poitrine ciblant fessiers et quadriceps."
+    },
+    "dumbbell-goblet-bulgarian-split-squat": {
+      "name": "Squat bulgare en gobelet à l'haltère",
+      "description": "Fente unilatérale pied arrière sur banc avec haltère en gobelet ciblant fessiers et quadriceps."
+    },
+    "dumbbell-goblet-forward-lunge": {
+      "name": "Fente avant en gobelet à l'haltère",
+      "description": "Fente avant réalisée avec un haltère contre la poitrine renforçant fessiers et quadriceps."
+    },
+    "dumbbell-goblet-reverse-lunge": {
+      "name": "Fente arrière en gobelet à l'haltère",
+      "description": "Fente reculée haltère devant la poitrine sollicitant fessiers, quadriceps et maintien du tronc."
+    },
+    "dumbbell-goblet-split-squat": {
+      "name": "Fente statique en gobelet à l'haltère",
+      "description": "Squat en position fendue fixe haltère contre la poitrine ciblant fessiers, quadriceps et ischio-jambiers."
+    },
+    "dumbbell-goblet-squat": {
+      "name": "Squat gobelet à l'haltère",
+      "description": "Squat vertical haltère tenu contre la poitrine développant quadriceps, fessiers et posture."
+    },
+    "dumbbell-good-morning": {
+      "name": "Good morning à l'haltère",
+      "description": "Charnière de hanche debout chargée à l'haltère renforçant ischio-jambiers, fessiers et lombaires."
+    },
+    "dumbbell-halo": {
+      "name": "Halo à l'haltère",
+      "description": "Rotation circulaire d'un haltère autour de la tête mobilisant épaules, trapèzes et stabilité du tronc."
+    },
+    "dumbbell-hammer-curl": {
+      "name": "Curl marteau aux haltères",
+      "description": "Flexion des coudes en prise neutre aux haltères développant biceps, brachial et avant-bras."
+    },
+    "dumbbell-hammer-preacher-curl": {
+      "name": "Curl marteau au pupitre aux haltères",
+      "description": "Isolation stricte des biceps et avant-bras en prise neutre sur banc pupitre aux haltères."
+    },
+    "dumbbell-heels-elevated-hip-thrust": {
+      "name": "Hip thrust pieds surélevés à l'haltère",
+      "description": "Extension de hanche sur banc chargée à l'haltère avec pieds surélevés sollicitant fessiers et ischio-jambiers."
+    },
+    "dumbbell-incline-bench-press": {
+      "name": "Développé incliné aux haltères",
+      "description": "Poussée sur banc incliné aux haltères ciblant le haut des pectoraux, les épaules et triceps."
+    },
+    "dumbbell-incline-chest-fly": {
+      "name": "Écarté incliné aux haltères",
+      "description": "Exercice d'isolation sur banc incliné aux haltères étirant et travaillant la portion supérieure des pectoraux."
+    },
+    "dumbbell-incline-curl": {
+      "name": "Curl incliné aux haltères",
+      "description": "Isolation des biceps assis sur banc incliné plaçant la longue portion en étirement accentué."
+    },
+    "dumbbell-incline-front-raise": {
+      "name": "Élévations frontales sur banc incliné aux haltères",
+      "description": "Isolation stricte des deltoïdes antérieurs aux haltères dos calé contre un banc incliné."
+    },
+    "dumbbell-incline-hammer-curl": {
+      "name": "Curl marteau incliné aux haltères",
+      "description": "Flexion en prise neutre sur banc incliné aux haltères ciblant biceps et brachial sans élan."
+    },
+    "dumbbell-incline-row": {
+      "name": "Rowing incliné aux haltères",
+      "description": "Tirage buste appuyé sur banc incliné aux haltères renforçant dos, trapèzes, épaules et biceps."
+    },
+    "dumbbell-lateral-lunge": {
+      "name": "Fente latérale aux haltères",
+      "description": "Fente de côté chargée aux haltères sollicitant quadriceps, adducteurs, fessiers et mobilité de hanche."
+    },
+    "dumbbell-lateral-raise": {
+      "name": "Élévations latérales aux haltères",
+      "description": "Exercice d'isolation debout aux haltères ciblant la largeur et le faisceau latéral des épaules."
+    },
+    "dumbbell-laying-reverse-fly": {
+      "name": "Rowing arrière d'épaule aux haltères sur banc",
+      "description": "Tirage coudes ouverts poitrine en appui sur banc incliné ciblant deltoïdes postérieurs et haut du dos."
+    },
+    "dumbbell-leg-curl": {
+      "name": "Leg curl allongé à l'haltère",
+      "description": "Flexion des genoux allongé sur le ventre sur banc avec un haltère entre les pieds pour les ischio-jambiers."
+    },
+    "dumbbell-lying-single-arm-rear-lateral-raise": {
+      "name": "Oiseau unilatéral allongé sur le côté à l'haltère",
+      "description": "Isolation d'un bras du deltoïde postérieur et des trapèzes allongé de profil sur banc."
+    },
+    "dumbbell-neutral-grip-bent-over-row": {
+      "name": "Rowing buste penché aux haltères prise neutre",
+      "description": "Tirage bilatéral paumes face à face aux haltères renforçant dos, trapèzes et biceps."
+    },
+    "dumbbell-neutral-high-incline-bench-press": {
+      "name": "Développé fortement incliné prise neutre aux haltères",
+      "description": "Poussée paumes face à face sur banc fortement incliné sollicitant haut des pectoraux, épaules et triceps."
+    },
+    "dumbbell-overhead-squat": {
+      "name": "Squat bras tendus aux haltères",
+      "description": "Squat avancé haltères maintenus au-dessus de la tête exigeant force des jambes, mobilité et gainage."
+    },
+    "dumbbell-preacher-curl": {
+      "name": "Curl au pupitre aux haltères",
+      "description": "Isolation stricte des biceps et avant-bras bras appuyés sur un banc pupitre aux haltères."
+    },
+    "dumbbell-pullover": {
+      "name": "Pull-over à l'haltère sur banc",
+      "description": "Mouvement d'ouverture thoracique allongé sur banc avec un haltère ciblant grand dorsal et pectoraux."
+    },
+    "dumbbell-push-press": {
+      "name": "Développé poussé aux haltères",
+      "description": "Poussée verticale dynamique aux haltères aidée par une impulsion des jambes pour épaules et triceps."
+    },
+    "dumbbell-rear-delt-fly": {
+      "name": "Oiseau buste penché aux haltères",
+      "description": "Isolation buste penché aux haltères ciblant l'arrière des épaules et les trapèzes moyens."
+    },
+    "dumbbell-reverse-lunge": {
+      "name": "Fente arrière aux haltères",
+      "description": "Fente reculée chargée aux haltères développant quadriceps, fessiers, ischio-jambiers et équilibre."
+    },
+    "dumbbell-row-bilateral": {
+      "name": "Rowing bilatéral buste penché aux haltères",
+      "description": "Tirage simultané des deux bras buste penché aux haltères renforçant trapèzes, dos et biceps."
+    },
+    "dumbbell-row-unilateral": {
+      "name": "Rowing unilatéral à l'haltère sur banc",
+      "description": "Tirage d'un bras en appui sur banc à l'haltère développant dos, trapèzes et biceps."
+    },
+    "dumbbell-russian-twist": {
+      "name": "Rotation russe à l'haltère",
+      "description": "Rotation assise du buste chargée à l'haltère renforçant les obliques et la sangle abdominale."
+    },
+    "dumbbell-seated-full-lateral-raise": {
+      "name": "Élévations latérales complètes assis aux haltères",
+      "description": "Élévation assise en grande amplitude aux haltères sollicitant les deltoïdes latéraux et trapèzes."
+    },
+    "dumbbell-seated-lateral-raises": {
+      "name": "Élévations latérales assis aux haltères",
+      "description": "Isolation stricte des épaules réalisée assis sur banc aux haltères afin de limiter l'élan."
+    },
+    "dumbbell-seated-overhead-press": {
+      "name": "Développé épaules assis aux haltères",
+      "description": "Poussée verticale assise sur banc aux haltères développant les deltoïdes et les triceps."
+    },
+    "dumbbell-seated-overhead-tricep-extension": {
+      "name": "Extension triceps au-dessus de la tête assis à l'haltère",
+      "description": "Isolation assise sur banc à l'haltère étirant et renforçant la longue portion des triceps."
+    },
+    "dumbbell-seated-rear-delt-fly": {
+      "name": "Oiseau assis aux haltères",
+      "description": "Isolation buste incliné en position assise aux haltères ciblant deltoïdes postérieurs et trapèzes."
+    },
+    "dumbbell-seated-shrug": {
+      "name": "Haussements d'épaules assis aux haltères",
+      "description": "Isolation assise sur banc aux haltères ciblant directement les trapèzes supérieurs."
+    },
+    "dumbbell-shrug": {
+      "name": "Haussements d'épaules aux haltères",
+      "description": "Élévation verticale des épaules debout avec haltères renforçant les trapèzes supérieurs."
+    },
+    "dumbbell-side-bend": {
+      "name": "Flexion latérale du buste à l'haltère",
+      "description": "Inclinaison latérale debout chargée d'un côté à l'haltère ciblant les obliques."
+    },
+    "dumbbell-side-plank": {
+      "name": "Planche latérale avec haltère",
+      "description": "Gainage latéral au sol combiné à une charge à l'haltère renforçant obliques, épaules et stabilité."
+    },
+    "dumbbell-single-arm-chest-press": {
+      "name": "Développé couché unilatéral à l'haltère",
+      "description": "Poussée horizontale d'un seul bras sur banc à l'haltère sollicitant pectoraux, triceps et gainage anti-rotation."
+    },
+    "dumbbell-single-arm-clean-and-press": {
+      "name": "Épaulé-développé unilatéral à l'haltère",
+      "description": "Mouvement explosif d'un bras à l'haltère combinant épaulé de hanche et poussée verticale."
+    },
+    "dumbbell-single-arm-incline-bench-preacher-curl": {
+      "name": "Curl pupitre unilatéral sur dossier incliné à l'haltère",
+      "description": "Isolation unilatérale du biceps bras calé contre le dossier d'un banc incliné."
+    },
+    "dumbbell-single-arm-neutral-overhead-press": {
+      "name": "Développé épaules unilatéral prise neutre à l'haltère",
+      "description": "Poussée verticale d'un bras paume en dedans sollicitant épaules, triceps et stabilité du tronc."
+    },
+    "dumbbell-single-arm-row": {
+      "name": "Rowing à un bras à l'haltère",
+      "description": "Tirage unilatéral classique en appui sur banc à l'haltère ciblant le grand dorsal et les biceps."
+    },
+    "dumbbell-single-arm-upright-row": {
+      "name": "Tirage menton unilatéral à l'haltère",
+      "description": "Tirage vertical debout d'un seul bras à l'haltère ciblant épaules, trapèzes et biceps."
+    },
+    "dumbbell-single-leg-calf-raise": {
+      "name": "Extension mollet unilatérale à l'haltère",
+      "description": "Élévation sur pointe sur une jambe avec haltère et appui sur disque ciblant le mollet."
+    },
+    "dumbbell-single-leg-hip-thrust": {
+      "name": "Hip thrust unilatéral à l'haltère",
+      "description": "Extension de hanche sur une jambe dos sur banc avec haltère isolant intensément le fessier."
+    },
+    "dumbbell-situp": {
+      "name": "Sit-up lesté à l'haltère",
+      "description": "Relevé complet du buste au sol chargé à l'haltère renforçant la sangle abdominale."
+    },
+    "dumbbell-skullcrusher": {
+      "name": "Extensions triceps couché aux haltères",
+      "description": "Flexion-extension des coudes allongé sur banc plat aux haltères dédiée à l'isolation des triceps."
+    },
+    "dumbbell-spinal-jefferson-curl": {
+      "name": "Jefferson curl à l'haltère",
+      "description": "Enroulement vertébral contrôlé avec haltère étirant et renforçant les lombaires en amplitude complète."
+    },
+    "dumbbell-squat": {
+      "name": "Squat aux haltères",
+      "description": "Squat debout avec haltères le long du corps sollicitant quadriceps, fessiers et ischio-jambiers."
+    },
+    "dumbbell-standing-single-arm-curl": {
+      "name": "Curl biceps debout unilatéral à l'haltère",
+      "description": "Isolation d'un bras debout à l'haltère développant force et symétrie du biceps."
+    },
+    "dumbbell-standing-single-arm-hammer-curl": {
+      "name": "Curl marteau debout unilatéral à l'haltère",
+      "description": "Flexion unilatérale en prise neutre debout à l'haltère ciblant biceps et avant-bras."
+    },
+    "dumbbell-step-up-high": {
+      "name": "Montée sur caisson haut aux haltères",
+      "description": "Montée unilatérale sur caisson élevé avec haltères sollicitant fortement quadriceps et fessiers."
+    },
+    "dumbbell-step-up-low": {
+      "name": "Montée sur caisson bas aux haltères",
+      "description": "Montée contrôlée sur caisson bas aux haltères renforçant quadriceps, fessiers et équilibre."
+    },
+    "dumbbell-stiff-leg-deadlift": {
+      "name": "Soulevé de terre jambes tendues aux haltères",
+      "description": "Charnière de hanche jambes quasi tendues aux haltères ciblant ischio-jambiers, fessiers et lombaires."
+    },
+    "dumbbell-suitcase-carry": {
+      "name": "Marche de la valise à l'haltère",
+      "description": "Porté unilatéral en marchant avec un haltère sollicitant obliques, gainage, avant-bras et trapèzes."
+    },
+    "dumbbell-sumo-squat": {
+      "name": "Squat sumo à l'haltère",
+      "description": "Squat pieds largement écartés avec haltère au centre ciblant fessiers, quadriceps et adducteurs."
+    },
+    "dumbbell-superman": {
+      "name": "Superman avec haltères",
+      "description": "Extension dorsale chargée aux haltères renforçant lombaires, fessiers et chaîne postérieure."
+    },
+    "dumbbell-thruster": {
+      "name": "Thruster aux haltères",
+      "description": "Enchaînement fluide de squat avant et développé épaules aux haltères mobilisant jambes, fessiers et épaules."
+    },
+    "dumbbell-tibialis-raise": {
+      "name": "Flexion du tibial antérieur à l'haltère",
+      "description": "Dorsiflexion de cheville sur banc chargée à l'haltère isolant le muscle tibial antérieur."
+    },
+    "dumbbell-tricep-kickback": {
+      "name": "Kickback triceps à l'haltère",
+      "description": "Extension du bras vers l'arrière buste penché à l'haltère dédiée à l'isolation des triceps."
+    },
+    "dumbbell-turkish-get-up": {
+      "name": "Relevé turc à l'haltère",
+      "description": "Transition complète du sol à la position debout haltère bras tendu sollicitant épaules, gainage et mobilité."
+    },
+    "dumbbell-upright-row": {
+      "name": "Tirage menton aux haltères",
+      "description": "Tirage vertical debout aux haltères ciblant les deltoïdes et les trapèzes."
+    },
+    "dumbbell-walking-lunges": {
+      "name": "Fentes marchées aux haltères",
+      "description": "Déplacement en fentes alternées avec haltères développant quadriceps, fessiers, stabilité et endurance."
+    },
+    "dumbbell-windmill": {
+      "name": "Moulin à vent à l'haltère",
+      "description": "Charnière de hanche avec rotation du buste haltère bras tendu sollicitant obliques, épaules et ischio-jambiers."
+    },
+    "dumbbell-wrist-curl": {
+      "name": "Flexion des poignets aux haltères",
+      "description": "Exercice d'isolation avant-bras appuyés sur banc aux haltères renforçant les fléchisseurs du poignet."
+    },
+    "dumbbell-wrist-extension": {
+      "name": "Extension des poignets aux haltères",
+      "description": "Exercice d'isolation avant-bras sur banc paumes vers le sol renforçant les extenseurs des avant-bras."
+    },
+    "eccentric-calf-lowers": {
+      "name": "Descentes excentriques des mollets",
+      "description": "Phase descendante lente sur caisson au poids du corps renforçant les mollets et le tendon d'Achille."
+    },
+    "eccentric-nordic-assisted": {
+      "name": "Nordic hamstring curl excentrique assisté",
+      "description": "Descente excentrique assistée à genoux au poids du corps renforçant intensément les ischio-jambiers."
+    },
+    "elbow-side-plank": {
+      "name": "Planche latérale sur coude",
+      "description": "Gainage statique de profil en appui sur avant-bras ciblant les obliques et la sangle abdominale."
+    },
+    "elliptical": {
+      "name": "Vélo elliptique",
+      "description": "Exercice cardio sans impact sur machine elliptique mobilisant quadriceps, fessiers, ischio-jambiers et épaules."
+    },
+    "ez-bar-preacher-curl": {
+      "name": "Curl au pupitre à la barre EZ",
+      "description": "Isolation stricte des biceps sur banc pupitre avec barre EZ réduisant la tension sur les poignets."
+    },
+    "ez-bar-reverse-preacher-curl": {
+      "name": "Curl inversé au pupitre à la barre EZ",
+      "description": "Flexion en pronation sur banc pupitre à la barre EZ sollicitant avant-bras et brachial."
+    },
+    "ez-bar-skullcrusher": {
+      "name": "Barre au front à la barre EZ",
+      "description": "Extension des coudes allongé sur banc à la barre EZ dédiée à l'isolation des triceps."
+    },
+    "ez-bar-upright-row": {
+      "name": "Tirage menton à la barre EZ",
+      "description": "Tirage vertical debout à la barre EZ sollicitant épaules, trapèzes et biceps avec prise confortable."
+    },
+    "fire-hydrants": {
+      "name": "Abduction de hanche à quatre pattes (Fire hydrant)",
+      "description": "Élévation latérale du genou à quatre pattes au poids du corps activant fessiers et gainage."
+    },
+    "floor-press": {
+      "name": "Développé au sol aux haltères",
+      "description": "Poussée horizontale allongé au sol aux haltères ciblant pectoraux, triceps et épaules en amplitude sécurisée."
+    },
+    "foot-assisted-pull-up": {
+      "name": "Tractions assistées avec appui des pieds",
+      "description": "Tirage vertical à la barre en rack avec assistance des pieds pour renforcer dos et biceps."
+    },
+    "forward-lunge": {
+      "name": "Fente avant au poids du corps",
+      "description": "Pas en avant suivi d'une flexion des jambes au poids du corps ciblant fessiers et quadriceps."
+    },
+    "freestyle-swim": {
+      "name": "Crawl (nage libre)",
+      "description": "Nage cardiovasculaire rapide sollicitant le dos, les pectoraux, les épaules, les bras et le gainage."
+    },
+    "frog-pump": {
+      "name": "Pont fessier grenouille (Frog pump)",
+      "description": "Extension de hanche au sol plantes de pieds jointes maximisant la contraction des fessiers."
+    },
+    "frog-rock-backs": {
+      "name": "Bascules de hanche en posture de grenouille",
+      "description": "Exercice de mobilité et d'étirement au sol assouplissant les adducteurs et les hanches."
+    },
+    "front-foot-elevated-split-squat": {
+      "name": "Fente statique pied avant surélevé aux haltères",
+      "description": "Fente statique aux haltères avec pied avant sur caisson augmentant l'amplitude pour quadriceps et fessiers."
+    },
+    "front-plank": {
+      "name": "Gainage planche sur coudes",
+      "description": "Gainage isométrique facial sur avant-bras renforçant la sangle abdominale, les épaules et les fessiers."
+    },
+    "front-raise-and-pullover": {
+      "name": "Élévation frontale et pull-over aux haltères",
+      "description": "Enchaînement combiné aux haltères sollicitant épaules, pectoraux, dos et triceps en grande amplitude."
+    },
+    "front-squat": {
+      "name": "Squat avant à la barre",
+      "description": "Squat libre barre posée devant les épaules sollicitant intensément quadriceps, fessiers et maintien dorsal."
+    },
+    "glute-bridge": {
+      "name": "Pont fessier au poids du corps",
+      "description": "Extension de hanche au sol sans matériel activant fessiers, ischio-jambiers et sangle abdominale."
+    },
+    "glute-kickback-machine": {
+      "name": "Extension de hanche fessiers à la machine",
+      "description": "Isolation guidée des fessiers et ischio-jambiers par poussée de la jambe vers l'arrière sur machine."
+    },
+    "goblet-squat-prying-hold": {
+      "name": "Maintien en squat gobelet avec ouverture de hanches",
+      "description": "Tenue isométrique en squat profond au kettlebell mobilisant hanches, adducteurs et quadriceps."
+    },
+    "good-mornings": {
+      "name": "Good morning au poids du corps",
+      "description": "Charnière de hanche debout sans charge travaillant fessiers, ischio-jambiers, lombaires et posture."
+    },
+    "half-kneeling-hip-flexor-rock": {
+      "name": "Bascules des fléchisseurs de hanche en chevalier servant",
+      "description": "Mobilisation dynamique un genou au sol assouplissant les fléchisseurs de hanche et quadriceps."
+    },
+    "hammer-strength-high-row": {
+      "name": "Tirage haut Hammer Strength",
+      "description": "Tirage convergent sur machine Hammer Strength renforçant grand dorsal, trapèzes, épaules et biceps."
+    },
+    "hammer-strength-iso-lateral-bench-press": {
+      "name": "Développé couché iso-latéral Hammer Strength",
+      "description": "Poussée convergente à bras indépendants sur machine ciblant pectoraux, triceps et épaules."
+    },
+    "hammer-strength-iso-lateral-row": {
+      "name": "Tirage horizontal iso-latéral Hammer Strength",
+      "description": "Tirage guidé à bras indépendants sur machine développant l'épaisseur du dos et des trapèzes."
+    },
+    "hammer-strength-single-arm-high-row": {
+      "name": "Tirage haut unilatéral Hammer Strength",
+      "description": "Tirage d'un bras sur machine haute Hammer Strength ciblant dos, biceps et arrière des épaules."
+    },
+    "hammer-strength-single-arm-iso-lateral-row": {
+      "name": "Tirage horizontal unilatéral Hammer Strength",
+      "description": "Tirage unilatéral sur machine iso-latérale renforçant dos, trapèzes et symétrie musculaire."
+    },
+    "hamstring-curl": {
+      "name": "Leg curl à l'haltère au sol",
+      "description": "Flexion des genoux allongé sur le ventre avec un haltère entre les pieds isolant les ischio-jambiers."
+    },
+    "hand-plank": {
+      "name": "Gainage planche sur mains",
+      "description": "Gainage statique bras tendus au poids du corps renforçant la sangle abdominale, les épaules et les fessiers."
+    },
+    "hang-clean": {
+      "name": "Épaulé suspendu à la barre",
+      "description": "Tirage explosif d'haltérophilie départ au-dessus des genoux mobilisant jambes, fessiers, trapèzes et réception."
+    },
+    "hang-power-clean": {
+      "name": "Épaulé puissance suspendu à la barre",
+      "description": "Épaulé suspendu à la barre avec réception haute développant puissance des jambes, hanches et trapèzes."
+    },
+    "hang-snatch": {
+      "name": "Arraché suspendu à la barre",
+      "description": "Arraché olympique avancé départ suspendu sollicitant explosivité des quadriceps, fessiers, trapèzes et épaules."
+    },
+    "hanging-knee-raises": {
+      "name": "Relevé de genoux suspendu à la barre",
+      "description": "Flexion des genoux suspendu à la barre fixe renforçant la sangle abdominale et les fléchisseurs."
+    },
+    "hanging-leg-raise": {
+      "name": "Relevé de jambes suspendu à la barre",
+      "description": "Élévation des jambes tendues suspendu à la barre de traction sollicitant intensément abdominaux et prise."
+    },
+    "heel-and-toe-walks": {
+      "name": "Marches sur talons et sur pointes",
+      "description": "Exercice de mobilité et de renforcement des pieds sollicitant mollets et tibial antérieur."
+    },
+    "heel-elevated-dumbbell-front-squat": {
+      "name": "Squat avant talons surélevés aux haltères",
+      "description": "Squat avant aux haltères talons sur disques accentuant la flexion des genoux et le travail des quadriceps."
+    },
+    "high-knees-running": {
+      "name": "Montées de genoux dynamiques",
+      "description": "Course sur place à haute cadence travaillant cardio, coordination, quadriceps et mollets."
+    },
+    "hiking": {
+      "name": "Randonnée pédestre",
+      "description": "Activité cardiovasculaire d'endurance avec bâtons sollicitant quadriceps, fessiers, mollets et gainage."
+    },
+    "hill-climb-repeats": {
+      "name": "Répétitions de côtes à vélo",
+      "description": "Montées répétées en résistance élevée sur vélo développant puissance des jambes et endurance cardio."
+    },
+    "hip-circles": {
+      "name": "Cercles de hanches",
+      "description": "Exercice de mobilité articulaire debout mobilisant hanches, fessiers, adducteurs et bas du tronc."
+    },
+    "hip-hinge-drill": {
+      "name": "Éducatif de charnière de hanche",
+      "description": "Exercice technique au poids du corps maîtrisant la flexion de hanche pour fessiers, ischio-jambiers et lombaires."
+    },
+    "hip-hinge-speed-romanian-deadlift": {
+      "name": "Soulevé de terre roumain dynamique aux haltères",
+      "description": "Charnière de hanche rapide aux haltères développant réactivité et force des ischio-jambiers et fessiers."
+    },
+    "hollow-body-hold": {
+      "name": "Gainage banane (Hollow body hold)",
+      "description": "Maintien isométrique en courbure ventrale au sol renforçant profondément toute la sangle abdominale."
+    },
+    "horizontal-leg-press-calf-press": {
+      "name": "Extensions mollets à la presse horizontale",
+      "description": "Poussée sur pointes de pieds à la presse horizontale dédiée à l'isolation des mollets."
+    },
+    "incline-dumbbell-fly-with-twist": {
+      "name": "Écarté incliné aux haltères avec rotation",
+      "description": "Écarté sur banc incliné avec rotation des poignets en fin de mouvement ciblant le haut des pectoraux."
+    },
+    "incline-machine-chest-press": {
+      "name": "Développé incliné à la machine",
+      "description": "Poussée guidée inclinée sur machine développant la portion supérieure des pectoraux, épaules et triceps."
+    },
+    "incline-push-up": {
+      "name": "Pompes inclinées",
+      "description": "Pompes mains surélevées sur caisson rendant le travail des pectoraux et triceps plus accessible."
+    },
+    "incline-push-up-depth-jump": {
+      "name": "Pompes pliométriques avec chute sur caisson",
+      "description": "Exercice avancé de poussée explosive au poids du corps développant puissance des pectoraux, épaules et triceps."
+    },
+    "incline-treadmill-walk": {
+      "name": "Marche sur tapis incliné",
+      "description": "Marche cardiovasculaire en pente sur tapis roulant sollicitant fessiers, quadriceps, ischio-jambiers et mollets."
+    },
+    "indoor-cycling-spin": {
+      "name": "Vélo indoor (Spinning)",
+      "description": "Séance cardiovasculaire sur vélo de biking développant endurance, quadriceps, fessiers et mollets."
+    },
+    "inverted-row": {
+      "name": "Rowing inversé à la barre",
+      "description": "Tirage horizontal au poids du corps sous une barre sur rack ciblant dos, trapèzes et biceps."
+    },
+    "jm-press": {
+      "name": "JM press à la barre",
+      "description": "Mouvement hybride avancé entre développé serré et barre au front ciblant puissamment les triceps."
+    },
+    "jump-rope": {
+      "name": "Corde à sauter",
+      "description": "Exercice cardiovasculaire et pliométrique dynamique sollicitant mollets, coordination, épaules et gainage."
+    },
+    "jump-squats": {
+      "name": "Squats sautés",
+      "description": "Squats pliométriques explosifs au poids du corps développant la détente des fessiers et quadriceps."
+    },
+    "jumping-jack": {
+      "name": "Jumping jacks",
+      "description": "Sauts rythmés écartés-serrés au poids du corps échauffant cardio, jambes, épaules et coordination."
+    },
+    "kettlebell-alternating-curtsy-lunge": {
+      "name": "Fentes révérence alternées au kettlebell",
+      "description": "Fentes arrière croisées alternées avec kettlebell ciblant principalement les fessiers et quadriceps."
+    },
+    "kettlebell-assisted-bulgarian-split-squat": {
+      "name": "Squat bulgare assisté au kettlebell",
+      "description": "Fente unilatérale pied sur banc avec kettlebell et poteau d'appui renforçant fessiers et quadriceps."
+    },
+    "kettlebell-bench-press": {
+      "name": "Développé couché aux kettlebells",
+      "description": "Poussée horizontale sur banc plat aux kettlebells sollicitant pectoraux, triceps et stabilité articulaire."
+    },
+    "kettlebell-calf-raise": {
+      "name": "Extensions mollets au kettlebell",
+      "description": "Élévation debout sur pointes de pieds chargée au kettlebell dédiée à l'isolation des mollets."
+    },
+    "kettlebell-curl": {
+      "name": "Curl biceps au kettlebell",
+      "description": "Flexion des coudes debout au kettlebell isolant les biceps et sollicitant la prise."
+    },
+    "kettlebell-farmers-carry": {
+      "name": "Marche du fermier aux kettlebells",
+      "description": "Porté de charge en marchant avec kettlebells développant force de préhension et avant-bras."
+    },
+    "kettlebell-floor-press": {
+      "name": "Développé au sol double kettlebell",
+      "description": "Poussée horizontale allongé au sol avec deux kettlebells renforçant pectoraux, épaules et triceps."
+    },
+    "kettlebell-front-raise": {
+      "name": "Élévations frontales au kettlebell",
+      "description": "Isolation des deltoïdes antérieurs réalisée debout avec un kettlebell."
+    },
+    "kettlebell-goblet-curl": {
+      "name": "Curl gobelet au kettlebell",
+      "description": "Flexion des bras à deux mains sur un kettlebell offrant une isolation contrôlée des biceps."
+    },
+    "kettlebell-goblet-squat": {
+      "name": "Squat gobelet au kettlebell",
+      "description": "Squat vertical kettlebell devant la poitrine renforçant quadriceps, fessiers, adducteurs et gainage."
+    },
+    "kettlebell-gorilla-row": {
+      "name": "Rowing gorille aux kettlebells",
+      "description": "Tirage alterné buste penché depuis le sol avec deux kettlebells renforçant dos et biceps."
+    },
+    "kettlebell-halo": {
+      "name": "Halo au kettlebell",
+      "description": "Rotation circulaire d'un kettlebell autour de la tête mobilisant épaules, trapèzes et stabilité abdominale."
+    },
+    "kettlebell-hip-thrust": {
+      "name": "Hip thrust au kettlebell",
+      "description": "Extension de hanche dos en appui sur banc chargée au kettlebell ciblant les fessiers."
+    },
+    "kettlebell-incline-bench-press": {
+      "name": "Développé incliné aux kettlebells",
+      "description": "Poussée sur banc incliné aux kettlebells développant le haut des pectoraux, épaules et triceps."
+    },
+    "kettlebell-push-press": {
+      "name": "Développé poussé au kettlebell",
+      "description": "Poussée verticale au kettlebell propulsée par les jambes sollicitant épaules, triceps et haut du corps."
+    },
+    "kettlebell-renegade-rows": {
+      "name": "Rowing renégat aux kettlebells",
+      "description": "Tirage alterné en position de planche sur kettlebells sollicitant dos, biceps et gainage anti-rotation."
+    },
+    "kettlebell-romanian-deadlift": {
+      "name": "Soulevé de terre roumain au kettlebell",
+      "description": "Charnière de hanche libre au kettlebell renforçant fessiers, ischio-jambiers et lombaires."
+    },
+    "kettlebell-row": {
+      "name": "Rowing buste penché aux kettlebells",
+      "description": "Tirage buste penché aux kettlebells développant la force du dos et des bras."
+    },
+    "kettlebell-row-single": {
+      "name": "Rowing unilatéral au kettlebell sur banc",
+      "description": "Tirage d'un bras au kettlebell avec appui sur banc ciblant dos, biceps et arrière des épaules."
+    },
+    "kettlebell-seated-overhead-press": {
+      "name": "Développé épaules assis aux kettlebells",
+      "description": "Poussée verticale assise sur banc aux kettlebells sollicitant épaules, triceps et stabilité du dos."
+    },
+    "kettlebell-shrug": {
+      "name": "Haussements d'épaules aux kettlebells",
+      "description": "Élévation verticale des épaules debout aux kettlebells ciblant les trapèzes supérieurs."
+    },
+    "kettlebell-single-arm-row": {
+      "name": "Rowing à un bras au kettlebell",
+      "description": "Tirage unilatéral libre au kettlebell renforçant le grand dorsal et les biceps."
+    },
+    "kettlebell-spinal-jefferson-curl": {
+      "name": "Jefferson curl au kettlebell",
+      "description": "Flexion vertébrale contrôlée au kettlebell mobilisant et étirant profondément les lombaires."
+    },
+    "kettlebell-suitcase-carry": {
+      "name": "Marche de la valise au kettlebell",
+      "description": "Porté unilatéral en marchant au kettlebell sollicitant gainage latéral, avant-bras et trapèzes."
+    },
+    "kettlebell-sumo-deadlift": {
+      "name": "Soulevé de terre sumo au kettlebell",
+      "description": "Charnière de hanche pieds écartés au kettlebell ciblant fessiers, adducteurs, quadriceps et gainage."
+    },
+    "kettlebell-swing": {
+      "name": "Swing au kettlebell",
+      "description": "Balancier balistique de hanche au kettlebell développant puissance des fessiers, ischio-jambiers et gainage."
+    },
+    "kettlebell-thruster": {
+      "name": "Thruster aux kettlebells",
+      "description": "Enchaînement complet de squat et développé vertical aux kettlebells sollicitant jambes, fessiers et épaules."
+    },
+    "kettlebell-turkish-get-up": {
+      "name": "Relevé turc au kettlebell",
+      "description": "Mouvement global du sol à la station debout kettlebell bras tendu travaillant gainage, épaules et mobilité."
+    },
+    "kettlebell-walking-lunges": {
+      "name": "Fentes marchées aux kettlebells",
+      "description": "Déplacement avancé en fentes alternées avec kettlebells renforçant quadriceps, fessiers et prise."
+    },
+    "kettlebell-windmill": {
+      "name": "Moulin à vent au kettlebell",
+      "description": "Charnière de hanche avancée avec rotation du tronc kettlebell bras tendu ciblant obliques et épaules."
+    },
+    "kickstand-dumbbell-romanian-deadlift": {
+      "name": "Soulevé de terre roumain en appui décalé aux haltères",
+      "description": "Charnière de hanche asymétrique aux haltères accentuant la charge sur une jambe pour ischio-jambiers et fessiers."
+    },
+    "knee-flexion-extension-range-of-motion": {
+      "name": "Flexion et extension du genou (amplitude articulaire)",
+      "description": "Exercice de mobilité douce assis sur chaise mobilisant l'articulation du genou et les quadriceps."
+    },
+    "knee-to-wall-ankle-dorsiflexion-test": {
+      "name": "Test genou au mur (dorsiflexion de cheville)",
+      "description": "Test de mobilité en charge face à un mur évaluant la dorsiflexion de cheville et souplesse du mollet."
+    },
+    "kneeling-cable-crunch": {
+      "name": "Crunch à genoux à la poulie haute",
+      "description": "Flexion résistée du buste à genoux à la poulie haute isolant intensément la sangle abdominale."
+    },
+    "l-sit-hold-parallel-bars": {
+      "name": "Maintien en équerre (L-sit) aux barres parallèles",
+      "description": "Gainage statique jambes tendues à l'horizontale sur barres parallèles sollicitant abdominaux, quadriceps et triceps."
+    },
+    "l-sit-pull-up": {
+      "name": "Tractions en équerre (L-sit)",
+      "description": "Tractions avancées jambes tendues devant soi combinant tirage dorsal et gainage abdominal intense."
+    },
+    "landmine-press": {
+      "name": "Développé landmine",
+      "description": "Poussée oblique guidée sur support landmine à la barre sollicitant épaules, pectoraux, triceps et gainage."
+    },
+    "landmine-t-bar-rows": {
+      "name": "Rowing barre en T au landmine",
+      "description": "Tirage lourd sur support landmine à la barre développant l'épaisseur du dos et les biceps."
+    },
+    "lat-pulldown": {
+      "name": "Tirage vertical à la poulie haute",
+      "description": "Tirage classique assis à la poulie haute développant la largeur du dos, les trapèzes et les biceps."
+    },
+    "lateral-raise-to-front-raise": {
+      "name": "Élévations latérales vers élévations frontales aux haltères",
+      "description": "Combinaison continue d'élévations aux haltères ciblant deltoïdes latéraux et antérieurs."
+    },
+    "leaning-cable-lateral-raise": {
+      "name": "Élévation latérale inclinée à la poulie",
+      "description": "Isolation unilatérale du deltoïde latéral buste penché à la poulie assurant une tension constante."
+    },
+    "leaning-single-arm-dumbbell-lateral-raise": {
+      "name": "Élévation latérale inclinée unilatérale à l'haltère",
+      "description": "Isolation du deltoïde latéral corps incliné en appui sur un poteau pour accentuer le pic de tension."
+    },
+    "leg-press-calf-raise": {
+      "name": "Extensions mollets à la presse à cuisses",
+      "description": "Poussée sur la pointe des pieds à la presse à cuisses ciblant exclusivement les mollets."
+    },
+    "leg-swings": {
+      "name": "Balancements de jambes",
+      "description": "Mouvement dynamique de mobilité avec appui mural échauffant ischio-jambiers, fessiers et hanches."
+    },
+    "leg-swings-front-to-back": {
+      "name": "Balancements de jambe avant-arrière",
+      "description": "Mobilisation pendulaire avant-arrière contre un mur préparant ischio-jambiers, fessiers et quadriceps."
+    },
+    "lever-incline-single-arm-chest-press": {
+      "name": "Développé incliné unilatéral sur machine à leviers",
+      "description": "Poussée guidée d'un bras sur machine inclinée ciblant le haut des pectoraux, épaules et triceps."
+    },
+    "lever-lateral-wide-pulldown": {
+      "name": "Tirage vertical prise large sur machine à leviers",
+      "description": "Tirage guidé divergent sur machine à leviers développant la largeur du grand dorsal et les biceps."
+    },
+    "lever-lying-chest-press-plate-loaded": {
+      "name": "Développé couché allongé sur machine chargée",
+      "description": "Poussée horizontale guidée sur machine à disques ciblant pectoraux, triceps et épaules."
+    },
+    "lever-romanian-deadlift-plate-loaded": {
+      "name": "Soulevé de terre roumain sur machine à leviers",
+      "description": "Charnière de hanche guidée sur machine à disques sollicitant ischio-jambiers, fessiers et lombaires."
+    },
+    "loaded-wrist-extensor-eccentric": {
+      "name": "Excentrique des extenseurs du poignet à l'haltère",
+      "description": "Travail excentrique ciblé avec haltère en appui assis renforçant les extenseurs de l'avant-bras."
+    },
+    "loaded-wrist-flexor-eccentric": {
+      "name": "Excentrique des fléchisseurs du poignet à l'haltère",
+      "description": "Travail excentrique contrôlé avec haltère en appui assis renforçant les fléchisseurs de l'avant-bras."
+    },
+    "long-run": {
+      "name": "Course longue d'endurance",
+      "description": "Sortie cardio prolongée sur tapis développant capacité aérobie et endurance des mollets et quadriceps."
+    },
+    "lunge-sprint": {
+      "name": "Sprint en fentes",
+      "description": "Enchaînement rapide et dynamique de fentes au poids du corps développant puissance et vitesse des jambes."
+    },
+    "lunge-walking": {
+      "name": "Fentes marchées au poids du corps",
+      "description": "Déplacement continu en fentes alternées sans matériel renforçant fessiers et quadriceps."
+    },
+    "lying-cambered-barbell-row": {
+      "name": "Rowing allongé sur banc à la barre cambrée",
+      "description": "Tirage poitrine appuyée sur banc à la barre cambrée maximisant l'amplitude pour dos et trapèzes."
+    },
+    "lying-leg-curl": {
+      "name": "Leg curl allongé à la machine",
+      "description": "Flexion des genoux allongé sur le ventre sur machine dédiée à l'isolation des ischio-jambiers."
+    },
+    "lying-single-arm-lateral-raise": {
+      "name": "Élévation latérale unilatérale allongé à l'haltère",
+      "description": "Isolation d'un bras du deltoïde latéral allongé sur le côté avec un haltère."
+    },
+    "lying-straight-leg-raise": {
+      "name": "Relevé de jambes tendues allongé",
+      "description": "Élévation des jambes tendues sur le dos au poids du corps renforçant la sangle abdominale."
+    },
+    "machine-45-degree-back-extension": {
+      "name": "Extension lombaire au banc à 45 degrés",
+      "description": "Charnière de hanche sur banc incliné à 45 degrés ciblant lombaires, fessiers et ischio-jambiers."
+    },
+    "machine-45-degree-single-leg-press": {
+      "name": "Presse à cuisses inclinée à 45 degrés unilatérale",
+      "description": "Poussée sur une jambe à la presse inclinée développant quadriceps, fessiers et équilibre musculaire."
+    },
+    "machine-assisted-pull-up": {
+      "name": "Tractions assistées à la machine",
+      "description": "Tirage vertical assisté par contrepoids sur machine ciblant grand dorsal, trapèzes et biceps."
+    },
+    "machine-back-extension": {
+      "name": "Extension lombaire à la machine",
+      "description": "Isolation guidée en position assise sur machine dédiée au renforcement des lombaires et fessiers."
+    },
+    "machine-cable-v-bar-push-downs": {
+      "name": "Extensions triceps à la poulie haute barre en V",
+      "description": "Isolation des triceps à la poulie haute avec poignée en V offrant une position neutre des poignets."
+    },
+    "machine-chest-press": {
+      "name": "Développé assis à la machine (Chest press)",
+      "description": "Poussée horizontale guidée sur machine renforçant pectoraux, triceps et épaules en toute stabilité."
+    },
+    "machine-crunch": {
+      "name": "Crunch à la machine",
+      "description": "Flexion du tronc avec résistance guidée sur machine isolant la sangle abdominale."
+    },
+    "machine-dips": {
+      "name": "Dips assistés ou chargés à la machine",
+      "description": "Poussée verticale vers le bas sur machine guidée sollicitant pectoraux et triceps."
+    },
+    "machine-face-pulls": {
+      "name": "Face pull à la corde à la poulie",
+      "description": "Tirage vers le visage à la poulie avec corde renforçant deltoïdes postérieurs, trapèzes et posture."
+    },
+    "machine-front-military-press": {
+      "name": "Développé militaire sur machine chargée",
+      "description": "Poussée verticale guidée sur machine à disques développant la force des épaules et triceps."
+    },
+    "machine-goblet-sissy-squat": {
+      "name": "Sissy squat gobelet sur support avec haltère",
+      "description": "Flexion profonde des genoux pieds calés sur machine avec haltère ciblant intensément les quadriceps."
+    },
+    "machine-hack-squat": {
+      "name": "Hack squat à la machine",
+      "description": "Squat guidé dos plaqué sur machine mettant fortement l'accent sur les quadriceps et fessiers."
+    },
+    "machine-hip-abduction": {
+      "name": "Abduction de hanche à la machine",
+      "description": "Écartement des cuisses assis sur machine guidée ciblant les fessiers et abducteurs."
+    },
+    "machine-hip-adduction": {
+      "name": "Adduction de hanche à la machine",
+      "description": "Rapprochement des cuisses assis sur machine guidée isolant les muscles adducteurs."
+    },
+    "machine-hip-thrust": {
+      "name": "Hip thrust à la machine",
+      "description": "Extension de hanche guidée sur machine dédiée ciblant puissamment fessiers et ischio-jambiers."
+    },
+    "machine-horizontal-leg-press": {
+      "name": "Presse à cuisses horizontale",
+      "description": "Poussée guidée des jambes sur presse horizontale renforçant quadriceps et fessiers."
+    },
+    "machine-lat-pullover": {
+      "name": "Pull-over à la machine",
+      "description": "Tirage guidé en arc de cercle sur machine isolant le grand dorsal et sollicitant pectoraux et triceps."
+    },
+    "machine-lateral-raise": {
+      "name": "Élévations latérales à la machine",
+      "description": "Isolation guidée des faisceaux latéraux des épaules sur machine dédiée."
+    },
+    "machine-leg-extension": {
+      "name": "Leg extension à la machine",
+      "description": "Extension assise des genoux sur machine guidée dédiée à l'isolation des quadriceps."
+    },
+    "machine-leg-press": {
+      "name": "Presse à cuisses",
+      "description": "Mouvement polyarticulaire guidé des membres inférieurs développant force et volume des fessiers et quadriceps."
+    },
+    "machine-neutral-row": {
+      "name": "Tirage horizontal prise neutre à la machine",
+      "description": "Tirage guidé assis paumes face à face renforçant le dos, les biceps et l'arrière des épaules."
+    },
+    "machine-pec-fly": {
+      "name": "Écarté à la machine (Pec deck)",
+      "description": "Isolation guidée des pectoraux en position assise sur machine convergente."
+    },
+    "machine-plate-loaded-leg-extension": {
+      "name": "Leg extension sur machine chargée par disques",
+      "description": "Extension guidée des genoux sur machine à charge libre dédiée à l'isolation des quadriceps."
+    },
+    "machine-plate-loaded-t-bar-row": {
+      "name": "Rowing barre en T sur machine chargée",
+      "description": "Tirage lourd sur machine à disques ciblant l'épaisseur et la densité des muscles du dos."
+    },
+    "machine-preacher-curl": {
+      "name": "Curl au pupitre à la machine",
+      "description": "Flexion guidée des bras sur machine pupitre assurant une isolation stricte des biceps."
+    },
+    "machine-pulldown": {
+      "name": "Tirage vertical guidé à la poulie",
+      "description": "Tirage vertical assis à la poulie haute ciblant grand dorsal et biceps."
+    },
+    "machine-seated-cable-row": {
+      "name": "Tirage horizontal assis à la poulie basse",
+      "description": "Tirage assis classique à la poulie renforçant les muscles du dos et les biceps."
+    },
+    "machine-seated-calf-raises": {
+      "name": "Extensions mollets assis sur machine chargée",
+      "description": "Isolation des mollets en position assise sur machine à disques ciblant particulièrement le soléaire."
+    },
+    "machine-tricep-extension": {
+      "name": "Extension triceps à la machine",
+      "description": "Isolation guidée des triceps en position assise sur machine dédiée."
+    },
+    "machine-underhand-row": {
+      "name": "Tirage horizontal en supination à la machine",
+      "description": "Tirage guidé paumes vers le haut ciblant le bas du dos et les biceps."
+    },
+    "man-maker": {
+      "name": "Man maker aux haltères",
+      "description": "Enchaînement complet avancé mêlant pompe, rowing renégat et thruster aux haltères pour tout le corps."
+    },
+    "meadows-row": {
+      "name": "Rowing Meadows au landmine",
+      "description": "Tirage unilatéral oblique en bout de barre landmine développant grand dorsal, trapèzes et biceps."
+    },
+    "medicine-ball-throw": {
+      "name": "Lancer de médecine-ball contre mur",
+      "description": "Poussée explosive pliométrique au médecine-ball développant puissance des pectoraux, triceps et tronc."
+    },
+    "mountain-climber": {
+      "name": "Mountain climbers",
+      "description": "Exercice cardio et gainage dynamique en planche alternant montées rapides de genoux."
+    },
+    "muscle-up": {
+      "name": "Muscle-up à la barre",
+      "description": "Mouvement avancé de callisthénie enchaînant traction explosive et dips au-dessus de la barre."
+    },
+    "narrow-pulldown": {
+      "name": "Tirage vertical prise serrée à la poulie",
+      "description": "Tirage à la poulie haute mains rapprochées ciblant le bas du grand dorsal, trapèzes et biceps."
+    },
+    "neck-curl": {
+      "name": "Flexion du cou lestée sur banc",
+      "description": "Exercice d'isolation allongé sur banc avec disque de poids renforçant l'avant du cou."
+    },
+    "neck-extension": {
+      "name": "Extension du cou sur banc",
+      "description": "Exercice d'isolation en appui ventral sur banc renforçant la nuque et le haut des trapèzes."
+    },
+    "neutral-grip-dumbbell-bench-press": {
+      "name": "Développé couché prise neutre aux haltères",
+      "description": "Poussée horizontale paumes face à face sur banc ciblant pectoraux et triceps en préservant les épaules."
+    },
+    "neutral-grip-lat-pulldown": {
+      "name": "Tirage vertical prise neutre à la poulie",
+      "description": "Tirage à la poulie haute en prise parallèle sollicitant dos, trapèzes et biceps."
+    },
+    "neutral-grip-pull-up": {
+      "name": "Tractions prise neutre",
+      "description": "Tractions à la barre paumes face à face équilibrant le travail du dos, des biceps et des avant-bras."
+    },
+    "nordic-hamstring-curl": {
+      "name": "Nordic hamstring curl",
+      "description": "Exercice excentrique avancé à genoux pieds calés renforçant intensément les ischio-jambiers."
+    },
+    "open-book-rotation": {
+      "name": "Rotation thoracique du livre ouvert",
+      "description": "Exercice de mobilité allongé sur le côté ouvrant la cage thoracique, les épaules et le rachis dorsal."
+    },
+    "open-book-rotations": {
+      "name": "Rotations thoraciques du livre ouvert avec serviette",
+      "description": "Mobilisation rotative du haut du dos avec support de serviette améliorant mobilité thoracique et pectorale."
+    },
+    "overhead-hold-with-load": {
+      "name": "Maintien bras tendus avec charge",
+      "description": "Gainage statique debout haltère maintenu au-dessus de la tête renforçant stabilité d'épaules, triceps et tronc."
+    },
+    "pallof-press": {
+      "name": "Presse Pallof à l'élastique",
+      "description": "Exercice anti-rotation debout à la bande élastique renforçant profondément la sangle abdominale."
+    },
+    "parallel-bar-support-hold": {
+      "name": "Maintien en appui sur barres parallèles",
+      "description": "Gainage isométrique bras tendus sur barres parallèles renforçant triceps, épaules et stabilité scapulaire."
+    },
+    "parralel-bar-dips": {
+      "name": "Dips aux barres parallèles",
+      "description": "Exercice polyarticulaire de poussée verticale au poids du corps développant pectoraux et triceps."
+    },
+    "pause-squat": {
+      "name": "Squat avec pause au poids du corps",
+      "description": "Squat sans charge marquant un arrêt en bas du mouvement pour renforcer contrôle, quadriceps et fessiers."
+    },
+    "pendlay-row": {
+      "name": "Rowing Pendlay à la barre",
+      "description": "Tirage explosif buste parallèle au sol avec repose de la barre au sol ciblant dos et trapèzes."
+    },
+    "pendulum-squat-v-squat": {
+      "name": "Squat pendulaire à la machine",
+      "description": "Squat sur machine à trajectoire arquée ciblant intensément les quadriceps et les fessiers."
+    },
+    "pike-push-up": {
+      "name": "Pompes piquées",
+      "description": "Variante de pompes hanches hautes au poids du corps mettant l'accent sur les épaules et triceps."
+    },
+    "pilates-mermaid": {
+      "name": "Étirement de la sirène (Pilates)",
+      "description": "Inclinaison latérale assise de mobilité et d'étirement assouplissant flancs, dos et épaules."
+    },
+    "pistol-squat": {
+      "name": "Pistol squat",
+      "description": "Squat complet sur une jambe au poids du corps exigeant force des quadriceps, équilibre et mobilité."
+    },
+    "plate-forward-lunge": {
+      "name": "Fente avant avec disque de poids",
+      "description": "Fente avant chargée avec un disque de poids sollicitant quadriceps et fessiers."
+    },
+    "plate-front-raise": {
+      "name": "Élévations frontales avec disque de poids",
+      "description": "Exercice d'isolation debout à deux mains sur un disque ciblant les deltoïdes antérieurs."
+    },
+    "plate-pinch": {
+      "name": "Pincement de disque à une main",
+      "description": "Maintien statique d'un disque par les doigts dédié au renforcement de la poigne et des avant-bras."
+    },
+    "plyometric-kettlebell-push-up": {
+      "name": "Pompes pliométriques sur kettlebells",
+      "description": "Pompes explosives avancées avec appui sur kettlebells développant puissance des pectoraux et triceps."
+    },
+    "plyometric-push-up-test": {
+      "name": "Test de pompes pliométriques",
+      "description": "Évaluation de poussée explosive mains décollant du sol mesurant puissance des pectoraux et triceps."
+    },
+    "pogo-hops": {
+      "name": "Sauts pogo sur place",
+      "description": "Rebonds rapides et raides sur chevilles développant élasticité tendineuse, mollets et quadriceps."
+    },
+    "power-clean": {
+      "name": "Épaulé puissance à la barre (Power clean)",
+      "description": "Mouvement explosif d'haltérophilie à la barre sans développé sollicitant chaîne postérieure, jambes et trapèzes."
+    },
+    "press-sit-up": {
+      "name": "Sit-up développé à la barre",
+      "description": "Relevé complet du buste combiné à un développé vertical à la barre sollicitant abdominaux et épaules."
+    },
+    "prone-lateral-raises": {
+      "name": "Élévations latérales allongé sur le ventre aux haltères",
+      "description": "Isolation des épaules et trapèzes buste appuyé sur banc aux haltères sans compensation dorsale."
+    },
+    "prone-press-up-spinal-extension": {
+      "name": "Extension vertébrale en appui ventral",
+      "description": "Exercice doux de mobilité au sol améliorant l'extension lombaire et la souplesse rachidienne."
+    },
+    "prone-y-t-raises": {
+      "name": "Élévations en Y et T allongé sur le ventre",
+      "description": "Isolation posturale au sol renforçant trapèzes moyens et inférieurs, deltoïdes postérieurs et haut du dos."
+    },
+    "prying-goblet-squat": {
+      "name": "Squat gobelet avec ouverture active de hanches",
+      "description": "Mobilisation active en squat profond au kettlebell ouvrant les hanches tout en renforçant quadriceps et fessiers."
+    },
+    "pull-ups": {
+      "name": "Tractions en pronation",
+      "description": "Exercice fondamental de tirage vertical à la barre fixe développant dos, trapèzes et biceps."
+    },
+    "push-jerk": {
+      "name": "Jeté en force à la barre (Push jerk)",
+      "description": "Poussée verticale explosive à la barre avec réception jambes fléchies sollicitant épaules et quadriceps."
+    },
+    "push-up": {
+      "name": "Pompes",
+      "description": "Exercice classique de poussée horizontale au poids du corps renforçant pectoraux, épaules et triceps."
+    },
+    "push-up-plus": {
+      "name": "Pompes plus au sol",
+      "description": "Variante de pompes ajoutant une protraction scapulaire en haut pour pectoraux, épaules et dentelé antérieur."
+    },
+    "quadruped-bent-knee-hip-extension": {
+      "name": "Extension de hanche genou fléchi à quatre pattes",
+      "description": "Isolation au sol à quatre pattes ciblant directement les fessiers et les ischio-jambiers."
+    },
+    "quadruped-thoracic-rotation": {
+      "name": "Rotation thoracique à quatre pattes",
+      "description": "Exercice de mobilité rotative du haut du dos en position quadrupédique libérant rachis et épaules."
+    },
+    "reverse-crunch": {
+      "name": "Crunch inversé",
+      "description": "Enroulement du bassin allongé sur le dos ciblant particulièrement la zone inférieure des abdominaux."
+    },
+    "reverse-grip-barbell-bench-press": {
+      "name": "Développé couché prise supination à la barre",
+      "description": "Variante de développé couché paumes vers soi mettant l'accent sur le haut des pectoraux et triceps."
+    },
+    "reverse-grip-barbell-curl": {
+      "name": "Curl prise inversée à la barre",
+      "description": "Flexion des coudes en pronation à la barre développant les avant-bras, le brachial et les biceps."
+    },
+    "reverse-grip-incline-push-up": {
+      "name": "Pompes inclinées prise inversée",
+      "description": "Pompes inclinées mains tournées vers l'extérieur sollicitant pectoraux, triceps et épaules."
+    },
+    "reverse-grip-tricep-pushdown": {
+      "name": "Extensions triceps prise supination à la poulie haute",
+      "description": "Isolation des triceps à la poulie haute paumes vers le haut ciblant notamment le chef médial."
+    },
+    "reverse-hack-squat": {
+      "name": "Hack squat inversé à la machine",
+      "description": "Squat face au dossier sur machine hack squat mettant davantage l'accent sur fessiers et quadriceps."
+    },
+    "reverse-hyperextension": {
+      "name": "Hyperextension inversée sur banc",
+      "description": "Élévation des jambes buste posé sur banc ciblant fessiers, ischio-jambiers et décompression lombaire."
+    },
+    "reverse-pec-deck": {
+      "name": "Oiseau à la machine (Reverse pec deck)",
+      "description": "Tirage arrière guidé sur machine isolant les deltoïdes postérieurs, trapèzes et haut du dos."
+    },
+    "rkc-plank": {
+      "name": "Planche RKC haute tension",
+      "description": "Gainage facial maximal à contraction volontaire intense sollicitant sangle abdominale, fessiers et épaules."
+    },
+    "roman-chair-45-degree-side-bend": {
+      "name": "Flexion latérale sur banc à 45 degrés",
+      "description": "Inclinaison latérale du buste sur banc à lombaires ciblant les obliques et le carré des lombes."
+    },
+    "romanian-deadlift-hamstring-sweeps": {
+      "name": "Balayages des ischio-jambiers en charnière",
+      "description": "Exercice dynamique de mobilité debout étirant activement ischio-jambiers, fessiers et mollets."
+    },
+    "rowing-intervals": {
+      "name": "Fractionné au rameur",
+      "description": "Séquences cardio intenses au rameur sollicitant quadriceps, dos, bras et endurance cardiovasculaire."
+    },
+    "rowing-machine-steady-state": {
+      "name": "Rameur à allure régulière",
+      "description": "Travail aérobie continu sur rameur mobilisant en douceur jambes, dos, bras et gainage."
+    },
+    "rowing-sprint": {
+      "name": "Sprint au rameur",
+      "description": "Effort maximal bref au rameur développant puissance anaérobie des jambes, du dos et des bras."
+    },
+    "running-cooldown": {
+      "name": "Retour au calme en course à pied",
+      "description": "Footing lent progressif favorisant la récupération musculaire et cardiovasculaire après effort."
+    },
+    "running-intervals": {
+      "name": "Fractionné en course à pied",
+      "description": "Alternance de courses rapides et récupération développant VMA, quadriceps, fessiers et mollets."
+    },
+    "scapular-pull-up": {
+      "name": "Tractions scapulaires à la barre",
+      "description": "Abaissement contrôlé des omoplates bras tendus à la barre renforçant grand dorsal et trapèzes inférieurs."
+    },
+    "seal-row": {
+      "name": "Rowing phoque à la barre (Seal row)",
+      "description": "Tirage à la barre allongé sur le ventre sur banc surélevé isolant strictement dos et trapèzes."
+    },
+    "seated-ankle-circles": {
+      "name": "Cercles de chevilles assis",
+      "description": "Mobilisation articulaire douce des chevilles assis sur chaise sollicitant mollets et tibial antérieur."
+    },
+    "seated-barbell-military-press": {
+      "name": "Développé militaire assis à la barre",
+      "description": "Poussée verticale stricte à la barre en position assise développant force des épaules et triceps."
+    },
+    "seated-calf-raise": {
+      "name": "Extensions mollets assis avec haltère",
+      "description": "Élévation des talons assis avec haltère sur les genoux et pieds sur caisson isolant les mollets."
+    },
+    "seated-chin-tuck-neck-retraction": {
+      "name": "Rentrée du menton assis (rétraction cervicale)",
+      "description": "Exercice doux de mobilité cervicale assis améliorant l'alignement de la tête et du cou."
+    },
+    "seated-dumbbell-curl": {
+      "name": "Curl biceps assis aux haltères",
+      "description": "Flexion assise sur banc aux haltères limitant l'élan pour isoler biceps et avant-bras."
+    },
+    "seated-hip-rotation-range-test": {
+      "name": "Test de rotation de hanche assis",
+      "description": "Évaluation de mobilité assise mesurant les amplitudes interne et externe des hanches."
+    },
+    "seated-lateral-neck-flexion-hold": {
+      "name": "Étirement latéral du cou assis",
+      "description": "Maintien d'inclinaison latérale de la tête assis étirant le cou et le trapèze supérieur."
+    },
+    "seated-leg-curl": {
+      "name": "Leg curl assis à la machine",
+      "description": "Flexion des genoux assis sur machine guidée isolant efficacement les ischio-jambiers en étirement."
+    },
+    "seated-pelvic-tilt-anterior-posterior": {
+      "name": "Bascules du bassin assis (antéversion et rétroversion)",
+      "description": "Exercice de mobilité pelvienne sur chaise assouplissant lombaires, bassin et sangle abdominale."
+    },
+    "seated-shoulder-rolls-scapular-retraction": {
+      "name": "Rétraction scapulaire assis",
+      "description": "Mobilisation assise des omoplates renforçant la posture des trapèzes et des épaules."
+    },
+    "seated-thoracic-extension-chest-opener": {
+      "name": "Extension thoracique assis (ouverture de poitrine)",
+      "description": "Exercice postural de mobilité sur chaise ouvrant le haut du dos et la cage thoracique."
+    },
+    "seated-wrist-extensor-stretch": {
+      "name": "Étirement des extenseurs du poignet assis",
+      "description": "Étirement statique assis relâchant les muscles extenseurs des avant-bras."
+    },
+    "seated-wrist-flexor-stretch": {
+      "name": "Étirement des fléchisseurs du poignet assis",
+      "description": "Étirement statique assis assouplissant les muscles fléchisseurs des avant-bras et poignets."
+    },
+    "selectorized-overhead-press-machine": {
+      "name": "Développé épaules à la machine guidée",
+      "description": "Poussée verticale sur machine à charge guidée ciblant épaules et triceps en sécurité."
+    },
+    "selectorized-torso-rotation-machine": {
+      "name": "Rotation du buste à la machine guidée",
+      "description": "Exercice de rotation résistée assis sur machine dédiée au renforcement des obliques."
+    },
+    "shadow-boxing": {
+      "name": "Shadow boxing",
+      "description": "Boxe cardio sans matériel travaillant vitesse, coordination, épaules, triceps et gainage."
+    },
+    "side-plank-lateral-raise": {
+      "name": "Élévation latérale en planche de côté à l'haltère",
+      "description": "Gainage latéral combiné à une élévation d'épaule à l'haltère renforçant deltoïdes et obliques."
+    },
+    "single-arm-cable-fly": {
+      "name": "Écarté unilatéral à la poulie",
+      "description": "Isolation d'un bras des pectoraux à la poulie sollicitant également épaules et gainage anti-rotation."
+    },
+    "single-arm-dumbbell-bench-press": {
+      "name": "Développé couché à un bras à l'haltère",
+      "description": "Poussée horizontale unilatérale sur banc plat développant pectoraux, triceps et stabilité du buste."
+    },
+    "single-arm-dumbbell-overhead-press": {
+      "name": "Développé militaire unilatéral à l'haltère",
+      "description": "Poussée verticale debout d'un bras à l'haltère sollicitant épaules, triceps et gainage latéral."
+    },
+    "single-arm-dumbbell-snatch": {
+      "name": "Arraché unilatéral à l'haltère",
+      "description": "Tirage explosif du sol jusqu'au-dessus de la tête à un bras développant puissance des jambes et épaules."
+    },
+    "single-arm-incline-lateral-raise": {
+      "name": "Élévation latérale unilatérale sur banc incliné",
+      "description": "Isolation d'un bras du deltoïde latéral en appui latéral sur banc incliné à l'haltère."
+    },
+    "single-arm-kettlebell-military-press-to-side": {
+      "name": "Développé militaire unilatéral de côté au kettlebell",
+      "description": "Poussée verticale latérale d'un bras au kettlebell renforçant épaules, triceps et avant-bras."
+    },
+    "single-arm-landmine-press": {
+      "name": "Développé landmine unilatéral",
+      "description": "Poussée oblique à un bras sur support landmine renforçant épaules, triceps et gainage."
+    },
+    "single-arm-landmine-row": {
+      "name": "Rowing unilatéral à la barre longue",
+      "description": "Tirage buste penché d'un bras en bout de barre développant grand dorsal, trapèzes et biceps."
+    },
+    "single-arm-lat-pulldown": {
+      "name": "Tirage vertical unilatéral à la poulie haute",
+      "description": "Tirage d'un bras à la poulie haute ciblant grand dorsal, biceps et symétrie dorsale."
+    },
+    "single-arm-overhead-cable-extension": {
+      "name": "Extension triceps unilatérale au-dessus de la tête à la poulie",
+      "description": "Isolation d'un bras des triceps à la poulie en position d'étirement au-dessus de la tête."
+    },
+    "single-arm-tricep-extension": {
+      "name": "Extension triceps unilatérale à l'haltère",
+      "description": "Isolation d'un bras des triceps sur banc avec haltère pour un travail symétrique."
+    },
+    "single-leg-back-extension": {
+      "name": "Extension lombaire unilatérale au banc",
+      "description": "Charnière de hanche sur une jambe sur banc à lombaires sollicitant fessiers, ischio-jambiers et lombaires."
+    },
+    "single-leg-balance": {
+      "name": "Équilibre sur une jambe (proprioception de cheville)",
+      "description": "Exercice de stabilité unilatérale au poids du corps renforçant proprioception de cheville, fessiers et quadriceps."
+    },
+    "single-leg-balance-reach": {
+      "name": "Équilibre sur une jambe avec extension",
+      "description": "Travail dynamique d'équilibre unilatéral au poids du corps sollicitant quadriceps, fessiers et contrôle articulaire."
+    },
+    "single-leg-barbell-squat": {
+      "name": "Squat unilatéral à la barre sur caisson",
+      "description": "Variante avancée de squat sur une jambe à la barre ciblant force des quadriceps, fessiers et équilibre."
+    },
+    "single-leg-bound": {
+      "name": "Foulées bondissantes sur une jambe",
+      "description": "Enchaînement pliométrique de sauts sur une jambe développant puissance explosive des quadriceps et mollets."
+    },
+    "single-leg-dumbbell-romanian-deadlift": {
+      "name": "Soulevé de terre roumain unilatéral aux haltères",
+      "description": "Charnière de hanche avancée sur une jambe aux haltères renforçant ischio-jambiers, fessiers et stabilité."
+    },
+    "single-leg-glute-bridge": {
+      "name": "Pont fessier unilatéral au poids du corps",
+      "description": "Extension de hanche sur une jambe au sol ciblant intensément fessiers, ischio-jambiers et bassin."
+    },
+    "single-leg-hip-thrust": {
+      "name": "Hip thrust unilatéral au poids du corps",
+      "description": "Extension de hanche sur une jambe au poids du corps isolant fessiers, ischio-jambiers et gainage."
+    },
+    "single-leg-hop": {
+      "name": "Sauts à cloche-pied",
+      "description": "Exercice pliométrique unilatéral au poids du corps renforçant réactivité de cheville, quadriceps et mollets."
+    },
+    "single-leg-kettlebell-romanian-deadlift-deficit": {
+      "name": "Soulevé de terre roumain unilatéral en déficit au kettlebell",
+      "description": "Charnière sur une jambe debout sur caisson au kettlebell maximisant l'étirement des ischio-jambiers et fessiers."
+    },
+    "single-leg-press": {
+      "name": "Presse à cuisses unilatérale",
+      "description": "Poussée guidée d'une seule jambe à la presse renforçant quadriceps, fessiers et équilibre musculaire."
+    },
+    "single-leg-standing-calf-raise": {
+      "name": "Extension mollet debout unilatérale à l'haltère",
+      "description": "Élévation sur pointe sur une jambe chargée à l'haltère dédiée à l'isolation du mollet."
+    },
+    "single-leg-step-down": {
+      "name": "Descente de caisson sur une jambe",
+      "description": "Descente contrôlée unilatérale depuis un caisson renforçant force excentrique des quadriceps et stabilité du genou."
+    },
+    "single-legged-romanian-deadlifts": {
+      "name": "Soulevé de terre roumain unilatéral au poids du corps",
+      "description": "Charnière de hanche sur une jambe sans charge développant équilibre, fessiers et ischio-jambiers."
+    },
+    "sissy-squat": {
+      "name": "Sissy squat sur support",
+      "description": "Flexion profonde des genoux chevilles calées sur machine dédiée à l'isolation intense des quadriceps."
+    },
+    "sit-up": {
+      "name": "Sit-up (relevé de buste)",
+      "description": "Exercice abdominal complet au sol sollicitant la sangle abdominale et les fléchisseurs de hanche."
+    },
+    "skater-bound": {
+      "name": "Sauts du patineur",
+      "description": "Bonds latéraux alternés au poids du corps développant puissance latérale des fessiers, quadriceps et équilibre."
+    },
+    "ski-erg": {
+      "name": "SkiErg",
+      "description": "Machine cardio simulant le ski de fond sollicitant grand dorsal, sangle abdominale, triceps et endurance."
+    },
+    "sled-pull": {
+      "name": "Tirage de traîneau de force",
+      "description": "Tirage lourd sur traîneau développant force fonctionnelle du dos, des biceps, des quadriceps et de la prise."
+    },
+    "sled-push": {
+      "name": "Poussée de traîneau de force",
+      "description": "Poussée horizontale de traîneau lesté renforçant puissance des quadriceps, fessiers, mollets et conditionnement."
+    },
+    "slider-adductor-slide": {
+      "name": "Glissement des adducteurs sur patins",
+      "description": "Exercice contrôlé sur patins glissants isolant et évaluant la force des adducteurs et du gainage."
+    },
+    "slider-leg-curl": {
+      "name": "Leg curl sur patins glissants",
+      "description": "Flexion des genoux sur le dos avec patins glissants sollicitant intensément ischio-jambiers et fessiers."
+    },
+    "smith-machine-bench-press": {
+      "name": "Développé couché à la machine Smith",
+      "description": "Poussée horizontale sur barre guidée ciblant pectoraux, triceps et épaules avec trajectoire stabilisée."
+    },
+    "smith-machine-bent-over-row": {
+      "name": "Rowing buste penché à la machine Smith",
+      "description": "Tirage buste penché sur barre guidée renforçant dos, trapèzes, biceps et arrière des épaules."
+    },
+    "smith-machine-bulgarian-split-squat": {
+      "name": "Squat bulgare à la machine Smith",
+      "description": "Fente unilatérale pied arrière sur banc à la barre guidée ciblant quadriceps et fessiers."
+    },
+    "smith-machine-calf-raise": {
+      "name": "Extensions mollets debout à la machine Smith",
+      "description": "Élévation sur pointes pieds sur caisson sous barre guidée dédiée à l'isolation des mollets."
+    },
+    "smith-machine-close-grip-bench-press": {
+      "name": "Développé couché prise serrée à la machine Smith",
+      "description": "Poussée guidée mains rapprochées sur banc plat ciblant prioritairement les triceps et pectoraux."
+    },
+    "smith-machine-decline-bench-press": {
+      "name": "Développé décliné à la machine Smith",
+      "description": "Poussée guidée sur banc décliné développant la portion inférieure des pectoraux et les triceps."
+    },
+    "smith-machine-front-squat": {
+      "name": "Squat avant à la machine Smith",
+      "description": "Squat guidé barre devant les épaules mettant l'accent sur les quadriceps et les fessiers."
+    },
+    "smith-machine-incline-bench-press": {
+      "name": "Développé incliné à la machine Smith",
+      "description": "Poussée guidée sur banc incliné ciblant le haut des pectoraux, les épaules et les triceps."
+    },
+    "smith-machine-overhead-press": {
+      "name": "Développé militaire à la machine Smith",
+      "description": "Poussée verticale guidée sur banc développant force et volume des épaules et triceps."
+    },
+    "smith-machine-seated-overhead-press": {
+      "name": "Développé épaules assis à la machine Smith",
+      "description": "Poussée verticale assise à la barre guidée isolant épaules et triceps avec appui dorsal."
+    },
+    "smith-machine-single-arm-shoulder-press-seated-side-on": {
+      "name": "Développé épaules unilatéral assis de profil à la machine Smith",
+      "description": "Poussée verticale d'un bras assis de côté à la barre guidée ciblant épaules et triceps."
+    },
+    "smith-machine-squat": {
+      "name": "Squat à la machine Smith",
+      "description": "Squat sur trajectoire guidée sollicitant quadriceps, fessiers et ischio-jambiers en toute stabilité."
+    },
+    "smith-machine-standing-shrugs": {
+      "name": "Haussements d'épaules debout à la machine Smith",
+      "description": "Élévation verticale des épaules sur barre guidée dédiée à l'isolation des trapèzes supérieurs."
+    },
+    "smith-machine-sumo-romanian-deadlift": {
+      "name": "Soulevé de terre roumain sumo à la machine Smith",
+      "description": "Charnière de hanche pieds écartés sur barre guidée ciblant fessiers et ischio-jambiers."
+    },
+    "snap-down-landing": {
+      "name": "Réception rapide en quart de squat (Snap-down)",
+      "description": "Exercice pliométrique d'apprentissage d'atterrissage rapide renforçant absorption d'impact, quadriceps et fessiers."
+    },
+    "snatch-grip-deadlift": {
+      "name": "Soulevé de terre prise arraché",
+      "description": "Soulevé de terre avancé en prise très large sollicitant intensément ischio-jambiers, fessiers et haut du dos."
+    },
+    "snatch-grip-high-pull": {
+      "name": "Tirage haut prise arraché à la barre",
+      "description": "Tirage explosif prise large à la barre développant puissance des trapèzes, épaules et chaîne postérieure."
+    },
+    "snatch-pull": {
+      "name": "Tirage d'arraché à la barre",
+      "description": "Phase explosive de tirage d'haltérophilie à la barre renforçant extension de hanche, trapèzes et jambes."
+    },
+    "spider-curl": {
+      "name": "Curl araignée aux haltères (Spider curl)",
+      "description": "Flexion des bras buste appuyé sur dossier incliné aux haltères isolant strictement les biceps."
+    },
+    "spiderman-stretch": {
+      "name": "Étirement Spiderman",
+      "description": "Fente profonde d'étirement dynamique au poids du corps assouplissant fléchisseurs de hanche, quadriceps et ischio-jambiers."
+    },
+    "split-jerk": {
+      "name": "Jeté fente à la barre (Split jerk)",
+      "description": "Mouvement olympique explosif propulsant la barre au-dessus de la tête avec réception en fente."
+    },
+    "split-squat-isometric-hold": {
+      "name": "Maintien isométrique en fente statique",
+      "description": "Tenue statique en position de fente au poids du corps renforçant endurance des quadriceps et stabilité."
+    },
+    "squat-thrusts": {
+      "name": "Demi-burpees (Squat thrusts)",
+      "description": "Enchaînement cardio rapide entre squat et planche au poids du corps sollicitant jambes, gainage et souffle."
+    },
+    "squat-to-calf-raise": {
+      "name": "Squat suivi d'extension mollets",
+      "description": "Combinaison fluide de squat et montée sur pointes au poids du corps sollicitant quadriceps et mollets."
+    },
+    "stability-ball-feet-elevated-push-up": {
+      "name": "Pompes pieds sur ballon de gymnastique",
+      "description": "Pompes instables pieds posés sur ballon sollicitant pectoraux, épaules, triceps et gainage profond."
+    },
+    "stability-ball-leg-curl": {
+      "name": "Leg curl sur ballon de gymnastique",
+      "description": "Flexion des jambes allongé sur le dos talons sur ballon sollicitant ischio-jambiers, fessiers et stabilité."
+    },
+    "stair-climber": {
+      "name": "Escalier cardio (Stair climber)",
+      "description": "Montée continue de marches sur machine développant endurance cardiovasculaire, fessiers, quadriceps et mollets."
+    },
+    "standing-alternating-dumbbell-overhead-press": {
+      "name": "Développé épaules debout alterné aux haltères",
+      "description": "Poussée verticale alternée debout aux haltères renforçant épaules, triceps et contrôle du tronc."
+    },
+    "standing-cable-chop": {
+      "name": "Bûcheron debout à la poulie haute",
+      "description": "Rotation diagonale debout de haut en bas à la poulie ciblant obliques et gainage fonctionnel."
+    },
+    "standing-cable-hip-abduction": {
+      "name": "Abduction de hanche debout à la poulie",
+      "description": "Élévation latérale de jambe debout à la poulie basse isolant les fessiers et stabilisateurs de hanche."
+    },
+    "standing-calf-raise-machine": {
+      "name": "Extensions mollets debout à la machine",
+      "description": "Élévation verticale sur pointes de pieds sur machine guidée isolant les jumeaux des mollets."
+    },
+    "standing-calf-raise-machine-shrug": {
+      "name": "Haussements d'épaules sur machine à mollets debout",
+      "description": "Isolation des trapèzes supérieurs réalisée debout sous les boudins d'une machine à mollets."
+    },
+    "standing-dumbbell-overhead-press": {
+      "name": "Développé militaire debout aux haltères",
+      "description": "Poussée verticale bilatérale debout aux haltères développant force des épaules, triceps et gainage."
+    },
+    "standing-neutral-grip-dumbbell-overhead-press": {
+      "name": "Développé militaire debout prise neutre aux haltères",
+      "description": "Poussée verticale debout paumes face à face aux haltères sollicitant épaules et triceps confortablement."
+    },
+    "standing-wall-shoulder-opening-stretch": {
+      "name": "Étirement d'ouverture des épaules contre mur",
+      "description": "Étirement statique debout en appui mural ouvrant les pectoraux et améliorant la mobilité d'épaule."
+    },
+    "steady-state-ride": {
+      "name": "Sortie vélo à allure régulière",
+      "description": "Travail d'endurance aérobie continue à vélo sollicitant quadriceps, fessiers, ischio-jambiers et mollets."
+    },
+    "step-down-to-balance": {
+      "name": "Descente de caisson avec équilibre unilatéral",
+      "description": "Descente contrôlée d'un caisson suivie d'une stabilisation sur une jambe pour quadriceps et fessiers."
+    },
+    "step-up": {
+      "name": "Montée sur caisson (Step-up)",
+      "description": "Montée alternée sur caisson au poids du corps renforçant quadriceps, fessiers et coordination."
+    },
+    "straight-arm-lat-pulldown": {
+      "name": "Pull-over bras tendus à la poulie haute",
+      "description": "Tirage bras tendus à la poulie haute isolant efficacement le grand dorsal sans intervention des biceps."
+    },
+    "straight-arm-rope-pulldown-light": {
+      "name": "Tirage bras tendus à la corde à la poulie haute (léger)",
+      "description": "Variante légère à la corde ciblant activation et contrôle du grand dorsal, épaules et gainage."
+    },
+    "straight-bar-bench-mid-row": {
+      "name": "Rowing intermédiaire à la barre sur banc",
+      "description": "Tirage horizontal à la barre en appui sur banc renforçant le milieu du dos, trapèzes et biceps."
+    },
+    "sumo-deadlift": {
+      "name": "Soulevé de terre sumo à la barre",
+      "description": "Soulevé de terre pieds largement écartés et mains intérieures ciblant fessiers, quadriceps et adducteurs."
+    },
+    "supermans": {
+      "name": "Superman au sol",
+      "description": "Extension simultanée des bras et jambes sur le ventre renforçant lombaires, fessiers et chaîne postérieure."
+    },
+    "supine-overhead-shoulder-flexion-test": {
+      "name": "Test de flexion d'épaule allongé sur le dos",
+      "description": "Évaluation de mobilité articulaire allongé mesurant l'amplitude de flexion des épaules bras tendus."
+    },
+    "suspension-assisted-hip-hinge": {
+      "name": "Charnière de hanche assistée aux sangles de suspension",
+      "description": "Flexion de hanche guidée par sangles de suspension renforçant fessiers, ischio-jambiers et contrôle lombaire."
+    },
+    "suspension-assisted-jump-squat": {
+      "name": "Squat sauté assisté aux sangles de suspension",
+      "description": "Squat pliométrique allégé grâce aux sangles de suspension développant détente des quadriceps et fessiers."
+    },
+    "suspension-assisted-lateral-lunge": {
+      "name": "Fente latérale assistée aux sangles de suspension",
+      "description": "Fente de côté assistée aux sangles de suspension renforçant quadriceps, fessiers et mobilité des adducteurs."
+    },
+    "suspension-assisted-reverse-lunge": {
+      "name": "Fente arrière assistée aux sangles de suspension",
+      "description": "Fente reculée stabilisée par sangles de suspension sollicitant quadriceps, fessiers et équilibre."
+    },
+    "suspension-assisted-single-leg-hinge": {
+      "name": "Charnière unilatérale assistée aux sangles de suspension",
+      "description": "Soulevé de terre sur une jambe assisté aux sangles de suspension ciblant fessiers et ischio-jambiers."
+    },
+    "suspension-assisted-single-leg-squat": {
+      "name": "Squat unilatéral assisté aux sangles de suspension",
+      "description": "Squat sur une jambe assisté aux sangles de suspension renforçant quadriceps, fessiers et stabilité."
+    },
+    "suspension-atomic-push-up": {
+      "name": "Pompes atomiques aux sangles de suspension",
+      "description": "Enchaînement avancé de pompe pieds suspendus et ramené de genoux ciblant pectoraux et abdominaux."
+    },
+    "suspension-biceps-curl": {
+      "name": "Curl biceps aux sangles de suspension",
+      "description": "Flexion des bras au poids du corps aux sangles de suspension sollicitant biceps, avant-bras et gainage."
+    },
+    "suspension-body-saw": {
+      "name": "Scie corporelle aux sangles de suspension",
+      "description": "Gainage dynamique pieds dans les sangles de suspension avec balancier avant-arrière pour la sangle abdominale."
+    },
+    "suspension-burpee": {
+      "name": "Burpee aux sangles de suspension",
+      "description": "Burpee avancé un pied dans les sangles de suspension combinant cardio, pliométrie, jambes et poussée."
+    },
+    "suspension-chest-fly": {
+      "name": "Écarté pectoraux aux sangles de suspension",
+      "description": "Isolation instable des pectoraux au poids du corps aux sangles de suspension sollicitant épaules et gainage."
+    },
+    "suspension-chest-press": {
+      "name": "Développé pectoraux aux sangles de suspension",
+      "description": "Poussée inclinée au poids du corps aux sangles de suspension renforçant pectoraux, triceps et stabilité."
+    },
+    "suspension-chest-stretch": {
+      "name": "Étirement des pectoraux aux sangles de suspension",
+      "description": "Étirement actif debout mains dans les sangles de suspension ouvrant pectoraux et avant des épaules."
+    },
+    "suspension-clock-press": {
+      "name": "Développé horloge aux sangles de suspension",
+      "description": "Poussée asymétrique aux sangles de suspension avec un bras tendu sur le côté ciblant pectoraux et gainage."
+    },
+    "suspension-crossing-balance-lunge": {
+      "name": "Fente croisée en équilibre aux sangles de suspension",
+      "description": "Fente révérence assistée aux sangles de suspension ciblant fessiers, quadriceps et contrôle unilatéral."
+    },
+    "suspension-face-pull": {
+      "name": "Face pull aux sangles de suspension",
+      "description": "Tirage vers le visage aux sangles de suspension renforçant deltoïdes postérieurs, trapèzes et haut du dos."
+    },
+    "suspension-feet-elevated-push-up": {
+      "name": "Pompes pieds suspendus aux sangles de suspension",
+      "description": "Pompes avancées pieds dans les sangles de suspension intensifiant le travail des pectoraux, triceps et gainage."
+    },
+    "suspension-half-kneeling-hip-flexor-stretch": {
+      "name": "Étirement des fléchisseurs de hanche aux sangles de suspension",
+      "description": "Étirement en chevalier servant avec appui sur sangles de suspension assouplissant quadriceps et hanches."
+    },
+    "suspension-hamstring-curl": {
+      "name": "Leg curl aux sangles de suspension",
+      "description": "Flexion des genoux sur le dos talons dans les sangles de suspension ciblant ischio-jambiers et fessiers."
+    },
+    "suspension-hamstring-stretch": {
+      "name": "Étirement des ischio-jambiers aux sangles de suspension",
+      "description": "Étirement de charnière assisté par sangles de suspension assouplissant ischio-jambiers et mollets."
+    },
+    "suspension-high-plank": {
+      "name": "Planche haute aux sangles de suspension",
+      "description": "Gainage bras tendus pieds dans les sangles de suspension renforçant sangle abdominale et stabilité d'épaules."
+    },
+    "suspension-hip-press": {
+      "name": "Pont fessier aux sangles de suspension",
+      "description": "Extension de hanche sur le dos pieds dans les sangles de suspension ciblant fessiers et ischio-jambiers."
+    },
+    "suspension-i-raise": {
+      "name": "Élévations en I aux sangles de suspension",
+      "description": "Élévation frontale bras tendus en I aux sangles de suspension renforçant épaules, trapèzes et gainage."
+    },
+    "suspension-inverted-biceps-curl": {
+      "name": "Curl biceps inversé aux sangles de suspension",
+      "description": "Variante inclinée de curl au poids du corps aux sangles de suspension ciblant biceps et avant-bras."
+    },
+    "suspension-inverted-row": {
+      "name": "Rowing inversé aux sangles de suspension",
+      "description": "Tirage horizontal au poids du corps sous les sangles de suspension renforçant dos, trapèzes et biceps."
+    },
+    "suspension-inverted-shoulder-press": {
+      "name": "Développé épaules inversé aux sangles de suspension",
+      "description": "Poussée piquée avancée pieds suspendus aux sangles de suspension ciblant intensément épaules et triceps."
+    },
+    "suspension-knee-tuck": {
+      "name": "Ramenés de genoux aux sangles de suspension",
+      "description": "Gainage dynamique en planche pieds dans les sangles de suspension ciblant intensément les abdominaux."
+    },
+    "suspension-kneeling-rollout": {
+      "name": "Rollout à genoux aux sangles de suspension",
+      "description": "Extension avant contrôlée à genoux mains dans les sangles de suspension renforçant profondément la sangle abdominale."
+    },
+    "suspension-kneeling-triceps-extension": {
+      "name": "Extensions triceps à genoux aux sangles de suspension",
+      "description": "Isolation des triceps en position à genoux aux sangles de suspension engageant également le gainage."
+    },
+    "suspension-lunge": {
+      "name": "Fente pied suspendu aux sangles de suspension",
+      "description": "Fente unilatérale avancée pied arrière dans les sangles de suspension sollicitant quadriceps, fessiers et équilibre."
+    },
+    "suspension-mountain-climber": {
+      "name": "Mountain climbers aux sangles de suspension",
+      "description": "Montées alternées de genoux en planche pieds dans les sangles de suspension renforçant gainage et épaules."
+    },
+    "suspension-pike": {
+      "name": "Pike abdominal aux sangles de suspension",
+      "description": "Élévation avancée des hanches jambes tendues pieds dans les sangles de suspension ciblant la sangle abdominale."
+    },
+    "suspension-power-pull": {
+      "name": "Tirage rotatif puissant aux sangles de suspension",
+      "description": "Tirage unilatéral avec rotation du buste aux sangles de suspension sollicitant dos, trapèzes et obliques."
+    },
+    "suspension-resisted-rotation": {
+      "name": "Rotation résistée du buste aux sangles de suspension",
+      "description": "Exercice de rotation du tronc en tension sur sangles de suspension renforçant obliques et gainage."
+    },
+    "suspension-reverse-biceps-curl": {
+      "name": "Curl prise inversée aux sangles de suspension",
+      "description": "Flexion des bras en pronation aux sangles de suspension ciblant avant-bras, brachial et biceps."
+    },
+    "suspension-row": {
+      "name": "Rowing aux sangles de suspension",
+      "description": "Tirage au poids du corps incliné aux sangles de suspension renforçant dos, biceps, épaules et gainage."
+    },
+    "suspension-shoulder-scarecrow": {
+      "name": "Épouvantail d'épaules aux sangles de suspension",
+      "description": "Tirage combiné à une rotation externe aux sangles de suspension renforçant coiffe des rotateurs et trapèzes."
+    },
+    "suspension-side-plank": {
+      "name": "Planche latérale aux sangles de suspension",
+      "description": "Gainage de profil pieds dans les sangles de suspension sollicitant intensément obliques, épaules et stabilité."
+    },
+    "suspension-single-arm-biceps-curl": {
+      "name": "Curl biceps unilatéral aux sangles de suspension",
+      "description": "Isolation d'un bras au poids du corps aux sangles de suspension ciblant biceps, prise et gainage."
+    },
+    "suspension-single-arm-chest-press": {
+      "name": "Développé pectoraux unilatéral aux sangles de suspension",
+      "description": "Poussée avancée d'un seul bras aux sangles de suspension sollicitant pectoraux, triceps et anti-rotation."
+    },
+    "suspension-single-arm-row": {
+      "name": "Rowing unilatéral aux sangles de suspension",
+      "description": "Tirage d'un bras au poids du corps aux sangles de suspension renforçant dos, biceps et gainage anti-rotation."
+    },
+    "suspension-single-leg-chest-press": {
+      "name": "Développé pectoraux sur une jambe aux sangles de suspension",
+      "description": "Poussée pectorale aux sangles de suspension sur un pied ajoutant un défi d'équilibre et de gainage."
+    },
+    "suspension-split-fly": {
+      "name": "Écarté vertical alterné aux sangles de suspension",
+      "description": "Ouverture asymétrique des bras en opposition aux sangles de suspension sollicitant épaules, dos et trapèzes."
+    },
+    "suspension-sprinter-start": {
+      "name": "Départ de sprinter aux sangles de suspension",
+      "description": "Fente inclinée dynamique sangles sous les bras développant accélération, fessiers, quadriceps et mollets."
+    },
+    "suspension-squat": {
+      "name": "Squat aux sangles de suspension",
+      "description": "Squat guidé avec maintien des sangles de suspension facilitant la profondeur pour quadriceps et fessiers."
+    },
+    "suspension-squat-row": {
+      "name": "Squat et rowing aux sangles de suspension",
+      "description": "Mouvement combiné enchaînant squat et tirage aux sangles de suspension pour jambes, dos et biceps."
+    },
+    "suspension-standing-triceps-extension": {
+      "name": "Extensions triceps debout aux sangles de suspension",
+      "description": "Isolation debout au poids du corps aux sangles de suspension ciblant triceps et gainage abdominal."
+    },
+    "suspension-t-fly": {
+      "name": "Oiseau en T aux sangles de suspension",
+      "description": "Ouverture horizontale des bras aux sangles de suspension renforçant deltoïdes postérieurs et trapèzes moyens."
+    },
+    "suspension-w-fly": {
+      "name": "Tirage en W aux sangles de suspension",
+      "description": "Tirage coudes fléchis avec rotation externe aux sangles de suspension ciblant arrière d'épaules et trapèzes."
+    },
+    "suspension-y-raise": {
+      "name": "Élévations en Y aux sangles de suspension",
+      "description": "Ouverture diagonale des bras en Y aux sangles de suspension renforçant épaules, trapèzes inférieurs et posture."
+    },
+    "swim-kick-drill": {
+      "name": "Battements de jambes (natation)",
+      "description": "Exercice cardio aquatique dédié aux battements sollicitant quadriceps, fessiers, ischio-jambiers et gainage."
+    },
+    "swim-pull-drill": {
+      "name": "Traction des bras en natation",
+      "description": "Exercice aquatique focalisé sur la propulsion des bras renforçant dos, pectoraux, épaules et triceps."
+    },
+    "swim-sprint-intervals": {
+      "name": "Sprints fractionnés en natation",
+      "description": "Répétitions rapides en natation développant puissance anaérobie, dos, pectoraux, épaules et cardio."
+    },
+    "tate-press": {
+      "name": "Développé Tate aux haltères (Tate press)",
+      "description": "Extension des coudes allongé sur banc haltères tournés vers l'intérieur ciblant spécifiquement les triceps."
+    },
+    "tempo-run": {
+      "name": "Course au seuil (Tempo run)",
+      "description": "Course soutenue sur tapis à allure élevée développant seuil lactique, endurance et membres inférieurs."
+    },
+    "thomas-test-hip-extension": {
+      "name": "Test de Thomas (extension de hanche)",
+      "description": "Test de mobilité allongé en bout de banc évaluant la souplesse des fléchisseurs de hanche et quadriceps."
+    },
+    "thoracic-extension-over-foam-roller": {
+      "name": "Extension thoracique sur rouleau de massage",
+      "description": "Exercice de mobilité dorsale allongé sur rouleau de massage ouvrant la colonne thoracique."
+    },
+    "tibialis-raise": {
+      "name": "Flexion du tibial antérieur contre mur",
+      "description": "Dorsiflexion répétée des chevilles dos au mur dédiée à l'isolation et au renforcement du tibial antérieur."
+    },
+    "timed-side-hop-test": {
+      "name": "Test chronométré de sauts latéraux",
+      "description": "Test pliométrique de rebonds latéraux au-dessus d'une serviette évaluant agilité, mollets et quadriceps."
+    },
+    "toes-to-bar": {
+      "name": "Toes-to-bar (orteils à la barre)",
+      "description": "Relevé complet des pieds jusqu'à la barre de traction sollicitant intensément abdominaux, dos et prise."
+    },
+    "towel-doorframe-row": {
+      "name": "Rowing à la serviette sur encadrement de porte",
+      "description": "Tirage incliné au poids du corps avec serviette calée sur mur renforçant dos, biceps et préhension."
+    },
+    "towel-hang": {
+      "name": "Suspension à la serviette",
+      "description": "Maintien suspendu à une serviette sur barre de traction développant intensément la force des avant-bras."
+    },
+    "towel-isometric-curls": {
+      "name": "Curl isométrique à la serviette",
+      "description": "Contraction statique maximale des biceps et avant-bras en tirant contre une serviette sous le pied."
+    },
+    "towel-slide-leg-curl": {
+      "name": "Leg curl glissé sur serviette",
+      "description": "Flexion des genoux sur le dos talons glissant sur une serviette sollicitant ischio-jambiers et fessiers."
+    },
+    "trail-run": {
+      "name": "Course à pied",
+      "description": "Course d'endurance cardiovasculaire au poids du corps sollicitant quadriceps, fessiers, mollets et gainage."
+    },
+    "trap-bar-carry": {
+      "name": "Marche du fermier à la trap bar",
+      "description": "Porté lourd en marchant à la barre hexagonale renforçant avant-bras, trapèzes, gainage et jambes."
+    },
+    "trap-bar-deadlift": {
+      "name": "Soulevé de terre à la trap bar",
+      "description": "Soulevé de terre en prise neutre à la barre hexagonale sollicitant ischio-jambiers, fessiers et quadriceps."
+    },
+    "trap-bar-shrug": {
+      "name": "Haussements d'épaules à la trap bar",
+      "description": "Isolation debout des trapèzes supérieurs en prise neutre à la barre hexagonale."
+    },
+    "treadmill-run": {
+      "name": "Course sur tapis roulant",
+      "description": "Entraînement cardiovasculaire de course sur tapis sollicitant quadriceps, fessiers, mollets et endurance."
+    },
+    "tuck-jump": {
+      "name": "Sauts groupés (Tuck jumps)",
+      "description": "Sauts verticaux explosifs genoux ramenés à la poitrine développant détente des jambes et réactivité."
+    },
+    "turkish-get-up": {
+      "name": "Relevé turc",
+      "description": "Transition guidée du sol à la station debout au kettlebell travaillant gainage, stabilité d'épaule et mobilité."
+    },
+    "two-arm-kettlebell-military-press": {
+      "name": "Développé militaire double kettlebell",
+      "description": "Poussée verticale debout simultanée avec deux kettlebells renforçant épaules, triceps et avant-bras."
+    },
+    "underhand-barbell-row": {
+      "name": "Rowing buste penché à la barre en supination",
+      "description": "Tirage buste penché paumes vers le haut à la barre sollicitant bas du grand dorsal, trapèzes et biceps."
+    },
+    "v-up": {
+      "name": "Fermeture en V (V-up)",
+      "description": "Fermeture simultanée du buste et des jambes tendues au sol sollicitant intensément toute la sangle abdominale."
+    },
+    "versaclimber": {
+      "name": "VersaClimber",
+      "description": "Grimpeur vertical cardio haute intensité mobilisant quadriceps, fessiers, dos, épaules et gainage."
+    },
+    "vertical-jump": {
+      "name": "Saut vertical",
+      "description": "Saut pliométrique maximal à la verticale développant détente explosive des quadriceps, fessiers et mollets."
+    },
+    "walking-knee-hugs": {
+      "name": "Marche avec genoux ramenés à la poitrine",
+      "description": "Échauffement dynamique en marchant mobilisant les hanches et étirant fessiers et ischio-jambiers."
+    },
+    "walking-lunge-with-twist": {
+      "name": "Fentes marchées avec rotation du buste",
+      "description": "Fentes marchées combinées à une rotation du tronc sollicitant quadriceps, fessiers, obliques et mobilité."
+    },
+    "wall-ball": {
+      "name": "Lancer de wall ball contre mur",
+      "description": "Enchaînement explosif de squat et lancer vertical au médecine-ball sollicitant jambes, fessiers et épaules."
+    },
+    "wall-sit": {
+      "name": "Chaise contre le mur (Wall sit)",
+      "description": "Gainage statique dos contre un mur renforçant l'endurance musculaire des quadriceps."
+    },
+    "weighted-parallel-bar-straight-leg-raise": {
+      "name": "Relevé de jambes tendues lesté aux barres parallèles",
+      "description": "Élévation des jambes tendues avec haltère entre les pieds sur barres parallèles ciblant les abdominaux."
+    },
+    "weighted-pull-ups": {
+      "name": "Tractions lestées",
+      "description": "Tractions avancées à la barre fixe avec charge additionnelle développant force maximale du dos et biceps."
+    },
+    "wide-grip-barbell-bench-press": {
+      "name": "Développé couché prise large à la barre",
+      "description": "Variante de développé couché mains écartées mettant fortement l'accent sur l'étirement et le travail des pectoraux."
+    },
+    "wide-grip-barbell-curl": {
+      "name": "Curl à la barre prise large",
+      "description": "Flexion debout à la barre mains écartées ciblant particulièrement la courte portion des biceps."
+    },
+    "wide-grip-lat-pulldown": {
+      "name": "Tirage vertical prise large à la poulie haute",
+      "description": "Tirage assis mains écartées à la poulie haute développant la largeur du grand dorsal et des épaules."
+    },
+    "wide-grip-pull-up": {
+      "name": "Tractions prise large",
+      "description": "Tractions mains écartées à la barre fixe mettant l'accent sur la largeur du dos et le grand dorsal."
+    },
+    "wide-grip-seated-cable-row": {
+      "name": "Tirage horizontal assis prise large à la poulie",
+      "description": "Tirage assis en prise large à la poulie sollicitant haut du dos, trapèzes et arrière des épaules."
+    },
+    "wide-incline-push-up": {
+      "name": "Pompes inclinées prise large",
+      "description": "Pompes mains écartées sur banc mettant l'accent sur les pectoraux, épaules et gainage."
+    },
+    "wide-push-up": {
+      "name": "Pompes prise large",
+      "description": "Variante de pompes mains écartées au sol accentuant le recrutement des pectoraux et épaules."
+    },
+    "wide-push-ups": {
+      "name": "Pompes prise très large",
+      "description": "Variante de pompes en grand écartement des mains ciblant fortement l'étirement des pectoraux."
+    },
+    "worlds-greatest-stretch": {
+      "name": "Étirement complet (World's greatest stretch)",
+      "description": "Enchaînement complet de mobilité en fente avec rotation ouvrant hanches, ischio-jambiers, thorax et épaules."
+    },
+    "wrist-roller": {
+      "name": "Rouleau à poignets",
+      "description": "Enroulement d'un poids suspendu sur rouleau à poignets développant intensément l'endurance des avant-bras."
+    },
+    "yates-row": {
+      "name": "Rowing Yates à la barre",
+      "description": "Rowing buste peu incliné en prise supination à la barre développant épaisseur du dos et trapèzes."
+    },
+    "z-press": {
+      "name": "Développé Z assis au sol aux haltères",
+      "description": "Poussée verticale stricte assis au sol jambes tendues sollicitant épaules, triceps et gainage postural."
+    },
+    "zercher-squat": {
+      "name": "Squat Zercher à la barre",
+      "description": "Squat barre calée dans le creux des coudes sollicitant quadriceps, fessiers, gainage et haut du dos."
+    },
+    "zottman-curl": {
+      "name": "Curl Zottman aux haltères",
+      "description": "Flexion en supination suivie d'une descente en pronation aux haltères renforçant biceps et avant-bras."
+    }
+  }
+}

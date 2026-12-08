@@ -46,7 +46,11 @@
       ],
       "url": "https://movekit.com/exercises/double-kettlebell-clean-and-press",
       "poster": "https://previews.movekit.com/exercises/double-kettlebell-clean-and-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/double-kettlebell-clean-and-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/double-kettlebell-clean-and-press/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "571",
@@ -82,7 +86,11 @@
       ],
       "url": "https://movekit.com/exercises/goblet-squat-prying-hold",
       "poster": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "154",
@@ -115,7 +123,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-alternating-curtsy-lunge",
       "poster": "https://previews.movekit.com/exercises/kettlebell-alternating-curtsy-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-alternating-curtsy-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-alternating-curtsy-lunge/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "155",
@@ -150,7 +162,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat",
       "poster": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "156",
@@ -185,7 +201,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-bench-press",
       "poster": "https://previews.movekit.com/exercises/kettlebell-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-bench-press/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "157",
@@ -216,7 +236,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-calf-raise",
       "poster": "https://previews.movekit.com/exercises/kettlebell-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-calf-raise/video.mp4",
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "158",
@@ -248,7 +272,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-curl",
       "poster": "https://previews.movekit.com/exercises/kettlebell-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-curl/video.mp4",
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "159",
@@ -279,7 +307,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-farmers-carry",
       "poster": "https://previews.movekit.com/exercises/kettlebell-farmers-carry/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-farmers-carry/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-farmers-carry/video.mp4",
+      "met": 6,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "683",
@@ -312,7 +344,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-floor-press",
       "poster": "https://previews.movekit.com/exercises/kettlebell-floor-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-floor-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-floor-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "160",
@@ -344,7 +380,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-front-raise",
       "poster": "https://previews.movekit.com/exercises/kettlebell-front-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-front-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-front-raise/video.mp4",
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "161",
@@ -376,7 +416,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-goblet-curl",
       "poster": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/video.mp4",
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "298",
@@ -414,7 +458,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-goblet-squat",
       "poster": "https://previews.movekit.com/exercises/kettlebell-goblet-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-squat/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "162",
@@ -448,7 +496,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-gorilla-row",
       "poster": "https://previews.movekit.com/exercises/kettlebell-gorilla-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-gorilla-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-gorilla-row/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "489",
@@ -482,7 +534,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-halo",
       "poster": "https://previews.movekit.com/exercises/kettlebell-halo/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-halo/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-halo/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "163",
@@ -514,7 +570,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-hip-thrust",
       "poster": "https://previews.movekit.com/exercises/kettlebell-hip-thrust/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-hip-thrust/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-hip-thrust/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "164",
@@ -550,7 +610,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-incline-bench-press",
       "poster": "https://previews.movekit.com/exercises/kettlebell-incline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-incline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-incline-bench-press/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "165",
@@ -585,7 +649,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-push-press",
       "poster": "https://previews.movekit.com/exercises/kettlebell-push-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-push-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-push-press/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "490",
@@ -621,7 +689,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-renegade-rows",
       "poster": "https://previews.movekit.com/exercises/kettlebell-renegade-rows/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-renegade-rows/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-renegade-rows/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "166",
@@ -657,7 +729,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/kettlebell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-romanian-deadlift/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "167",
@@ -692,7 +768,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-row",
       "poster": "https://previews.movekit.com/exercises/kettlebell-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-row/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "168",
@@ -730,7 +810,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-row-single",
       "poster": "https://previews.movekit.com/exercises/kettlebell-row-single/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-row-single/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-row-single/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "169",
@@ -766,7 +850,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-seated-overhead-press",
       "poster": "https://previews.movekit.com/exercises/kettlebell-seated-overhead-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-seated-overhead-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-seated-overhead-press/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "170",
@@ -798,7 +886,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-shrug",
       "poster": "https://previews.movekit.com/exercises/kettlebell-shrug/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-shrug/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-shrug/video.mp4",
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "171",
@@ -831,7 +923,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-single-arm-row",
       "poster": "https://previews.movekit.com/exercises/kettlebell-single-arm-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-single-arm-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-single-arm-row/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "172",
@@ -862,7 +958,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-spinal-jefferson-curl",
       "poster": "https://previews.movekit.com/exercises/kettlebell-spinal-jefferson-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-spinal-jefferson-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-spinal-jefferson-curl/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "491",
@@ -897,7 +997,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-suitcase-carry",
       "poster": "https://previews.movekit.com/exercises/kettlebell-suitcase-carry/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-suitcase-carry/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-suitcase-carry/video.mp4",
+      "met": 6,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true
     },
     {
       "id": "173",
@@ -933,7 +1037,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-sumo-deadlift",
       "poster": "https://previews.movekit.com/exercises/kettlebell-sumo-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-sumo-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-sumo-deadlift/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "174",
@@ -967,7 +1075,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-swing",
       "poster": "https://previews.movekit.com/exercises/kettlebell-swing/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-swing/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-swing/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "175",
@@ -1002,7 +1114,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-thruster",
       "poster": "https://previews.movekit.com/exercises/kettlebell-thruster/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-thruster/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-thruster/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "299",
@@ -1042,7 +1158,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-turkish-get-up",
       "poster": "https://previews.movekit.com/exercises/kettlebell-turkish-get-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-turkish-get-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-turkish-get-up/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true
     },
     {
       "id": "492",
@@ -1078,7 +1198,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-walking-lunges",
       "poster": "https://previews.movekit.com/exercises/kettlebell-walking-lunges/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-walking-lunges/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-walking-lunges/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "176",
@@ -1112,7 +1236,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-windmill",
       "poster": "https://previews.movekit.com/exercises/kettlebell-windmill/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-windmill/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-windmill/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "508",
@@ -1149,7 +1277,11 @@
       ],
       "url": "https://movekit.com/exercises/plyometric-kettlebell-push-up",
       "poster": "https://previews.movekit.com/exercises/plyometric-kettlebell-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/plyometric-kettlebell-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/plyometric-kettlebell-push-up/video.mp4",
+      "met": 8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "513",
@@ -1183,7 +1315,11 @@
       ],
       "url": "https://movekit.com/exercises/prying-goblet-squat",
       "poster": "https://previews.movekit.com/exercises/prying-goblet-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/prying-goblet-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/prying-goblet-squat/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "531",
@@ -1219,7 +1355,11 @@
       ],
       "url": "https://movekit.com/exercises/single-arm-kettlebell-military-press-to-side",
       "poster": "https://previews.movekit.com/exercises/single-arm-kettlebell-military-press-to-side/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-arm-kettlebell-military-press-to-side/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-arm-kettlebell-military-press-to-side/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "360",
@@ -1257,7 +1397,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit",
       "poster": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "577",
@@ -1293,7 +1437,11 @@
       ],
       "url": "https://movekit.com/exercises/turkish-get-up",
       "poster": "https://previews.movekit.com/exercises/turkish-get-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/turkish-get-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/turkish-get-up/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true
     },
     {
       "id": "558",
@@ -1328,7 +1476,11 @@
       ],
       "url": "https://movekit.com/exercises/two-arm-kettlebell-military-press",
       "poster": "https://previews.movekit.com/exercises/two-arm-kettlebell-military-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/two-arm-kettlebell-military-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/two-arm-kettlebell-military-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     }
   ]
 }

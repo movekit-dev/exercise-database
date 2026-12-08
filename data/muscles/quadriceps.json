@@ -43,7 +43,11 @@
       ],
       "url": "https://movekit.com/exercises/2-to-1-landing",
       "poster": "https://previews.movekit.com/exercises/2-to-1-landing/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/2-to-1-landing/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/2-to-1-landing/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "207",
@@ -77,7 +81,11 @@
       ],
       "url": "https://movekit.com/exercises/arc-trainer",
       "poster": "https://previews.movekit.com/exercises/arc-trainer/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/arc-trainer/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/arc-trainer/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "209",
@@ -113,7 +121,11 @@
       ],
       "url": "https://movekit.com/exercises/assault-bike",
       "poster": "https://previews.movekit.com/exercises/assault-bike/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/assault-bike/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/assault-bike/video.mp4",
+      "met": 8,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "418",
@@ -151,7 +163,11 @@
       ],
       "url": "https://movekit.com/exercises/assisted-pistol-squat",
       "poster": "https://previews.movekit.com/exercises/assisted-pistol-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/assisted-pistol-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/assisted-pistol-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "218",
@@ -186,7 +202,11 @@
       ],
       "url": "https://movekit.com/exercises/band-squat",
       "poster": "https://previews.movekit.com/exercises/band-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/band-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/band-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "426",
@@ -222,7 +242,11 @@
       ],
       "url": "https://movekit.com/exercises/banded-ankle-dorsiflexion-mobilization",
       "poster": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/banded-ankle-dorsiflexion-mobilization/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "17",
@@ -255,7 +279,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-banded-back-squat",
       "poster": "https://previews.movekit.com/exercises/barbell-banded-back-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-banded-back-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-banded-back-squat/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "584",
@@ -292,7 +320,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-box-squats",
       "poster": "https://previews.movekit.com/exercises/barbell-box-squats/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-box-squats/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-box-squats/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "591",
@@ -326,7 +358,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-bulgarian-split-squat",
       "poster": "https://previews.movekit.com/exercises/barbell-bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-bulgarian-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-bulgarian-split-squat/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "429",
@@ -364,7 +400,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-clean-and-jerk",
       "poster": "https://previews.movekit.com/exercises/barbell-clean-and-jerk/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-clean-and-jerk/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-clean-and-jerk/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "21",
@@ -400,7 +440,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-clean-and-press",
       "poster": "https://previews.movekit.com/exercises/barbell-clean-and-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-clean-and-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-clean-and-press/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "592",
@@ -433,7 +477,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-forward-lunges",
       "poster": "https://previews.movekit.com/exercises/barbell-forward-lunges/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-forward-lunges/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-forward-lunges/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "26",
@@ -464,7 +512,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-front-rack-step-up-knee-drive",
       "poster": "https://previews.movekit.com/exercises/barbell-front-rack-step-up-knee-drive/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-front-rack-step-up-knee-drive/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-front-rack-step-up-knee-drive/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "431",
@@ -498,7 +550,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-hack-squat",
       "poster": "https://previews.movekit.com/exercises/barbell-hack-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-hack-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-hack-squat/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "433",
@@ -532,7 +588,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-lunge",
       "poster": "https://previews.movekit.com/exercises/barbell-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-lunge/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "29",
@@ -566,7 +626,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-muscle-snatch",
       "poster": "https://previews.movekit.com/exercises/barbell-muscle-snatch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-muscle-snatch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-muscle-snatch/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "31",
@@ -601,7 +665,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-power-snatch",
       "poster": "https://previews.movekit.com/exercises/barbell-power-snatch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-power-snatch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-power-snatch/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "222",
@@ -635,7 +703,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-reverse-lunge",
       "poster": "https://previews.movekit.com/exercises/barbell-reverse-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-reverse-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-reverse-lunge/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "35",
@@ -672,7 +744,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-snatch",
       "poster": "https://previews.movekit.com/exercises/barbell-snatch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-snatch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-snatch/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "37",
@@ -704,7 +780,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-split-squat",
       "poster": "https://previews.movekit.com/exercises/barbell-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-split-squat/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "38",
@@ -737,7 +817,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-squat",
       "poster": "https://previews.movekit.com/exercises/barbell-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-squat/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "39",
@@ -769,7 +853,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-step-up-knee-drive",
       "poster": "https://previews.movekit.com/exercises/barbell-step-up-knee-drive/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-step-up-knee-drive/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-step-up-knee-drive/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "41",
@@ -803,7 +891,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-thruster",
       "poster": "https://previews.movekit.com/exercises/barbell-thruster/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-thruster/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-thruster/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "436",
@@ -837,7 +929,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-walking-lunge",
       "poster": "https://previews.movekit.com/exercises/barbell-walking-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-walking-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-walking-lunge/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "227",
@@ -870,7 +966,11 @@
       ],
       "url": "https://movekit.com/exercises/belt-squat",
       "poster": "https://previews.movekit.com/exercises/belt-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/belt-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/belt-squat/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "45",
@@ -903,7 +1003,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-alternating-lateral-lunge",
       "poster": "https://previews.movekit.com/exercises/bodyweight-alternating-lateral-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-alternating-lateral-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-alternating-lateral-lunge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "46",
@@ -936,7 +1040,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-alternating-reverse-lunges",
       "poster": "https://previews.movekit.com/exercises/bodyweight-alternating-reverse-lunges/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-alternating-reverse-lunges/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-alternating-reverse-lunges/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "47",
@@ -969,7 +1077,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-box-squat",
       "poster": "https://previews.movekit.com/exercises/bodyweight-box-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-box-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-box-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "439",
@@ -1006,7 +1118,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-deficit-reverse-lunge",
       "poster": "https://previews.movekit.com/exercises/bodyweight-deficit-reverse-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-deficit-reverse-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-deficit-reverse-lunge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "53",
@@ -1043,7 +1159,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-reverse-lunge",
       "poster": "https://previews.movekit.com/exercises/bodyweight-reverse-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-reverse-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-reverse-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "56",
@@ -1076,7 +1196,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-squat",
       "poster": "https://previews.movekit.com/exercises/bodyweight-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "596",
@@ -1114,7 +1238,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-step-up",
       "poster": "https://previews.movekit.com/exercises/bodyweight-step-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-step-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-step-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "441",
@@ -1149,7 +1277,11 @@
       ],
       "url": "https://movekit.com/exercises/bounds",
       "poster": "https://previews.movekit.com/exercises/bounds/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bounds/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bounds/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "57",
@@ -1184,7 +1316,11 @@
       ],
       "url": "https://movekit.com/exercises/box-jump",
       "poster": "https://previews.movekit.com/exercises/box-jump/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/box-jump/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/box-jump/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "566",
@@ -1220,7 +1356,11 @@
       ],
       "url": "https://movekit.com/exercises/broad-jump",
       "poster": "https://previews.movekit.com/exercises/broad-jump/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/broad-jump/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/broad-jump/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "58",
@@ -1256,7 +1396,11 @@
       ],
       "url": "https://movekit.com/exercises/bulgarian-split-squat",
       "poster": "https://previews.movekit.com/exercises/bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bulgarian-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bulgarian-split-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "248",
@@ -1294,7 +1438,11 @@
       ],
       "url": "https://movekit.com/exercises/cossack-squat",
       "poster": "https://previews.movekit.com/exercises/cossack-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cossack-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cossack-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "251",
@@ -1329,7 +1477,11 @@
       ],
       "url": "https://movekit.com/exercises/cycling-cooldown",
       "poster": "https://previews.movekit.com/exercises/cycling-cooldown/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cycling-cooldown/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cycling-cooldown/video.mp4",
+      "met": 4.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "252",
@@ -1363,7 +1515,11 @@
       ],
       "url": "https://movekit.com/exercises/cycling-intervals",
       "poster": "https://previews.movekit.com/exercises/cycling-intervals/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cycling-intervals/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cycling-intervals/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "253",
@@ -1396,7 +1552,11 @@
       ],
       "url": "https://movekit.com/exercises/cycling-sprint",
       "poster": "https://previews.movekit.com/exercises/cycling-sprint/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cycling-sprint/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cycling-sprint/video.mp4",
+      "met": 8,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "254",
@@ -1431,7 +1591,11 @@
       ],
       "url": "https://movekit.com/exercises/cycling-warmup",
       "poster": "https://previews.movekit.com/exercises/cycling-warmup/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cycling-warmup/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cycling-warmup/video.mp4",
+      "met": 4.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "261",
@@ -1468,7 +1632,11 @@
       ],
       "url": "https://movekit.com/exercises/deficit-deadlift",
       "poster": "https://previews.movekit.com/exercises/deficit-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/deficit-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/deficit-deadlift/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "88",
@@ -1502,7 +1670,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-alternating-forward-lunge",
       "poster": "https://previews.movekit.com/exercises/dumbbell-alternating-forward-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-alternating-forward-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-alternating-forward-lunge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "90",
@@ -1537,7 +1709,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-bulgarian-split-squat",
       "poster": "https://previews.movekit.com/exercises/dumbbell-bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-bulgarian-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-bulgarian-split-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "264",
@@ -1576,7 +1752,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-cossack-squat",
       "poster": "https://previews.movekit.com/exercises/dumbbell-cossack-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-cossack-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-cossack-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "266",
@@ -1614,7 +1794,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-front-squat",
       "poster": "https://previews.movekit.com/exercises/dumbbell-front-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-front-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-front-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "267",
@@ -1652,7 +1836,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-front-squat-tempo",
       "poster": "https://previews.movekit.com/exercises/dumbbell-front-squat-tempo/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-front-squat-tempo/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-front-squat-tempo/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "102",
@@ -1688,7 +1876,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-goblet-bulgarian-split-squat",
       "poster": "https://previews.movekit.com/exercises/dumbbell-goblet-bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-goblet-bulgarian-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-goblet-bulgarian-split-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "103",
@@ -1721,7 +1913,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-goblet-forward-lunge",
       "poster": "https://previews.movekit.com/exercises/dumbbell-goblet-forward-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-goblet-forward-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-goblet-forward-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "104",
@@ -1756,7 +1952,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-goblet-reverse-lunge",
       "poster": "https://previews.movekit.com/exercises/dumbbell-goblet-reverse-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-goblet-reverse-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-goblet-reverse-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "105",
@@ -1791,7 +1991,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-goblet-split-squat",
       "poster": "https://previews.movekit.com/exercises/dumbbell-goblet-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-goblet-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-goblet-split-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "106",
@@ -1824,7 +2028,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-goblet-squat",
       "poster": "https://previews.movekit.com/exercises/dumbbell-goblet-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-goblet-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-goblet-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "268",
@@ -1862,7 +2070,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-lateral-lunge",
       "poster": "https://previews.movekit.com/exercises/dumbbell-lateral-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-lateral-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-lateral-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "269",
@@ -1900,7 +2112,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-overhead-squat",
       "poster": "https://previews.movekit.com/exercises/dumbbell-overhead-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-overhead-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-overhead-squat/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "570",
@@ -1938,7 +2154,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-reverse-lunge",
       "poster": "https://previews.movekit.com/exercises/dumbbell-reverse-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-reverse-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-reverse-lunge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "129",
@@ -1978,7 +2198,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-single-arm-clean-and-press",
       "poster": "https://previews.movekit.com/exercises/dumbbell-single-arm-clean-and-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-clean-and-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-clean-and-press/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "470",
@@ -2016,7 +2240,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-squat",
       "poster": "https://previews.movekit.com/exercises/dumbbell-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "586",
@@ -2054,7 +2282,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-step-up-high",
       "poster": "https://previews.movekit.com/exercises/dumbbell-step-up-high/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-step-up-high/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-step-up-high/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "272",
@@ -2093,7 +2325,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-step-up-low",
       "poster": "https://previews.movekit.com/exercises/dumbbell-step-up-low/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-step-up-low/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-step-up-low/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "137",
@@ -2130,7 +2366,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-sumo-squat",
       "poster": "https://previews.movekit.com/exercises/dumbbell-sumo-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-sumo-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-sumo-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "139",
@@ -2167,7 +2407,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-thruster",
       "poster": "https://previews.movekit.com/exercises/dumbbell-thruster/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-thruster/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-thruster/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "475",
@@ -2206,7 +2450,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-walking-lunges",
       "poster": "https://previews.movekit.com/exercises/dumbbell-walking-lunges/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-walking-lunges/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-walking-lunges/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "273",
@@ -2241,7 +2489,11 @@
       ],
       "url": "https://movekit.com/exercises/elliptical",
       "poster": "https://previews.movekit.com/exercises/elliptical/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/elliptical/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/elliptical/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "147",
@@ -2276,7 +2528,11 @@
       ],
       "url": "https://movekit.com/exercises/forward-lunge",
       "poster": "https://previews.movekit.com/exercises/forward-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/forward-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/forward-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "277",
@@ -2314,7 +2570,11 @@
       ],
       "url": "https://movekit.com/exercises/front-foot-elevated-split-squat",
       "poster": "https://previews.movekit.com/exercises/front-foot-elevated-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/front-foot-elevated-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/front-foot-elevated-split-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "279",
@@ -2349,7 +2609,11 @@
       ],
       "url": "https://movekit.com/exercises/front-squat",
       "poster": "https://previews.movekit.com/exercises/front-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/front-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/front-squat/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "571",
@@ -2385,7 +2649,11 @@
       ],
       "url": "https://movekit.com/exercises/goblet-squat-prying-hold",
       "poster": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "482",
@@ -2421,7 +2689,11 @@
       ],
       "url": "https://movekit.com/exercises/half-kneeling-hip-flexor-rock",
       "poster": "https://previews.movekit.com/exercises/half-kneeling-hip-flexor-rock/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/half-kneeling-hip-flexor-rock/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/half-kneeling-hip-flexor-rock/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "285",
@@ -2459,7 +2731,11 @@
       ],
       "url": "https://movekit.com/exercises/hang-clean",
       "poster": "https://previews.movekit.com/exercises/hang-clean/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hang-clean/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hang-clean/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "286",
@@ -2497,7 +2773,11 @@
       ],
       "url": "https://movekit.com/exercises/hang-power-clean",
       "poster": "https://previews.movekit.com/exercises/hang-power-clean/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hang-power-clean/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hang-power-clean/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "287",
@@ -2535,7 +2815,11 @@
       ],
       "url": "https://movekit.com/exercises/hang-snatch",
       "poster": "https://previews.movekit.com/exercises/hang-snatch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hang-snatch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hang-snatch/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "484",
@@ -2573,7 +2857,11 @@
       ],
       "url": "https://movekit.com/exercises/heel-elevated-dumbbell-front-squat",
       "poster": "https://previews.movekit.com/exercises/heel-elevated-dumbbell-front-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/heel-elevated-dumbbell-front-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/heel-elevated-dumbbell-front-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "610",
@@ -2609,7 +2897,11 @@
       ],
       "url": "https://movekit.com/exercises/high-knees-running",
       "poster": "https://previews.movekit.com/exercises/high-knees-running/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/high-knees-running/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/high-knees-running/video.mp4",
+      "met": 8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "288",
@@ -2648,7 +2940,11 @@
       ],
       "url": "https://movekit.com/exercises/hiking",
       "poster": "https://previews.movekit.com/exercises/hiking/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hiking/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hiking/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "289",
@@ -2681,7 +2977,11 @@
       ],
       "url": "https://movekit.com/exercises/hill-climb-repeats",
       "poster": "https://previews.movekit.com/exercises/hill-climb-repeats/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hill-climb-repeats/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hill-climb-repeats/video.mp4",
+      "met": 8,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "293",
@@ -2714,7 +3014,11 @@
       ],
       "url": "https://movekit.com/exercises/incline-treadmill-walk",
       "poster": "https://previews.movekit.com/exercises/incline-treadmill-walk/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/incline-treadmill-walk/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/incline-treadmill-walk/video.mp4",
+      "met": 4.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "294",
@@ -2748,7 +3052,11 @@
       ],
       "url": "https://movekit.com/exercises/indoor-cycling-spin",
       "poster": "https://previews.movekit.com/exercises/indoor-cycling-spin/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/indoor-cycling-spin/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/indoor-cycling-spin/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "153",
@@ -2782,7 +3090,11 @@
       ],
       "url": "https://movekit.com/exercises/jump-squats",
       "poster": "https://previews.movekit.com/exercises/jump-squats/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/jump-squats/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/jump-squats/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "297",
@@ -2820,7 +3132,11 @@
       ],
       "url": "https://movekit.com/exercises/jumping-jack",
       "poster": "https://previews.movekit.com/exercises/jumping-jack/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/jumping-jack/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/jumping-jack/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "155",
@@ -2855,7 +3171,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat",
       "poster": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "298",
@@ -2893,7 +3213,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-goblet-squat",
       "poster": "https://previews.movekit.com/exercises/kettlebell-goblet-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-squat/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "175",
@@ -2928,7 +3252,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-thruster",
       "poster": "https://previews.movekit.com/exercises/kettlebell-thruster/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-thruster/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-thruster/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "492",
@@ -2964,7 +3292,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-walking-lunges",
       "poster": "https://previews.movekit.com/exercises/kettlebell-walking-lunges/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-walking-lunges/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-walking-lunges/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "612",
@@ -2996,7 +3328,11 @@
       ],
       "url": "https://movekit.com/exercises/knee-flexion-extension-range-of-motion",
       "poster": "https://previews.movekit.com/exercises/knee-flexion-extension-range-of-motion/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/knee-flexion-extension-range-of-motion/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/knee-flexion-extension-range-of-motion/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "305",
@@ -3031,7 +3367,11 @@
       ],
       "url": "https://movekit.com/exercises/long-run",
       "poster": "https://previews.movekit.com/exercises/long-run/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/long-run/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/long-run/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "499",
@@ -3067,7 +3407,11 @@
       ],
       "url": "https://movekit.com/exercises/lunge-sprint",
       "poster": "https://previews.movekit.com/exercises/lunge-sprint/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/lunge-sprint/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/lunge-sprint/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "205",
@@ -3100,7 +3444,11 @@
       ],
       "url": "https://movekit.com/exercises/lunge-walking",
       "poster": "https://previews.movekit.com/exercises/lunge-walking/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/lunge-walking/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/lunge-walking/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "616",
@@ -3133,7 +3481,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-45-degree-single-leg-press",
       "poster": "https://previews.movekit.com/exercises/machine-45-degree-single-leg-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-45-degree-single-leg-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-45-degree-single-leg-press/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "503",
@@ -3169,7 +3521,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-goblet-sissy-squat",
       "poster": "https://previews.movekit.com/exercises/machine-goblet-sissy-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-goblet-sissy-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-goblet-sissy-squat/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "308",
@@ -3206,7 +3562,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-hack-squat",
       "poster": "https://previews.movekit.com/exercises/machine-hack-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-hack-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-hack-squat/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "312",
@@ -3237,7 +3597,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-horizontal-leg-press",
       "poster": "https://previews.movekit.com/exercises/machine-horizontal-leg-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-horizontal-leg-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-horizontal-leg-press/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "183",
@@ -3267,7 +3631,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-leg-extension",
       "poster": "https://previews.movekit.com/exercises/machine-leg-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-leg-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-leg-extension/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "184",
@@ -3298,7 +3666,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-leg-press",
       "poster": "https://previews.movekit.com/exercises/machine-leg-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-leg-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-leg-press/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "188",
@@ -3327,7 +3699,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-plate-loaded-leg-extension",
       "poster": "https://previews.movekit.com/exercises/machine-plate-loaded-leg-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-plate-loaded-leg-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-plate-loaded-leg-extension/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "317",
@@ -3368,7 +3744,11 @@
       ],
       "url": "https://movekit.com/exercises/man-maker",
       "poster": "https://previews.movekit.com/exercises/man-maker/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/man-maker/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/man-maker/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "326",
@@ -3405,7 +3785,11 @@
       ],
       "url": "https://movekit.com/exercises/pause-squat",
       "poster": "https://previews.movekit.com/exercises/pause-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/pause-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/pause-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "328",
@@ -3438,7 +3822,11 @@
       ],
       "url": "https://movekit.com/exercises/pendulum-squat-v-squat",
       "poster": "https://previews.movekit.com/exercises/pendulum-squat-v-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/pendulum-squat-v-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/pendulum-squat-v-squat/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "573",
@@ -3476,7 +3864,11 @@
       ],
       "url": "https://movekit.com/exercises/pistol-squat",
       "poster": "https://previews.movekit.com/exercises/pistol-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/pistol-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/pistol-squat/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "196",
@@ -3508,7 +3900,11 @@
       ],
       "url": "https://movekit.com/exercises/plate-forward-lunge",
       "poster": "https://previews.movekit.com/exercises/plate-forward-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/plate-forward-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/plate-forward-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "331",
@@ -3547,7 +3943,11 @@
       ],
       "url": "https://movekit.com/exercises/power-clean",
       "poster": "https://previews.movekit.com/exercises/power-clean/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/power-clean/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/power-clean/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "513",
@@ -3581,7 +3981,11 @@
       ],
       "url": "https://movekit.com/exercises/prying-goblet-squat",
       "poster": "https://previews.movekit.com/exercises/prying-goblet-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/prying-goblet-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/prying-goblet-squat/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "332",
@@ -3616,7 +4020,11 @@
       ],
       "url": "https://movekit.com/exercises/push-jerk",
       "poster": "https://previews.movekit.com/exercises/push-jerk/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/push-jerk/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/push-jerk/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "336",
@@ -3650,7 +4058,11 @@
       ],
       "url": "https://movekit.com/exercises/reverse-hack-squat",
       "poster": "https://previews.movekit.com/exercises/reverse-hack-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/reverse-hack-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/reverse-hack-squat/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "340",
@@ -3687,7 +4099,11 @@
       ],
       "url": "https://movekit.com/exercises/rowing-intervals",
       "poster": "https://previews.movekit.com/exercises/rowing-intervals/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/rowing-intervals/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/rowing-intervals/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "341",
@@ -3723,7 +4139,11 @@
       ],
       "url": "https://movekit.com/exercises/rowing-machine-steady-state",
       "poster": "https://previews.movekit.com/exercises/rowing-machine-steady-state/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/rowing-machine-steady-state/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/rowing-machine-steady-state/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "342",
@@ -3760,7 +4180,11 @@
       ],
       "url": "https://movekit.com/exercises/rowing-sprint",
       "poster": "https://previews.movekit.com/exercises/rowing-sprint/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/rowing-sprint/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/rowing-sprint/video.mp4",
+      "met": 8,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "344",
@@ -3796,7 +4220,11 @@
       ],
       "url": "https://movekit.com/exercises/running-intervals",
       "poster": "https://previews.movekit.com/exercises/running-intervals/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/running-intervals/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/running-intervals/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "690",
@@ -3831,7 +4259,11 @@
       ],
       "url": "https://movekit.com/exercises/single-arm-dumbbell-snatch",
       "poster": "https://previews.movekit.com/exercises/single-arm-dumbbell-snatch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-arm-dumbbell-snatch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-arm-dumbbell-snatch/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "533",
@@ -3869,7 +4301,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-balance",
       "poster": "https://previews.movekit.com/exercises/single-leg-balance/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-balance/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-balance/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true
     },
     {
       "id": "534",
@@ -3906,7 +4342,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-balance-reach",
       "poster": "https://previews.movekit.com/exercises/single-leg-balance-reach/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-balance-reach/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-balance-reach/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true
     },
     {
       "id": "575",
@@ -3941,7 +4381,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-barbell-squat",
       "poster": "https://previews.movekit.com/exercises/single-leg-barbell-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-barbell-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-barbell-squat/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "535",
@@ -3976,7 +4420,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-bound",
       "poster": "https://previews.movekit.com/exercises/single-leg-bound/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-bound/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-bound/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "536",
@@ -4011,7 +4459,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-hop",
       "poster": "https://previews.movekit.com/exercises/single-leg-hop/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-hop/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-hop/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "361",
@@ -4047,7 +4499,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-press",
       "poster": "https://previews.movekit.com/exercises/single-leg-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-press/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "363",
@@ -4084,7 +4540,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-step-down",
       "poster": "https://previews.movekit.com/exercises/single-leg-step-down/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-step-down/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-step-down/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "364",
@@ -4116,7 +4576,11 @@
       ],
       "url": "https://movekit.com/exercises/sissy-squat",
       "poster": "https://previews.movekit.com/exercises/sissy-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/sissy-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/sissy-squat/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "537",
@@ -4153,7 +4617,11 @@
       ],
       "url": "https://movekit.com/exercises/skater-bound",
       "poster": "https://previews.movekit.com/exercises/skater-bound/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/skater-bound/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/skater-bound/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "366",
@@ -4190,7 +4658,11 @@
       ],
       "url": "https://movekit.com/exercises/sled-pull",
       "poster": "https://previews.movekit.com/exercises/sled-pull/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/sled-pull/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/sled-pull/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "367",
@@ -4224,7 +4696,11 @@
       ],
       "url": "https://movekit.com/exercises/sled-push",
       "poster": "https://previews.movekit.com/exercises/sled-push/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/sled-push/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/sled-push/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "626",
@@ -4260,7 +4736,11 @@
       ],
       "url": "https://movekit.com/exercises/smith-machine-bulgarian-split-squat",
       "poster": "https://previews.movekit.com/exercises/smith-machine-bulgarian-split-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/smith-machine-bulgarian-split-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/smith-machine-bulgarian-split-squat/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "371",
@@ -4296,7 +4776,11 @@
       ],
       "url": "https://movekit.com/exercises/smith-machine-front-squat",
       "poster": "https://previews.movekit.com/exercises/smith-machine-front-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/smith-machine-front-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/smith-machine-front-squat/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "373",
@@ -4331,7 +4815,11 @@
       ],
       "url": "https://movekit.com/exercises/smith-machine-squat",
       "poster": "https://previews.movekit.com/exercises/smith-machine-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/smith-machine-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/smith-machine-squat/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "541",
@@ -4366,7 +4854,11 @@
       ],
       "url": "https://movekit.com/exercises/snap-down-landing",
       "poster": "https://previews.movekit.com/exercises/snap-down-landing/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/snap-down-landing/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/snap-down-landing/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "376",
@@ -4403,7 +4895,11 @@
       ],
       "url": "https://movekit.com/exercises/snatch-pull",
       "poster": "https://previews.movekit.com/exercises/snatch-pull/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/snatch-pull/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/snatch-pull/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "542",
@@ -4437,7 +4933,11 @@
       ],
       "url": "https://movekit.com/exercises/spiderman-stretch",
       "poster": "https://previews.movekit.com/exercises/spiderman-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/spiderman-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/spiderman-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "378",
@@ -4472,7 +4972,11 @@
       ],
       "url": "https://movekit.com/exercises/split-jerk",
       "poster": "https://previews.movekit.com/exercises/split-jerk/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/split-jerk/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/split-jerk/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "379",
@@ -4509,7 +5013,11 @@
       ],
       "url": "https://movekit.com/exercises/split-squat-isometric-hold",
       "poster": "https://previews.movekit.com/exercises/split-squat-isometric-hold/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/split-squat-isometric-hold/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/split-squat-isometric-hold/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true
     },
     {
       "id": "543",
@@ -4544,7 +5052,11 @@
       ],
       "url": "https://movekit.com/exercises/squat-thrusts",
       "poster": "https://previews.movekit.com/exercises/squat-thrusts/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/squat-thrusts/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/squat-thrusts/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "628",
@@ -4579,7 +5091,11 @@
       ],
       "url": "https://movekit.com/exercises/squat-to-calf-raise",
       "poster": "https://previews.movekit.com/exercises/squat-to-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/squat-to-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/squat-to-calf-raise/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "381",
@@ -4614,7 +5130,11 @@
       ],
       "url": "https://movekit.com/exercises/stair-climber",
       "poster": "https://previews.movekit.com/exercises/stair-climber/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/stair-climber/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/stair-climber/video.mp4",
+      "met": 8,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "384",
@@ -4648,7 +5168,11 @@
       ],
       "url": "https://movekit.com/exercises/steady-state-ride",
       "poster": "https://previews.movekit.com/exercises/steady-state-ride/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/steady-state-ride/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/steady-state-ride/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "548",
@@ -4683,7 +5207,11 @@
       ],
       "url": "https://movekit.com/exercises/step-down-to-balance",
       "poster": "https://previews.movekit.com/exercises/step-down-to-balance/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/step-down-to-balance/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/step-down-to-balance/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "693",
@@ -4719,7 +5247,11 @@
       ],
       "url": "https://movekit.com/exercises/step-up",
       "poster": "https://previews.movekit.com/exercises/step-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/step-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/step-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "582",
@@ -4755,7 +5287,11 @@
       ],
       "url": "https://movekit.com/exercises/sumo-deadlift",
       "poster": "https://previews.movekit.com/exercises/sumo-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/sumo-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/sumo-deadlift/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "632",
@@ -4790,7 +5326,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-jump-squat",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-jump-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-jump-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-jump-squat/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "633",
@@ -4824,7 +5364,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-lateral-lunge",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-lateral-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-lateral-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-lateral-lunge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "634",
@@ -4858,7 +5402,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-reverse-lunge",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-reverse-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-reverse-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-reverse-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "636",
@@ -4891,7 +5439,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-single-leg-squat",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "669",
@@ -4927,7 +5479,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-burpee",
       "poster": "https://previews.movekit.com/exercises/suspension-burpee/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-burpee/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-burpee/video.mp4",
+      "met": 8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "644",
@@ -4961,7 +5517,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-crossing-balance-lunge",
       "poster": "https://previews.movekit.com/exercises/suspension-crossing-balance-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-crossing-balance-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-crossing-balance-lunge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "647",
@@ -4993,7 +5553,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch",
       "poster": "https://previews.movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "673",
@@ -5026,7 +5590,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-lunge",
       "poster": "https://previews.movekit.com/exercises/suspension-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-lunge/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "666",
@@ -5060,7 +5628,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-sprinter-start",
       "poster": "https://previews.movekit.com/exercises/suspension-sprinter-start/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-sprinter-start/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-sprinter-start/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "556",
@@ -5092,7 +5664,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-squat",
       "poster": "https://previews.movekit.com/exercises/suspension-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "667",
@@ -5128,7 +5704,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-squat-row",
       "poster": "https://previews.movekit.com/exercises/suspension-squat-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-squat-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-squat-row/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "386",
@@ -5166,7 +5746,11 @@
       ],
       "url": "https://movekit.com/exercises/swim-kick-drill",
       "poster": "https://previews.movekit.com/exercises/swim-kick-drill/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/swim-kick-drill/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/swim-kick-drill/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "390",
@@ -5201,7 +5785,11 @@
       ],
       "url": "https://movekit.com/exercises/tempo-run",
       "poster": "https://previews.movekit.com/exercises/tempo-run/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/tempo-run/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/tempo-run/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "695",
@@ -5232,7 +5820,11 @@
       ],
       "url": "https://movekit.com/exercises/thomas-test-hip-extension",
       "poster": "https://previews.movekit.com/exercises/thomas-test-hip-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/thomas-test-hip-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/thomas-test-hip-extension/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "394",
@@ -5268,7 +5860,11 @@
       ],
       "url": "https://movekit.com/exercises/trail-run",
       "poster": "https://previews.movekit.com/exercises/trail-run/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/trail-run/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/trail-run/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "395",
@@ -5305,7 +5901,11 @@
       ],
       "url": "https://movekit.com/exercises/trap-bar-deadlift",
       "poster": "https://previews.movekit.com/exercises/trap-bar-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/trap-bar-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/trap-bar-deadlift/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "397",
@@ -5339,7 +5939,11 @@
       ],
       "url": "https://movekit.com/exercises/treadmill-run",
       "poster": "https://previews.movekit.com/exercises/treadmill-run/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/treadmill-run/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/treadmill-run/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "557",
@@ -5375,7 +5979,11 @@
       ],
       "url": "https://movekit.com/exercises/tuck-jump",
       "poster": "https://previews.movekit.com/exercises/tuck-jump/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/tuck-jump/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/tuck-jump/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "400",
@@ -5412,7 +6020,11 @@
       ],
       "url": "https://movekit.com/exercises/versaclimber",
       "poster": "https://previews.movekit.com/exercises/versaclimber/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/versaclimber/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/versaclimber/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "697",
@@ -5447,7 +6059,11 @@
       ],
       "url": "https://movekit.com/exercises/vertical-jump",
       "poster": "https://previews.movekit.com/exercises/vertical-jump/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/vertical-jump/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/vertical-jump/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "560",
@@ -5484,7 +6100,11 @@
       ],
       "url": "https://movekit.com/exercises/walking-lunge-with-twist",
       "poster": "https://previews.movekit.com/exercises/walking-lunge-with-twist/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/walking-lunge-with-twist/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/walking-lunge-with-twist/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "401",
@@ -5525,7 +6145,11 @@
       ],
       "url": "https://movekit.com/exercises/wall-ball",
       "poster": "https://previews.movekit.com/exercises/wall-ball/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wall-ball/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wall-ball/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "206",
@@ -5557,7 +6181,11 @@
       ],
       "url": "https://movekit.com/exercises/wall-sit",
       "poster": "https://previews.movekit.com/exercises/wall-sit/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wall-sit/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wall-sit/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "411",
@@ -5592,7 +6220,11 @@
       ],
       "url": "https://movekit.com/exercises/zercher-squat",
       "poster": "https://previews.movekit.com/exercises/zercher-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/zercher-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/zercher-squat/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     }
   ]
 }

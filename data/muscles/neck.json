@@ -40,7 +40,11 @@
       ],
       "url": "https://movekit.com/exercises/neck-curl",
       "poster": "https://previews.movekit.com/exercises/neck-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/neck-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/neck-curl/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "320",
@@ -74,7 +78,11 @@
       ],
       "url": "https://movekit.com/exercises/neck-extension",
       "poster": "https://previews.movekit.com/exercises/neck-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/neck-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/neck-extension/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "520",
@@ -107,7 +115,11 @@
       ],
       "url": "https://movekit.com/exercises/seated-chin-tuck-neck-retraction",
       "poster": "https://previews.movekit.com/exercises/seated-chin-tuck-neck-retraction/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/seated-chin-tuck-neck-retraction/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/seated-chin-tuck-neck-retraction/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "521",
@@ -141,7 +153,11 @@
       ],
       "url": "https://movekit.com/exercises/seated-lateral-neck-flexion-hold",
       "poster": "https://previews.movekit.com/exercises/seated-lateral-neck-flexion-hold/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/seated-lateral-neck-flexion-hold/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/seated-lateral-neck-flexion-hold/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     }
   ]
 }

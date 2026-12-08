@@ -42,7 +42,11 @@
       ],
       "url": "https://movekit.com/exercises/alternating-hammer-curl",
       "poster": "https://previews.movekit.com/exercises/alternating-hammer-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/alternating-hammer-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/alternating-hammer-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "419",
@@ -74,7 +78,11 @@
       ],
       "url": "https://movekit.com/exercises/backpack-curls",
       "poster": "https://previews.movekit.com/exercises/backpack-curls/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/backpack-curls/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/backpack-curls/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "5",
@@ -106,7 +114,11 @@
       ],
       "url": "https://movekit.com/exercises/band-curl",
       "poster": "https://previews.movekit.com/exercises/band-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/band-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/band-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "23",
@@ -138,7 +150,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-curl",
       "poster": "https://previews.movekit.com/exercises/barbell-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-curl/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "25",
@@ -167,7 +183,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-drag-curl",
       "poster": "https://previews.movekit.com/exercises/barbell-drag-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-drag-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-drag-curl/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "225",
@@ -198,7 +218,11 @@
       ],
       "url": "https://movekit.com/exercises/bayesian-curl",
       "poster": "https://previews.movekit.com/exercises/bayesian-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bayesian-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bayesian-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "61",
@@ -225,7 +249,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-bar-curl",
       "poster": "https://previews.movekit.com/exercises/cable-bar-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-bar-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-bar-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "239",
@@ -258,7 +286,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-rope-hammer-curl",
       "poster": "https://previews.movekit.com/exercises/cable-rope-hammer-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-rope-hammer-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-rope-hammer-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "247",
@@ -289,7 +321,11 @@
       ],
       "url": "https://movekit.com/exercises/close-grip-barbell-curl",
       "poster": "https://previews.movekit.com/exercises/close-grip-barbell-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/close-grip-barbell-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/close-grip-barbell-curl/video.mp4",
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "249",
@@ -323,7 +359,11 @@
       ],
       "url": "https://movekit.com/exercises/cross-body-hammer-curl",
       "poster": "https://previews.movekit.com/exercises/cross-body-hammer-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cross-body-hammer-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cross-body-hammer-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "92",
@@ -356,7 +396,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-concentration-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-concentration-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-concentration-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-concentration-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "94",
@@ -390,7 +434,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "107",
@@ -423,7 +471,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-hammer-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-hammer-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-hammer-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-hammer-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "569",
@@ -457,7 +509,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-hammer-preacher-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-hammer-preacher-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-hammer-preacher-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-hammer-preacher-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "111",
@@ -489,7 +545,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-incline-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-incline-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "113",
@@ -521,7 +581,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-incline-hammer-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-incline-hammer-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-hammer-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-hammer-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "117",
@@ -554,7 +618,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-preacher-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-preacher-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-preacher-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-preacher-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "467",
@@ -588,7 +656,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-single-arm-incline-bench-preacher-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-single-arm-incline-bench-preacher-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-incline-bench-preacher-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-incline-bench-preacher-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "135",
@@ -620,7 +692,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-standing-single-arm-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "136",
@@ -653,7 +729,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "145",
@@ -683,7 +763,11 @@
       ],
       "url": "https://movekit.com/exercises/ez-bar-preacher-curl",
       "poster": "https://previews.movekit.com/exercises/ez-bar-preacher-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/ez-bar-preacher-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/ez-bar-preacher-curl/video.mp4",
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "146",
@@ -714,7 +798,11 @@
       ],
       "url": "https://movekit.com/exercises/ez-bar-reverse-preacher-curl",
       "poster": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/video.mp4",
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "158",
@@ -746,7 +834,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-curl",
       "poster": "https://previews.movekit.com/exercises/kettlebell-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-curl/video.mp4",
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "161",
@@ -778,7 +870,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-goblet-curl",
       "poster": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-goblet-curl/video.mp4",
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "315",
@@ -810,7 +906,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-preacher-curl",
       "poster": "https://previews.movekit.com/exercises/machine-preacher-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-preacher-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-preacher-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "347",
@@ -845,7 +945,11 @@
       ],
       "url": "https://movekit.com/exercises/seated-dumbbell-curl",
       "poster": "https://previews.movekit.com/exercises/seated-dumbbell-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/seated-dumbbell-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/seated-dumbbell-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "366",
@@ -882,7 +986,11 @@
       ],
       "url": "https://movekit.com/exercises/sled-pull",
       "poster": "https://previews.movekit.com/exercises/sled-pull/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/sled-pull/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/sled-pull/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "377",
@@ -917,7 +1025,11 @@
       ],
       "url": "https://movekit.com/exercises/spider-curl",
       "poster": "https://previews.movekit.com/exercises/spider-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/spider-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/spider-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "638",
@@ -949,7 +1061,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-biceps-curl",
       "poster": "https://previews.movekit.com/exercises/suspension-biceps-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-biceps-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-biceps-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "651",
@@ -980,7 +1096,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-inverted-biceps-curl",
       "poster": "https://previews.movekit.com/exercises/suspension-inverted-biceps-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-inverted-biceps-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-inverted-biceps-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "659",
@@ -1013,7 +1133,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-reverse-biceps-curl",
       "poster": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/video.mp4",
+      "met": 3.1,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "661",
@@ -1046,7 +1170,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-single-arm-biceps-curl",
       "poster": "https://previews.movekit.com/exercises/suspension-single-arm-biceps-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-biceps-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-biceps-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "553",
@@ -1077,7 +1205,11 @@
       ],
       "url": "https://movekit.com/exercises/towel-isometric-curls",
       "poster": "https://previews.movekit.com/exercises/towel-isometric-curls/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/towel-isometric-curls/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/towel-isometric-curls/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "404",
@@ -1108,7 +1240,11 @@
       ],
       "url": "https://movekit.com/exercises/wide-grip-barbell-curl",
       "poster": "https://previews.movekit.com/exercises/wide-grip-barbell-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wide-grip-barbell-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wide-grip-barbell-curl/video.mp4",
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "412",
@@ -1141,7 +1277,11 @@
       ],
       "url": "https://movekit.com/exercises/zottman-curl",
       "poster": "https://previews.movekit.com/exercises/zottman-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/zottman-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/zottman-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     }
   ]
 }

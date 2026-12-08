@@ -43,7 +43,11 @@
       ],
       "url": "https://movekit.com/exercises/open-book-rotation",
       "poster": "https://previews.movekit.com/exercises/open-book-rotation/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/open-book-rotation/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/open-book-rotation/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "506",
@@ -77,7 +81,11 @@
       ],
       "url": "https://movekit.com/exercises/open-book-rotations",
       "poster": "https://previews.movekit.com/exercises/open-book-rotations/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/open-book-rotations/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/open-book-rotations/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "630",
@@ -107,7 +115,11 @@
       ],
       "url": "https://movekit.com/exercises/timed-side-hop-test",
       "poster": "https://previews.movekit.com/exercises/timed-side-hop-test/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/timed-side-hop-test/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/timed-side-hop-test/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "552",
@@ -143,7 +155,11 @@
       ],
       "url": "https://movekit.com/exercises/towel-doorframe-row",
       "poster": "https://previews.movekit.com/exercises/towel-doorframe-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/towel-doorframe-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/towel-doorframe-row/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "696",
@@ -172,7 +188,11 @@
       ],
       "url": "https://movekit.com/exercises/towel-hang",
       "poster": "https://previews.movekit.com/exercises/towel-hang/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/towel-hang/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/towel-hang/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "553",
@@ -203,7 +223,11 @@
       ],
       "url": "https://movekit.com/exercises/towel-isometric-curls",
       "poster": "https://previews.movekit.com/exercises/towel-isometric-curls/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/towel-isometric-curls/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/towel-isometric-curls/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "393",
@@ -238,7 +262,11 @@
       ],
       "url": "https://movekit.com/exercises/towel-slide-leg-curl",
       "poster": "https://previews.movekit.com/exercises/towel-slide-leg-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/towel-slide-leg-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/towel-slide-leg-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     }
   ]
 }

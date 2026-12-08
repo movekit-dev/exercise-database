@@ -44,7 +44,11 @@
       ],
       "url": "https://movekit.com/exercises/battle-ropes",
       "poster": "https://previews.movekit.com/exercises/battle-ropes/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/battle-ropes/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/battle-ropes/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     }
   ]
 }

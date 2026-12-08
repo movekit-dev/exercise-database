@@ -43,7 +43,11 @@
       ],
       "url": "https://movekit.com/exercises/cycling-cooldown",
       "poster": "https://previews.movekit.com/exercises/cycling-cooldown/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cycling-cooldown/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cycling-cooldown/video.mp4",
+      "met": 4.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "252",
@@ -77,7 +81,11 @@
       ],
       "url": "https://movekit.com/exercises/cycling-intervals",
       "poster": "https://previews.movekit.com/exercises/cycling-intervals/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cycling-intervals/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cycling-intervals/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "253",
@@ -110,7 +118,11 @@
       ],
       "url": "https://movekit.com/exercises/cycling-sprint",
       "poster": "https://previews.movekit.com/exercises/cycling-sprint/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cycling-sprint/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cycling-sprint/video.mp4",
+      "met": 8,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "254",
@@ -145,7 +157,11 @@
       ],
       "url": "https://movekit.com/exercises/cycling-warmup",
       "poster": "https://previews.movekit.com/exercises/cycling-warmup/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cycling-warmup/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cycling-warmup/video.mp4",
+      "met": 4.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "289",
@@ -178,7 +194,11 @@
       ],
       "url": "https://movekit.com/exercises/hill-climb-repeats",
       "poster": "https://previews.movekit.com/exercises/hill-climb-repeats/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hill-climb-repeats/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hill-climb-repeats/video.mp4",
+      "met": 8,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "384",
@@ -212,7 +232,11 @@
       ],
       "url": "https://movekit.com/exercises/steady-state-ride",
       "poster": "https://previews.movekit.com/exercises/steady-state-ride/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/steady-state-ride/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/steady-state-ride/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     }
   ]
 }

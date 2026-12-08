@@ -1,0 +1,2 @@
+scripts/*.mjs linguist-vendored
+data/** linguist-generated=true

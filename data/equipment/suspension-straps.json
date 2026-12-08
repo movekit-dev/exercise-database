@@ -40,7 +40,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-hip-hinge",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-hip-hinge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-hip-hinge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-hip-hinge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "632",
@@ -75,7 +79,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-jump-squat",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-jump-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-jump-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-jump-squat/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "633",
@@ -109,7 +117,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-lateral-lunge",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-lateral-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-lateral-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-lateral-lunge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "634",
@@ -143,7 +155,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-reverse-lunge",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-reverse-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-reverse-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-reverse-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "635",
@@ -175,7 +191,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-single-leg-hinge",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-hinge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-hinge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-hinge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "636",
@@ -208,7 +228,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-single-leg-squat",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "637",
@@ -242,7 +266,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-atomic-push-up",
       "poster": "https://previews.movekit.com/exercises/suspension-atomic-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-atomic-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-atomic-push-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "638",
@@ -274,7 +302,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-biceps-curl",
       "poster": "https://previews.movekit.com/exercises/suspension-biceps-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-biceps-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-biceps-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "639",
@@ -306,7 +338,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-body-saw",
       "poster": "https://previews.movekit.com/exercises/suspension-body-saw/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-body-saw/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-body-saw/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "669",
@@ -342,7 +378,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-burpee",
       "poster": "https://previews.movekit.com/exercises/suspension-burpee/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-burpee/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-burpee/video.mp4",
+      "met": 8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "640",
@@ -376,7 +416,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-chest-fly",
       "poster": "https://previews.movekit.com/exercises/suspension-chest-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-chest-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-chest-fly/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "641",
@@ -409,7 +453,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-chest-press",
       "poster": "https://previews.movekit.com/exercises/suspension-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-chest-press/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "642",
@@ -440,7 +488,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-chest-stretch",
       "poster": "https://previews.movekit.com/exercises/suspension-chest-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-chest-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-chest-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "643",
@@ -473,7 +525,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-clock-press",
       "poster": "https://previews.movekit.com/exercises/suspension-clock-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-clock-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-clock-press/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "644",
@@ -507,7 +563,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-crossing-balance-lunge",
       "poster": "https://previews.movekit.com/exercises/suspension-crossing-balance-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-crossing-balance-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-crossing-balance-lunge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "645",
@@ -541,7 +601,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-face-pull",
       "poster": "https://previews.movekit.com/exercises/suspension-face-pull/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-face-pull/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-face-pull/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "646",
@@ -574,7 +638,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-feet-elevated-push-up",
       "poster": "https://previews.movekit.com/exercises/suspension-feet-elevated-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-feet-elevated-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-feet-elevated-push-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "647",
@@ -606,7 +674,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch",
       "poster": "https://previews.movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "648",
@@ -638,7 +710,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-hamstring-curl",
       "poster": "https://previews.movekit.com/exercises/suspension-hamstring-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-hamstring-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-hamstring-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "649",
@@ -670,7 +746,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-hamstring-stretch",
       "poster": "https://previews.movekit.com/exercises/suspension-hamstring-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-hamstring-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-hamstring-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "670",
@@ -701,7 +781,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-high-plank",
       "poster": "https://previews.movekit.com/exercises/suspension-high-plank/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-high-plank/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-high-plank/video.mp4",
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "671",
@@ -734,7 +818,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-hip-press",
       "poster": "https://previews.movekit.com/exercises/suspension-hip-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-hip-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-hip-press/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "650",
@@ -766,7 +854,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-i-raise",
       "poster": "https://previews.movekit.com/exercises/suspension-i-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-i-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-i-raise/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "651",
@@ -797,7 +889,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-inverted-biceps-curl",
       "poster": "https://previews.movekit.com/exercises/suspension-inverted-biceps-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-inverted-biceps-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-inverted-biceps-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "652",
@@ -832,7 +928,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-inverted-row",
       "poster": "https://previews.movekit.com/exercises/suspension-inverted-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-inverted-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-inverted-row/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "653",
@@ -866,7 +966,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-inverted-shoulder-press",
       "poster": "https://previews.movekit.com/exercises/suspension-inverted-shoulder-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-inverted-shoulder-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-inverted-shoulder-press/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "672",
@@ -897,7 +1001,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-knee-tuck",
       "poster": "https://previews.movekit.com/exercises/suspension-knee-tuck/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-knee-tuck/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-knee-tuck/video.mp4",
+      "met": 4,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "654",
@@ -929,7 +1037,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-kneeling-rollout",
       "poster": "https://previews.movekit.com/exercises/suspension-kneeling-rollout/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-kneeling-rollout/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-kneeling-rollout/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "655",
@@ -963,7 +1075,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-kneeling-triceps-extension",
       "poster": "https://previews.movekit.com/exercises/suspension-kneeling-triceps-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-kneeling-triceps-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-kneeling-triceps-extension/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "673",
@@ -996,7 +1112,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-lunge",
       "poster": "https://previews.movekit.com/exercises/suspension-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-lunge/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "674",
@@ -1028,7 +1148,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-mountain-climber",
       "poster": "https://previews.movekit.com/exercises/suspension-mountain-climber/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-mountain-climber/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-mountain-climber/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "656",
@@ -1060,7 +1184,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-pike",
       "poster": "https://previews.movekit.com/exercises/suspension-pike/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-pike/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-pike/video.mp4",
+      "met": 4,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "657",
@@ -1095,7 +1223,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-power-pull",
       "poster": "https://previews.movekit.com/exercises/suspension-power-pull/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-power-pull/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-power-pull/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "658",
@@ -1128,7 +1260,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-resisted-rotation",
       "poster": "https://previews.movekit.com/exercises/suspension-resisted-rotation/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-resisted-rotation/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-resisted-rotation/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "659",
@@ -1161,7 +1297,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-reverse-biceps-curl",
       "poster": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/video.mp4",
+      "met": 3.1,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "555",
@@ -1194,7 +1334,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-row",
       "poster": "https://previews.movekit.com/exercises/suspension-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-row/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "660",
@@ -1228,7 +1372,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-shoulder-scarecrow",
       "poster": "https://previews.movekit.com/exercises/suspension-shoulder-scarecrow/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-shoulder-scarecrow/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-shoulder-scarecrow/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "675",
@@ -1261,7 +1409,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-side-plank",
       "poster": "https://previews.movekit.com/exercises/suspension-side-plank/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-side-plank/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-side-plank/video.mp4",
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true
     },
     {
       "id": "661",
@@ -1294,7 +1446,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-single-arm-biceps-curl",
       "poster": "https://previews.movekit.com/exercises/suspension-single-arm-biceps-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-biceps-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-biceps-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "662",
@@ -1327,7 +1483,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-single-arm-chest-press",
       "poster": "https://previews.movekit.com/exercises/suspension-single-arm-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-chest-press/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "663",
@@ -1362,7 +1522,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-single-arm-row",
       "poster": "https://previews.movekit.com/exercises/suspension-single-arm-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-row/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "664",
@@ -1395,7 +1559,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-single-leg-chest-press",
       "poster": "https://previews.movekit.com/exercises/suspension-single-leg-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-single-leg-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-single-leg-chest-press/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "665",
@@ -1428,7 +1596,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-split-fly",
       "poster": "https://previews.movekit.com/exercises/suspension-split-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-split-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-split-fly/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "666",
@@ -1462,7 +1634,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-sprinter-start",
       "poster": "https://previews.movekit.com/exercises/suspension-sprinter-start/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-sprinter-start/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-sprinter-start/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "556",
@@ -1494,7 +1670,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-squat",
       "poster": "https://previews.movekit.com/exercises/suspension-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "667",
@@ -1530,7 +1710,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-squat-row",
       "poster": "https://previews.movekit.com/exercises/suspension-squat-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-squat-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-squat-row/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "668",
@@ -1565,7 +1749,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-standing-triceps-extension",
       "poster": "https://previews.movekit.com/exercises/suspension-standing-triceps-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-standing-triceps-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-standing-triceps-extension/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "676",
@@ -1597,7 +1785,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-t-fly",
       "poster": "https://previews.movekit.com/exercises/suspension-t-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-t-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-t-fly/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "677",
@@ -1629,7 +1821,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-w-fly",
       "poster": "https://previews.movekit.com/exercises/suspension-w-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-w-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-w-fly/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "678",
@@ -1661,7 +1857,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-y-raise",
       "poster": "https://previews.movekit.com/exercises/suspension-y-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-y-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-y-raise/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     }
   ]
 }

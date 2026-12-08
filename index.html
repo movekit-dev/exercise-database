@@ -1,0 +1,1629 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MoveKit Exercise Database | 697 3D Exercises in 11 Languages</title>
+  <meta name="description" content="Interactive browser for the open CC BY 4.0 MoveKit Exercise Database: 697 exercises across 16 muscles, 29 equipment types, 14 movement patterns, and 11 languages with JSON, CSV, and ExerciseDB compatibility." />
+  <meta property="og:title" content="MoveKit Exercise Database (697 3D Exercises, 11 Languages)" />
+  <meta property="og:description" content="Zero-key ExerciseDB alternative in JSON and CSV with muscles, equipment, MET values, crosswalks, and 3D evaluation previews." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://movekit-dev.github.io/exercise-database/" />
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --bg-elev: #121722;
+      --bg-card: #161c2a;
+      --bg-chip: #1e2638;
+      --bg-chip-hover: #28334b;
+      --border: #263148;
+      --border-strong: #394868;
+      --text: #eef2f9;
+      --text-muted: #9aa7c0;
+      --text-dim: #73829e;
+      --accent: #38bdf8;
+      --accent-strong: #0ea5e9;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --green: #34d399;
+      --green-soft: rgba(52, 211, 153, 0.14);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.14);
+      --rose: #fb7185;
+      --rose-soft: rgba(251, 113, 133, 0.14);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      --radius: 14px;
+      --radius-sm: 9px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Noto Sans", sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    [data-theme="light"] {
+      --bg: #f6f8fc;
+      --bg-elev: #ffffff;
+      --bg-card: #ffffff;
+      --bg-chip: #edf2f8;
+      --bg-chip-hover: #dfe7f2;
+      --border: #d8e1ee;
+      --border-strong: #b6c5dc;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-dim: #64748b;
+      --accent: #0284c7;
+      --accent-strong: #0369a1;
+      --accent-soft: rgba(2, 132, 199, 0.11);
+      --green: #059669;
+      --green-soft: rgba(5, 150, 105, 0.12);
+      --amber: #b45309;
+      --amber-soft: rgba(180, 83, 9, 0.12);
+      --rose: #be123c;
+      --rose-soft: rgba(190, 18, 60, 0.11);
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header.topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--text);
+    }
+
+    .brand:hover { text-decoration: none; }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #0ea5e9, #2563eb);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: -0.04em;
+    }
+
+    .brand-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    }
+
+    nav.topnav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link, .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 13px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .nav-link:hover, .btn:hover {
+      background: var(--bg-chip);
+      border-color: var(--border-strong);
+      text-decoration: none;
+    }
+
+    .nav-link.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-primary {
+      background: var(--accent-strong);
+      border-color: var(--accent-strong);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #06131f;
+    }
+
+    .btn-sm {
+      height: 30px;
+      padding: 0 10px;
+      font-size: 12px;
+      border-radius: 7px;
+    }
+
+    select.lang-select {
+      height: 36px;
+      padding: 0 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .hero {
+      padding: 28px 0 20px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: end;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 3vw, 34px);
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--text-muted);
+      max-width: 780px;
+      font-size: 15px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .stat-pill {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      min-width: 96px;
+    }
+
+    .stat-pill strong {
+      display: block;
+      font-size: 18px;
+      line-height: 1.1;
+      color: var(--text);
+    }
+
+    .stat-pill span {
+      font-size: 11px;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .cta-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      background: linear-gradient(90deg, var(--bg-elev), color-mix(in srgb, var(--accent-soft) 70%, var(--bg-elev)));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .cta-banner-copy {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      max-width: 820px;
+    }
+
+    .cta-banner-copy strong { color: var(--text); }
+
+    .cta-banner-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .controls-panel {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .search-row {
+      display: grid;
+      grid-template-columns: 1fr auto auto auto;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box input {
+      width: 100%;
+      height: 42px;
+      padding: 0 38px 0 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 14px;
+      outline: none;
+    }
+
+    .search-box input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .search-clear {
+      position: absolute;
+      inset-inline-end: 8px;
+      background: transparent;
+      border: 0;
+      color: var(--text-dim);
+      font-size: 18px;
+      cursor: pointer;
+      display: none;
+      padding: 4px 6px;
+    }
+
+    .search-clear.visible { display: inline-block; }
+
+    .select-ctrl {
+      height: 42px;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .filter-section {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .filter-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .filter-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-dim);
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-chip);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      user-select: none;
+      transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    }
+
+    .chip:hover {
+      background: var(--bg-chip-hover);
+      color: var(--text);
+    }
+
+    .chip.selected {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .chip .chip-count {
+      font-size: 11px;
+      opacity: 0.72;
+    }
+
+    .filter-accordion {
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .filter-accordion[hidden] { display: none; }
+
+    .results-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .active-tags {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card:hover, .card:focus-within {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+
+    .media-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #0d1117;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .media-wrap img, .media-wrap video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .media-wrap video {
+      z-index: 2;
+      background: #0d1117;
+    }
+
+    .play-badge {
+      position: absolute;
+      inset-inline-end: 10px;
+      bottom: 10px;
+      z-index: 3;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(11, 14, 20, 0.78);
+      color: #f8fafc;
+      font-size: 11px;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      pointer-events: none;
+    }
+
+    .diff-badge {
+      position: absolute;
+      inset-inline-start: 10px;
+      top: 10px;
+      z-index: 3;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: capitalize;
+      backdrop-filter: blur(6px);
+    }
+
+    .diff-beginner { background: rgba(16, 185, 129, 0.85); color: #052e16; }
+    .diff-intermediate { background: rgba(245, 158, 11, 0.88); color: #451a03; }
+    .diff-advanced { background: rgba(244, 63, 94, 0.88); color: #fff1f2; }
+
+    .card-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      flex: 1;
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.3;
+      cursor: pointer;
+    }
+
+    .card-title:hover { color: var(--accent); }
+
+    .card-id {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--text-dim);
+      flex-shrink: 0;
+      padding-top: 2px;
+    }
+
+    .card-desc {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--bg-chip);
+      color: var(--text-muted);
+    }
+
+    .pill-muscle { background: var(--accent-soft); color: var(--accent); }
+    .pill-equip { background: var(--green-soft); color: var(--green); }
+    .pill-met { background: var(--amber-soft); color: var(--amber); font-family: var(--mono); }
+
+    .card-actions {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .card-actions .btn-sm { flex: 1; min-width: 78px; }
+
+    .load-more-wrap {
+      display: flex;
+      justify-content: center;
+      margin: 26px 0 36px;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 54px 20px;
+      background: var(--bg-elev);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      color: var(--text-muted);
+    }
+
+    dialog.modal {
+      width: min(860px, calc(100vw - 28px));
+      max-height: calc(100vh - 36px);
+      padding: 0;
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      background: var(--bg-elev);
+      color: var(--text);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+      overflow: auto;
+    }
+
+    dialog.modal::backdrop {
+      background: rgba(5, 8, 14, 0.75);
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: var(--bg-elev);
+      z-index: 4;
+    }
+
+    .modal-head h2 { margin: 0; font-size: 19px; }
+
+    .modal-body {
+      padding: 18px 20px 22px;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 20px;
+    }
+
+    .modal-video-box {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #0d1117;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .modal-video-box video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .modal-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 13.5px;
+    }
+
+    .kv-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .kv-cell {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 10px;
+    }
+
+    .kv-cell span {
+      display: block;
+      font-size: 11px;
+      color: var(--text-dim);
+      text-transform: uppercase;
+    }
+
+    .kv-cell strong { font-size: 13px; color: var(--text); }
+
+    .code-preview {
+      margin-top: 14px;
+      grid-column: 1 / -1;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      overflow-x: auto;
+      white-space: pre;
+      max-height: 220px;
+    }
+
+    .toast {
+      position: fixed;
+      inset-inline-end: 20px;
+      bottom: 20px;
+      z-index: 90;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--text);
+      color: var(--bg);
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 40px;
+      margin-top: 32px;
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; }
+      .search-row { grid-template-columns: 1fr 1fr; }
+      .search-box { grid-column: 1 / -1; }
+      .modal-body { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">MK</span>
+        <span>MoveKit Exercise Database</span>
+        <span class="brand-tag">CC BY 4.0</span>
+      </a>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a class="nav-link active" href="./">Exercise Browser</a>
+        <a class="nav-link" href="./setup.html">SQL &amp; Migration Setup</a>
+        <a class="nav-link" href="https://github.com/movekit-dev/exercise-database" target="_blank" rel="noopener">GitHub Repo</a>
+        <select id="langSelect" class="lang-select" aria-label="Display language">
+          <option value="en">English (EN)</option>
+        </select>
+        <button id="themeToggle" class="btn" type="button" aria-label="Toggle color theme">Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Open 3D Exercise Database Browser</h1>
+        <p>
+          Search 697 exercises across 16 muscles, 29 equipment types, 14 movement patterns, and 11 languages.
+          Hover or tap any card to preview the 3D loopable clip, or copy clean JSON, ExerciseDB-compatible JSON, and MoveKit SDK snippets in one click.
+        </p>
+      </div>
+      <div class="hero-stats" aria-label="Dataset summary">
+        <div class="stat-pill"><strong id="statTotal">697</strong><span>Exercises</span></div>
+        <div class="stat-pill"><strong id="statMuscles">16</strong><span>Muscles</span></div>
+        <div class="stat-pill"><strong id="statEquipment">29</strong><span>Equipment</span></div>
+        <div class="stat-pill"><strong>11</strong><span>Languages</span></div>
+      </div>
+    </section>
+
+    <section class="cta-banner" aria-label="Commercial packs notice">
+      <div class="cta-banner-copy">
+        <strong>Prototype free, ship clean 3D videos:</strong>
+        Metadata in <code>data/</code> is free for commercial apps under CC BY 4.0. Watermarked previews below are for dev and staging evaluation only.
+        Upgrade to clean unwatermarked high-resolution H.264 MP4s, exact first-frame posters, and coaching cues with a one-time MoveKit pack (Starter US$199 to Complete US$399) or optional MoveKit Hosted from US$29/mo.
+      </div>
+      <div class="cta-banner-actions">
+        <a class="btn btn-primary" href="https://movekit.com/packs?utm_source=github&utm_medium=pages&utm_campaign=exercise-database" target="_blank" rel="noopener">Explore Clean Packs</a>
+        <a class="btn" href="./setup.html">Export SQL / Migrate</a>
+      </div>
+    </section>
+
+    <section class="controls-panel" aria-label="Search and filters">
+      <div class="search-row">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="Search by name, alias, slug, muscle, or equipment (e.g. bench press, RDL, goblet, kettlebell)..." autocomplete="off" />
+          <button id="clearSearch" class="search-clear" type="button" aria-label="Clear search">&times;</button>
+        </div>
+        <select id="sortSelect" class="select-ctrl" aria-label="Sort exercises">
+          <option value="name">Sort: A to Z</option>
+          <option value="met-desc">Sort: Highest MET</option>
+          <option value="met-asc">Sort: Lowest MET</option>
+          <option value="duration">Sort: Clip Duration</option>
+          <option value="id">Sort: MoveKit ID</option>
+        </select>
+        <button id="toggleMoreFilters" class="btn" type="button" aria-expanded="false">More Filters</button>
+        <button id="resetFilters" class="btn" type="button">Reset All</button>
+      </div>
+
+      <div class="filter-section">
+        <div class="filter-header">
+          <span class="filter-label">Primary Muscles (16)</span>
+        </div>
+        <div id="muscleChips" class="chip-row" role="group" aria-label="Filter by primary muscle"></div>
+      </div>
+
+      <div class="filter-section">
+        <div class="filter-header">
+          <span class="filter-label">Difficulty &amp; Mechanics</span>
+        </div>
+        <div class="chip-row" id="quickChips" role="group" aria-label="Filter by difficulty and mechanics"></div>
+      </div>
+
+      <div id="moreFilters" class="filter-accordion" hidden>
+        <div class="filter-section">
+          <span class="filter-label">Equipment (29)</span>
+          <div id="equipmentChips" class="chip-row" role="group" aria-label="Filter by equipment"></div>
+        </div>
+        <div class="filter-section">
+          <span class="filter-label">Movement Patterns (14)</span>
+          <div id="patternChips" class="chip-row" role="group" aria-label="Filter by movement pattern"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="results-bar">
+      <div id="resultSummary">Loading exercises...</div>
+      <div id="activeTags" class="active-tags"></div>
+    </div>
+
+    <section id="grid" class="grid" aria-live="polite"></section>
+
+    <div class="load-more-wrap">
+      <button id="loadMoreBtn" class="btn" type="button" hidden>Load More Exercises</button>
+    </div>
+  </main>
+
+  <dialog id="detailModal" class="modal" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h2 id="modalTitle">Exercise Details</h2>
+      <button id="closeModal" class="btn btn-sm" type="button">Close</button>
+    </div>
+    <div id="modalBody" class="modal-body"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="container">
+    <div>
+      Exercise metadata by <a href="https://movekit.com?utm_source=github&utm_medium=pages&utm_campaign=exercise-database" target="_blank" rel="noopener">MoveKit</a>,
+      licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.
+      Watermarked previews on <code>previews.movekit.com</code> are for development and staging evaluation only.
+    </div>
+    <div>
+      <a href="./data/exercises.json" target="_blank" rel="noopener">exercises.json</a> &middot;
+      <a href="./data/exercises.csv" target="_blank" rel="noopener">exercises.csv</a> &middot;
+      <a href="./data/taxonomies.json" target="_blank" rel="noopener">taxonomies.json</a> &middot;
+      <a href="./setup.html">SQL &amp; Migration Setup</a>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const PAGE_SIZE = 48;
+      const MAX_ACTIVE_VIDEOS = 2;
+      const EXERCISEDB_BODYPART = {
+        Adductors: "upper legs",
+        Back: "back",
+        Biceps: "upper arms",
+        Calves: "lower legs",
+        Chest: "chest",
+        Core: "waist",
+        Forearms: "lower arms",
+        Glutes: "upper legs",
+        Hamstrings: "upper legs",
+        "Lower Back": "back",
+        Neck: "neck",
+        Quadriceps: "upper legs",
+        Shoulders: "shoulders",
+        Tibialis: "lower legs",
+        Trapezius: "back",
+        Triceps: "upper arms"
+      };
+
+      const state = {
+        exercises: [],
+        taxonomies: null,
+        localeManifest: null,
+        locale: "en",
+        i18nCache: new Map(),
+        query: "",
+        sort: "name",
+        muscles: new Set(),
+        equipment: new Set(),
+        patterns: new Set(),
+        difficulties: new Set(),
+        mechanic: null,
+        unilateralOnly: false,
+        renderedCount: 0,
+        filtered: []
+      };
+
+      // Strictly cap active <video> elements at MAX_ACTIVE_VIDEOS to protect preview egress
+      const activeVideos = [];
+      let toastTimer = null;
+
+      const el = {
+        langSelect: document.getElementById("langSelect"),
+        themeToggle: document.getElementById("themeToggle"),
+        searchInput: document.getElementById("searchInput"),
+        clearSearch: document.getElementById("clearSearch"),
+        sortSelect: document.getElementById("sortSelect"),
+        toggleMoreFilters: document.getElementById("toggleMoreFilters"),
+        moreFilters: document.getElementById("moreFilters"),
+        resetFilters: document.getElementById("resetFilters"),
+        muscleChips: document.getElementById("muscleChips"),
+        quickChips: document.getElementById("quickChips"),
+        equipmentChips: document.getElementById("equipmentChips"),
+        patternChips: document.getElementById("patternChips"),
+        resultSummary: document.getElementById("resultSummary"),
+        activeTags: document.getElementById("activeTags"),
+        grid: document.getElementById("grid"),
+        loadMoreBtn: document.getElementById("loadMoreBtn"),
+        detailModal: document.getElementById("detailModal"),
+        modalTitle: document.getElementById("modalTitle"),
+        modalBody: document.getElementById("modalBody"),
+        closeModal: document.getElementById("closeModal"),
+        toast: document.getElementById("toast"),
+        statTotal: document.getElementById("statTotal"),
+        statMuscles: document.getElementById("statMuscles"),
+        statEquipment: document.getElementById("statEquipment")
+      };
+
+      function showToast(msg) {
+        el.toast.textContent = msg;
+        el.toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.toast.classList.remove("show"), 2000);
+      }
+
+      async function copyText(text, label) {
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast("Copied " + label);
+        } catch {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          ta.remove();
+          showToast("Copied " + label);
+        }
+      }
+
+      function initTheme() {
+        const saved = localStorage.getItem("mk-theme");
+        const prefersLight = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
+        const theme = saved || (prefersLight ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", theme);
+        el.themeToggle.textContent = theme === "dark" ? "Light Mode" : "Dark Mode";
+      }
+
+      el.themeToggle.addEventListener("click", () => {
+        const cur = document.documentElement.getAttribute("data-theme") || "dark";
+        const next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("mk-theme", next);
+        el.themeToggle.textContent = next === "dark" ? "Light Mode" : "Dark Mode";
+      });
+
+      function unmountVideo(entry) {
+        if (!entry) return;
+        const idx = activeVideos.indexOf(entry);
+        if (idx !== -1) activeVideos.splice(idx, 1);
+        try {
+          entry.video.pause();
+          entry.video.removeAttribute("src");
+          entry.video.load();
+        } catch {}
+        entry.video.remove();
+        if (entry.badge) entry.badge.textContent = "3D Preview";
+      }
+
+      function unmountAllCardVideos() {
+        while (activeVideos.length > 0) {
+          unmountVideo(activeVideos[0]);
+        }
+      }
+
+      function mountCardVideo(container, previewUrl, badge) {
+        if (!container || !previewUrl) return;
+        const existing = activeVideos.find((v) => v.container === container);
+        if (existing) return;
+
+        while (activeVideos.length >= MAX_ACTIVE_VIDEOS) {
+          unmountVideo(activeVideos[0]);
+        }
+
+        const video = document.createElement("video");
+        video.src = previewUrl;
+        video.muted = true;
+        video.loop = true;
+        video.playsInline = true;
+        video.autoplay = true;
+        video.preload = "none";
+        video.setAttribute("aria-hidden", "true");
+        container.appendChild(video);
+        if (badge) badge.textContent = "Playing";
+        const entry = { container, video, badge };
+        activeVideos.push(entry);
+        video.play().catch(() => {});
+      }
+
+      const cardObserver = new IntersectionObserver(
+        (entries) => {
+          for (const io of entries) {
+            if (!io.isIntersecting) {
+              const found = activeVideos.find((v) => v.container === io.target);
+              if (found) unmountVideo(found);
+            }
+          }
+        },
+        { threshold: 0.1 }
+      );
+
+      function getLocalePack() {
+        return state.locale === "en" ? null : state.i18nCache.get(state.locale) || null;
+      }
+
+      function tMuscle(name) {
+        const pack = getLocalePack();
+        return (pack && pack.muscles && pack.muscles[name]) || name;
+      }
+
+      function tEquip(name) {
+        const pack = getLocalePack();
+        return (pack && pack.equipment && pack.equipment[name]) || name;
+      }
+
+      function tPattern(name) {
+        const pack = getLocalePack();
+        return (pack && pack.movementPatterns && pack.movementPatterns[name]) || name;
+      }
+
+      function tDifficulty(name) {
+        const pack = getLocalePack();
+        return (pack && pack.difficulties && pack.difficulties[name]) || name;
+      }
+
+      function getLocalizedExercise(ex) {
+        const pack = getLocalePack();
+        const entry = pack && pack.exercises && pack.exercises[ex.slug];
+        if (entry) {
+          return {
+            name: entry.name || ex.name,
+            description: entry.description || defaultEnglishSummary(ex)
+          };
+        }
+        return {
+          name: ex.name,
+          description: defaultEnglishSummary(ex)
+        };
+      }
+
+      function defaultEnglishSummary(ex) {
+        const diff = ex.difficulty ? ex.difficulty.charAt(0).toUpperCase() + ex.difficulty.slice(1) : "Strength";
+        const pat = (ex.movementPattern || []).join(" / ") || "movement";
+        const prim = (ex.primaryMuscles || []).join(", ");
+        const eq = (ex.equipment || []).join(", ");
+        return diff + " " + pat.toLowerCase() + " exercise using " + eq + " targeting " + prim + ".";
+      }
+
+      function toExerciseDbCompat(ex) {
+        const primary = (ex.primaryMuscles && ex.primaryMuscles[0]) || "Core";
+        const bodyPart = (ex.movementPattern || []).includes("Cardio")
+          ? "cardio"
+          : (EXERCISEDB_BODYPART[primary] || "waist");
+        return {
+          id: ex.id,
+          name: ex.name.toLowerCase(),
+          bodyPart,
+          target: primary.toLowerCase(),
+          equipment: ((ex.equipment && ex.equipment[0]) || "bodyweight").toLowerCase(),
+          secondaryMuscles: (ex.secondaryMuscles || []).map((m) => m.toLowerCase()),
+          gifUrl: ex.preview,
+          posterUrl: ex.poster,
+          movekitSlug: ex.slug,
+          met: ex.met,
+          mechanic: ex.mechanic,
+          forceType: ex.forceType,
+          isUnilateral: ex.isUnilateral
+        };
+      }
+
+      function toSdkSnippet(ex) {
+        return [
+          'import { createExerciseMediaResolver } from "movekit";',
+          "",
+          'const res = await fetch("https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.json");',
+          "const catalog = await res.json();",
+          "",
+          '// Switch mode to "local" or "hosted" after upgrading to a MoveKit pack',
+          'const media = createExerciseMediaResolver({ mode: "preview", catalog });',
+          'const { videoUrl, posterUrl } = media.resolve("' + ex.slug + '");',
+          "console.log(videoUrl, posterUrl);"
+        ].join("\n");
+      }
+
+      function escapeHtml(str) {
+        return String(str ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function buildChips() {
+        if (!state.taxonomies) return;
+
+        el.muscleChips.innerHTML = "";
+        for (const m of state.taxonomies.muscles) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chip" + (state.muscles.has(m.name) ? " selected" : "");
+          btn.innerHTML = escapeHtml(tMuscle(m.name)) + ' <span class="chip-count">' + m.count + "</span>";
+          btn.addEventListener("click", () => {
+            if (state.muscles.has(m.name)) state.muscles.delete(m.name);
+            else state.muscles.add(m.name);
+            applyFilters();
+          });
+          el.muscleChips.appendChild(btn);
+        }
+
+        el.quickChips.innerHTML = "";
+        for (const d of ["beginner", "intermediate", "advanced"]) {
+          const item = state.taxonomies.difficulties.find((x) => x.name === d);
+          if (!item) continue;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chip" + (state.difficulties.has(d) ? " selected" : "");
+          btn.innerHTML = escapeHtml(tDifficulty(d)) + ' <span class="chip-count">' + item.count + "</span>";
+          btn.addEventListener("click", () => {
+            if (state.difficulties.has(d)) state.difficulties.delete(d);
+            else state.difficulties.add(d);
+            applyFilters();
+          });
+          el.quickChips.appendChild(btn);
+        }
+
+        for (const mech of ["compound", "isolation"]) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chip" + (state.mechanic === mech ? " selected" : "");
+          btn.textContent = mech === "compound" ? "Compound" : "Isolation";
+          btn.addEventListener("click", () => {
+            state.mechanic = state.mechanic === mech ? null : mech;
+            applyFilters();
+          });
+          el.quickChips.appendChild(btn);
+        }
+
+        const uniBtn = document.createElement("button");
+        uniBtn.type = "button";
+        uniBtn.className = "chip" + (state.unilateralOnly ? " selected" : "");
+        uniBtn.textContent = "Unilateral Only";
+        uniBtn.addEventListener("click", () => {
+          state.unilateralOnly = !state.unilateralOnly;
+          applyFilters();
+        });
+        el.quickChips.appendChild(uniBtn);
+
+        el.equipmentChips.innerHTML = "";
+        for (const eq of state.taxonomies.equipment) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chip" + (state.equipment.has(eq.name) ? " selected" : "");
+          btn.innerHTML = escapeHtml(tEquip(eq.name)) + ' <span class="chip-count">' + eq.count + "</span>";
+          btn.addEventListener("click", () => {
+            if (state.equipment.has(eq.name)) state.equipment.delete(eq.name);
+            else state.equipment.add(eq.name);
+            applyFilters();
+          });
+          el.equipmentChips.appendChild(btn);
+        }
+
+        el.patternChips.innerHTML = "";
+        for (const pat of state.taxonomies.patterns) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chip" + (state.patterns.has(pat.name) ? " selected" : "");
+          btn.innerHTML = escapeHtml(tPattern(pat.name)) + ' <span class="chip-count">' + pat.count + "</span>";
+          btn.addEventListener("click", () => {
+            if (state.patterns.has(pat.name)) state.patterns.delete(pat.name);
+            else state.patterns.add(pat.name);
+            applyFilters();
+          });
+          el.patternChips.appendChild(btn);
+        }
+      }
+
+      function matchesQuery(ex, q) {
+        if (!q) return true;
+        const loc = getLocalizedExercise(ex);
+        const hay = [
+          ex.name,
+          ex.slug,
+          ex.id,
+          loc.name,
+          loc.description,
+          ...(ex.aliases || []),
+          ...(ex.primaryMuscles || []),
+          ...(ex.secondaryMuscles || []),
+          ...(ex.equipment || []),
+          ...(ex.movementPattern || [])
+        ]
+          .join(" ")
+          .toLowerCase();
+        return q.split(/\s+/).every((part) => hay.includes(part));
+      }
+
+      function applyFilters() {
+        buildChips();
+        const q = state.query.trim().toLowerCase();
+        const filtered = state.exercises.filter((ex) => {
+          if (!matchesQuery(ex, q)) return false;
+          if (state.muscles.size > 0 && !(ex.primaryMuscles || []).some((m) => state.muscles.has(m))) return false;
+          if (state.equipment.size > 0 && !(ex.equipment || []).some((e) => state.equipment.has(e))) return false;
+          if (state.patterns.size > 0 && !(ex.movementPattern || []).some((p) => state.patterns.has(p))) return false;
+          if (state.difficulties.size > 0 && !state.difficulties.has(ex.difficulty)) return false;
+          if (state.mechanic && ex.mechanic !== state.mechanic) return false;
+          if (state.unilateralOnly && !ex.isUnilateral) return false;
+          return true;
+        });
+
+        filtered.sort((a, b) => {
+          if (state.sort === "met-desc") return (b.met || 0) - (a.met || 0) || a.name.localeCompare(b.name);
+          if (state.sort === "met-asc") return (a.met || 0) - (b.met || 0) || a.name.localeCompare(b.name);
+          if (state.sort === "duration") return (a.durationSeconds || 0) - (b.durationSeconds || 0);
+          if (state.sort === "id") return Number(a.id) - Number(b.id);
+          return getLocalizedExercise(a).name.localeCompare(getLocalizedExercise(b).name);
+        });
+
+        state.filtered = filtered;
+        state.renderedCount = 0;
+        unmountAllCardVideos();
+        el.grid.innerHTML = "";
+
+        el.resultSummary.textContent =
+          "Showing " + filtered.length + " of " + state.exercises.length + " exercises" +
+          (state.locale !== "en" ? " (" + state.locale + ")" : "");
+
+        renderActiveTags();
+        renderNextBatch();
+      }
+
+      function renderActiveTags() {
+        el.activeTags.innerHTML = "";
+        const addTag = (label, onRemove) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chip selected";
+          btn.textContent = label + " x";
+          btn.addEventListener("click", onRemove);
+          el.activeTags.appendChild(btn);
+        };
+        for (const m of state.muscles) addTag(tMuscle(m), () => { state.muscles.delete(m); applyFilters(); });
+        for (const e of state.equipment) addTag(tEquip(e), () => { state.equipment.delete(e); applyFilters(); });
+        for (const p of state.patterns) addTag(tPattern(p), () => { state.patterns.delete(p); applyFilters(); });
+        for (const d of state.difficulties) addTag(tDifficulty(d), () => { state.difficulties.delete(d); applyFilters(); });
+        if (state.mechanic) addTag(state.mechanic, () => { state.mechanic = null; applyFilters(); });
+        if (state.unilateralOnly) addTag("Unilateral", () => { state.unilateralOnly = false; applyFilters(); });
+      }
+
+      function createCard(ex) {
+        const loc = getLocalizedExercise(ex);
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const mediaWrap = document.createElement("div");
+        mediaWrap.className = "media-wrap";
+        mediaWrap.tabIndex = 0;
+        mediaWrap.setAttribute("role", "button");
+        mediaWrap.setAttribute("aria-label", "Inspect " + loc.name);
+
+        const img = document.createElement("img");
+        img.src = ex.poster;
+        img.alt = loc.name + " 3D exercise poster";
+        img.loading = "lazy";
+        img.decoding = "async";
+        mediaWrap.appendChild(img);
+
+        const diffBadge = document.createElement("span");
+        diffBadge.className = "diff-badge diff-" + (ex.difficulty || "beginner");
+        diffBadge.textContent = tDifficulty(ex.difficulty);
+        mediaWrap.appendChild(diffBadge);
+
+        const playBadge = document.createElement("span");
+        playBadge.className = "play-badge";
+        playBadge.textContent = "3D Preview";
+        mediaWrap.appendChild(playBadge);
+
+        cardObserver.observe(mediaWrap);
+
+        mediaWrap.addEventListener("mouseenter", () => mountCardVideo(mediaWrap, ex.preview, playBadge));
+        mediaWrap.addEventListener("focus", () => mountCardVideo(mediaWrap, ex.preview, playBadge));
+        mediaWrap.addEventListener("mouseleave", () => {
+          const found = activeVideos.find((v) => v.container === mediaWrap);
+          if (found) unmountVideo(found);
+        });
+        mediaWrap.addEventListener("blur", () => {
+          const found = activeVideos.find((v) => v.container === mediaWrap);
+          if (found) unmountVideo(found);
+        });
+        mediaWrap.addEventListener("click", () => openModal(ex));
+        mediaWrap.addEventListener("keydown", (evt) => {
+          if (evt.key === "Enter" || evt.key === " ") {
+            evt.preventDefault();
+            openModal(ex);
+          }
+        });
+
+        const body = document.createElement("div");
+        body.className = "card-body";
+
+        const titleRow = document.createElement("div");
+        titleRow.className = "card-title-row";
+
+        const title = document.createElement("h3");
+        title.className = "card-title";
+        title.textContent = loc.name;
+        title.addEventListener("click", () => openModal(ex));
+
+        const idTag = document.createElement("span");
+        idTag.className = "card-id";
+        idTag.textContent = "#" + ex.id;
+
+        titleRow.appendChild(title);
+        titleRow.appendChild(idTag);
+
+        const desc = document.createElement("p");
+        desc.className = "card-desc";
+        desc.textContent = loc.description;
+
+        const pills = document.createElement("div");
+        pills.className = "meta-pills";
+        for (const m of (ex.primaryMuscles || []).slice(0, 2)) {
+          const sp = document.createElement("span");
+          sp.className = "pill pill-muscle";
+          sp.textContent = tMuscle(m);
+          pills.appendChild(sp);
+        }
+        for (const eq of (ex.equipment || []).slice(0, 2)) {
+          const sp = document.createElement("span");
+          sp.className = "pill pill-equip";
+          sp.textContent = tEquip(eq);
+          pills.appendChild(sp);
+        }
+        if (ex.met) {
+          const metPill = document.createElement("span");
+          metPill.className = "pill pill-met";
+          metPill.textContent = "MET " + ex.met;
+          pills.appendChild(metPill);
+        }
+        if (ex.isUnilateral) {
+          const uniPill = document.createElement("span");
+          uniPill.className = "pill";
+          uniPill.textContent = "Unilateral";
+          pills.appendChild(uniPill);
+        }
+
+        const actions = document.createElement("div");
+        actions.className = "card-actions";
+
+        const copyJsonBtn = document.createElement("button");
+        copyJsonBtn.type = "button";
+        copyJsonBtn.className = "btn btn-sm";
+        copyJsonBtn.textContent = "Copy JSON";
+        copyJsonBtn.addEventListener("click", () => {
+          const payload = state.locale === "en" ? ex : { ...ex, localized: { locale: state.locale, ...loc } };
+          copyText(JSON.stringify(payload, null, 2), ex.slug + " JSON");
+        });
+
+        const copyCompatBtn = document.createElement("button");
+        copyCompatBtn.type = "button";
+        copyCompatBtn.className = "btn btn-sm";
+        copyCompatBtn.textContent = "ExerciseDB";
+        copyCompatBtn.title = "Copy ExerciseDB-compatible JSON";
+        copyCompatBtn.addEventListener("click", () => {
+          copyText(JSON.stringify(toExerciseDbCompat(ex), null, 2), "ExerciseDB-compat JSON");
+        });
+
+        const copySdkBtn = document.createElement("button");
+        copySdkBtn.type = "button";
+        copySdkBtn.className = "btn btn-sm";
+        copySdkBtn.textContent = "SDK";
+        copySdkBtn.title = "Copy MoveKit SDK snippet";
+        copySdkBtn.addEventListener("click", () => {
+          copyText(toSdkSnippet(ex), "MoveKit SDK snippet");
+        });
+
+        actions.appendChild(copyJsonBtn);
+        actions.appendChild(copyCompatBtn);
+        actions.appendChild(copySdkBtn);
+
+        body.appendChild(titleRow);
+        body.appendChild(desc);
+        body.appendChild(pills);
+        body.appendChild(actions);
+
+        card.appendChild(mediaWrap);
+        card.appendChild(body);
+        return card;
+      }
+
+      function renderNextBatch() {
+        if (state.filtered.length === 0) {
+          el.grid.innerHTML =
+            '<div class="empty-state"><strong>No matching exercises found.</strong><p>Try clearing a filter chip or searching by a different alias.</p></div>';
+          el.loadMoreBtn.hidden = true;
+          return;
+        }
+        const end = Math.min(state.renderedCount + PAGE_SIZE, state.filtered.length);
+        const frag = document.createDocumentFragment();
+        for (let i = state.renderedCount; i < end; i += 1) {
+          frag.appendChild(createCard(state.filtered[i]));
+        }
+        el.grid.appendChild(frag);
+        state.renderedCount = end;
+
+        if (state.renderedCount < state.filtered.length) {
+          el.loadMoreBtn.hidden = false;
+          el.loadMoreBtn.textContent =
+            "Load More (" + (state.filtered.length - state.renderedCount) + " remaining)";
+        } else {
+          el.loadMoreBtn.hidden = true;
+        }
+      }
+
+      function openModal(ex) {
+        unmountAllCardVideos();
+        const loc = getLocalizedExercise(ex);
+        el.modalTitle.textContent = loc.name + (state.locale !== "en" && loc.name !== ex.name ? " (" + ex.name + ")" : "");
+
+        const payload = state.locale === "en" ? ex : { ...ex, localized: { locale: state.locale, ...loc } };
+        const jsonStr = JSON.stringify(payload, null, 2);
+
+        el.modalBody.innerHTML = [
+          '<div>',
+          '  <div class="modal-video-box">',
+          '    <video src="' + escapeHtml(ex.preview) + '" poster="' + escapeHtml(ex.poster) + '" muted loop playsinline autoplay controls></video>',
+          '  </div>',
+          '  <p style="font-size:12px;color:var(--text-dim);margin:8px 0 0;">',
+          '    Watermarked 480p evaluation preview from <code>previews.movekit.com</code>. ',
+          '    <a href="https://movekit.com/packs?utm_source=github&utm_medium=pages&utm_campaign=exercise-database" target="_blank" rel="noopener">Get clean unwatermarked H.264 MP4s</a>.',
+          '  </p>',
+          '</div>',
+          '<div class="modal-meta">',
+          '  <p style="margin:0;color:var(--text-muted);">' + escapeHtml(loc.description) + '</p>',
+          '  <div class="kv-grid">',
+          '    <div class="kv-cell"><span>MoveKit ID / Slug</span><strong>#' + escapeHtml(ex.id) + ' / ' + escapeHtml(ex.slug) + '</strong></div>',
+          '    <div class="kv-cell"><span>Difficulty / MET</span><strong>' + escapeHtml(tDifficulty(ex.difficulty)) + ' / ' + escapeHtml(ex.met) + ' MET</strong></div>',
+          '    <div class="kv-cell"><span>Mechanic / Force</span><strong>' + escapeHtml(ex.mechanic || "n/a") + ' / ' + escapeHtml(ex.forceType) + '</strong></div>',
+          '    <div class="kv-cell"><span>Unilateral / Duration</span><strong>' + (ex.isUnilateral ? "Yes" : "No") + ' / ' + escapeHtml(ex.durationSeconds) + 's</strong></div>',
+          '    <div class="kv-cell"><span>Primary Muscles</span><strong>' + escapeHtml((ex.primaryMuscles || []).map(tMuscle).join(", ")) + '</strong></div>',
+          '    <div class="kv-cell"><span>Equipment</span><strong>' + escapeHtml((ex.equipment || []).map(tEquip).join(", ")) + '</strong></div>',
+          '  </div>',
+          '  <div style="font-size:12px;color:var(--text-dim);"><strong>Aliases:</strong> ' + escapeHtml((ex.aliases || []).join(", ") || "None") + '</div>',
+          '  <div style="display:flex;gap:8px;flex-wrap:wrap;">',
+          '    <button id="mCopyJson" class="btn btn-sm" type="button">Copy JSON</button>',
+          '    <button id="mCopyCompat" class="btn btn-sm" type="button">Copy ExerciseDB JSON</button>',
+          '    <button id="mCopySdk" class="btn btn-sm" type="button">Copy SDK Snippet</button>',
+          '    <a class="btn btn-sm btn-primary" href="' + escapeHtml(ex.url) + '?utm_source=github&utm_medium=pages&utm_campaign=exercise-database" target="_blank" rel="noopener">View on MoveKit</a>',
+          '  </div>',
+          '</div>',
+          '<pre class="code-preview">' + escapeHtml(jsonStr) + '</pre>'
+        ].join("\n");
+
+        document.getElementById("mCopyJson").addEventListener("click", () => copyText(jsonStr, ex.slug + " JSON"));
+        document.getElementById("mCopyCompat").addEventListener("click", () =>
+          copyText(JSON.stringify(toExerciseDbCompat(ex), null, 2), "ExerciseDB-compat JSON")
+        );
+        document.getElementById("mCopySdk").addEventListener("click", () => copyText(toSdkSnippet(ex), "SDK snippet"));
+
+        if (typeof el.detailModal.showModal === "function") {
+          el.detailModal.showModal();
+        } else {
+          el.detailModal.setAttribute("open", "");
+        }
+      }
+
+      function closeModalCleanly() {
+        const vid = el.modalBody.querySelector("video");
+        if (vid) {
+          try {
+            vid.pause();
+            vid.removeAttribute("src");
+            vid.load();
+          } catch {}
+        }
+        el.modalBody.innerHTML = "";
+        if (el.detailModal.open) el.detailModal.close();
+      }
+
+      el.closeModal.addEventListener("click", closeModalCleanly);
+      el.detailModal.addEventListener("click", (evt) => {
+        if (evt.target === el.detailModal) closeModalCleanly();
+      });
+      el.detailModal.addEventListener("close", () => {
+        const vid = el.modalBody.querySelector("video");
+        if (vid) {
+          try { vid.pause(); vid.removeAttribute("src"); vid.load(); } catch {}
+        }
+      });
+
+      el.searchInput.addEventListener("input", () => {
+        state.query = el.searchInput.value;
+        el.clearSearch.classList.toggle("visible", state.query.length > 0);
+        applyFilters();
+      });
+
+      el.clearSearch.addEventListener("click", () => {
+        el.searchInput.value = "";
+        state.query = "";
+        el.clearSearch.classList.remove("visible");
+        applyFilters();
+        el.searchInput.focus();
+      });
+
+      el.sortSelect.addEventListener("change", () => {
+        state.sort = el.sortSelect.value;
+        applyFilters();
+      });
+
+      el.toggleMoreFilters.addEventListener("click", () => {
+        const open = el.moreFilters.hidden;
+        el.moreFilters.hidden = !open;
+        el.toggleMoreFilters.setAttribute("aria-expanded", String(open));
+        el.toggleMoreFilters.textContent = open ? "Hide Equipment & Patterns" : "More Filters";
+      });
+
+      el.resetFilters.addEventListener("click", () => {
+        state.query = "";
+        el.searchInput.value = "";
+        el.clearSearch.classList.remove("visible");
+        state.muscles.clear();
+        state.equipment.clear();
+        state.patterns.clear();
+        state.difficulties.clear();
+        state.mechanic = null;
+        state.unilateralOnly = false;
+        state.sort = "name";
+        el.sortSelect.value = "name";
+        applyFilters();
+      });
+
+      el.loadMoreBtn.addEventListener("click", renderNextBatch);
+
+      el.langSelect.addEventListener("change", async () => {
+        const nextLocale = el.langSelect.value;
+        if (nextLocale !== "en" && !state.i18nCache.has(nextLocale)) {
+          el.resultSummary.textContent = "Loading " + nextLocale + " translations...";
+          try {
+            const res = await fetch("./data/i18n/" + encodeURIComponent(nextLocale) + ".json");
+            if (!res.ok) throw new Error("HTTP " + res.status);
+            const data = await res.json();
+            state.i18nCache.set(nextLocale, data);
+          } catch (err) {
+            showToast("Could not load locale " + nextLocale);
+            el.langSelect.value = state.locale;
+            return;
+          }
+        }
+        state.locale = nextLocale;
+        const pack = getLocalePack();
+        const isRtl = Boolean(pack && pack.rtl);
+        document.documentElement.lang = nextLocale;
+        document.documentElement.dir = isRtl ? "rtl" : "ltr";
+        applyFilters();
+      });
+
+      async function boot() {
+        initTheme();
+        try {
+          const [exRes, taxRes, i18nRes] = await Promise.all([
+            fetch("./data/exercises.json"),
+            fetch("./data/taxonomies.json"),
+            fetch("./data/i18n/index.json").catch(() => null)
+          ]);
+          if (!exRes.ok || !taxRes.ok) throw new Error("Failed to fetch dataset JSON");
+          const exDoc = await exRes.json();
+          const taxDoc = await taxRes.json();
+
+          state.exercises = exDoc.exercises || [];
+          state.taxonomies = taxDoc;
+
+          el.statTotal.textContent = String(state.exercises.length);
+          el.statMuscles.textContent = String((taxDoc.muscles || []).length);
+          el.statEquipment.textContent = String((taxDoc.equipment || []).length);
+
+          if (i18nRes && i18nRes.ok) {
+            const manifest = await i18nRes.json();
+            state.localeManifest = manifest;
+            for (const loc of manifest.locales || []) {
+              const opt = document.createElement("option");
+              opt.value = loc.locale;
+              opt.textContent = loc.nativeName + " (" + loc.locale + ")";
+              el.langSelect.appendChild(opt);
+            }
+          }
+
+          applyFilters();
+        } catch (err) {
+          el.resultSummary.textContent = "Error loading dataset: " + err.message;
+          el.grid.innerHTML =
+            '<div class="empty-state"><strong>Could not load ./data/exercises.json.</strong><p>Serve this directory over HTTP (or view via GitHub Pages) to browse the interactive catalog.</p></div>';
+        }
+      }
+
+      boot();
+    })();
+  </script>
+</body>
+</html>

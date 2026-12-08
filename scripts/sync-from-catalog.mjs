@@ -4,28 +4,207 @@
  * (or a local --input <path> JSON file for testing) into data/exercises.json,
  * data/exercises.csv, data/taxonomies.json, data/muscles/<slug>.json,
  * data/equipment/<slug>.json, and marked count/table blocks in README.md.
+ * Deterministically derives met, mechanic, forceType, and isUnilateral per exercise.
  * Zero external dependencies (Node 20+).
  */
 
+import { existsSync } from "node:fs";
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { refreshCrosswalks } from "./build-crosswalks.mjs";
 
 const CATALOG_URL = process.env.MOVEKIT_CATALOG_URL ?? "https://movekit.com/catalog.json";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_DIR = path.join(ROOT, "data");
 
+const UNILATERAL_RE =
+  /\b(single[- ]arm|single[- ]leg|single[- ]side|single[- ]hand|one[- ]arm|one[- ]leg|one[- ]hand|single[- ]legged|one[- ]legged|unilateral|alternating|alternate\b|split squat|bulgarian|lunge|lunges|step[- ]up|step[- ]down|pistol|skater|cossack|b[- ]stance|staggered|kickstand|side plank|side bend|copenhagen|suitcase|concentration curl|contralateral|ipsilateral|bird[- ]dog|dead bug|turkish get[- ]up|windmill|curtsy|archer|clamshell|fire hydrant|donkey kick|kickback|2-to-1|around the world|cross body|cross-body|half[- ]kneeling.*(?:press|row|chop|lift|curl|raise)|single\s+dumbbell\s+row|single\s+kettlebell)\b/i;
+
+const ISOLATION_NAME_RE =
+  /\b(curl|curls|extension|extensions|fly|flye|flyes|flies|raise|raises|shrug|shrugs|kickback|kickbacks|pullover|pullovers|skullcrusher|skull crusher|pushdown|pushdowns|calf|soleus|tibialis|wrist|forearm|adduction|abduction|pec deck|crossover|clamshell|fire hydrant|external rotation|internal rotation|face pull|reverse fly|rear delt|nordic|leg curl|leg extension|glute kickback|pronation|supination)\b/i;
+
+const STATIC_NAME_RE =
+  /\b(hold|holds|plank|planks|wall sit|isometric|dead hang|active hang|l-sit|hollow body hold|bridge hold|prying hold|stretch|stretches|pose|wall angel|hang)\b/i;
+
+const COMPOUND_PATTERNS = new Set(["Push", "Pull", "Squat", "Hinge", "Lunge", "Carry", "Plyometric"]);
+
+export function deriveExerciseMetadata(ex) {
+  const name = ex.name ?? "";
+  const aliasesStr = (ex.aliases ?? []).join(" ");
+  const pats = new Set(ex.movementPattern ?? []);
+  const prims = new Set(ex.primaryMuscles ?? []);
+  const eqs = new Set(ex.equipment ?? []);
+  const diff = ex.difficulty ?? "intermediate";
+
+  const isUnilateral =
+    UNILATERAL_RE.test(name) ||
+    /\b(single[- ]arm|single[- ]leg|one[- ]arm|one[- ]leg|unilateral)\b/i.test(aliasesStr);
+
+  let mechanic = null;
+  const isStretchOrMobilityOnly =
+    (pats.has("Stretch") || pats.has("Mobility")) &&
+    ![...pats].some((p) => COMPOUND_PATTERNS.has(p) || p === "Isolation" || p === "Core");
+  const isPureCardio = pats.has("Cardio") && pats.size === 1;
+
+  if (isStretchOrMobilityOnly) {
+    mechanic = null;
+  } else if (isPureCardio) {
+    mechanic = /\b(burpee|bear crawl|mountain climber|thruster|jump|sled|battle rope|box jump)\b/i.test(
+      name,
+    )
+      ? "compound"
+      : null;
+  } else if (pats.has("Isolation") && ![...pats].some((p) => COMPOUND_PATTERNS.has(p))) {
+    mechanic = "isolation";
+  } else if (pats.has("Hip Abduction") && ![...pats].some((p) => COMPOUND_PATTERNS.has(p))) {
+    mechanic = "isolation";
+  } else if (
+    ISOLATION_NAME_RE.test(name) &&
+    !/\b(squat|deadlift|lunge|bench press|overhead press|shoulder press|row|pull-up|pull up|chin-up|dip|thruster|clean|snatch|push-up|push up|hip thrust|glute bridge)\b/i.test(
+      name,
+    )
+  ) {
+    mechanic = "isolation";
+  } else if ([...pats].some((p) => COMPOUND_PATTERNS.has(p))) {
+    mechanic = "compound";
+  } else if (pats.has("Core") || pats.has("Rotation")) {
+    mechanic =
+      /\b(plank|bear crawl|dead bug|bird dog|pallof|rollout|ab wheel|hanging|dragon flag|turkish|woodchop|chop|lift|body saw|walkout)\b/i.test(
+        name,
+      )
+        ? "compound"
+        : "isolation";
+  } else {
+    mechanic = (ex.secondaryMuscles ?? []).length >= 2 ? "compound" : "isolation";
+  }
+
+  let forceType = "other";
+  if (STATIC_NAME_RE.test(name) || (pats.has("Stretch") && !pats.has("Hinge") && !pats.has("Lunge"))) {
+    forceType = "static";
+  } else if (pats.has("Hinge")) {
+    forceType = "hinge";
+  } else if (pats.has("Push") && !pats.has("Pull")) {
+    forceType = "push";
+  } else if (pats.has("Pull") && !pats.has("Push")) {
+    forceType = "pull";
+  } else if (pats.has("Squat") || pats.has("Lunge")) {
+    forceType = "push";
+  } else if (pats.has("Carry")) {
+    forceType = "static";
+  } else if (pats.has("Plyometric")) {
+    forceType = "push";
+  } else if (pats.has("Isolation") || pats.has("Hip Abduction")) {
+    if (
+      /\b(curl|row|pull|shrug|face pull|rear delt|reverse fly|abduction|clamshell|external rotation|nordic|leg curl|hip thrust|glute bridge|upright row|band pull)\b/i.test(
+        name,
+      )
+    ) {
+      forceType = "pull";
+    } else if (
+      /\b(press|pushdown|extension|fly|flye|raise|calf|soleus|tibialis|dip|kickback|adduction|chest)\b/i.test(
+        name,
+      )
+    ) {
+      forceType = "push";
+    } else if (
+      prims.has("Biceps") ||
+      prims.has("Back") ||
+      prims.has("Hamstrings") ||
+      prims.has("Trapezius") ||
+      prims.has("Forearms")
+    ) {
+      forceType = "pull";
+    } else if (
+      prims.has("Chest") ||
+      prims.has("Triceps") ||
+      prims.has("Quadriceps") ||
+      prims.has("Calves") ||
+      prims.has("Shoulders")
+    ) {
+      forceType = "push";
+    } else {
+      forceType = "other";
+    }
+  } else if (pats.has("Core")) {
+    if (/\b(crunch|sit-up|situp|leg raise|knee raise|v-up|rollout|tuck|pike|toe touch|jackknife|pull)\b/i.test(name)) {
+      forceType = "pull";
+    } else if (/\b(pallof|press)\b/i.test(name)) {
+      forceType = "push";
+    } else {
+      forceType = "other";
+    }
+  } else if (pats.has("Cardio") || pats.has("Mobility") || pats.has("Rotation")) {
+    forceType = "other";
+  }
+
+  let met = 4.0;
+  if (pats.has("Stretch")) {
+    met = 2.3;
+  } else if (pats.has("Mobility") && mechanic === null) {
+    met = 2.5;
+  } else if (pats.has("Cardio")) {
+    if (/\b(walk|warmup|cooldown)\b/i.test(name)) met = 4.5;
+    else if (
+      /\b(sprint|burpee|battle rope|assault bike|jump rope|high-knees|hill climb|mountain climber|stair)\b/i.test(
+        name,
+      )
+    ) {
+      met = 8.0;
+    } else if (/\b(swim|row|run|jog|elliptical|cycling|bike|arc trainer)\b/i.test(name)) {
+      met = 7.0;
+    } else {
+      met = 6.5;
+    }
+  } else if (pats.has("Plyometric")) {
+    met = diff === "advanced" ? 8.0 : diff === "intermediate" ? 7.5 : 6.8;
+  } else if (pats.has("Carry")) {
+    met = 6.0;
+  } else if (forceType === "static") {
+    met = pats.has("Core") ? 3.8 : 3.0;
+  } else if (mechanic === "isolation") {
+    met = diff === "advanced" ? 4.0 : diff === "intermediate" ? 3.5 : 3.0;
+    if (prims.has("Neck") || prims.has("Forearms") || prims.has("Tibialis") || prims.has("Calves")) {
+      met -= 0.4;
+    }
+    if (eqs.has("Barbell") || eqs.has("Kettlebell")) met += 0.3;
+  } else if (mechanic === "compound") {
+    const isLower =
+      pats.has("Squat") ||
+      pats.has("Hinge") ||
+      pats.has("Lunge") ||
+      prims.has("Quadriceps") ||
+      prims.has("Glutes") ||
+      prims.has("Hamstrings");
+    if (isLower) {
+      met = diff === "advanced" ? 6.5 : diff === "intermediate" ? 5.8 : 5.0;
+    } else {
+      met = diff === "advanced" ? 5.8 : diff === "intermediate" ? 5.0 : 4.2;
+    }
+    if (eqs.has("Barbell") || eqs.has("Kettlebell") || eqs.has("Sled")) met += 0.5;
+    else if (eqs.has("Machine")) met -= 0.3;
+  } else {
+    met = 3.5;
+  }
+  met = Math.round(Math.max(2.0, Math.min(9.0, met)) * 10) / 10;
+
+  return { met, mechanic, forceType, isUnilateral };
+}
+
 function parseArgs(argv) {
   let inputPath = null;
+  let refreshCrosswalksFlag = false;
   for (let i = 0; i < argv.length; i += 1) {
     if (argv[i] === "--input" && argv[i + 1]) {
       inputPath = argv[i + 1];
       i += 1;
     } else if (argv[i].startsWith("--input=")) {
       inputPath = argv[i].slice("--input=".length);
+    } else if (argv[i] === "--refresh-crosswalks") {
+      refreshCrosswalksFlag = true;
     }
   }
-  return { inputPath };
+  return { inputPath, refreshCrosswalksFlag };
 }
 
 function slugify(label) {
@@ -82,13 +261,19 @@ async function loadCatalog(inputPath) {
 }
 
 async function main() {
-  const { inputPath } = parseArgs(process.argv.slice(2));
+  const { inputPath, refreshCrosswalksFlag } = parseArgs(process.argv.slice(2));
   const catalog = await loadCatalog(inputPath);
   if (!Array.isArray(catalog.exercises) || catalog.exercises.length === 0) {
     throw new Error("Catalog returned no exercises");
   }
 
-  const exercises = [...catalog.exercises].sort((a, b) => a.slug.localeCompare(b.slug));
+  const exercises = [...catalog.exercises]
+    .sort((a, b) => a.slug.localeCompare(b.slug))
+    .map((ex) => ({
+      ...ex,
+      ...deriveExerciseMetadata(ex),
+    }));
+
   const license = {
     name: catalog.license?.name ?? "CC BY 4.0",
     url: catalog.license?.url ?? "https://creativecommons.org/licenses/by/4.0/",
@@ -171,13 +356,19 @@ async function main() {
     count: exercises.length,
     source: CATALOG_URL,
     license,
-    about: catalog.about ?? "MoveKit is a library of 3D exercise animations. This catalogue contains public data and watermarked preview links.",
+    about:
+      catalog.about ??
+      "MoveKit is a library of 3D exercise animations. This catalogue contains public data and watermarked preview links.",
     exercises,
   };
   await writeFile(path.join(DATA_DIR, "exercises.json"), `${JSON.stringify(exercisesDoc, null, 2)}\n`);
 
-  const difficulties = [...difficultyCounts.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([name, count]) => ({ name, count }));
-  const patterns = [...patternCounts.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([name, count]) => ({ name, count }));
+  const difficulties = [...difficultyCounts.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .map(([name, count]) => ({ name, count }));
+  const patterns = [...patternCounts.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .map(([name, count]) => ({ name, count }));
 
   const taxonomiesDoc = {
     count: exercises.length,
@@ -202,6 +393,10 @@ async function main() {
     "movementPattern",
     "difficulty",
     "durationSeconds",
+    "met",
+    "mechanic",
+    "forceType",
+    "isUnilateral",
     "packs",
     "url",
     "poster",
@@ -221,6 +416,10 @@ async function main() {
       (ex.movementPattern ?? []).join("; "),
       ex.difficulty,
       ex.durationSeconds,
+      ex.met,
+      ex.mechanic ?? "",
+      ex.forceType,
+      String(ex.isUnilateral),
       (ex.packs ?? []).join("; "),
       ex.url,
       ex.poster,
@@ -229,6 +428,19 @@ async function main() {
     csvLines.push(row.map(csvEscape).join(","));
   }
   await writeFile(path.join(DATA_DIR, "exercises.csv"), `${csvLines.join("\n")}\n`);
+
+  // Refresh crosswalks when requested or missing on live sync (never fail offline --input tests)
+  const hasCrosswalks =
+    existsSync(path.join(DATA_DIR, "crosswalk-free-exercise-db.json")) &&
+    existsSync(path.join(DATA_DIR, "crosswalk-exercisedb.json"));
+  if (!inputPath && (refreshCrosswalksFlag || !hasCrosswalks)) {
+    try {
+      await refreshCrosswalks({ exercises });
+    } catch (err) {
+      if (!hasCrosswalks) throw err;
+      console.warn(`Warning: kept existing crosswalks after upstream fetch failed (${err.message})`);
+    }
+  }
 
   // Update dynamic counts and taxonomy tables inside README.md without touching prose
   const readmePath = path.join(ROOT, "README.md");
@@ -243,9 +455,10 @@ async function main() {
   const diffParts = diffOrder
     .filter((d) => difficultyCounts.has(d))
     .map((d) => `${d} (${difficultyCounts.get(d)})`);
-  const diffInline = diffParts.length > 1
-    ? `${diffParts.slice(0, -1).join(", ")}, or ${diffParts[diffParts.length - 1]}`
-    : diffParts.join(", ");
+  const diffInline =
+    diffParts.length > 1
+      ? `${diffParts.slice(0, -1).join(", ")}, or ${diffParts[diffParts.length - 1]}`
+      : diffParts.join(", ");
   readme = replaceInlineMarker(readme, "difficulties-inline", diffInline);
 
   const musclesSorted = [...muscleEntries].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));

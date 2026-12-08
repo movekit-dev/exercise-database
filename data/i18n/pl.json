@@ -1,0 +1,2875 @@
+{
+  "locale": "pl",
+  "nativeName": "Polski",
+  "englishName": "Polish",
+  "rtl": false,
+  "license": "CC BY 4.0",
+  "source": "https://movekit.com/catalog.json",
+  "coverage": {
+    "exercises": 697,
+    "muscles": 16,
+    "equipment": 29,
+    "movementPatterns": 14,
+    "difficulties": 3
+  },
+  "muscles": {
+    "Adductors": "Przywodziciele",
+    "Back": "Plecy",
+    "Biceps": "Biceps",
+    "Calves": "Łydki",
+    "Chest": "Klatka piersiowa",
+    "Core": "Brzuch i core",
+    "Forearms": "Przedramiona",
+    "Glutes": "Pośladki",
+    "Hamstrings": "Dwugłowe uda",
+    "Lower Back": "Dolny odcinek pleców",
+    "Neck": "Szyja",
+    "Quadriceps": "Czworogłowe uda",
+    "Shoulders": "Barki",
+    "Tibialis": "Mięsień piszczelowy przedni",
+    "Trapezius": "Mięśnie czworoboczne",
+    "Triceps": "Triceps"
+  },
+  "equipment": {
+    "Backpack": "Plecak",
+    "Band": "Guma oporowa",
+    "Barbell": "Sztanga",
+    "Battle Ropes": "Liny treningowe",
+    "Bench": "Ławka",
+    "Bicycle": "Rower",
+    "Bodyweight": "Masa własnego ciała",
+    "Box": "Skrzynia",
+    "Cable Machine": "Wyciąg linowy",
+    "Chair": "Krzesło",
+    "Dip Bars": "Poręcze do dipów",
+    "Dowel": "Kij gimnastyczny",
+    "Dumbbell": "Hantle",
+    "Foam Roller": "Wałek do rolowania",
+    "Kettlebell": "Kettlebell",
+    "Landmine": "Półsztanga (landmine)",
+    "Machine": "Maszyna",
+    "Medicine Ball": "Piłka lekarska",
+    "Pole": "Słupek lub kij",
+    "Pull-up Bar": "Drążek do podciągania",
+    "Sled": "Sanki treningowe",
+    "Slider": "Dyski poślizgowe",
+    "Squat Rack": "Stojak na sztangę",
+    "Stability Ball": "Piłka gimnastyczna",
+    "Suspension Straps": "Taśmy podwieszane",
+    "Towel": "Ręcznik",
+    "Wall": "Ściana",
+    "Weight Plate": "Talerz obciążeniowy",
+    "Wrist Roller": "Wałek do przedramion"
+  },
+  "movementPatterns": {
+    "Cardio": "Kardio",
+    "Carry": "Noszenie obciążenia",
+    "Core": "Stabilizacja tułowia",
+    "Hinge": "Zawias biodrowy",
+    "Hip Abduction": "Odwodzenie biodra",
+    "Isolation": "Izolacja",
+    "Lunge": "Wykrok",
+    "Mobility": "Mobilność",
+    "Plyometric": "Pliometria",
+    "Pull": "Przyciąganie",
+    "Push": "Wypychanie",
+    "Rotation": "Rotacja",
+    "Squat": "Przysiad",
+    "Stretch": "Rozciąganie"
+  },
+  "difficulties": {
+    "beginner": "Początkujący",
+    "intermediate": "Średniozaawansowany",
+    "advanced": "Zaawansowany"
+  },
+  "exercises": {
+    "2-to-1-landing": {
+      "name": "Lądowanie z dwóch nóg na jedną",
+      "description": "Ćwiczenie pliometryczne z masą własnego ciała kształtujące kontrolę ekscentryczną nóg, bioder i stawów skokowych."
+    },
+    "90-90-hip-switches": {
+      "name": "Przejścia bioder 90/90",
+      "description": "Ćwiczenie mobilnościowe w siadzie na podłodze poprawiające rotację wewnętrzną i zewnętrzną stawów biodrowych."
+    },
+    "abdominals-stretch-variation-four": {
+      "name": "Rozciąganie mięśni brzucha na piłce gimnastycznej (wariant 4)",
+      "description": "Ćwiczenie rozciągające przednią taśmę tułowia i mięśnie brzucha wykonywane w wyproście na piłce gimnastycznej."
+    },
+    "abdominals-stretch-variation-one": {
+      "name": "Rozciąganie mięśni brzucha (wariant 1)",
+      "description": "Łagodne ćwiczenie mobilizujące i rozciągające mięśnie brzucha oraz odcinek piersiowy z masą własnego ciała."
+    },
+    "abdominals-stretch-variation-three": {
+      "name": "Rozciąganie mięśni brzucha (wariant 3)",
+      "description": "Statyczne rozciąganie przedniej ściany tułowia i mięśni prostych brzucha wykonywane bez dodatkowego sprzętu."
+    },
+    "abdominals-stretch-variation-two": {
+      "name": "Rozciąganie mięśni brzucha (wariant 2)",
+      "description": "Ćwiczenie mobilnościowe z masą własnego ciała rozciągające mięśnie brzucha i wspierające wyprost tułowia."
+    },
+    "adductor-groin-stretch": {
+      "name": "Rozciąganie przywodzicieli i pachwin",
+      "description": "Statyczne ćwiczenie rozciągające bez sprzętu zwiększające elastyczność mięśni przywodzicieli uda i okolic pachwin."
+    },
+    "alternating-hammer-curl": {
+      "name": "Naprzemienne uginanie młotkowe z hantlami",
+      "description": "Izolowane ćwiczenie z hantlami wykonywane naprzemiennie, rozwijające mięsień ramienny, biceps oraz mięśnie przedramion."
+    },
+    "anti-gravity-press": {
+      "name": "Wyciskanie antygrawitacyjne hantli",
+      "description": "Ćwiczenie wypychające z hantlami na ławce wzmacniające mięśnie naramienne, tricepsy oraz stabilizatory górnej części pleców."
+    },
+    "arc-trainer": {
+      "name": "Trening na maszynie Arc Trainer",
+      "description": "Trening kardio na maszynie o eliptycznym torze ruchu angażujący mięśnie czworogłowe, pośladki, dwugłowe uda i łydki."
+    },
+    "archer-push-up": {
+      "name": "Pompki łucznika",
+      "description": "Zaawansowany wariant pompek z masą własnego ciała mocno obciążający klatkę piersiową, barki, tricepsy i core."
+    },
+    "arm-circles-front-back": {
+      "name": "Krążenia ramion w przód i w tył",
+      "description": "Dynamiczne ćwiczenie mobilnościowe bez sprzętu rozgrzewające stawy barkowe i poprawiające zakres ich ruchu."
+    },
+    "arnold-press": {
+      "name": "Wyciskanie Arnolda z hantlami",
+      "description": "Wyciskanie hantli z rotacją nadgarstków na ławce wszechstronnie rozwijające wszystkie aktony mięśni naramiennych i tricepsy."
+    },
+    "assault-bike": {
+      "name": "Rower powietrzny (Assault Bike)",
+      "description": "Intensywne ćwiczenie kardio na rowerze powietrznym angażujące jednocześnie nogi, barki oraz mięśnie głębokie tułowia."
+    },
+    "assisted-pistol-squat": {
+      "name": "Przysiad na jednej nodze ze wspomaganiem (pistol)",
+      "description": "Jednonóż przysiad ze wsparciem słupka budujący siłę czworogłowych uda, pośladków oraz stabilizację tułowia."
+    },
+    "b-stance-hip-thrust": {
+      "name": "Wypychanie bioder w pozycji B-stance",
+      "description": "Asymetryczne wypychanie bioder na ławce z masą własnego ciała koncentrujące pracę na jednym pośladku i dwugłowych uda."
+    },
+    "back-extension": {
+      "name": "Wyprosty tułowia na ławce rzymskiej",
+      "description": "Ćwiczenie wzorca zawiasu biodrowego na ławce wzmacniające dolny odcinek pleców, pośladki oraz mięśnie dwugłowe uda."
+    },
+    "backpack-curls": {
+      "name": "Uginanie ramion z plecakiem",
+      "description": "Domowe ćwiczenie izolowane z obciążonym plecakiem wzmacniające mięśnie dwugłowe ramion oraz mięśnie przedramion."
+    },
+    "backpack-row": {
+      "name": "Wiosłowanie plecakiem w opadzie tułowia",
+      "description": "Ćwiczenie przyciągające z obciążonym plecakiem rozwijające mięśnie pleców, biceps, tylne aktony barków i przedramiona."
+    },
+    "backstroke-swim": {
+      "name": "Pływanie stylem grzbietowym",
+      "description": "Trening kardio w wodzie płynięty na plecach, angażujący mięśnie grzbietu, barki, core oraz mięśnie nóg."
+    },
+    "band-assisted-pull-up": {
+      "name": "Podciąganie na drążku ze wspomaganiem gumy",
+      "description": "Wariant podciągania na drążku z gumą oporową odciążającą ciało, budujący siłę pleców, bicepsów i tułowia."
+    },
+    "band-curl": {
+      "name": "Uginanie ramion z gumą oporową",
+      "description": "Izolowane ćwiczenie z gumą oporową wzmacniające mięśnie dwugłowe ramion przy zmiennym oporze w fazie skurczu."
+    },
+    "band-external-rotation": {
+      "name": "Rotacja zewnętrzna barku z gumą oporową",
+      "description": "Ćwiczenie izolowane z gumą oporową wzmacniające mięśnie stożka rotatorów oraz stabilizatory stawu barkowego."
+    },
+    "band-glute-bridge": {
+      "name": "Mostek biodrowy z gumą oporową",
+      "description": "Unoszenie bioder w leżeniu z gumą oporową aktywujące mięśnie pośladkowe, dwugłowe uda oraz stabilizację tułowia."
+    },
+    "band-good-morning": {
+      "name": "Dzień dobry z gumą oporową",
+      "description": "Ćwiczenie zawiasu biodrowego z gumą oporową wzmacniające pośladki, mięśnie dwugłowe uda oraz dolny odcinek pleców."
+    },
+    "band-high-face-pull": {
+      "name": "Przyciąganie gumy oporowej do twarzy z góry",
+      "description": "Ćwiczenie przyciągające z gumą oporową rozwijające tylny akton barków, stożek rotatorów oraz mięśnie czworoboczne."
+    },
+    "band-hip-abduction": {
+      "name": "Odwodzenie biodra z gumą oporową",
+      "description": "Izolowane odwodzenie nogi z gumą przy stojaku wzmacniające średnie i małe mięśnie pośladkowe."
+    },
+    "band-internal-rotation-endurance-test": {
+      "name": "Test wytrzymałości stożka rotatorów (rotacja wewnętrzna z gumą)",
+      "description": "Ćwiczenie rotacyjne z gumą oporową oceniające i budujące wytrzymałość mięśni odpowiadających za rotację wewnętrzną barku."
+    },
+    "band-kneeling-pulldown": {
+      "name": "Ściąganie gumy oporowej w klęku",
+      "description": "Pionowe przyciąganie gumy oporowej w pozycji klęczącej rozwijające mięśnie najszersze grzbietu oraz bicepsy."
+    },
+    "band-lateral-raise": {
+      "name": "Wznosy ramion bokiem z gumą oporową",
+      "description": "Izolowane ćwiczenie z gumą oporową ukierunkowane na wzmocnienie bocznych aktonów mięśni naramiennych."
+    },
+    "band-leg-curl": {
+      "name": "Uginanie nóg z gumą oporową",
+      "description": "Izolowane uginanie kolan z gumą oporową przy ławce rozwijające mięśnie dwugłowe uda, pośladki oraz łydki."
+    },
+    "band-overhead-press": {
+      "name": "Wyciskanie gumy oporowej nad głowę",
+      "description": "Pionowe wypychanie z gumą oporową wzmacniające mięśnie naramienne, tricepsy, czworoboczne oraz mięśnie core."
+    },
+    "band-pull-through": {
+      "name": "Przeciąganie gumy oporowej między nogami (pull-through)",
+      "description": "Ćwiczenie wzorca zawiasu biodrowego z gumą oporową mocno angażujące pośladki, dwugłowe uda i dolne plecy."
+    },
+    "band-pullover": {
+      "name": "Przenoszenie gumy oporowej za głowę (pullover)",
+      "description": "Ćwiczenie przyciągające z gumą oporową rozwijające mięśnie najszersze grzbietu oraz poprawiające kontrolę łopatek."
+    },
+    "band-romanian-deadlift": {
+      "name": "Rumuński martwy ciąg z gumą oporową",
+      "description": "Ćwiczenie zawiasu biodrowego z gumą oporową rozwijające pośladki, mięśnie dwugłowe uda oraz stabilizację tułowia."
+    },
+    "band-row": {
+      "name": "Wiosłowanie z gumą oporową",
+      "description": "Poziome przyciąganie gumy oporowej wzmacniające mięśnie grzbietu, retraktory łopatek oraz mięśnie dwugłowe ramion."
+    },
+    "band-seated-pulldown": {
+      "name": "Ściąganie gumy oporowej w siadzie",
+      "description": "Pionowe przyciąganie gumy oporowej w pozycji siedzącej rozwijające mięśnie pleców, bicepsy oraz przedramiona."
+    },
+    "band-shoulder-dislocates": {
+      "name": "Przenoszenie gumy oporowej nad głową",
+      "description": "Ćwiczenie mobilnościowe z gumą oporową poprawiające ruchomość stawów barkowych i rozciągające mięśnie klatki piersiowej."
+    },
+    "band-shrug": {
+      "name": "Szrugsy z gumą oporową",
+      "description": "Izolowane unoszenie barków z gumą oporową wzmacniające górną część mięśni czworobocznych grzbietu."
+    },
+    "band-single-arm-lateral-raise": {
+      "name": "Jednorącz wznosy ramienia bokiem z gumą oporową",
+      "description": "Jednostronne ćwiczenie izolowane z gumą oporową wzmacniające boczny akton mięśnia naramiennego."
+    },
+    "band-squat": {
+      "name": "Przysiad z gumą oporową",
+      "description": "Wielostawowy przysiad z dodatkowym oporem gumy rozwijający czworogłowe uda, pośladki, dwugłowe oraz core."
+    },
+    "band-straight-arm-pulldown": {
+      "name": "Ściąganie gumy oporowej na prostych rękach",
+      "description": "Ćwiczenie przyciągające z gumą oporową izolujące mięśnie najszersze grzbietu przy wsparciu barków i tricepsów."
+    },
+    "band-tricep-kickbacks": {
+      "name": "Wyprosty przedramion w opadzie z gumą oporową",
+      "description": "Izolowane ćwiczenie z gumą oporową ukierunkowane na wzmocnienie wszystkich głów mięśnia trójgłowego ramienia."
+    },
+    "band-wood-chopper": {
+      "name": "Drwal z gumą oporową",
+      "description": "Dynamiczne ćwiczenie rotacyjne z gumą oporową budujące siłę skośnych mięśni brzucha i stabilizację tułowia."
+    },
+    "banded-ankle-dorsiflexion-mobilization": {
+      "name": "Mobilizacja zgięcia grzbietowego stawu skokowego z gumą",
+      "description": "Ćwiczenie mobilnościowe z gumą i skrzynią zwiększające zakres zgięcia grzbietowego w stawie skokowym."
+    },
+    "banded-clamshell": {
+      "name": "Odwodzenie kolana w leżeniu bokiem z gumą (muszla)",
+      "description": "Ćwiczenie odwodzenia biodra z gumą oporową wzmacniające mięśnie pośladkowe średnie i stabilizację miednicy."
+    },
+    "banded-eccentric-tibialis-raise": {
+      "name": "Ekscentryczne unoszenie palców stóp z gumą",
+      "description": "Izolowane ćwiczenie z gumą oporową wzmacniające mięsień piszczelowy przedni z akcentem na fazę ekscentryczną."
+    },
+    "banded-monster-walk": {
+      "name": "Chód z gumą oporową (monster walk)",
+      "description": "Ćwiczenie odwodzenia biodra z gumą aktywujące mięśnie pośladkowe oraz stabilizatory bioder i kolan."
+    },
+    "barbell-banded-back-squat": {
+      "name": "Przysiad ze sztangą i gumami oporowymi",
+      "description": "Przysiad tylny ze sztangą wsparty progresywnym oporem gum, rozwijający siłę czworogłowych uda i pośladków."
+    },
+    "barbell-behind-the-back-30-degree-shrug": {
+      "name": "Szrugsy ze sztangą za plecami pod kątem 30 stopni",
+      "description": "Izolowane ćwiczenie ze sztangą trzymaną z tyłu mocno angażujące mięśnie czworoboczne grzbietu."
+    },
+    "barbell-bench-press": {
+      "name": "Wyciskanie sztangi na ławce płaskiej",
+      "description": "Podstawowe ćwiczenie siłowe ze sztangą na ławce płaskiej rozwijające mięśnie klatki piersiowej, tricepsy i barki."
+    },
+    "barbell-bent-over-row": {
+      "name": "Wiosłowanie sztangą w opadzie tułowia",
+      "description": "Klasyczne ćwiczenie przyciągające ze sztangą budujące grubość i siłę mięśni pleców oraz bicepsów."
+    },
+    "barbell-bent-over-row-overhand": {
+      "name": "Wiosłowanie sztangą w opadzie tułowia nachwytem",
+      "description": "Wielostawowe wiosłowanie sztangą nachwytem w opadzie tułowia angażujące mięśnie pleców, czworoboczne, barki, bicepsy i core."
+    },
+    "barbell-box-squats": {
+      "name": "Przysiady na skrzynię ze sztangą",
+      "description": "Wariant przysiadu ze sztangą z kontaktem ze skrzynią rozwijający siłę eksplozywną pośladków i czworogłowych uda."
+    },
+    "barbell-bulgarian-split-squat": {
+      "name": "Przysiad bułgarski ze sztangą",
+      "description": "Zaawansowane ćwiczenie jednonóż ze sztangą i ławką intensywnie rozwijające czworogłowe uda, pośladki i przywodziciele."
+    },
+    "barbell-clean-and-jerk": {
+      "name": "Podrzut ze sztangą",
+      "description": "Dwubojowe ćwiczenie dynamiczne ze sztangą rozwijające moc całego ciała, w tym nóg, pośladków, barków i tułowia."
+    },
+    "barbell-clean-and-press": {
+      "name": "Zarzut i wyciskanie sztangi nad głowę",
+      "description": "Zaawansowane ćwiczenie kompleksowe ze sztangą łączące dynamiczny zarzut z wyciskaniem, wzmacniające nogi, barki i core."
+    },
+    "barbell-close-grip-bench-press": {
+      "name": "Wyciskanie sztangi wąskim chwytem na ławce",
+      "description": "Wyciskanie sztangi na ławce w wąskim chwycie mocno angażujące tricepsy oraz środkową część klatki piersiowej."
+    },
+    "barbell-curl": {
+      "name": "Uginanie ramion ze sztangą",
+      "description": "Klasyczne ćwiczenie izolowane ze sztangą rozwijające masę i siłę mięśni dwugłowych ramion oraz przedramion."
+    },
+    "barbell-deadlift": {
+      "name": "Martwy ciąg ze sztangą",
+      "description": "Fundamentalne ćwiczenie wielostawowe ze sztangą wzmacniające cały łańcuch tylny, pośladki, dwugłowe uda i plecy."
+    },
+    "barbell-drag-curl": {
+      "name": "Uginanie ramion ze sztangą prowadzoną przy tułowiu",
+      "description": "Izolowany wariant uginania ze sztangą ograniczający udział barków i mocno skupiający pracę na bicepsie."
+    },
+    "barbell-floor-press": {
+      "name": "Wyciskanie sztangi leżąc na podłodze",
+      "description": "Wyciskanie sztangi w skróconym zakresie ruchu na podłodze budujące siłę tricepsów, klatki piersiowej i barków."
+    },
+    "barbell-forward-lunges": {
+      "name": "Wykroki ze sztangą",
+      "description": "Wielostawowe ćwiczenie jednonóż ze sztangą wzmacniające czworogłowe uda, pośladki, dwugłowe uda oraz stabilizację tułowia."
+    },
+    "barbell-front-rack-step-up-knee-drive": {
+      "name": "Wejście na skrzynię ze sztangą z przodu i uniesieniem kolana",
+      "description": "Dynamiczne wejście na skrzynię ze sztangą trzymaną na barkach rozwijające mięśnie czworogłowe uda i pośladki."
+    },
+    "barbell-front-raise": {
+      "name": "Wznosy sztangi przodem",
+      "description": "Izolowane unoszenie sztangi przed siebie rozwijające przednie aktony barków przy wsparciu klatki i czworobocznych."
+    },
+    "barbell-glute-bridge": {
+      "name": "Mostek biodrowy ze sztangą",
+      "description": "Unoszenie bioder leżąc na podłodze ze sztangą mocno angażujące mięśnie pośladkowe, dwugłowe uda i core."
+    },
+    "barbell-hack-squat": {
+      "name": "Przysiad hack ze sztangą za plecami",
+      "description": "Wariant przysiadu ze sztangą prowadzoną za nogami silnie akcentujący pracę mięśni czworogłowych uda i pośladków."
+    },
+    "barbell-high-incline-bench-press": {
+      "name": "Wyciskanie sztangi na ławce wysoko skośnej",
+      "description": "Wyciskanie sztangi pod wysokim kątem ławki rozwijające górną część klatki piersiowej, barki oraz tricepsy."
+    },
+    "barbell-hip-thrust": {
+      "name": "Wypychanie bioder ze sztangą (hip thrust)",
+      "description": "Skuteczne ćwiczenie na ławce ze sztangą rozwijające siłę i masę mięśni pośladkowych oraz dwugłowych uda."
+    },
+    "barbell-incline-bench-press": {
+      "name": "Wyciskanie sztangi na ławce skośnej dodatniej",
+      "description": "Wyciskanie sztangi na ławce dodatniej rozwijające górną część mięśni piersiowych, przednie aktony barków i tricepsy."
+    },
+    "barbell-landmine-row": {
+      "name": "Wiosłowanie półsztangą",
+      "description": "Ćwiczenie przyciągające z półsztangą w opadzie tułowia rozwijające mięśnie pleców, czworoboczne, bicepsy i core."
+    },
+    "barbell-lunge": {
+      "name": "Wykrok ze sztangą",
+      "description": "Ćwiczenie jednonóż ze sztangą na plecach wzmacniające mięśnie czworogłowe uda, pośladki, dwugłowe i łydki."
+    },
+    "barbell-muscle-snatch": {
+      "name": "Rwanie siłowe sztangi bez podsiadu",
+      "description": "Dynamiczne ćwiczenie ze sztangą budujące moc barków, pośladków, czworogłowych uda oraz mięśni czworobocznych."
+    },
+    "barbell-overhead-press": {
+      "name": "Wyciskanie sztangi nad głowę stojąc",
+      "description": "Podstawowe pionowe wyciskanie ze sztangą rozwijające siłę mięśni naramiennych, tricepsów oraz stabilizację całego tułowia."
+    },
+    "barbell-power-snatch": {
+      "name": "Rwanie siłowe sztangi",
+      "description": "Eksplozywne ćwiczenie ciężarowe ze sztangą rozwijające moc pośladków, nóg, barków, mięśni czworobocznych i core."
+    },
+    "barbell-pullover": {
+      "name": "Przenoszenie sztangi za głowę leżąc",
+      "description": "Ćwiczenie ze sztangą na ławce rozwijające mięśnie najszersze grzbietu oraz rozciągające mięśnie klatki piersiowej."
+    },
+    "barbell-rack-pull": {
+      "name": "Martwy ciąg częściowy ze stojaków (rack pull)",
+      "description": "Wariant martwego ciągu z podwyższenia w stojaku wzmacniający mięśnie czworoboczne, plecy, pośladki i chwyt."
+    },
+    "barbell-rear-delt-row": {
+      "name": "Wiosłowanie sztangą na tylny akton barków",
+      "description": "Wiosłowanie sztangą z wysokim prowadzeniem łokci ukierunkowane na tylne aktony barków, czworoboczne i górne plecy."
+    },
+    "barbell-reverse-lunge": {
+      "name": "Zakroki ze sztangą",
+      "description": "Wykroki w tył ze sztangą na plecach wzmacniające mięśnie czworogłowe uda, pośladki, dwugłowe uda oraz łydki."
+    },
+    "barbell-romanian-deadlift": {
+      "name": "Rumuński martwy ciąg ze sztangą",
+      "description": "Kluczowe ćwiczenie zawiasu biodrowego ze sztangą intensywnie rozwijające mięśnie dwugłowe uda, pośladki i prostowniki grzbietu."
+    },
+    "barbell-shrug": {
+      "name": "Szrugsy ze sztangą",
+      "description": "Izolowane unoszenie barków ze sztangą trzymaną z przodu budujące masę i siłę mięśni czworobocznych."
+    },
+    "barbell-skullcrusher": {
+      "name": "Wyciskanie francuskie sztangą leżąc",
+      "description": "Klasyczne izolowane ćwiczenie ze sztangą na ławce mocno rozwijające wszystkie głowy mięśnia trójgłowego ramienia."
+    },
+    "barbell-snatch": {
+      "name": "Rwanie sztangi",
+      "description": "Zaawansowany bój olimpijski ze sztangą rozwijający pełną moc eksplozywną nóg, bioder, pleców, barków i tułowia."
+    },
+    "barbell-spinal-jefferson-curl": {
+      "name": "Skłon kręgosłupa Jeffersona ze sztangą",
+      "description": "Ćwiczenie mobilnościowo-rozciągające ze sztangą wzmacniające dolny odcinek pleców oraz wydłużające mięśnie dwugłowe uda."
+    },
+    "barbell-split-squat": {
+      "name": "Przysiad wykroczny ze sztangą",
+      "description": "Statyczne ćwiczenie jednonóż ze sztangą wzmacniające mięśnie pośladkowe, czworogłowe uda oraz dwugłowe uda."
+    },
+    "barbell-squat": {
+      "name": "Przysiad ze sztangą",
+      "description": "Podstawowe ćwiczenie siłowe ze sztangą na plecach rozwijające czworogłowe uda, pośladki i mięśnie dwugłowe uda."
+    },
+    "barbell-step-up-knee-drive": {
+      "name": "Wejście na skrzynię ze sztangą i uniesieniem kolana",
+      "description": "Dynamiczne wejście na skrzynię ze sztangą na plecach rozwijające siłę mięśni czworogłowych uda i pośladków."
+    },
+    "barbell-stiff-leg-deadlifts": {
+      "name": "Martwy ciąg na prostych nogach ze sztangą",
+      "description": "Ćwiczenie zawiasu biodrowego ze sztangą mocno rozciągające i wzmacniające dwugłowe uda, pośladki oraz prostowniki."
+    },
+    "barbell-thruster": {
+      "name": "Przysiad z wyciśnięciem sztangi nad głowę (thruster)",
+      "description": "Dynamiczne połączenie przysiadu przedniego i wyciskania sztangi angażujące nogi, pośladki, barki oraz tricepsy."
+    },
+    "barbell-upright-row": {
+      "name": "Podciąganie sztangi wzdłuż tułowia",
+      "description": "Ćwiczenie przyciągające ze sztangą wzmacniające boczne aktony mięśni naramiennych oraz mięśnie czworoboczne."
+    },
+    "barbell-walking-lunge": {
+      "name": "Wykroki chodzone ze sztangą",
+      "description": "Zaawansowane wykroki w marszu ze sztangą na plecach kompleksowo wzmacniające uda, pośladki, łydki i core."
+    },
+    "barbell-wrist-curl": {
+      "name": "Uginanie nadgarstków ze sztangą",
+      "description": "Izolowane ćwiczenie ze sztangą na ławce wzmacniające mięśnie zginacze nadgarstków i siłę przedramion."
+    },
+    "battle-ropes": {
+      "name": "Falowanie linami treningowymi",
+      "description": "Wysokointensywny trening kardio z linami treningowymi wzmacniający wytrzymałość barków, core, przedramion oraz ramion."
+    },
+    "bayesian-curl": {
+      "name": "Uginanie ramion na wyciągu za linią tułowia (Bayesian)",
+      "description": "Izolowane uginanie na wyciągu linowym zapewniające pełne rozciągnięcie bicepsa w dolnej fazie ruchu."
+    },
+    "bear-crawl": {
+      "name": "Chód niedźwiedzia",
+      "description": "Ćwiczenie lokomocyjne z masą własnego ciała wzmacniające stabilizację tułowia, barki, uda oraz kondycję ogólną."
+    },
+    "behind-the-neck-press": {
+      "name": "Wyciskanie sztangi zza karku",
+      "description": "Zaawansowane pionowe wyciskanie sztangi rozwijające mięśnie naramienne, tricepsy oraz górną część mięśni czworobocznych."
+    },
+    "belt-squat": {
+      "name": "Przysiad z pasem obciążeniowym na maszynie",
+      "description": "Przysiad na maszynie odciążający kręgosłup i silnie angażujący mięśnie czworogłowe uda, pośladki oraz dwugłowe uda."
+    },
+    "bench-dips": {
+      "name": "Pompki szwedzkie na ławce",
+      "description": "Ćwiczenie wypychające z masą własnego ciała w oparciu o ławkę koncentrujące pracę na mięśniach tricepsów."
+    },
+    "bench-dragon-flag": {
+      "name": "Flaga smoka na ławce",
+      "description": "Zaawansowane ćwiczenie na mięśnie core z oparciem na ławce budujące ekstremalną siłę brzucha i stabilizację."
+    },
+    "bent-knee-soleus-raise": {
+      "name": "Wspięcia na palce z ugiętymi kolanami",
+      "description": "Izolowane wspięcia na skrzyni z ugięciem kolan celujące przede wszystkim w mięsień płaszczkowaty łydki."
+    },
+    "bicycle-crunches": {
+      "name": "Brzuszki rowerowe",
+      "description": "Dynamiczne ćwiczenie rotacyjne z masą własnego ciała wzmacniające mięśnie proste oraz skośne brzucha."
+    },
+    "bird-dog": {
+      "name": "Naprzemienne unoszenie ręki i nogi w klęku podpartym",
+      "description": "Ćwiczenie stabilizacyjne bez sprzętu wzmacniające mięśnie głębokie core, dolny odcinek pleców, pośladki i barki."
+    },
+    "body-saw": {
+      "name": "Piła w desce na dyskach poślizgowych",
+      "description": "Zaawansowane ćwiczenie na mięśnie core z użyciem dysków poślizgowych mocno angażujące brzuch oraz stabilizację barków."
+    },
+    "bodyweight-alternating-lateral-lunge": {
+      "name": "Naprzemienne wykroki boczne z masą własnego ciała",
+      "description": "Ćwiczenie w płaszczyźnie czołowej bez sprzętu wzmacniające mięśnie pośladkowe, czworogłowe uda i mobilność bioder."
+    },
+    "bodyweight-alternating-reverse-lunges": {
+      "name": "Naprzemienne zakroki z masą własnego ciała",
+      "description": "Dynamiczne zakroki wykonywane naprzemiennie bez sprzętu rozwijające siłę pośladków oraz mięśni czworogłowych uda."
+    },
+    "bodyweight-box-squat": {
+      "name": "Przysiad na skrzynię z masą własnego ciała",
+      "description": "Kontrolowany przysiad do skrzyni bez obciążenia uczący prawidłowego wzorca ruchu i wzmacniający uda oraz pośladki."
+    },
+    "bodyweight-deadlift": {
+      "name": "Martwy ciąg z masą własnego ciała",
+      "description": "Podstawowe ćwiczenie wzorca zawiasu biodrowego bez sprzętu aktywujące pośladki, mięśnie dwugłowe uda i dolne plecy."
+    },
+    "bodyweight-deficit-reverse-lunge": {
+      "name": "Zakrok z podwyższenia z masą własnego ciała",
+      "description": "Zakrok wykonywany ze skrzyni zwiększający zakres ruchu i intensywniej angażujący pośladki oraz czworogłowe uda."
+    },
+    "bodyweight-donkey-calf-raise": {
+      "name": "Ośle wspięcia na palce z masą własnego ciała",
+      "description": "Izolowane wspięcia na palce w pochyleniu na ławce i skrzyni mocno rozciągające i wzmacniające mięśnie łydek."
+    },
+    "bodyweight-elevated-push-up": {
+      "name": "Pompki na podwyższeniu z masą własnego ciała",
+      "description": "Wariant pompek ze skrzynią zmieniający kąt pracy i wzmacniający mięśnie klatki piersiowej oraz tricepsy."
+    },
+    "bodyweight-hip-abduction": {
+      "name": "Odwodzenie biodra z masą własnego ciała",
+      "description": "Proste ćwiczenie bez sprzętu ukierunkowane na wzmocnienie bocznych mięśni pośladkowych i stabilizację bioder."
+    },
+    "bodyweight-knee-push-ups": {
+      "name": "Pompki na kolanach",
+      "description": "Łatwiejszy wariant pompek z masą własnego ciała budujący podstawową siłę klatki piersiowej oraz tricepsów."
+    },
+    "bodyweight-reverse-lunge": {
+      "name": "Zakrok z masą własnego ciała",
+      "description": "Jednonóż wykrok w tył bez sprzętu wzmacniający mięśnie pośladkowe, czworogłowe uda, dwugłowe uda i łydki."
+    },
+    "bodyweight-russian-twist": {
+      "name": "Rosyjskie skręty tułowia z masą własnego ciała",
+      "description": "Ćwiczenie rotacyjne w siadzie bez obciążenia wzmacniające mięśnie skośne brzucha oraz stabilizację tułowia."
+    },
+    "bodyweight-spinal-jefferson-curl": {
+      "name": "Skłon kręgosłupa Jeffersona z masą własnego ciała",
+      "description": "Ćwiczenie rozciągające bez sprzętu poprawiające segmentalną ruchomość kręgosłupa i elastyczność dolnego odcinka pleców."
+    },
+    "bodyweight-squat": {
+      "name": "Przysiad z masą własnego ciała",
+      "description": "Podstawowe ćwiczenie wielostawowe bez sprzętu wzmacniające mięśnie pośladkowe oraz mięśnie czworogłowe uda."
+    },
+    "bodyweight-squat-to-stand": {
+      "name": "Przejście z przysiadu do skłonu (squat to stand)",
+      "description": "Dynamiczne ćwiczenie mobilnościowe bez sprzętu rozciągające dwugłowe uda, pośladki i przywodziciele oraz otwierające biodra."
+    },
+    "bodyweight-step-up": {
+      "name": "Wejście na skrzynię z masą własnego ciała",
+      "description": "Funkcjonalne ćwiczenie jednonóż na skrzynię wzmacniające czworogłowe uda, pośladki, dwugłowe uda oraz łydki."
+    },
+    "bounds": {
+      "name": "Wieloskoki",
+      "description": "Dynamiczne ćwiczenie pliometryczne w ruchu rozwijające moc poziomą nóg, pośladków, dwugłowych uda i łydek."
+    },
+    "box-jump": {
+      "name": "Wskok na skrzynię",
+      "description": "Podstawowe ćwiczenie pliometryczne ze skrzynią rozwijające moc eksplozywną pośladków, czworogłowych i dwugłowych uda."
+    },
+    "bradford-press": {
+      "name": "Wyciskanie Bradforda ze sztangą",
+      "description": "Naprzemienne wyciskanie sztangi sprzed głowy i zza karku utrzymujące ciągłe napięcie mięśni naramiennych."
+    },
+    "breaststroke-swim": {
+      "name": "Pływanie stylem klasycznym (żabką)",
+      "description": "Trening kardio w wodzie angażujący plecy, klatkę piersiową, przywodziciele ud, barki oraz mięśnie core."
+    },
+    "broad-jump": {
+      "name": "Skok w dal z miejsca",
+      "description": "Ćwiczenie pliometryczne z masą własnego ciała rozwijające poziomą siłę eksplozywną nóg, pośladków i tułowia."
+    },
+    "broomstick-pass-throughs": {
+      "name": "Przenoszenie kija gimnastycznego nad głową",
+      "description": "Ćwiczenie mobilnościowe z kijem gimnastycznym poprawiające zakres ruchu w stawach barkowych i otwierające klatkę piersiową."
+    },
+    "bulgarian-split-squat": {
+      "name": "Przysiad bułgarski z masą własnego ciała",
+      "description": "Jednonóż przysiad z tylną nogą opartą na ławce rozwijający siłę pośladków, czworogłowych oraz dwugłowych uda."
+    },
+    "burpee": {
+      "name": "Burpee",
+      "description": "Wielostawowe ćwiczenie kondycyjne z masą własnego ciała łączące podporę i wyskok, angażujące core, klatkę i nogi."
+    },
+    "butterfly-swim": {
+      "name": "Pływanie stylem motylkowym",
+      "description": "Zaawansowany trening pływacki o wysokiej intensywności mocno obciążający mięśnie pleców, klatki piersiowej, barków i core."
+    },
+    "cable-30-degree-shrug": {
+      "name": "Szrugsy na wyciągu pod kątem 30 stopni",
+      "description": "Izolowane unoszenie barków na wyciągu linowym z linią oporu dopasowaną do włókien mięśni czworobocznych."
+    },
+    "cable-bar-curl": {
+      "name": "Uginanie ramion na wyciągu dolnym z drążkiem",
+      "description": "Izolowane ćwiczenie na wyciągu linowym zapewniające stałe napięcie mięśni dwugłowych ramion w całym zakresie ruchu."
+    },
+    "cable-bar-face-pull": {
+      "name": "Przyciąganie drążka wyciągu do twarzy",
+      "description": "Ćwiczenie przyciągające na wyciągu linowym rozwijające tylne aktony barków oraz mięśnie górnej części pleców."
+    },
+    "cable-bar-pushdown": {
+      "name": "Prostowanie ramion na wyciągu górnym z drążkiem",
+      "description": "Podstawowe ćwiczenie izolowane na wyciągu linowym skutecznie wzmacniające wszystkie głowy mięśnia trójgłowego ramienia."
+    },
+    "cable-bar-reverse-grip-curl": {
+      "name": "Uginanie ramion nachwytem na wyciągu z drążkiem",
+      "description": "Izolowane uginanie ramion nachwytem na wyciągu linowym mocno rozwijające przedramiona i mięśnie ramienno-promieniowe."
+    },
+    "cable-bench-chest-fly": {
+      "name": "Rozpiętki na wyciągu leżąc na ławce",
+      "description": "Izolowane ćwiczenie na wyciągu z ławką utrzymujące stałe napięcie mięśni klatki piersiowej podczas całego ruchu."
+    },
+    "cable-bench-press": {
+      "name": "Wyciskanie na klatkę na wyciągu",
+      "description": "Ćwiczenie wypychające na wyciągu linowym rozwijające mięśnie klatki piersiowej oraz tricepsy ze stałym oporem."
+    },
+    "cable-bench-straight-leg-kickback": {
+      "name": "Odrzut prostej nogi w tył na wyciągu przy ławce",
+      "description": "Izolowane ćwiczenie na wyciągu z podparciem na ławce intensywnie angażujące mięśnie pośladkowe oraz dwugłowe uda."
+    },
+    "cable-chest-press": {
+      "name": "Wyciskanie na wyciągu stojąc",
+      "description": "Poziome wypychanie na wyciągu linowym rozwijające mięśnie klatki piersiowej, przednie aktony barków oraz tricepsy."
+    },
+    "cable-chop": {
+      "name": "Skręt tułowia na wyciągu (chop)",
+      "description": "Ćwiczenie rotacyjne na wyciągu linowym budujące siłę skośnych mięśni brzucha i stabilizację antyrotacyjną tułowia."
+    },
+    "cable-crossover-rear-delt-fly": {
+      "name": "Odwrotne rozpiętki krzyżowe na wyciągu na wysokości barków",
+      "description": "Izolowane ćwiczenie na wyciągu linowym precyzyjnie angażujące tylne aktony mięśni naramiennych oraz czworoboczne."
+    },
+    "cable-decline-bench-press": {
+      "name": "Wyciskanie na wyciągu siedząc w dół (decline)",
+      "description": "Wyciskanie linek wyciągu z ławką ukierunkowane na dolną część klatki piersiowej oraz mięśnie tricepsów."
+    },
+    "cable-external-rotation": {
+      "name": "Rotacja zewnętrzna barku na wyciągu",
+      "description": "Izolowane ćwiczenie na wyciągu linowym wzmacniające mięśnie stożka rotatorów i poprawiające zdrowie stawu barkowego."
+    },
+    "cable-front-raise": {
+      "name": "Wznosy ramion przodem na wyciągu",
+      "description": "Izolowane unoszenie linki wyciągu przed siebie rozwijające przednie aktony barków, czworoboczne oraz core."
+    },
+    "cable-high-to-low-fly": {
+      "name": "Krzyżowanie linek wyciągu górnego w dół",
+      "description": "Ćwiczenie izolowane na wyciągu linowym mocno angażujące dolne i środkowe włókna mięśni klatki piersiowej."
+    },
+    "cable-hip-abduction": {
+      "name": "Odwodzenie biodra na wyciągu",
+      "description": "Izolowane odwodzenie nogi z oporem wyciągu linowego wzmacniające pośladki, stabilizację miednicy oraz mięśnie core."
+    },
+    "cable-incline-bench-press": {
+      "name": "Wyciskanie na wyciągu na ławce skośnej dodatniej",
+      "description": "Wyciskanie linek na ławce dodatniej rozwijające górną część klatki piersiowej, przednie barki oraz tricepsy."
+    },
+    "cable-kickback": {
+      "name": "Odrzut nogi w tył na wyciągu",
+      "description": "Izolowane wyprosty biodra na wyciągu linowym skupiające pracę na mięśniach pośladkowych oraz dwugłowych uda."
+    },
+    "cable-low-single-arm-lateral-raise": {
+      "name": "Jednorącz wznosy ramienia bokiem na wyciągu dolnym",
+      "description": "Jednostronne ćwiczenie izolowane na wyciągu linowym zapewniające stałe napięcie bocznego aktonu mięśnia naramiennego."
+    },
+    "cable-low-to-high-fly": {
+      "name": "Krzyżowanie linek wyciągu dolnego w górę",
+      "description": "Ćwiczenie na wyciągu linowym prowadzące ruch ku górze, szczególnie aktywujące górne włókna klatki piersiowej."
+    },
+    "cable-overhead-press": {
+      "name": "Wyciskanie nad głowę na wyciągu",
+      "description": "Pionowe wypychanie na wyciągu linowym rozwijające mięśnie naramienne oraz tricepsy w stałym napięciu mięśniowym."
+    },
+    "cable-overhead-straight-bar-extensions": {
+      "name": "Prostowanie ramion nad głową na wyciągu z prostym drążkiem",
+      "description": "Izolowane ćwiczenie na wyciągu z drążkiem silnie rozciągające i wzmacniające długą głowę tricepsa."
+    },
+    "cable-overhead-tricep-press": {
+      "name": "Wyciskanie francuskie nad głowę na wyciągu",
+      "description": "Izolowany wyprost ramion nad głową na wyciągu linowym intensywnie rozwijający mięsień trójgłowy ramienia."
+    },
+    "cable-pallof-press": {
+      "name": "Wyciskanie Pallofa na wyciągu",
+      "description": "Ćwiczenie antyrotacyjne na wyciągu linowym budujące głęboką stabilizację mięśni core, tułowia i obręczy barkowej."
+    },
+    "cable-pec-fly": {
+      "name": "Rozpiętki na wyciągu (brama)",
+      "description": "Klasyczne ćwiczenie izolowane na wyciągu linowym rozwijające mięśnie klatki piersiowej przy pełnym zakresie ruchu."
+    },
+    "cable-pull-through": {
+      "name": "Przeciąganie linki wyciągu między nogami (pull-through)",
+      "description": "Ćwiczenie zawiasu biodrowego na wyciągu dolnym mocno wzmacniające pośladki, mięśnie dwugłowe uda i dolne plecy."
+    },
+    "cable-rope-hammer-curl": {
+      "name": "Uginanie młotkowe ze sznurem na wyciągu dolnym",
+      "description": "Izolowane uginanie chwytem neutralnym na wyciągu rozwijające biceps, mięsień ramienny oraz przedramiona."
+    },
+    "cable-rope-kneeling-face-pull": {
+      "name": "Przyciąganie sznura wyciągu do twarzy w klęku",
+      "description": "Ćwiczenie przyciągające w pozycji klęczącej na wyciągu linowym wzmacniające tylne barki oraz mięśnie czworoboczne."
+    },
+    "cable-rope-overhead-tricep-extension": {
+      "name": "Prostowanie ramion nad głową ze sznurem na wyciągu",
+      "description": "Izolowane ćwiczenie na wyciągu ze sznurem mocno angażujące długą głowę tricepsa oraz stabilizację core."
+    },
+    "cable-rope-pullover": {
+      "name": "Ściąganie sznura wyciągu na prostych rękach (pullover)",
+      "description": "Ćwiczenie przyciągające na wyciągu linowym angażujące mięśnie najszersze grzbietu, core, barki oraz długą głowę tricepsa."
+    },
+    "cable-rope-pushdown": {
+      "name": "Prostowanie ramion ze sznurem na wyciągu górnym",
+      "description": "Popularne ćwiczenie izolowane ze sznurem na wyciągu linowym rozwijające wszystkie głowy mięśnia trójgłowego ramienia."
+    },
+    "cable-rope-upright-row": {
+      "name": "Podciąganie sznura wyciągu wzdłuż tułowia",
+      "description": "Ćwiczenie przyciągające na wyciągu dolnym ze sznurem wzmacniające mięśnie naramienne, czworoboczne oraz bicepsy."
+    },
+    "cable-row-bar-standing-row": {
+      "name": "Wiosłowanie stojąc z drążkiem na wyciągu",
+      "description": "Poziome przyciąganie drążka wyciągu w pozycji stojącej rozwijające mięśnie pleców oraz mięśnie dwugłowe ramion."
+    },
+    "cable-seated-rope-face-pull": {
+      "name": "Przyciąganie sznura wyciągu do twarzy w siadzie",
+      "description": "Stabilne ćwiczenie przyciągające w siadzie na wyciągu rozwijające tylne aktony barków i mięśnie czworoboczne."
+    },
+    "cable-seated-single-arm-row": {
+      "name": "Jednorącz wiosłowanie na wyciągu w siadzie",
+      "description": "Jednostronne przyciąganie uchwytu wyciągu w siadzie rozwijające mięśnie pleców, czworoboczne, tylne barki i biceps."
+    },
+    "cable-side-bend": {
+      "name": "Skłony boczne tułowia na wyciągu",
+      "description": "Izolowane ćwiczenie na wyciągu dolnym wzmacniające mięśnie skośne brzucha oraz boczną stabilizację tułowia."
+    },
+    "cable-single-arm-high-row-bench-supported": {
+      "name": "Jednorącz wysokie wiosłowanie na wyciągu w oparciu o ławkę",
+      "description": "Stabilne wiosłowanie jednorącz z wyciągu górnego na ławce rozwijające mięśnie pleców, tylne barki i czworoboczne."
+    },
+    "cable-single-arm-neutral-grip-row": {
+      "name": "Jednorącz wiosłowanie chwytem neutralnym na wyciągu",
+      "description": "Jednostronne ćwiczenie przyciągające na wyciągu linowym wzmacniające mięśnie najszersze grzbietu oraz biceps."
+    },
+    "cable-single-arm-rear-delt-row": {
+      "name": "Jednorącz wiosłowanie na tylny akton barku na wyciągu",
+      "description": "Jednostronne przyciąganie na wyciągu linowym skupione na rozwoju tylnego aktonu barków, czworobocznych i górnych pleców."
+    },
+    "cable-single-arm-rope-pushdown": {
+      "name": "Jednorącz prostowanie ramienia ze sznurem na wyciągu",
+      "description": "Jednostronne ćwiczenie izolowane na wyciągu górnym wyrównujące dysproporcje i wzmacniające mięsień trójgłowy ramienia."
+    },
+    "cable-single-arm-underhand-grip-row": {
+      "name": "Jednorącz wiosłowanie podchwytem na wyciągu",
+      "description": "Jednostronne przyciąganie podchwytem na wyciągu linowym mocno angażujące dolne włókna najszerszych grzbietu i biceps."
+    },
+    "cable-single-leg-laying-leg-curl": {
+      "name": "Jednonóż uginanie nogi na maszynie leżąc",
+      "description": "Jednostronne ćwiczenie izolowane na maszynie leżąc rozwijające mięśnie dwugłowe uda oraz mięśnie łydek."
+    },
+    "cable-standing-low-to-high-wood-chopper": {
+      "name": "Drwal z dołu do góry na wyciągu stojąc",
+      "description": "Dynamiczne ćwiczenie rotacyjne na wyciągu dolnym wzmacniające mięśnie skośne brzucha oraz kontrolę tułowia."
+    },
+    "cable-standing-single-arm-chest-press": {
+      "name": "Jednorącz wyciskanie na klatkę na wyciągu stojąc",
+      "description": "Jednostronne wypychanie stojąc na wyciągu rozwijające klatkę piersiową, barki, tricepsy oraz stabilizację antyrotacyjną."
+    },
+    "cable-supinating-row": {
+      "name": "Wiosłowanie na wyciągu z supinacją nadgarstków",
+      "description": "Ćwiczenie przyciągające na wyciągu z rotacją dłoni angażujące mięśnie pleców, tylne barki oraz bicepsy."
+    },
+    "cable-tricep-kickback": {
+      "name": "Odrzut przedramienia w tył na wyciągu",
+      "description": "Izolowane prostowanie ramienia w opadzie na wyciągu linowym skutecznie angażujące mięsień trójgłowy ramienia."
+    },
+    "cable-upright-row": {
+      "name": "Podciąganie uchwytu wyciągu wzdłuż tułowia",
+      "description": "Ćwiczenie przyciągające na wyciągu dolnym rozwijające boczne aktony barków, mięśnie czworoboczne oraz bicepsy."
+    },
+    "cable-wood-chopper": {
+      "name": "Drwal na wyciągu",
+      "description": "Ćwiczenie rotacyjne na wyciągu linowym rozwijające siłę skośnych mięśni brzucha oraz stabilizację całego tułowia."
+    },
+    "cable-wrist-curl": {
+      "name": "Uginanie nadgarstków na wyciągu dolnym",
+      "description": "Izolowane ćwiczenie na wyciągu linowym wzmacniające mięśnie zginacze nadgarstków i wytrzymałość przedramion."
+    },
+    "calf-raise-seated": {
+      "name": "Wspięcia na palce siedząc na maszynie",
+      "description": "Izolowane ćwiczenie na maszynie siedząc koncentrujące pracę na mięśniu płaszczkowatym i mięśniach łydek."
+    },
+    "captains-chair-knee-raise": {
+      "name": "Unoszenie kolan na poręczach z oparciem",
+      "description": "Ćwiczenie na mięśnie core wykonywane w podporze na poręczach mocno angażujące dolną część brzucha."
+    },
+    "cat-camel": {
+      "name": "Koci grzbiet",
+      "description": "Płynne ćwiczenie mobilnościowe w klęku podpartym poprawiające ruchomość kręgosłupa, dolnych pleców i miednicy."
+    },
+    "chest-supported-dumbbell-row": {
+      "name": "Wiosłowanie hantlami z podparciem klatki na ławce",
+      "description": "Stabilne ćwiczenie przyciągające z hantlami na ławce skośnej rozwijające mięśnie pleców, czworoboczne i tylne barki."
+    },
+    "chest-supported-t-bar-row": {
+      "name": "Wiosłowanie na maszynie T-bar z podparciem klatki",
+      "description": "Ćwiczenie przyciągające na maszynie odciążające dolne plecy i mocno rozwijające grubość grzbietu oraz mięśnie czworoboczne."
+    },
+    "chin-ups": {
+      "name": "Podciąganie na drążku podchwytem",
+      "description": "Klasyczne ćwiczenie wielostawowe na drążku z masą własnego ciała mocno rozwijające mięśnie pleców oraz bicepsy."
+    },
+    "close-grip-barbell-curl": {
+      "name": "Uginanie ramion ze sztangą wąskim chwytem",
+      "description": "Izolowany wariant uginania ze sztangą akcentujący długą głowę mięśnia dwugłowego ramienia oraz przedramiona."
+    },
+    "close-grip-incline-push-up": {
+      "name": "Pompki wąskie z rękami na podwyższeniu",
+      "description": "Wariant pompek na ławce w wąskim rozstawie dłoni wzmacniający klatkę piersiową, tricepsy oraz przednie barki."
+    },
+    "controlled-forearm-pronation-supination": {
+      "name": "Kontrolowana pronacja i supinacja przedramienia z hantlem",
+      "description": "Izolowane ćwiczenie rotacyjne z hantlem wzmacniające mięśnie przedramion oraz stabilizację stawu nadgarstkowego."
+    },
+    "copenhagen-plank": {
+      "name": "Deska kopenhaska",
+      "description": "Zaawansowane ćwiczenie izometryczne z ławką intensywnie wzmacniające przywodziciele uda oraz boczną stabilizację core."
+    },
+    "cossack-squat": {
+      "name": "Przysiad kozacki",
+      "description": "Głęboki przysiad boczny z masą własnego ciała łączący wzmacnianie czworogłowych uda z mobilnością przywodzicieli i bioder."
+    },
+    "cross-body-cable-tricep-extension": {
+      "name": "Krzyżowe prostowanie ramion na wyciągu",
+      "description": "Izolowane ćwiczenie na wyciągu linowym prowadzące ruch w poprzek tułowia dla pełnego skurczu mięśni tricepsów."
+    },
+    "cross-body-hammer-curl": {
+      "name": "Uginanie młotkowe z hantlami w poprzek tułowia",
+      "description": "Izolowane uginanie z hantlami kierowane ku przeciwległemu barkowi rozwijające biceps, mięsień ramienny oraz przedramiona."
+    },
+    "crunches": {
+      "name": "Brzuszki",
+      "description": "Podstawowe ćwiczenie z masą własnego ciała w leżeniu na plecach wzmacniające mięśnie proste brzucha."
+    },
+    "cuban-press": {
+      "name": "Wyciskanie kubańskie z hantlami",
+      "description": "Złożone ćwiczenie z hantlami łączące rotację zewnętrzną i wyciskanie, wzmacniające barki, czworoboczne oraz stożek rotatorów."
+    },
+    "cycling-cooldown": {
+      "name": "Schłodzenie na rowerze",
+      "description": "Spokojna jazda na rowerze o niskiej intensywności wspierająca regenerację mięśni nóg oraz układu krążenia."
+    },
+    "cycling-intervals": {
+      "name": "Interwały na rowerze",
+      "description": "Trening kolarski o zmiennej intensywności rozwijający wydolność tlenową, beztlenową oraz wytrzymałość mięśni nóg."
+    },
+    "cycling-sprint": {
+      "name": "Sprinty na rowerze",
+      "description": "Krótkie przyspieszenia na rowerze o maksymalnej intensywności budujące moc nóg, pośladków oraz wydolność beztlenową."
+    },
+    "cycling-warmup": {
+      "name": "Rozgrzewka na rowerze",
+      "description": "Lekka jazda na rowerze stopniowo podnosząca tętno i przygotowująca mięśnie nóg oraz stawy do treningu."
+    },
+    "dead-bug": {
+      "name": "Martwy robak",
+      "description": "Podstawowe ćwiczenie stabilizacyjne w leżeniu na plecach uczące kontroli miednicy i wzmacniające głębokie mięśnie core."
+    },
+    "dead-bug-weighted": {
+      "name": "Martwy robak z hantlami",
+      "description": "Trudniejszy wariant martwego robaka z obciążeniem hantlami mocniej angażujący głębokie mięśnie brzucha i stabilizację tułowia."
+    },
+    "dead-hang": {
+      "name": "Zwis swobodny na drążku",
+      "description": "Izometryczny zwis na drążku wzmacniający siłę chwytu i przedramion oraz rozciągający obręcz barkową i plecy."
+    },
+    "decline-barbell-bench-press": {
+      "name": "Wyciskanie sztangi na ławce skośnej ujemnej",
+      "description": "Wyciskanie sztangi na ławce ujemnej silnie angażujące dolne włókna klatki piersiowej, tricepsy oraz barki."
+    },
+    "decline-crunch": {
+      "name": "Brzuszki na ławce skośnej ujemnej",
+      "description": "Ćwiczenie na mięśnie brzucha na pochylonej ławce zwiększające opór grawitacji podczas zgięcia tułowia."
+    },
+    "decline-machine-chest-press": {
+      "name": "Wyciskanie na maszynie w skosie ujemnym",
+      "description": "Prowadzone wyciskanie na maszynie ukierunkowane na rozwój dolnej części klatki piersiowej, tricepsów i barków."
+    },
+    "decline-push-up": {
+      "name": "Pompki z nogami na podwyższeniu",
+      "description": "Wariant pompek ze stopami na skrzyni mocniej angażujący górną część klatki piersiowej, barki oraz tricepsy."
+    },
+    "decline-sit-up": {
+      "name": "Pełne brzuszki na ławce skośnej ujemnej",
+      "description": "Ćwiczenie z masą własnego ciała na ławce skośnej wzmacniające mięśnie brzucha oraz zginacze bioder."
+    },
+    "deficit-barbell-romanian-deadlift": {
+      "name": "Rumuński martwy ciąg ze sztangą z deficytu",
+      "description": "Wariant rumuńskiego martwego ciągu na talerzach zwiększający rozciągnięcie mięśni dwugłowych uda oraz pośladków."
+    },
+    "deficit-deadlift": {
+      "name": "Martwy ciąg ze sztangą z deficytu",
+      "description": "Zaawansowany martwy ciąg ze skrzyni wydłużający tor ruchu i budujący siłę startową nóg, pośladków i pleców."
+    },
+    "deficit-dumbbell-romanian-deadlift": {
+      "name": "Rumuński martwy ciąg z hantlami z deficytu",
+      "description": "Ćwiczenie zawiasu biodrowego z hantlami na podwyższeniu pogłębiające pracę mięśni dwugłowych uda i pośladków."
+    },
+    "devil-press": {
+      "name": "Devil press z hantlami",
+      "description": "Zaawansowane ćwiczenie pełnego ciała łączące burpee i rwanie hantli, angażujące barki, klatkę, pośladki i core."
+    },
+    "diamond-push-ups": {
+      "name": "Pompki wąskim rozstawem dłoni",
+      "description": "Wariant pompek z blisko ustawionymi dłońmi skupiający pracę na mięśniach tricepsów oraz środkowej części klatki."
+    },
+    "dip-bar-knee-raise": {
+      "name": "Unoszenie kolan w podporze na poręczach",
+      "description": "Ćwiczenie na poręczach do dipów wzmacniające dolne partie brzucha przy jednoczesnej stabilizacji barków i tricepsów."
+    },
+    "double-kettlebell-clean-and-press": {
+      "name": "Zarzut i wyciskanie dwóch kettlebell",
+      "description": "Zaawansowane ćwiczenie z dwoma kettlebell łączące dynamiczny zarzut z wyciskaniem, budujące siłę barków, pośladków i core."
+    },
+    "dumbbell-alternating-forward-lunge": {
+      "name": "Naprzemienne wykroki w przód z hantlami",
+      "description": "Wielostawowe wykroki w przód z hantlami wzmacniające mięśnie pośladkowe, czworogłowe uda oraz równowagę."
+    },
+    "dumbbell-back-extension": {
+      "name": "Wyprosty tułowia na ławce rzymskiej z hantlem",
+      "description": "Obciążony wariant wyprostów tułowia na ławce wzmacniający dolny odcinek pleców, pośladki oraz dwugłowe uda."
+    },
+    "dumbbell-bench-press": {
+      "name": "Wyciskanie hantli na ławce płaskiej",
+      "description": "Klasyczne ćwiczenie wypychające z hantlami na ławce rozwijające klatkę piersiową, tricepsy, barki i kontrolę stabilizatorów."
+    },
+    "dumbbell-bulgarian-split-squat": {
+      "name": "Przysiad bułgarski z hantlami",
+      "description": "Jednonóż przysiad z hantlami i skrzynią intensywnie rozwijający mięśnie pośladkowe oraz czworogłowe uda."
+    },
+    "dumbbell-chest-fly": {
+      "name": "Rozpiętki z hantlami na ławce płaskiej",
+      "description": "Izolowane ćwiczenie z hantlami na ławce mocno rozciągające i kształtujące mięśnie piersiowe większe."
+    },
+    "dumbbell-close-grip-push-up": {
+      "name": "Pompki wąskie na hantlu",
+      "description": "Wariant pompek z dłońmi opartymi na hantlu silnie angażujący klatkę piersiową, tricepsy oraz mięśnie naramienne."
+    },
+    "dumbbell-concentration-curl": {
+      "name": "Uginanie ramienia z hantlem w oparciu o kolano",
+      "description": "Klasyczne ćwiczenie izolowane w siadzie na ławce eliminujące bujanie i maksymalnie skupiające pracę na bicepsie."
+    },
+    "dumbbell-cossack-squat": {
+      "name": "Przysiad kozacki z hantlem",
+      "description": "Obciążony przysiad boczny z hantlem wzmacniający czworogłowe uda i przywodziciele oraz poprawiający mobilność bioder."
+    },
+    "dumbbell-cross-body-romanian-deadlift": {
+      "name": "Rumuński martwy ciąg z hantlem po skosie",
+      "description": "Wariant zawiasu biodrowego z hantlem prowadzonym w poprzek ciała wzmacniający pośladki, dwugłowe uda i core."
+    },
+    "dumbbell-curl": {
+      "name": "Uginanie ramion z hantlami",
+      "description": "Podstawowe ćwiczenie izolowane z hantlami rozwijające siłę i masę mięśni dwugłowych ramion oraz przedramion."
+    },
+    "dumbbell-deadlift": {
+      "name": "Martwy ciąg z hantlami",
+      "description": "Ćwiczenie zawiasu biodrowego z hantlami wzmacniające mięśnie dwugłowe uda, pośladki, dolne plecy oraz chwyt."
+    },
+    "dumbbell-decline-bench-press": {
+      "name": "Wyciskanie hantli na ławce skośnej ujemnej",
+      "description": "Wyciskanie hantli na ławce ujemnej koncentrujące pracę na dolnych włóknach klatki piersiowej, tricepsach i barkach."
+    },
+    "dumbbell-decline-chest-fly": {
+      "name": "Rozpiętki z hantlami na ławce skośnej ujemnej",
+      "description": "Izolowane rozpiętki na ławce ujemnej rozciągające i rozwijające dolną część mięśni klatki piersiowej."
+    },
+    "dumbbell-decline-crunch-behind-head": {
+      "name": "Brzuszki na ławce skośnej ujemnej z hantlem za głową",
+      "description": "Obciążone brzuszki na pochylonej ławce z hantlem intensywnie wzmacniające mięśnie proste brzucha."
+    },
+    "dumbbell-decline-skullcrusher": {
+      "name": "Wyciskanie francuskie hantlami na ławce ujemnej",
+      "description": "Izolowane prostowanie ramion z hantlami na ławce ujemnej silnie rozwijające mięśnie trójgłowe ramion."
+    },
+    "dumbbell-farmer-carry": {
+      "name": "Spacer farmera z hantlami",
+      "description": "Funkcjonalne noszenie ciężkich hantli w marszu budujące siłę chwytu, przedramion, czworobocznych oraz stabilizację core."
+    },
+    "dumbbell-feet-elevated-glute-bridge": {
+      "name": "Mostek biodrowy z hantlem i stopami na podwyższeniu",
+      "description": "Unoszenie bioder z hantlem i stopami na skrzyni zwiększające zakres ruchu oraz aktywację mięśni pośladkowych."
+    },
+    "dumbbell-figure-four-heels-elevated-hip-thrust": {
+      "name": "Wypychanie bioder w pozycji czwórki z uniesioną piętą i hantlem",
+      "description": "Jednostronne wypychanie bioder z hantlem, ławką i talerzem mocno izolujące i aktywujące mięsień pośladkowy."
+    },
+    "dumbbell-front-raise": {
+      "name": "Wznosy hantli przodem",
+      "description": "Izolowane unoszenie hantli przed siebie skupione na rozwoju przednich aktonów mięśni naramiennych."
+    },
+    "dumbbell-front-squat": {
+      "name": "Przysiad przedni z hantlami",
+      "description": "Przysiad z hantlami opartymi z przodu barków mocno angażujący czworogłowe uda, pośladki oraz stabilizację tułowia."
+    },
+    "dumbbell-front-squat-tempo": {
+      "name": "Przysiad przedni z hantlami w kontrolowanym tempie",
+      "description": "Przysiad z hantlami wykonywany w spowolnionym tempie zwiększającym czas pod napięciem mięśni ud, pośladków i core."
+    },
+    "dumbbell-goblet-alternating-curtsy-lunge": {
+      "name": "Naprzemienne zakroki krzyżowe z hantlem przy klatce",
+      "description": "Zakroki po skosie z hantlem trzymanym przy klatce piersiowej silnie wzmacniające pośladki i czworogłowe uda."
+    },
+    "dumbbell-goblet-bulgarian-split-squat": {
+      "name": "Przysiad bułgarski z hantlem przy klatce",
+      "description": "Jednonóż przysiad z tylną nogą na ławce i hantlem przy klatce wzmacniający pośladki, czworogłowe i dwugłowe uda."
+    },
+    "dumbbell-goblet-forward-lunge": {
+      "name": "Wykrok w przód z hantlem przy klatce",
+      "description": "Ćwiczenie jednonóż z hantlem w pozycji kielichowej wzmacniające mięśnie pośladkowe oraz czworogłowe uda."
+    },
+    "dumbbell-goblet-reverse-lunge": {
+      "name": "Zakrok z hantlem przy klatce",
+      "description": "Stabilny wykrok w tył z hantlem przy klatce piersiowej wzmacniający pośladki, czworogłowe uda oraz core."
+    },
+    "dumbbell-goblet-split-squat": {
+      "name": "Przysiad wykroczny z hantlem przy klatce",
+      "description": "Statyczne ćwiczenie jednonóż z hantlem trzymanym z przodu wzmacniające pośladki, czworogłowe oraz dwugłowe uda."
+    },
+    "dumbbell-goblet-squat": {
+      "name": "Przysiad kielichowy z hantlem",
+      "description": "Przyjazny technicznie przysiad z hantlem trzymanym przy klatce wzmacniający mięśnie pośladkowe i czworogłowe uda."
+    },
+    "dumbbell-good-morning": {
+      "name": "Dzień dobry z hantlami",
+      "description": "Ćwiczenie wzorca zawiasu biodrowego z hantlami wzmacniające mięśnie dwugłowe uda, pośladki oraz dolny odcinek pleców."
+    },
+    "dumbbell-halo": {
+      "name": "Krążenia hantlem wokół głowy (halo)",
+      "description": "Ćwiczenie mobilnościowe z hantlem poprawiające ruchomość stawów barkowych i aktywujące mięśnie core oraz obręczy barkowej."
+    },
+    "dumbbell-hammer-curl": {
+      "name": "Uginanie młotkowe z hantlami",
+      "description": "Klasyczne uginanie chwytem neutralnym z hantlami rozwijające mięsień ramienny, biceps oraz mięśnie przedramion."
+    },
+    "dumbbell-hammer-preacher-curl": {
+      "name": "Uginanie młotkowe z hantlami na modlitewniku",
+      "description": "Izolowane uginanie chwytem neutralnym w oparciu na ławce mocno rozwijające mięsień ramienny, biceps i przedramiona."
+    },
+    "dumbbell-heels-elevated-hip-thrust": {
+      "name": "Wypychanie bioder z hantlem i uniesionymi piętami",
+      "description": "Wariant wypychania bioder na ławce z hantlem i podkładką pod pięty wzmacniający pośladki, dwugłowe i czworogłowe uda."
+    },
+    "dumbbell-incline-bench-press": {
+      "name": "Wyciskanie hantli na ławce skośnej dodatniej",
+      "description": "Wyciskanie hantli na ławce dodatniej rozwijające górną część klatki piersiowej, przednie aktony barków i tricepsy."
+    },
+    "dumbbell-incline-chest-fly": {
+      "name": "Rozpiętki z hantlami na ławce skośnej dodatniej",
+      "description": "Izolowane rozpiętki z hantlami na ławce dodatniej rozciągające i wzmacniające górne włókna klatki piersiowej."
+    },
+    "dumbbell-incline-curl": {
+      "name": "Uginanie ramion z hantlami na ławce skośnej",
+      "description": "Izolowane ćwiczenie z hantlami w odchyleniu na ławce zapewniające mocne rozciągnięcie długiej głowy bicepsa."
+    },
+    "dumbbell-incline-front-raise": {
+      "name": "Wznosy hantli przodem na ławce skośnej",
+      "description": "Izolowane unoszenie hantli przodem na ławce skośnej precyzyjnie rozwijające przednie aktony mięśni naramiennych."
+    },
+    "dumbbell-incline-hammer-curl": {
+      "name": "Uginanie młotkowe z hantlami na ławce skośnej",
+      "description": "Izolowane uginanie chwytem neutralnym na ławce skośnej wzmacniające długą głowę bicepsa oraz mięsień ramienny."
+    },
+    "dumbbell-incline-row": {
+      "name": "Wiosłowanie hantlami na ławce skośnej",
+      "description": "Ćwiczenie przyciągające z podparciem klatki na ławce skośnej rozwijające mięśnie pleców, czworoboczne, tylne barki i bicepsy."
+    },
+    "dumbbell-lateral-lunge": {
+      "name": "Wykrok boczny z hantlami",
+      "description": "Wykrok w płaszczyźnie czołowej z hantlami wzmacniający czworogłowe uda, przywodziciele, pośladki oraz stabilizację bioder."
+    },
+    "dumbbell-lateral-raise": {
+      "name": "Wznosy hantli bokiem",
+      "description": "Podstawowe ćwiczenie izolowane z hantlami ukierunkowane na budowanie szerokości i siły bocznych aktonów barków."
+    },
+    "dumbbell-laying-reverse-fly": {
+      "name": "Wiosłowanie hantlami na tylny akton barków z podparciem klatki",
+      "description": "Ćwiczenie przyciągające z hantlami na ławce izolujące tylne aktony mięśni naramiennych oraz mięśnie górnych pleców."
+    },
+    "dumbbell-leg-curl": {
+      "name": "Uginanie nóg z hantlem leżąc na ławce",
+      "description": "Izolowane ćwiczenie leżąc przodem z hantlem między stopami wzmacniające mięśnie dwugłowe uda."
+    },
+    "dumbbell-lying-single-arm-rear-lateral-raise": {
+      "name": "Jednorącz odwrotne wznosy hantla leżąc na ławce",
+      "description": "Jednostronne ćwiczenie izolowane na ławce mocno angażujące tylny akton barku oraz mięśnie czworoboczne."
+    },
+    "dumbbell-neutral-grip-bent-over-row": {
+      "name": "Wiosłowanie hantlami w opadzie chwytem neutralnym",
+      "description": "Ćwiczenie przyciągające z dwoma hantlami w chwycie młotkowym rozwijające mięśnie pleców, czworoboczne i bicepsy."
+    },
+    "dumbbell-neutral-high-incline-bench-press": {
+      "name": "Wyciskanie hantli chwytem neutralnym na ławce wysoko skośnej",
+      "description": "Przyjazne dla barków wyciskanie hantli na stromej ławce rozwijające górną część klatki, barki oraz tricepsy."
+    },
+    "dumbbell-overhead-squat": {
+      "name": "Przysiad z hantlami nad głową",
+      "description": "Zaawansowany przysiad z hantlami trzymanymi nad głową wymagający dużej mobilności, wzmacniający nogi, barki i core."
+    },
+    "dumbbell-preacher-curl": {
+      "name": "Uginanie ramion z hantlami na modlitewniku",
+      "description": "Izolowane uginanie z hantlami w oparciu ramion o ławkę koncentrujące pracę na mięśniach dwugłowych ramion."
+    },
+    "dumbbell-pullover": {
+      "name": "Przenoszenie hantla za głowę leżąc",
+      "description": "Klasyczne ćwiczenie na ławce z jednym hantlem rozwijające mięśnie najszersze grzbietu, klatkę piersiową oraz zębate."
+    },
+    "dumbbell-push-press": {
+      "name": "Wyciskopodrzut z hantlami",
+      "description": "Dynamiczne pionowe wyciskanie hantli wspomagane pracą nóg budujące moc mięśni naramiennych oraz tricepsów."
+    },
+    "dumbbell-rear-delt-fly": {
+      "name": "Odwrotne rozpiętki z hantlami w opadzie tułowia",
+      "description": "Izolowane wznosy hantli w opadzie tułowia rozwijające tylne aktony barków oraz mięśnie czworoboczne."
+    },
+    "dumbbell-reverse-lunge": {
+      "name": "Zakrok z hantlami",
+      "description": "Wielostawowe ćwiczenie jednonóż w tył z hantlami wzmacniające czworogłowe uda, pośladki, dwugłowe uda oraz łydki."
+    },
+    "dumbbell-row-bilateral": {
+      "name": "Wiosłowanie oburącz hantlami w opadzie",
+      "description": "Obustronne wiosłowanie hantlami w opadzie tułowia wzmacniające mięśnie czworoboczne, grzbiet, bicepsy oraz przedramiona."
+    },
+    "dumbbell-row-unilateral": {
+      "name": "Wiosłowanie jednorącz hantlem z podparciem",
+      "description": "Jednostronne przyciąganie hantla w oparciu o ławkę budujące siłę mięśni czworobocznych, pleców oraz bicepsów."
+    },
+    "dumbbell-russian-twist": {
+      "name": "Rosyjskie skręty tułowia z hantlem",
+      "description": "Obciążone ćwiczenie rotacyjne w siadzie z hantlem wzmacniające mięśnie skośne brzucha i siłę przedramion."
+    },
+    "dumbbell-seated-full-lateral-raise": {
+      "name": "Pełne wznosy hantli bokiem w siadzie",
+      "description": "Izolowane wznosy hantli w pełnym zakresie nad głowę w siadzie rozwijające mięśnie naramienne i czworoboczne."
+    },
+    "dumbbell-seated-lateral-raises": {
+      "name": "Wznosy hantli bokiem w siadzie",
+      "description": "Izolowane ćwiczenie z hantlami na ławce ograniczające pomoc tułowia i skupiające pracę na bocznych barkach."
+    },
+    "dumbbell-seated-overhead-press": {
+      "name": "Wyciskanie hantli nad głowę w siadzie",
+      "description": "Podstawowe pionowe wyciskanie hantli w pozycji siedzącej rozwijające mięśnie naramienne oraz tricepsy."
+    },
+    "dumbbell-seated-overhead-tricep-extension": {
+      "name": "Wyciskanie francuskie hantla nad głową w siadzie",
+      "description": "Izolowane prostowanie ramion z hantlem za głową w siadzie silnie rozciągające długą głowę tricepsa."
+    },
+    "dumbbell-seated-rear-delt-fly": {
+      "name": "Odwrotne rozpiętki z hantlami w siadzie",
+      "description": "Izolowane wznosy hantli w opadzie siedząc na skrzyni rozwijające tylne aktony barków i mięśnie czworoboczne."
+    },
+    "dumbbell-seated-shrug": {
+      "name": "Szrugsy z hantlami w siadzie",
+      "description": "Izolowane unoszenie barków z hantlami w pozycji siedzącej na ławce wzmacniające mięśnie czworoboczne grzbietu."
+    },
+    "dumbbell-shrug": {
+      "name": "Szrugsy z hantlami",
+      "description": "Klasyczne izolowane ćwiczenie stojąc z hantlami skutecznie rozwijające górną część mięśni czworobocznych."
+    },
+    "dumbbell-side-bend": {
+      "name": "Skłony boczne tułowia z hantlem",
+      "description": "Ćwiczenie boczne stojąc z hantlem wzmacniające mięśnie skośne brzucha oraz stabilizację boczną tułowia."
+    },
+    "dumbbell-side-plank": {
+      "name": "Deska boczna z hantlem",
+      "description": "Trudniejszy wariant deski bocznej z dodatkowym obciążeniem hantlem wzmacniający core, barki oraz pośladki."
+    },
+    "dumbbell-single-arm-chest-press": {
+      "name": "Jednorącz wyciskanie hantla na ławce płaskiej",
+      "description": "Jednostronne wyciskanie hantla na ławce rozwijające klatkę piersiową, tricepsy, barki i stabilizację antyrotacyjną."
+    },
+    "dumbbell-single-arm-clean-and-press": {
+      "name": "Jednorącz zarzut i wyciskanie hantla",
+      "description": "Zaawansowane ćwiczenie dynamiczne z jednym hantlem budujące moc pośladków, ud, barków, czworobocznych oraz core."
+    },
+    "dumbbell-single-arm-incline-bench-preacher-curl": {
+      "name": "Jednorącz uginanie ramienia z hantlem w oparciu o oparcie ławki",
+      "description": "Jednostronne ćwiczenie izolowane na oparciu ławki skośnej maksymalnie skupiające napięcie na mięśniu dwugłowym ramienia."
+    },
+    "dumbbell-single-arm-neutral-overhead-press": {
+      "name": "Jednorącz wyciskanie hantla nad głowę chwytem neutralnym",
+      "description": "Jednostronne wyciskanie pionowe hantla w chwycie neutralnym rozwijające barki, tricepsy i stabilizację core."
+    },
+    "dumbbell-single-arm-row": {
+      "name": "Wiosłowanie hantlem jednorącz na ławce",
+      "description": "Klasyczne ćwiczenie przyciągające z podparciem na ławce rozwijające mięśnie najszersze grzbietu oraz bicepsy."
+    },
+    "dumbbell-single-arm-upright-row": {
+      "name": "Jednorącz podciąganie hantla wzdłuż tułowia",
+      "description": "Jednostronne ćwiczenie przyciągające z hantlem wzmacniające boczny akton barku, mięsień czworoboczny oraz biceps."
+    },
+    "dumbbell-single-leg-calf-raise": {
+      "name": "Jednonóż wspięcia na palce z hantlem",
+      "description": "Jednostronne wspięcia z hantlem na talerzu przy stojaku budujące siłę i wytrzymałość mięśni łydek."
+    },
+    "dumbbell-single-leg-hip-thrust": {
+      "name": "Jednonóż wypychanie bioder z hantlem",
+      "description": "Jednostronne wypychanie bioder na ławce z hantlem intensywnie rozwijające mięśnie pośladkowe, dwugłowe uda i core."
+    },
+    "dumbbell-situp": {
+      "name": "Pełne brzuszki z hantlem",
+      "description": "Obciążony wariant skłonów tułowia leżąc z hantlem budujący siłę mięśni prostych brzucha i core."
+    },
+    "dumbbell-skullcrusher": {
+      "name": "Wyciskanie francuskie hantlami leżąc",
+      "description": "Izolowane prostowanie ramion z hantlami na ławce płaskiej wszechstronnie rozwijające mięśnie trójgłowe ramion."
+    },
+    "dumbbell-spinal-jefferson-curl": {
+      "name": "Skłon kręgosłupa Jeffersona z hantlami",
+      "description": "Kontrolowane ćwiczenie rozciągające z hantlami poprawiające elastyczność łańcucha tylnego i siłę dolnych pleców."
+    },
+    "dumbbell-squat": {
+      "name": "Przysiad z hantlami",
+      "description": "Wielostawowy przysiad z hantlami trzymanymi po bokach wzmacniający czworogłowe uda, pośladki, dwugłowe i łydki."
+    },
+    "dumbbell-standing-single-arm-curl": {
+      "name": "Jednorącz uginanie ramienia z hantlem stojąc",
+      "description": "Jednostronne ćwiczenie izolowane z hantlem wyrównujące dysproporcje i wzmacniające mięsień dwugłowy ramienia."
+    },
+    "dumbbell-standing-single-arm-hammer-curl": {
+      "name": "Jednorącz uginanie młotkowe z hantlem stojąc",
+      "description": "Jednostronne uginanie chwytem neutralnym z hantlem rozwijające biceps, mięsień ramienny oraz przedramiona."
+    },
+    "dumbbell-step-up-high": {
+      "name": "Wysokie wejście na skrzynię z hantlami",
+      "description": "Wejście na wysoką skrzynię z hantlami silnie angażujące mięśnie pośladkowe, czworogłowe oraz dwugłowe uda."
+    },
+    "dumbbell-step-up-low": {
+      "name": "Niskie wejście na skrzynię z hantlami",
+      "description": "Kontrolowane wejście na niższą skrzynię z hantlami wzmacniające mięśnie czworogłowe uda, pośladki oraz łydki."
+    },
+    "dumbbell-stiff-leg-deadlift": {
+      "name": "Martwy ciąg na prostych nogach z hantlami",
+      "description": "Ćwiczenie zawiasu biodrowego z hantlami mocno rozciągające i wzmacniające dwugłowe uda, pośladki oraz dolne plecy."
+    },
+    "dumbbell-suitcase-carry": {
+      "name": "Spacer walizkowy z hantlem",
+      "description": "Asymetryczne noszenie jednego hantla w marszu wzmacniające boczne mięśnie core, chwyt oraz mięśnie czworoboczne."
+    },
+    "dumbbell-sumo-squat": {
+      "name": "Przysiad sumo z hantlem",
+      "description": "Szeroki przysiad z hantlem trzymanym między nogami silnie angażujący pośladki, czworogłowe uda i przywodziciele."
+    },
+    "dumbbell-superman": {
+      "name": "Unoszenie tułowia leżąc przodem z hantlami (superman)",
+      "description": "Ćwiczenie wzmacniające tylną taśmę ciała z hantlami aktywujące dolny odcinek pleców oraz mięśnie pośladkowe."
+    },
+    "dumbbell-thruster": {
+      "name": "Przysiad z wyciśnięciem hantli nad głowę (thruster)",
+      "description": "Dynamiczne połączenie przysiadu i wyciskania z hantlami angażujące pośladki, czworogłowe uda, barki i tricepsy."
+    },
+    "dumbbell-tibialis-raise": {
+      "name": "Unoszenie stóp z hantlem (piszczelowy przedni)",
+      "description": "Izolowane ćwiczenie z hantlem na ławce wzmacniające mięsień piszczelowy przedni i wspierające ochronę stawu skokowego."
+    },
+    "dumbbell-tricep-kickback": {
+      "name": "Odrzut przedramienia w tył z hantlem",
+      "description": "Izolowane prostowanie ramienia w opadzie tułowia z hantlem skutecznie angażujące mięsień trójgłowy ramienia."
+    },
+    "dumbbell-turkish-get-up": {
+      "name": "Tureckie wstawanie z hantlem",
+      "description": "Wielofazowe ćwiczenie z hantlem budujące stabilność barków, siłę core, mobilność bioder oraz kontrolę całego ciała."
+    },
+    "dumbbell-upright-row": {
+      "name": "Podciąganie hantli wzdłuż tułowia",
+      "description": "Ćwiczenie przyciągające z hantlami wzmacniające boczne aktony mięśni naramiennych oraz mięśnie czworoboczne."
+    },
+    "dumbbell-walking-lunges": {
+      "name": "Wykroki chodzone z hantlami",
+      "description": "Dynamiczne wykroki w marszu z hantlami intensywnie wzmacniające czworogłowe uda, pośladki, dwugłowe i przywodziciele."
+    },
+    "dumbbell-windmill": {
+      "name": "Wiatrak z hantlem (windmill)",
+      "description": "Ćwiczenie zawiasu i rotacji z hantlem nad głową wzmacniające mięśnie core, stabilność barków i elastyczność bioder."
+    },
+    "dumbbell-wrist-curl": {
+      "name": "Uginanie nadgarstków z hantlami",
+      "description": "Izolowane ćwiczenie na ławce z hantlami wzmacniające zginacze nadgarstków i siłę mięśni przedramion."
+    },
+    "dumbbell-wrist-extension": {
+      "name": "Prostowanie nadgarstków z hantlami",
+      "description": "Izolowane ćwiczenie z hantlami na ławce rozwijające prostowniki nadgarstków i zewnętrzną część przedramion."
+    },
+    "eccentric-calf-lowers": {
+      "name": "Ekscentryczne opuszczanie pięt na podwyższeniu",
+      "description": "Kontrolowane opuszczanie pięt na skrzyni wzmacniające mięśnie łydek oraz ścięgno Achillesa w fazie ekscentrycznej."
+    },
+    "eccentric-nordic-assisted": {
+      "name": "Ekscentryczne nordyckie uginanie nóg ze wspomaganiem",
+      "description": "Zaawansowane ćwiczenie ekscentryczne bez sprzętu mocno wzmacniające mięśnie dwugłowe uda oraz chroniące przed urazami."
+    },
+    "elbow-side-plank": {
+      "name": "Deska boczna na przedramieniu",
+      "description": "Izometryczne ćwiczenie z masą własnego ciała wzmacniające mięśnie skośne brzucha oraz boczną stabilizację tułowia."
+    },
+    "elliptical": {
+      "name": "Orbitrek",
+      "description": "Niskoudarowy trening kardio na maszynie eliptycznej angażujący czworogłowe uda, pośladki, dwugłowe, łydki oraz barki."
+    },
+    "ez-bar-preacher-curl": {
+      "name": "Uginanie ramion ze sztangą łamaną na modlitewniku",
+      "description": "Izolowane ćwiczenie ze sztangą łamaną w oparciu o ławkę skupiające całą pracę na mięśniach dwugłowych ramion."
+    },
+    "ez-bar-reverse-preacher-curl": {
+      "name": "Uginanie ramion nachwytem ze sztangą łamaną na modlitewniku",
+      "description": "Izolowane uginanie nachwytem ze sztangą łamaną na ławce mocno rozwijające mięśnie przedramion oraz ramienno-promieniowe."
+    },
+    "ez-bar-skullcrusher": {
+      "name": "Wyciskanie francuskie sztangą łamaną leżąc",
+      "description": "Klasyczne izolowane ćwiczenie na ławce ze sztangą łamaną skutecznie rozwijające mięśnie trójgłowe ramion."
+    },
+    "ez-bar-upright-row": {
+      "name": "Podciąganie sztangi łamanej wzdłuż tułowia",
+      "description": "Ćwiczenie przyciągające ze sztangą łamaną wzmacniające barki, mięśnie czworoboczne, bicepsy oraz przedramiona."
+    },
+    "fire-hydrants": {
+      "name": "Odwodzenie ugiętej nogi w klęku podpartym",
+      "description": "Ćwiczenie odwodzenia biodra bez sprzętu aktywujące mięśnie pośladkowe średnie oraz stabilizację mięśni core."
+    },
+    "floor-press": {
+      "name": "Wyciskanie hantli leżąc na podłodze",
+      "description": "Wyciskanie hantli z podłogi w ograniczonym zakresie ruchu wzmacniające klatkę piersiową, tricepsy oraz przednie barki."
+    },
+    "foot-assisted-pull-up": {
+      "name": "Podciąganie na drążku z pomocą nóg",
+      "description": "Progresyjna wersja podciągania ze sztangą w stojaku ułatwiająca budowanie siły pleców, bicepsów i czworobocznych."
+    },
+    "forward-lunge": {
+      "name": "Wykrok w przód z masą własnego ciała",
+      "description": "Podstawowe ćwiczenie jednonóż bez sprzętu wzmacniające mięśnie pośladkowe, czworogłowe oraz dwugłowe uda."
+    },
+    "freestyle-swim": {
+      "name": "Pływanie kraulem",
+      "description": "Dynamiczny trening kardio w wodzie wszechstronnie angażujący mięśnie pleców, klatki piersiowej, barków, tricepsów i core."
+    },
+    "frog-pump": {
+      "name": "Unoszenie bioder w pozycji żabki (frog pump)",
+      "description": "Ćwiczenie bez sprzętu ze złączonymi podeszwami stóp silnie izolujące i aktywujące mięśnie pośladkowe."
+    },
+    "frog-rock-backs": {
+      "name": "Kołysanie bioder w pozycji żaby",
+      "description": "Ćwiczenie mobilnościowo-rozciągające w klęku otwierające stawy biodrowe oraz rozciągające mięśnie przywodziciele."
+    },
+    "front-foot-elevated-split-squat": {
+      "name": "Przysiad wykroczny z przednią stopą na podwyższeniu",
+      "description": "Wariant przysiadu wykrocznego z hantlami i skrzynią pogłębiający zgięcie kolana oraz pracę czworogłowych uda."
+    },
+    "front-plank": {
+      "name": "Deska na przedramionach",
+      "description": "Podstawowe ćwiczenie izometryczne z masą własnego ciała budujące wytrzymałość mięśni core, barków i pośladków."
+    },
+    "front-raise-and-pullover": {
+      "name": "Wznos przodem i przenoszenie hantla",
+      "description": "Połączone ćwiczenie izolowane z hantlem angażujące barki, klatkę piersiową, mięśnie najszersze grzbietu i tricepsy."
+    },
+    "front-squat": {
+      "name": "Przysiad przedni ze sztangą",
+      "description": "Przysiad ze sztangą trzymaną z przodu barków mocno angażujący czworogłowe uda, mięśnie core oraz górny grzbiet."
+    },
+    "glute-bridge": {
+      "name": "Mostek biodrowy",
+      "description": "Podstawowe unoszenie bioder leżąc bez sprzętu aktywujące mięśnie pośladkowe, dwugłowe uda oraz stabilizację core."
+    },
+    "glute-kickback-machine": {
+      "name": "Wypychanie nogi w tył na maszynie (pośladki)",
+      "description": "Izolowane ćwiczenie na maszynie ukierunkowane na precyzyjne wzmacnianie mięśni pośladkowych oraz dwugłowych uda."
+    },
+    "goblet-squat-prying-hold": {
+      "name": "Głęboki przysiad kielichowy z rozpychaniem bioder (utrzymanie)",
+      "description": "Ćwiczenie mobilnościowe z kettlebell w dole przysiadu otwierające biodra, przywodziciele i stawy skokowe."
+    },
+    "good-mornings": {
+      "name": "Dzień dobry z masą własnego ciała",
+      "description": "Podstawowe ćwiczenie wzorca zawiasu biodrowego bez obciążenia aktywujące pośladki, dwugłowe uda oraz dolne plecy."
+    },
+    "half-kneeling-hip-flexor-rock": {
+      "name": "Dynamiczne rozciąganie zginaczy biodra w klęku jednonóż",
+      "description": "Ćwiczenie mobilnościowo-rozciągające bez sprzętu poprawiające wyprost biodra i elastyczność przedniej części uda."
+    },
+    "hammer-strength-high-row": {
+      "name": "Wiosłowanie wysokie na maszynie Hammer Strength",
+      "description": "Prowadzone przyciąganie z góry na maszynie Hammer Strength rozwijające mięśnie pleców, tylne barki i bicepsy."
+    },
+    "hammer-strength-iso-lateral-bench-press": {
+      "name": "Wyciskanie izolateralne na maszynie Hammer Strength",
+      "description": "Wyciskanie z niezależnymi ramionami na maszynie Hammer Strength rozwijające klatkę piersiową, tricepsy oraz barki."
+    },
+    "hammer-strength-iso-lateral-row": {
+      "name": "Wiosłowanie izolateralne na maszynie Hammer Strength",
+      "description": "Przyciąganie z niezależnymi ramionami na maszynie Hammer Strength rozwijające mięśnie pleców, czworoboczne i bicepsy."
+    },
+    "hammer-strength-single-arm-high-row": {
+      "name": "Jednorącz wiosłowanie wysokie na maszynie Hammer Strength",
+      "description": "Jednostronne przyciąganie na maszynie Hammer Strength mocno aktywujące mięśnie najszersze grzbietu, bicepsy i barki."
+    },
+    "hammer-strength-single-arm-iso-lateral-row": {
+      "name": "Jednorącz wiosłowanie izolateralne na maszynie Hammer Strength",
+      "description": "Jednostronne wiosłowanie na maszynie Hammer Strength wyrównujące siłę mięśni pleców, czworobocznych oraz bicepsów."
+    },
+    "hamstring-curl": {
+      "name": "Uginanie nóg z hantlem leżąc",
+      "description": "Izolowane uginanie kolan z hantlem między stopami rozwijające mięśnie dwugłowe uda, pośladki i łydki."
+    },
+    "hand-plank": {
+      "name": "Deska wysoka na dłoniach",
+      "description": "Izometryczne ćwiczenie w podporze przodem z masą własnego ciała wzmacniające mięśnie core, barki oraz pośladki."
+    },
+    "hang-clean": {
+      "name": "Zarzut sztangi ze zwisu",
+      "description": "Dynamiczne ćwiczenie ciężarowe ze sztangą rozwijające siłę eksplozywną nóg, pośladków, czworobocznych oraz tułowia."
+    },
+    "hang-power-clean": {
+      "name": "Zarzut siłowy sztangi ze zwisu",
+      "description": "Eksplozywny zarzut sztangi ze zwisu bez pełnego podsiadu budujący moc bioder, ud, czworobocznych i przedramion."
+    },
+    "hang-snatch": {
+      "name": "Rwanie sztangi ze zwisu",
+      "description": "Zaawansowane ćwiczenie dynamiczne ze sztangą rozwijające szybkość, koordynację oraz moc pośladków, nóg i barków."
+    },
+    "hanging-knee-raises": {
+      "name": "Unoszenie kolan w zwisie na drążku",
+      "description": "Ćwiczenie w zwisie na drążku z masą własnego ciała wzmacniające mięśnie brzucha oraz stabilizację miednicy."
+    },
+    "hanging-leg-raise": {
+      "name": "Unoszenie prostych nóg w zwisie na drążku",
+      "description": "Wymagające ćwiczenie na drążku silnie angażujące mięśnie brzucha, zginacze bioder oraz siłę chwytu przedramion."
+    },
+    "heel-and-toe-walks": {
+      "name": "Chód na piętach i na palcach",
+      "description": "Proste ćwiczenie mobilnościowo-wzmacniające bez sprzętu angażujące mięśnie łydek oraz mięsień piszczelowy przedni."
+    },
+    "heel-elevated-dumbbell-front-squat": {
+      "name": "Przysiad przedni z hantlami i uniesionymi piętami",
+      "description": "Przysiad z hantlami i piętami na talerzach maksymalnie angażujący mięśnie czworogłowe uda przy wyprostowanym tułowiu."
+    },
+    "high-knees-running": {
+      "name": "Bieg z wysokim unoszeniem kolan (skip A)",
+      "description": "Dynamiczne ćwiczenie kardio i pliometryczne bez sprzętu rozwijające szybkość, wydolność oraz siłę ud i łydek."
+    },
+    "hiking": {
+      "name": "Wędrówka górska z kijami",
+      "description": "Wytrzymałościowy trening kardio w terenie z kijami angażujący mięśnie nóg, pośladki, łydki oraz mięśnie core."
+    },
+    "hill-climb-repeats": {
+      "name": "Powtórzeniowe podjazdy kolarskie pod górę",
+      "description": "Intensywne podjazdy na rowerze rozwijające wytrzymałość siłową mięśni czworogłowych, pośladków, dwugłowych uda i łydek."
+    },
+    "hip-circles": {
+      "name": "Krążenia bioder",
+      "description": "Łagodne ćwiczenie mobilnościowe bez sprzętu rozgrzewające stawy biodrowe, dolne plecy oraz mięśnie core."
+    },
+    "hip-hinge-drill": {
+      "name": "Nauka wzorca zawiasu biodrowego",
+      "description": "Podstawowe ćwiczenie techniczne bez sprzętu uczące prawidłowego zgięcia w biodrach z aktywacją pośladków i dwugłowych uda."
+    },
+    "hip-hinge-speed-romanian-deadlift": {
+      "name": "Dynamiczny rumuński martwy ciąg z hantlami",
+      "description": "Szybkościowy wariant rumuńskiego martwego ciągu z hantlami rozwijający moc wyprostu bioder i dwugłowych uda."
+    },
+    "hollow-body-hold": {
+      "name": "Pozycja łódki (hollow body hold)",
+      "description": "Gimnastyczne ćwiczenie izometryczne z masą własnego ciała mocno budujące napięcie i stabilizację mięśni core."
+    },
+    "horizontal-leg-press-calf-press": {
+      "name": "Wypychanie łydkami na suwnicy poziomej",
+      "description": "Izolowane wspięcia stopami na suwnicy poziomej skutecznie wzmacniające mięśnie brzuchate i płaszczkowate łydek."
+    },
+    "incline-dumbbell-fly-with-twist": {
+      "name": "Rozpiętki z hantlami na ławce skośnej z rotacją",
+      "description": "Wariant rozpiętek na ławce skośnej z rotacją nadgarstków wzmacniający górną klatkę piersiową, barki i tricepsy."
+    },
+    "incline-machine-chest-press": {
+      "name": "Wyciskanie na maszynie w skosie dodatnim",
+      "description": "Prowadzone wyciskanie na maszynie ukierunkowane na górną część klatki piersiowej, przednie barki oraz tricepsy."
+    },
+    "incline-push-up": {
+      "name": "Pompki z rękami na podwyższeniu",
+      "description": "Łatwiejszy wariant pompek z dłońmi na skrzyni wzmacniający mięśnie klatki piersiowej, barków oraz tricepsów."
+    },
+    "incline-push-up-depth-jump": {
+      "name": "Pliometryczne pompki po zeskoku na podwyższenie",
+      "description": "Zaawansowane ćwiczenie pliometryczne ze skrzynią rozwijające moc eksplozywną klatki piersiowej, barków i tricepsów."
+    },
+    "incline-treadmill-walk": {
+      "name": "Marsz pod górę na bieżni",
+      "description": "Trening kardio na pochyłej bieżni skutecznie wzmacniający mięśnie pośladkowe, czworogłowe, dwugłowe uda oraz łydki."
+    },
+    "indoor-cycling-spin": {
+      "name": "Jazda na rowerze stacjonarnym (spinning)",
+      "description": "Energetyczny trening kardio na rowerze stacjonarnym poprawiający wydolność i wzmacniający mięśnie ud, pośladków i łydek."
+    },
+    "inverted-row": {
+      "name": "Podciąganie australijskie",
+      "description": "Poziome przyciąganie ciała pod sztangą w stojaku wzmacniające mięśnie czworoboczne, grzbiet oraz bicepsy."
+    },
+    "jm-press": {
+      "name": "Wyciskanie JM ze sztangą",
+      "description": "Zaawansowane ćwiczenie ze sztangą łączące wyciskanie wąskie i francuskie, silnie budujące siłę mięśni tricepsów."
+    },
+    "jump-rope": {
+      "name": "Skoki na skakance",
+      "description": "Dynamiczne ćwiczenie kardio i pliometryczne poprawiające koordynację, wydolność oraz wytrzymałość mięśni łydek i ud."
+    },
+    "jump-squats": {
+      "name": "Przysiady z wyskokiem",
+      "description": "Ćwiczenie pliometryczne z masą własnego ciała rozwijające moc eksplozywną mięśni pośladkowych, czworogłowych i dwugłowych uda."
+    },
+    "jumping-jack": {
+      "name": "Pajacyki",
+      "description": "Klasyczne ćwiczenie kardio i rozgrzewkowe bez sprzętu angażujące nogi, barki, łydki oraz układ krążenia."
+    },
+    "kettlebell-alternating-curtsy-lunge": {
+      "name": "Naprzemienne zakroki krzyżowe z kettlebell",
+      "description": "Zakroki po skosie z kettlebell rozwijające mięśnie pośladkowe, czworogłowe uda oraz stabilizację stawów biodrowych."
+    },
+    "kettlebell-assisted-bulgarian-split-squat": {
+      "name": "Przysiad bułgarski z kettlebell ze wsparciem",
+      "description": "Jednonóż przysiad z ławką, kettlebell i podparciem słupka wzmacniający mięśnie pośladkowe oraz czworogłowe uda."
+    },
+    "kettlebell-bench-press": {
+      "name": "Wyciskanie kettlebell na ławce płaskiej",
+      "description": "Wyciskanie odważników kettlebell na ławce rozwijające klatkę piersiową, tricepsy oraz stabilizację nadgarstków i barków."
+    },
+    "kettlebell-calf-raise": {
+      "name": "Wspięcia na palce z kettlebell",
+      "description": "Izolowane wspięcia stojąc z obciążeniem kettlebell wzmacniające siłę oraz wytrzymałość mięśni łydek."
+    },
+    "kettlebell-curl": {
+      "name": "Uginanie ramion z kettlebell",
+      "description": "Izolowane ćwiczenie z odważnikiem kettlebell rozwijające mięśnie dwugłowe ramion oraz siłę chwytu."
+    },
+    "kettlebell-farmers-carry": {
+      "name": "Spacer farmera z kettlebell",
+      "description": "Funkcjonalne noszenie ciężkich kettlebell w marszu budujące siłę przedramion, chwytu oraz stabilizację całej sylwetki."
+    },
+    "kettlebell-floor-press": {
+      "name": "Wyciskanie dwóch kettlebell leżąc na podłodze",
+      "description": "Obustronne wyciskanie kettlebell z podłogi w kontrolowanym zakresie ruchu wzmacniające klatkę piersiową, barki i tricepsy."
+    },
+    "kettlebell-front-raise": {
+      "name": "Wznosy kettlebell przodem",
+      "description": "Izolowane unoszenie odważnika kettlebell przed siebie wzmacniające przednie aktony mięśni naramiennych."
+    },
+    "kettlebell-goblet-curl": {
+      "name": "Uginanie kielichowe z kettlebell",
+      "description": "Izolowane uginanie odważnika trzymanego oburącz przy klatce skupiające pracę na mięśniach dwugłowych ramion."
+    },
+    "kettlebell-goblet-squat": {
+      "name": "Przysiad kielichowy z kettlebell",
+      "description": "Fundamentalny przysiad z kettlebell przy klatce piersiowej wzmacniający czworogłowe uda, pośladki, core i przywodziciele."
+    },
+    "kettlebell-gorilla-row": {
+      "name": "Wiosłowanie goryle z kettlebell",
+      "description": "Naprzemienne wiosłowanie dwoma kettlebell z podłogi w głębokim opadzie rozwijające mięśnie pleców oraz bicepsy."
+    },
+    "kettlebell-halo": {
+      "name": "Krążenia kettlebell wokół głowy (halo)",
+      "description": "Ćwiczenie mobilnościowe z kettlebell poprawiające ruchomość stawów barkowych oraz aktywujące core i mięśnie czworoboczne."
+    },
+    "kettlebell-hip-thrust": {
+      "name": "Wypychanie bioder z kettlebell (hip thrust)",
+      "description": "Ćwiczenie zawiasu biodrowego na ławce z obciążeniem kettlebell intensywnie wzmacniające mięśnie pośladkowe."
+    },
+    "kettlebell-incline-bench-press": {
+      "name": "Wyciskanie kettlebell na ławce skośnej dodatniej",
+      "description": "Wyciskanie kettlebell na ławce dodatniej rozwijające górną część klatki piersiowej, barki oraz tricepsy."
+    },
+    "kettlebell-push-press": {
+      "name": "Wyciskopodrzut z kettlebell",
+      "description": "Dynamiczne wyciskanie kettlebell nad głowę z impulsem nóg rozwijające siłę barków, tricepsów i mięśni ud."
+    },
+    "kettlebell-renegade-rows": {
+      "name": "Wiosłowanie w podporze z kettlebell (renegade row)",
+      "description": "Wymagające wiosłowanie w pozycji deski na kettlebell mocno angażujące mięśnie pleców, core, barki i przedramiona."
+    },
+    "kettlebell-romanian-deadlift": {
+      "name": "Rumuński martwy ciąg z kettlebell",
+      "description": "Ćwiczenie zawiasu biodrowego z kettlebell wzmacniające mięśnie pośladkowe, dwugłowe uda oraz dolny odcinek pleców."
+    },
+    "kettlebell-row": {
+      "name": "Wiosłowanie z kettlebell",
+      "description": "Ćwiczenie przyciągające z odważnikiem kettlebell wzmacniające mięśnie grzbietu oraz mięśnie ramion."
+    },
+    "kettlebell-row-single": {
+      "name": "Jednorącz wiosłowanie kettlebell z podparciem na ławce",
+      "description": "Stabilne wiosłowanie jednym kettlebell na ławce rozwijające mięśnie pleców, bicepsy, tylne barki oraz przedramiona."
+    },
+    "kettlebell-seated-overhead-press": {
+      "name": "Wyciskanie kettlebell nad głowę w siadzie",
+      "description": "Pionowe wyciskanie kettlebell w pozycji siedzącej na ławce rozwijające mięśnie naramienne, tricepsy oraz stabilizację grzbietu."
+    },
+    "kettlebell-shrug": {
+      "name": "Szrugsy z kettlebell",
+      "description": "Izolowane unoszenie barków z odważnikami kettlebell wzmacniające górną część mięśni czworobocznych grzbietu."
+    },
+    "kettlebell-single-arm-row": {
+      "name": "Jednorącz wiosłowanie kettlebell w opadzie",
+      "description": "Jednostronne przyciąganie kettlebell bez ławki budujące siłę mięśni pleców, bicepsów oraz stabilizację tułowia."
+    },
+    "kettlebell-spinal-jefferson-curl": {
+      "name": "Skłon kręgosłupa Jeffersona z kettlebell",
+      "description": "Kontrolowany skłon kręgosłupa z kettlebell zwiększający ruchomość pleców i elastyczność dolnego odcinka grzbietu."
+    },
+    "kettlebell-suitcase-carry": {
+      "name": "Spacer walizkowy z kettlebell",
+      "description": "Jednostronne noszenie kettlebell w marszu mocno angażujące boczne mięśnie core, chwyt oraz mięśnie czworoboczne."
+    },
+    "kettlebell-sumo-deadlift": {
+      "name": "Martwy ciąg sumo z kettlebell",
+      "description": "Szeroki martwy ciąg z kettlebell angażujący mięśnie pośladkowe, czworogłowe uda, przywodziciele oraz stabilizację core."
+    },
+    "kettlebell-swing": {
+      "name": "Wymach kettlebell (swing)",
+      "description": "Dynamiczne ćwiczenie balistyczne oparte na zawiasie biodrowym budujące moc pośladków, dwugłowych uda oraz core."
+    },
+    "kettlebell-thruster": {
+      "name": "Przysiad z wyciśnięciem kettlebell nad głowę (thruster)",
+      "description": "Kompleksowe połączenie przysiadu i wyciskania z kettlebell rozwijające siłę ud, pośladków, barków i tricepsów."
+    },
+    "kettlebell-turkish-get-up": {
+      "name": "Tureckie wstawanie z kettlebell",
+      "description": "Złożone ćwiczenie całego ciała z kettlebell rozwijające stabilność barków, siłę core, pośladków oraz mobilność bioder."
+    },
+    "kettlebell-walking-lunges": {
+      "name": "Wykroki chodzone z kettlebell",
+      "description": "Zaawansowane wykroki w marszu z kettlebell intensywnie wzmacniające czworogłowe uda, pośladki, dwugłowe i chwyt."
+    },
+    "kettlebell-windmill": {
+      "name": "Wiatrak z kettlebell (windmill)",
+      "description": "Zaawansowane ćwiczenie zawiasu i rotacji z kettlebell nad głową wzmacniające mięśnie core i stabilność stawu barkowego."
+    },
+    "kickstand-dumbbell-romanian-deadlift": {
+      "name": "Rumuński martwy ciąg z hantlami w pozycji wykrocznej (kickstand)",
+      "description": "Asymetryczny wariant rumuńskiego martwego ciągu z hantlami skupiający obciążenie na jednej nodze, pośladku i dwugłowym uda."
+    },
+    "knee-flexion-extension-range-of-motion": {
+      "name": "Zakres zgięcia i wyprostu kolana w siadzie",
+      "description": "Delikatne ćwiczenie mobilnościowe na krześle poprawiające zakres ruchu stawu kolanowego i aktywujące czworogłowe uda."
+    },
+    "knee-to-wall-ankle-dorsiflexion-test": {
+      "name": "Test kolana do ściany (mobilność stawu skokowego)",
+      "description": "Ćwiczenie diagnostyczno-mobilnościowe przy ścianie oceniające i poprawiające zakres zgięcia grzbietowego stawu skokowego."
+    },
+    "kneeling-cable-crunch": {
+      "name": "Skłony tułowia na wyciągu górnym w klęku",
+      "description": "Obciążone ćwiczenie izolowane na wyciągu linowym w klęku silnie wzmacniające mięśnie proste brzucha."
+    },
+    "l-sit-hold-parallel-bars": {
+      "name": "Poziomka L-sit na poręczach",
+      "description": "Izometryczne ćwiczenie gimnastyczne na poręczach do dipów mocno budujące siłę mięśni brzucha, zginaczy bioder i ramion."
+    },
+    "l-sit-pull-up": {
+      "name": "Podciąganie na drążku w pozycji L-sit",
+      "description": "Zaawansowane podciąganie z uniesionymi prostymi nogami angażujące jednocześnie mięśnie pleców, core, bicepsy i przedramiona."
+    },
+    "landmine-press": {
+      "name": "Wyciskanie półsztangi (landmine)",
+      "description": "Skośne wypychanie półsztangi przyjazne dla stawów barkowych, rozwijające barki, górną klatkę piersiową, tricepsy i core."
+    },
+    "landmine-t-bar-rows": {
+      "name": "Wiosłowanie półsztangą (T-bar)",
+      "description": "Klasyczne ćwiczenie przyciągające z półsztangą w opadzie tułowia budujące grubość mięśni pleców oraz siłę bicepsów."
+    },
+    "lat-pulldown": {
+      "name": "Ściąganie drążka wyciągu górnego do klatki",
+      "description": "Podstawowe pionowe przyciąganie na wyciągu linowym rozwijające szerokość mięśni najszerszych grzbietu oraz bicepsy."
+    },
+    "lateral-raise-to-front-raise": {
+      "name": "Wznosy hantli bokiem z przejściem do przodu",
+      "description": "Połączone ćwiczenie izolowane z hantlami angażujące boczne oraz przednie aktony mięśni naramiennych w jednym ruchu."
+    },
+    "leaning-cable-lateral-raise": {
+      "name": "Wznosy ramienia bokiem na wyciągu w odchyleniu",
+      "description": "Jednostronne ćwiczenie na wyciągu linowym w odchyleniu zwiększające napięcie bocznego aktonu mięśnia naramiennego."
+    },
+    "leaning-single-arm-dumbbell-lateral-raise": {
+      "name": "Jednorącz wznosy hantla bokiem w odchyleniu",
+      "description": "Jednostronne wznosy hantla przy słupku zmieniające krzywą oporu dla mocniejszej pracy bocznego aktonu barku."
+    },
+    "leg-press-calf-raise": {
+      "name": "Wspięcia na palce na suwnicy do nóg",
+      "description": "Izolowane wspięcia stopami na platformie suwnicy skutecznie wzmacniające i rozbudowujące mięśnie łydek."
+    },
+    "leg-swings": {
+      "name": "Wymachy nóg przy ścianie",
+      "description": "Dynamiczne ćwiczenie mobilnościowe przy ścianie rozgrzewające stawy biodrowe oraz uelastyczniające mięśnie dwugłowe uda."
+    },
+    "leg-swings-front-to-back": {
+      "name": "Wymachy nóg przód-tył przy ścianie",
+      "description": "Dynamiczne wymachy w płaszczyźnie strzałkowej przy ścianie przygotowujące dwugłowe uda, pośladki i biodra do wysiłku."
+    },
+    "lever-incline-single-arm-chest-press": {
+      "name": "Jednorącz wyciskanie na maszynie w skosie dodatnim",
+      "description": "Jednostronne wypychanie na maszynie dźwigniowej rozwijające górną część klatki piersiowej, barki oraz tricepsy."
+    },
+    "lever-lateral-wide-pulldown": {
+      "name": "Ściąganie na maszynie szerokim chwytem",
+      "description": "Pionowe przyciąganie na maszynie dźwigniowej szerokim chwytem mocno rozwijające mięśnie najszersze grzbietu i bicepsy."
+    },
+    "lever-lying-chest-press-plate-loaded": {
+      "name": "Wyciskanie na klatkę na maszynie leżąc z wolnym ciężarem",
+      "description": "Stabilne wyciskanie na maszynie dźwigniowej obciążanej talerzami budujące siłę klatki piersiowej, tricepsów i barków."
+    },
+    "lever-romanian-deadlift-plate-loaded": {
+      "name": "Rumuński martwy ciąg na maszynie dźwigniowej",
+      "description": "Ćwiczenie zawiasu biodrowego na maszynie z wolnym ciężarem rozwijające mięśnie dwugłowe uda, pośladki i dolne plecy."
+    },
+    "loaded-wrist-extensor-eccentric": {
+      "name": "Ekscentryczne prostowanie nadgarstka z hantlem",
+      "description": "Rehabilitacyjno-wzmacniające ćwiczenie z hantlem na krześle rozwijające prostowniki nadgarstków i wytrzymałość ścięgien przedramion."
+    },
+    "loaded-wrist-flexor-eccentric": {
+      "name": "Ekscentryczne zginanie nadgarstka z hantlem",
+      "description": "Kontrolowane ćwiczenie ekscentryczne z hantlem wzmacniające zginacze nadgarstków i mięśnie przedramion."
+    },
+    "long-run": {
+      "name": "Długi bieg wytrzymałościowy",
+      "description": "Ciągły bieg na bieżni w równym tempie budujący wytrzymałość tlenową oraz odporność łydek, ud i pośladków."
+    },
+    "lunge-sprint": {
+      "name": "Wykroki sprinterskie",
+      "description": "Dynamiczne ćwiczenie wykroczne z masą własnego ciała kształtujące dynamikę kroku, siłę czworogłowych uda i pośladków."
+    },
+    "lunge-walking": {
+      "name": "Wykroki chodzone z masą własnego ciała",
+      "description": "Funkcjonalne wykroki w marszu bez obciążenia wzmacniające mięśnie pośladkowe, czworogłowe uda oraz równowagę."
+    },
+    "lying-cambered-barbell-row": {
+      "name": "Wiosłowanie wygiętą sztangą leżąc na ławce",
+      "description": "Wiosłowanie w leżeniu przodem ze sztangą o zwiększonym zakresie ruchu rozwijające plecy, czworoboczne i bicepsy."
+    },
+    "lying-leg-curl": {
+      "name": "Uginanie nóg na maszynie leżąc",
+      "description": "Podstawowe ćwiczenie izolowane na maszynie leżąc przodem rozwijające mięśnie dwugłowe uda oraz łydki."
+    },
+    "lying-single-arm-lateral-raise": {
+      "name": "Jednorącz wznos hantla bokiem leżąc",
+      "description": "Izolowane ćwiczenie w leżeniu bokiem z hantlem mocno akcentujące początkową fazę skurczu bocznego barku."
+    },
+    "lying-straight-leg-raise": {
+      "name": "Unoszenie prostych nóg leżąc na plecach",
+      "description": "Ćwiczenie bez sprzętu na mięśnie brzucha silnie angażujące dolną część mięśni prostych oraz zginacze bioder."
+    },
+    "machine-45-degree-back-extension": {
+      "name": "Wyprosty tułowia na ławce rzymskiej 45 stopni",
+      "description": "Ćwiczenie zawiasu biodrowego na skośnej ławce wzmacniające dolny odcinek pleców, pośladki oraz dwugłowe uda."
+    },
+    "machine-45-degree-single-leg-press": {
+      "name": "Jednonóż wypychanie nogi na suwnicy skośnej 45 stopni",
+      "description": "Jednostronne wypychanie na suwnicy skośnej wyrównujące siłę mięśni czworogłowych uda, pośladków oraz dwugłowych uda."
+    },
+    "machine-assisted-pull-up": {
+      "name": "Podciąganie na maszynie ze wspomaganiem",
+      "description": "Wariant podciągania z przeciwwagą na maszynie ułatwiający naukę ruchu oraz rozwój pleców i bicepsów."
+    },
+    "machine-back-extension": {
+      "name": "Wyprosty pleców na maszynie siedząc",
+      "description": "Izolowane ćwiczenie na maszynie wzmacniające prostowniki grzbietu w dolnym odcinku pleców oraz mięśnie pośladkowe."
+    },
+    "machine-cable-v-bar-push-downs": {
+      "name": "Prostowanie ramion na wyciągu górnym z uchwytem V",
+      "description": "Izolowane ćwiczenie na wyciągu linowym z uchwytem typu V silnie rozwijające mięśnie trójgłowe ramion."
+    },
+    "machine-chest-press": {
+      "name": "Wyciskanie na klatkę piersiową na maszynie",
+      "description": "Prowadzone wypychanie siedząc na maszynie bezpiecznie rozwijające klatkę piersiową, tricepsy oraz przednie barki."
+    },
+    "machine-crunch": {
+      "name": "Brzuszki na maszynie siedząc",
+      "description": "Izolowane zginanie tułowia z oporem na maszynie skutecznie budujące siłę i masę mięśni prostych brzucha."
+    },
+    "machine-dips": {
+      "name": "Pompki na maszynie (dipy)",
+      "description": "Prowadzone wypychanie w dół siedząc na maszynie mocno rozwijające mięśnie klatki piersiowej oraz tricepsy."
+    },
+    "machine-face-pulls": {
+      "name": "Przyciąganie sznura wyciągu do twarzy",
+      "description": "Ćwiczenie przyciągające na wyciągu linowym wzmacniające tylne aktony barków, mięśnie czworoboczne oraz górne plecy."
+    },
+    "machine-front-military-press": {
+      "name": "Wyciskanie żołnierskie na maszynie z wolnym ciężarem",
+      "description": "Pionowe wyciskanie siedząc na maszynie obciążanej talerzami rozwijające mięśnie naramienne oraz tricepsy."
+    },
+    "machine-goblet-sissy-squat": {
+      "name": "Przysiad sissy na maszynie z hantlem przy klatce",
+      "description": "Obciążony przysiad sissy ze wsparciem maszyny i hantlem maksymalnie izolujący mięśnie czworogłowe uda."
+    },
+    "machine-hack-squat": {
+      "name": "Przysiad na maszynie hack",
+      "description": "Stabilny przysiad na prowadzonej maszynie silnie budujący mięśnie czworogłowe uda, pośladki oraz przywodziciele."
+    },
+    "machine-hip-abduction": {
+      "name": "Odwodzenie nóg na maszynie siedząc",
+      "description": "Izolowane ćwiczenie na maszynie wzmacniające średnie i małe mięśnie pośladkowe oraz stabilizację bioder."
+    },
+    "machine-hip-adduction": {
+      "name": "Przywodzenie nóg na maszynie siedząc",
+      "description": "Izolowane ćwiczenie na maszynie precyzyjnie wzmacniające mięśnie przywodziciele po wewnętrznej stronie ud."
+    },
+    "machine-hip-thrust": {
+      "name": "Wypychanie bioder na maszynie (hip thrust)",
+      "description": "Prowadzone wypychanie bioder na dedykowanej maszynie mocno rozwijające mięśnie pośladkowe oraz dwugłowe uda."
+    },
+    "machine-horizontal-leg-press": {
+      "name": "Wypychanie nóg na suwnicy poziomej",
+      "description": "Wielostawowe ćwiczenie na maszynie bezpiecznie rozwijające siłę mięśni czworogłowych uda oraz pośladków."
+    },
+    "machine-lat-pullover": {
+      "name": "Przenoszenie ramion na maszynie (pullover)",
+      "description": "Prowadzone ćwiczenie na maszynie izolujące mięśnie najszersze grzbietu przy dodatkowym udziale klatki i ramion."
+    },
+    "machine-lateral-raise": {
+      "name": "Wznosy ramion bokiem na maszynie",
+      "description": "Izolowane ćwiczenie siedząc na maszynie utrzymujące stałe napięcie bocznych aktonów mięśni naramiennych."
+    },
+    "machine-leg-extension": {
+      "name": "Wyprosty nóg na maszynie siedząc",
+      "description": "Klasyczne ćwiczenie izolowane na maszynie maksymalnie angażujące wszystkie głowy mięśni czworogłowych uda."
+    },
+    "machine-leg-press": {
+      "name": "Wypychanie nóg na suwnicy",
+      "description": "Podstawowe ćwiczenie siłowe na suwnicy skutecznie rozbudowujące mięśnie pośladkowe oraz czworogłowe uda."
+    },
+    "machine-neutral-row": {
+      "name": "Wiosłowanie na maszynie chwytem neutralnym",
+      "description": "Poziome przyciąganie na maszynie z neutralnym chwytem rozwijające mięśnie pleców, bicepsy oraz tylne barki."
+    },
+    "machine-pec-fly": {
+      "name": "Rozpiętki na maszynie (butterfly)",
+      "description": "Izolowane przywodzenie ramion siedząc na maszynie dokładnie angażujące mięśnie piersiowe większe i przednie barki."
+    },
+    "machine-plate-loaded-leg-extension": {
+      "name": "Wyprosty nóg na maszynie z wolnym ciężarem",
+      "description": "Izolowane prostowanie kolan na maszynie obciążanej talerzami intensywnie rozwijające mięśnie czworogłowe uda."
+    },
+    "machine-plate-loaded-t-bar-row": {
+      "name": "Wiosłowanie T-bar na maszynie z wolnym ciężarem",
+      "description": "Ciężkie ćwiczenie przyciągające na maszynie obciążanej talerzami budujące masę i gęstość mięśni pleców."
+    },
+    "machine-preacher-curl": {
+      "name": "Uginanie ramion na maszynie (modlitewnik)",
+      "description": "Izolowane uginanie siedząc na maszynie zapewniające stały opór mięśni dwugłowych ramion oraz przedramion."
+    },
+    "machine-pulldown": {
+      "name": "Ściąganie wyciągu górnego",
+      "description": "Pionowe przyciąganie na wyciągu linowym wzmacniające mięśnie najszersze grzbietu oraz mięśnie dwugłowe ramion."
+    },
+    "machine-seated-cable-row": {
+      "name": "Wiosłowanie na wyciągu dolnym w siadzie",
+      "description": "Klasyczne poziome przyciąganie siedząc na wyciągu budujące grubość mięśni pleców oraz siłę bicepsów."
+    },
+    "machine-seated-calf-raises": {
+      "name": "Wspięcia na palce na maszynie w siadzie",
+      "description": "Izolowane wspięcia w pozycji siedzącej na maszynie ukierunkowane na mięsień płaszczkowaty i łydki."
+    },
+    "machine-tricep-extension": {
+      "name": "Prostowanie ramion na maszynie siedząc",
+      "description": "Izolowane ćwiczenie na maszynie precyzyjnie wzmacniające mięśnie trójgłowe ramion w stałym torze ruchu."
+    },
+    "machine-underhand-row": {
+      "name": "Wiosłowanie na maszynie podchwytem",
+      "description": "Poziome przyciąganie podchwytem na maszynie mocno angażujące dolne włókna najszerszych grzbietu i bicepsy."
+    },
+    "man-maker": {
+      "name": "Man maker z hantlami",
+      "description": "Zaawansowany kompleks z hantlami łączący pompkę, wiosłowanie i thruster, angażujący mięśnie całego ciała."
+    },
+    "meadows-row": {
+      "name": "Wiosłowanie półsztangą jednorącz (Meadows row)",
+      "description": "Jednostronne wiosłowanie półsztangą z boku mocno rozciągające i rozwijające mięśnie najszersze grzbietu i czworoboczne."
+    },
+    "medicine-ball-throw": {
+      "name": "Rzut piłką lekarską o ścianę",
+      "description": "Dynamiczne ćwiczenie pliometryczne z piłką lekarską rozwijające moc wypychającą klatki piersiowej, tricepsów, barków i core."
+    },
+    "mountain-climber": {
+      "name": "Bieg górski w podporze",
+      "description": "Dynamiczne ćwiczenie w podporze przodem łączące intensywną pracę mięśni core z treningiem wydolnościowym kardio."
+    },
+    "muscle-up": {
+      "name": "Wejście siłowe na drążek (muscle-up)",
+      "description": "Zaawansowany element kalisteniki na drążku łączący podciąganie i wypychanie, angażujący plecy, klatkę, tricepsy i core."
+    },
+    "narrow-pulldown": {
+      "name": "Ściąganie wyciągu górnego wąskim chwytem",
+      "description": "Pionowe przyciąganie na wyciągu w wąskim chwycie mocno rozciągające i rozwijające najszersze grzbietu oraz bicepsy."
+    },
+    "neck-curl": {
+      "name": "Zginanie szyi z obciążeniem na ławce",
+      "description": "Izolowane ćwiczenie z talerzem obciążeniowym wzmacniające przednie mięśnie szyi oraz jej stabilizację."
+    },
+    "neck-extension": {
+      "name": "Prostowanie szyi na ławce",
+      "description": "Izolowane ćwiczenie na ławce wzmacniające tylne mięśnie szyi oraz górną część mięśni czworobocznych."
+    },
+    "neutral-grip-dumbbell-bench-press": {
+      "name": "Wyciskanie hantli na ławce płaskiej chwytem neutralnym",
+      "description": "Przyjazne dla barków wyciskanie hantli chwytem młotkowym rozwijające klatkę piersiową, tricepsy i przednie barki."
+    },
+    "neutral-grip-lat-pulldown": {
+      "name": "Ściąganie wyciągu górnego chwytem neutralnym",
+      "description": "Pionowe przyciąganie w chwycie neutralnym na wyciągu rozwijające mięśnie najszersze grzbietu, czworoboczne i bicepsy."
+    },
+    "neutral-grip-pull-up": {
+      "name": "Podciąganie na drążku chwytem neutralnym",
+      "description": "Ergonomiczny wariant podciągania na drążku rozwijający siłę pleców, bicepsów, przedramion oraz mięśni czworobocznych."
+    },
+    "nordic-hamstring-curl": {
+      "name": "Nordyckie uginanie nóg",
+      "description": "Zaawansowane ćwiczenie ekscentryczne ze sztangą jako blokadą stóp budujące wyjątkową siłę mięśni dwugłowych uda."
+    },
+    "open-book-rotation": {
+      "name": "Rotacja kręgosłupa piersiowego (otwarta książka)",
+      "description": "Ćwiczenie mobilnościowe w leżeniu bokiem z ręcznikiem poprawiające rotację odcinka piersiowego i otwierające klatkę."
+    },
+    "open-book-rotations": {
+      "name": "Rotacje kręgosłupa piersiowego (otwarta książka)",
+      "description": "Powtarzane ćwiczenie rotacyjne z ręcznikiem zwiększające mobilność odcinka piersiowego, barków oraz mięśni piersiowych."
+    },
+    "overhead-hold-with-load": {
+      "name": "Izometryczne utrzymanie hantli nad głową",
+      "description": "Statyczne ćwiczenie z hantlami budujące stabilność stawów barkowych, siłę tricepsów, czworobocznych oraz mięśni core."
+    },
+    "pallof-press": {
+      "name": "Wyciskanie Pallofa z gumą oporową",
+      "description": "Ćwiczenie antyrotacyjne z gumą oporową wzmacniające głębokie mięśnie brzucha, core oraz kontrolę miednicy."
+    },
+    "parallel-bar-support-hold": {
+      "name": "Podpór na poręczach (utrzymanie)",
+      "description": "Izometryczne utrzymanie ciężaru ciała na poręczach budujące stabilność barków oraz siłę tricepsów i core."
+    },
+    "parralel-bar-dips": {
+      "name": "Pompki na poręczach (dipy)",
+      "description": "Klasyczne ćwiczenie wielostawowe na poręczach mocno rozwijające dolną część klatki piersiowej oraz mięśnie tricepsów."
+    },
+    "pause-squat": {
+      "name": "Przysiad z pauzą z masą własnego ciała",
+      "description": "Przysiad z zatrzymaniem w dolnej pozycji poprawiający kontrolę ruchu i wzmacniający czworogłowe uda oraz pośladki."
+    },
+    "pendlay-row": {
+      "name": "Wiosłowanie sztangą Pendlay",
+      "description": "Eksplozywne wiosłowanie sztangą z podłogi przy każdym powtórzeniu rozwijające moc pleców, czworobocznych i core."
+    },
+    "pendulum-squat-v-squat": {
+      "name": "Przysiad na maszynie wahadłowej (pendulum squat)",
+      "description": "Głęboki przysiad na maszynie wahadłowej odciążający kręgosłup i maksymalnie rozwijający mięśnie czworogłowe uda."
+    },
+    "pike-push-up": {
+      "name": "Pompki w pozycji pike",
+      "description": "Pionowy wariant pompek z masą własnego ciała mocno angażujący mięśnie naramienne, górną klatkę i tricepsy."
+    },
+    "pilates-mermaid": {
+      "name": "Rozciąganie boczne syrenka (pilates)",
+      "description": "Łagodne ćwiczenie pilates bez sprzętu rozciągające boki tułowia, mięśnie pleców oraz poprawiające mobilność kręgosłupa."
+    },
+    "pistol-squat": {
+      "name": "Przysiad na jednej nodze (pistol)",
+      "description": "Zaawansowany przysiad jednonóż bez sprzętu wymagający dużej siły ud, pośladków, równowagi oraz mobilności stawów."
+    },
+    "plate-forward-lunge": {
+      "name": "Wykrok w przód z talerzem obciążeniowym",
+      "description": "Ćwiczenie jednonóż z talerzem obciążeniowym wzmacniające mięśnie czworogłowe uda oraz mięśnie pośladkowe."
+    },
+    "plate-front-raise": {
+      "name": "Wznosy talerza obciążeniowego przodem",
+      "description": "Izolowane unoszenie talerza przed siebie rozwijające przednie aktony mięśni naramiennych oraz stabilizację core."
+    },
+    "plate-pinch": {
+      "name": "Utrzymanie talerza obciążeniowego jedną ręką",
+      "description": "Izometryczne ćwiczenie chwytu szczypcowego z talerzem skutecznie budujące siłę palców oraz mięśni przedramion."
+    },
+    "plyometric-kettlebell-push-up": {
+      "name": "Pliometryczne pompki na kettlebell",
+      "description": "Zaawansowane wybuchowe pompki na odważnikach kettlebell rozwijające moc klatki piersiowej, barków, tricepsów i core."
+    },
+    "plyometric-push-up-test": {
+      "name": "Test pompek pliometrycznych z oderwaniem dłoni",
+      "description": "Dynamiczne pompki z oderwaniem rąk od podłogi sprawdzające i rozwijające moc eksplozywną górnej części ciała."
+    },
+    "pogo-hops": {
+      "name": "Podskoki pogo",
+      "description": "Rytmiczne, sprężyste podskoki bez sprzętu poprawiające reaktywność ścięgien, sztywność stawu skokowego i siłę łydek."
+    },
+    "power-clean": {
+      "name": "Zarzut siłowy sztangi",
+      "description": "Zaawansowane ćwiczenie olimpijskie ze sztangą rozwijające moc wyprostu bioder, pośladków, dwugłowych i czworogłowych uda."
+    },
+    "press-sit-up": {
+      "name": "Pełne brzuszki z wyciskaniem sztangi",
+      "description": "Złożone ćwiczenie ze sztangą łączące skłon brzucha z wyciskaniem, wzmacniające mięśnie core, barki oraz tricepsy."
+    },
+    "prone-lateral-raises": {
+      "name": "Wznosy hantli bokiem leżąc przodem na ławce",
+      "description": "Izolowane unoszenie hantli w leżeniu przodem na ławce rozwijające tylne i boczne aktony barków oraz czworoboczne."
+    },
+    "prone-press-up-spinal-extension": {
+      "name": "Mobilizacja wyprostu kręgosłupa w leżeniu przodem",
+      "description": "Łagodne ćwiczenie mobilnościowe bez sprzętu wspierające wyprost dolnego odcinka pleców i rozciąganie przedniej taśmy."
+    },
+    "prone-y-t-raises": {
+      "name": "Unoszenie ramion Y-T w leżeniu przodem",
+      "description": "Izolowane ćwiczenie bez sprzętu wzmacniające mięśnie czworoboczne, tylne aktony barków oraz stabilizatory łopatek."
+    },
+    "prying-goblet-squat": {
+      "name": "Przysiad kielichowy z rozpychaniem bioder",
+      "description": "Ćwiczenie mobilnościowe z kettlebell w głębokim przysiadzie otwierające biodra oraz wzmacniające mięśnie czworogłowe."
+    },
+    "pull-ups": {
+      "name": "Podciąganie na drążku nachwytem",
+      "description": "Fundamentalne ćwiczenie wielostawowe na drążku budujące szerokość i siłę pleców, mięśni czworobocznych oraz bicepsów."
+    },
+    "push-jerk": {
+      "name": "Wyrzut sztangi na półprzysiad",
+      "description": "Dynamiczne ćwiczenie ciężarowe ze sztangą rozwijające moc barków, nóg, tricepsów oraz stabilizację tułowia nad głową."
+    },
+    "push-up": {
+      "name": "Pompki klasyczne",
+      "description": "Podstawowe ćwiczenie wypychające z masą własnego ciała wzmacniające mięśnie klatki piersiowej, barków oraz tricepsów."
+    },
+    "push-up-plus": {
+      "name": "Pompki z protrakcją łopatek (push-up plus)",
+      "description": "Wariant pompek z dodatkowym wysunięciem łopatek aktywujący mięsień zębaty przedni, klatkę piersiową oraz barki."
+    },
+    "quadruped-bent-knee-hip-extension": {
+      "name": "Wyprost biodra z ugiętym kolanem w klęku podpartym",
+      "description": "Izolowane ćwiczenie w klęku podpartym bez sprzętu precyzyjnie aktywujące mięśnie pośladkowe oraz dwugłowe uda."
+    },
+    "quadruped-thoracic-rotation": {
+      "name": "Rotacja odcinka piersiowego w klęku podpartym",
+      "description": "Ćwiczenie mobilnościowe w klęku podpartym zwiększające zakres rotacji kręgosłupa piersiowego oraz kontrolę core."
+    },
+    "reverse-crunch": {
+      "name": "Odwrotne brzuszki",
+      "description": "Ćwiczenie bez sprzętu z unoszeniem miednicy w leżeniu silnie angażujące dolną część mięśni brzucha."
+    },
+    "reverse-grip-barbell-bench-press": {
+      "name": "Wyciskanie sztangi podchwytem na ławce płaskiej",
+      "description": "Wariant wyciskania sztangi podchwytem na ławce mocniej akcentujący górną część klatki piersiowej i tricepsy."
+    },
+    "reverse-grip-barbell-curl": {
+      "name": "Uginanie ramion ze sztangą nachwytem",
+      "description": "Izolowane uginanie sztangi nachwytem w pozycji stojącej rozwijające mięśnie przedramion, ramienno-promieniowe oraz bicepsy."
+    },
+    "reverse-grip-incline-push-up": {
+      "name": "Pompki podchwytem na podwyższeniu",
+      "description": "Wariant pompek podchwytem na podwyższonym drążku rozwijający klatkę piersiową, tricepsy oraz przednie aktony barków."
+    },
+    "reverse-grip-tricep-pushdown": {
+      "name": "Prostowanie ramion na wyciągu górnym podchwytem",
+      "description": "Izolowane prostowanie ramion podchwytem na wyciągu górnym podkreślające pracę przyśrodkowej głowy mięśnia trójgłowego."
+    },
+    "reverse-hack-squat": {
+      "name": "Odwrotny przysiad na maszynie hack",
+      "description": "Wariant przysiadu przodem do oparcia maszyny hack mocniej angażujący pośladki, czworogłowe oraz dwugłowe uda."
+    },
+    "reverse-hyperextension": {
+      "name": "Odwrotne wyprosty bioder na ławce",
+      "description": "Ćwiczenie zawiasu biodrowego na ławce wzmacniające mięśnie pośladkowe oraz dwugłowe uda przy minimalnym obciążeniu kręgosłupa."
+    },
+    "reverse-pec-deck": {
+      "name": "Odwrotne rozpiętki na maszynie",
+      "description": "Izolowane ćwiczenie siedząc na maszynie skutecznie rozwijające tylne aktony barków, czworoboczne oraz górne plecy."
+    },
+    "rkc-plank": {
+      "name": "Deska RKC",
+      "description": "Zaawansowana, wysokonapięciowa wersja deski na przedramionach maksymalnie angażująca mięśnie core, pośladki i barki."
+    },
+    "roman-chair-45-degree-side-bend": {
+      "name": "Skłony boczne na ławce rzymskiej 45 stopni",
+      "description": "Ćwiczenie boczne na pochylonej ławce rzymskiej wzmacniające mięśnie skośne brzucha oraz dolny odcinek pleców."
+    },
+    "romanian-deadlift-hamstring-sweeps": {
+      "name": "Dynamiczne rozciąganie dwugłowych uda z ruchem zawiasu",
+      "description": "Ćwiczenie rozgrzewkowo-mobilnościowe bez sprzętu dynamicznie rozciągające mięśnie dwugłowe uda, pośladki i łydki."
+    },
+    "rowing-intervals": {
+      "name": "Interwały na ergometrze wioślarskim",
+      "description": "Wysokointensywny trening kardio na ergometrze rozwijający wydolność oraz siłę nóg, pleców, barków i ramion."
+    },
+    "rowing-machine-steady-state": {
+      "name": "Wiosłowanie tlenowe na ergometrze wioślarskim",
+      "description": "Ciągły trening kardio w równym tempie na ergometrze angażujący mięśnie czworogłowe, plecy, pośladki i core."
+    },
+    "rowing-sprint": {
+      "name": "Sprinty na ergometrze wioślarskim",
+      "description": "Krótkie, maksymalnie intensywne odcinki na ergometrze budujące moc nóg, grzbietu oraz wydolność beztlenową."
+    },
+    "running-cooldown": {
+      "name": "Schłodzenie biegowe",
+      "description": "Spokojny trucht o niskiej intensywności obniżający tętno i wspomagający regenerację łydek, ud oraz pośladków."
+    },
+    "running-intervals": {
+      "name": "Interwały biegowe",
+      "description": "Naprzemienne odcinki szybkiego biegu i odpoczynku rozwijające szybkość, wydolność tlenową oraz siłę mięśni nóg."
+    },
+    "scapular-pull-up": {
+      "name": "Podciąganie łopatkowe na drążku",
+      "description": "Izolowane ćwiczenie w zwisie na drążku wzmacniające dolne włókna czworobocznych, najszersze grzbietu i kontrolę łopatek."
+    },
+    "seal-row": {
+      "name": "Wiosłowanie sztangą leżąc na ławce (seal row)",
+      "description": "Ściśle izolowane wiosłowanie sztangą w leżeniu przodem na wysokiej ławce rozwijające mięśnie pleców i czworoboczne."
+    },
+    "seated-ankle-circles": {
+      "name": "Krążenia stawów skokowych w siadzie",
+      "description": "Łagodne ćwiczenie mobilnościowe na krześle poprawiające ruchomość kostek i aktywujące mięśnie podudzia."
+    },
+    "seated-barbell-military-press": {
+      "name": "Wyciskanie żołnierskie sztangi w siadzie",
+      "description": "Stabilne pionowe wyciskanie sztangi na ławce ze stojakiem rozwijające siłę mięśni naramiennych, tricepsów i czworobocznych."
+    },
+    "seated-calf-raise": {
+      "name": "Wspięcia na palce w siadzie z hantlami",
+      "description": "Izolowane wspięcia w pozycji siedzącej z hantlami i skrzynią rozwijające mięsień płaszczkowaty oraz łydki."
+    },
+    "seated-chin-tuck-neck-retraction": {
+      "name": "Cofanie brody w siadzie (retrakcja szyi)",
+      "description": "Ćwiczenie mobilnościowo-posturalne na krześle wzmacniające głębokie zginacze szyi i poprawiające ustawienie głowy."
+    },
+    "seated-dumbbell-curl": {
+      "name": "Uginanie ramion z hantlami w siadzie",
+      "description": "Izolowane uginanie hantli siedząc na ławce ograniczające pomoc tułowia i rozwijające bicepsy oraz przedramiona."
+    },
+    "seated-hip-rotation-range-test": {
+      "name": "Test zakresu rotacji bioder w siadzie",
+      "description": "Ćwiczenie mobilnościowe bez sprzętu oceniające i wspierające rotację wewnętrzną oraz zewnętrzną w stawach biodrowych."
+    },
+    "seated-lateral-neck-flexion-hold": {
+      "name": "Boczne rozciąganie szyi w siadzie (utrzymanie)",
+      "description": "Statyczne rozciąganie w pozycji siedzącej na krześle zmniejszające napięcie bocznych mięśni szyi i czworobocznych."
+    },
+    "seated-leg-curl": {
+      "name": "Uginanie nóg na maszynie siedząc",
+      "description": "Izolowane ćwiczenie na maszynie w pełnym rozciągnięciu z biodra skutecznie rozwijające mięśnie dwugłowe uda."
+    },
+    "seated-pelvic-tilt-anterior-posterior": {
+      "name": "Przodopochylenie i tyłopochylenie miednicy w siadzie",
+      "description": "Ćwiczenie mobilnościowe na krześle poprawiające świadomość ułożenia miednicy, kontrolę core i rozluźnienie dolnych pleców."
+    },
+    "seated-shoulder-rolls-scapular-retraction": {
+      "name": "Retrakcja łopatek w siadzie",
+      "description": "Ćwiczenie mobilnościowo-posturalne na krześle aktywujące mięśnie czworoboczne i poprawiające kontrolę obręczy barkowej."
+    },
+    "seated-thoracic-extension-chest-opener": {
+      "name": "Wyprost odcinka piersiowego z otwarciem klatki w siadzie",
+      "description": "Ćwiczenie mobilnościowe na krześle zwiększające wyprost odcinka piersiowego kręgosłupa i przeciwdziałające garbieniu się."
+    },
+    "seated-wrist-extensor-stretch": {
+      "name": "Rozciąganie prostowników nadgarstka w siadzie",
+      "description": "Statyczne ćwiczenie rozciągające na krześle zmniejszające napięcie zewnętrznej strony przedramion oraz nadgarstków."
+    },
+    "seated-wrist-flexor-stretch": {
+      "name": "Rozciąganie zginaczy nadgarstka w siadzie",
+      "description": "Statyczne rozciąganie na krześle poprawiające elastyczność wewnętrznej strony przedramion oraz stawów nadgarstkowych."
+    },
+    "selectorized-overhead-press-machine": {
+      "name": "Wyciskanie nad głowę na maszynie ze stosem",
+      "description": "Prowadzone wyciskanie pionowe na maszynie ze stosem bezpiecznie rozwijające mięśnie naramienne oraz tricepsy."
+    },
+    "selectorized-torso-rotation-machine": {
+      "name": "Rotacje tułowia na maszynie ze stosem",
+      "description": "Izolowane ćwiczenie rotacyjne siedząc na maszynie wzmacniające mięśnie skośne brzucha oraz kontrolę tułowia."
+    },
+    "shadow-boxing": {
+      "name": "Walka z cieniem",
+      "description": "Dynamiczny trening kardio bez sprzętu rozwijający wytrzymałość barków, tricepsów, core oraz koordynację ruchową."
+    },
+    "side-plank-lateral-raise": {
+      "name": "Wznos hantla bokiem w desce bocznej",
+      "description": "Połączone ćwiczenie stabilizacyjne i izolowane z hantlem wzmacniające boczny akton barku, core oraz pośladki."
+    },
+    "single-arm-cable-fly": {
+      "name": "Jednorącz rozpiętki na wyciągu",
+      "description": "Jednostronne przywodzenie ramienia na wyciągu linowym rozwijające klatkę piersiową, przednie barki i stabilizację core."
+    },
+    "single-arm-dumbbell-bench-press": {
+      "name": "Jednorącz wyciskanie hantla na ławce",
+      "description": "Jednostronne wyciskanie hantla w leżeniu na ławce wzmacniające mięśnie klatki piersiowej, barków, tricepsów i core."
+    },
+    "single-arm-dumbbell-overhead-press": {
+      "name": "Jednorącz wyciskanie hantla nad głowę",
+      "description": "Jednostronne pionowe wyciskanie hantla stojąc rozwijające mięśnie naramienne, tricepsy oraz stabilizację boczną tułowia."
+    },
+    "single-arm-dumbbell-snatch": {
+      "name": "Jednorącz rwanie hantla",
+      "description": "Dynamiczne ćwiczenie balistyczne z jednym hantlem rozwijające moc eksplozywną pośladków, nóg, dwugłowych i barków."
+    },
+    "single-arm-incline-lateral-raise": {
+      "name": "Jednorącz wznos hantla bokiem na ławce skośnej",
+      "description": "Izolowane unoszenie hantla w leżeniu bokiem na ławce skośnej mocno aktywujące boczny akton mięśnia naramiennego."
+    },
+    "single-arm-kettlebell-military-press-to-side": {
+      "name": "Jednorącz wyciskanie żołnierskie kettlebell w bok",
+      "description": "Jednostronne wyciskanie kettlebell w lekko bocznej płaszczyźnie rozwijające mięśnie naramienne, tricepsy i przedramiona."
+    },
+    "single-arm-landmine-press": {
+      "name": "Jednorącz wyciskanie półsztangi (landmine)",
+      "description": "Jednostronne skośne wypychanie półsztangi wzmacniające barki, tricepsy, czworoboczne oraz stabilizację antyrotacyjną core."
+    },
+    "single-arm-landmine-row": {
+      "name": "Jednorącz wiosłowanie półsztangą w opadzie",
+      "description": "Jednostronne przyciąganie końca sztangi w opadzie tułowia mocno rozwijające mięśnie pleców, czworoboczne i bicepsy."
+    },
+    "single-arm-lat-pulldown": {
+      "name": "Jednorącz ściąganie wyciągu górnego",
+      "description": "Jednostronne pionowe przyciąganie uchwytu wyciągu górnego wyrównujące rozwój mięśni najszerszych grzbietu i bicepsów."
+    },
+    "single-arm-overhead-cable-extension": {
+      "name": "Jednorącz prostowanie ramienia nad głową na wyciągu",
+      "description": "Jednostronne ćwiczenie izolowane na wyciągu linowym mocno rozciągające i wzmacniające długą głowę tricepsa."
+    },
+    "single-arm-tricep-extension": {
+      "name": "Jednorącz wyciskanie francuskie hantla",
+      "description": "Jednostronne prostowanie ramienia z hantlem na ławce precyzyjnie rozwijające mięsień trójgłowy ramienia."
+    },
+    "single-leg-back-extension": {
+      "name": "Jednonóż wyprosty tułowia na ławce rzymskiej",
+      "description": "Jednostronne ćwiczenie zawiasu biodrowego na ławce intensywnie wzmacniające pośladki, dwugłowe uda oraz dolne plecy."
+    },
+    "single-leg-balance": {
+      "name": "Równowaga na jednej nodze (propriocepcja kostki)",
+      "description": "Statyczne ćwiczenie równoważne bez sprzętu rozwijające propriocepcję stawu skokowego oraz stabilizację biodra i kolana."
+    },
+    "single-leg-balance-reach": {
+      "name": "Sięganie w staniu na jednej nodze",
+      "description": "Dynamiczne ćwiczenie równoważne bez sprzętu poprawiające kontrolę stawu skokowego, stabilność kolana i siłę czworogłowych."
+    },
+    "single-leg-barbell-squat": {
+      "name": "Przysiad jednonóż ze sztangą",
+      "description": "Zaawansowane ćwiczenie jednonóż ze sztangą i skrzynią budujące siłę czworogłowych uda, pośladków oraz przywodzicieli."
+    },
+    "single-leg-bound": {
+      "name": "Wieloskok jednonóż",
+      "description": "Dynamiczne ćwiczenie pliometryczne na jednej nodze rozwijające moc eksplozywną czworogłowych uda, pośladków i łydek."
+    },
+    "single-leg-dumbbell-romanian-deadlift": {
+      "name": "Jednonóż rumuński martwy ciąg z hantlami",
+      "description": "Zaawansowane ćwiczenie równoważne z hantlami intensywnie wzmacniające dwugłowe uda, pośladki oraz stabilizację core."
+    },
+    "single-leg-glute-bridge": {
+      "name": "Jednonóż mostek biodrowy",
+      "description": "Jednostronne unoszenie bioder leżąc bez sprzętu mocno izolujące i aktywujące mięśnie pośladkowe oraz dwugłowe uda."
+    },
+    "single-leg-hip-thrust": {
+      "name": "Jednonóż wypychanie bioder",
+      "description": "Jednostronne wypychanie bioder z masą własnego ciała skutecznie wzmacniające pośladki, dwugłowe uda i core."
+    },
+    "single-leg-hop": {
+      "name": "Podskoki jednonóż",
+      "description": "Ćwiczenie pliometryczne na jednej nodze budujące sprężystość ścięgien, stabilność lądowania oraz moc mięśni nóg."
+    },
+    "single-leg-kettlebell-romanian-deadlift-deficit": {
+      "name": "Jednonóż rumuński martwy ciąg z kettlebell z deficytu",
+      "description": "Zaawansowane ćwiczenie jednonóż z kettlebell na skrzyni pogłębiające rozciągnięcie dwugłowych uda i pracę pośladków."
+    },
+    "single-leg-press": {
+      "name": "Jednonóż wypychanie nogi na suwnicy",
+      "description": "Jednostronne ćwiczenie na suwnicy eliminujące dysproporcje i wzmacniające mięśnie czworogłowe uda oraz pośladki."
+    },
+    "single-leg-standing-calf-raise": {
+      "name": "Jednonóż wspięcia na palce stojąc z hantlem",
+      "description": "Jednostronne wspięcia stojąc z obciążeniem hantla skutecznie rozwijające siłę i wytrzymałość mięśni łydek."
+    },
+    "single-leg-step-down": {
+      "name": "Zejście ze skrzyni na jednej nodze",
+      "description": "Kontrolowane ćwiczenie ekscentryczne na skrzyni wzmacniające mięśnie czworogłowe uda, pośladki i stabilność kolana."
+    },
+    "single-legged-romanian-deadlifts": {
+      "name": "Jednonóż rumuński martwy ciąg z masą własnego ciała",
+      "description": "Ćwiczenie równoważne wzorca zawiasu biodrowego bez sprzętu wzmacniające pośladki, dwugłowe uda i stabilizację core."
+    },
+    "sissy-squat": {
+      "name": "Przysiad sissy na maszynie",
+      "description": "Specjalistyczny przysiad z zablokowanymi podudziami maksymalnie rozciągający i izolujący mięśnie czworogłowe uda."
+    },
+    "sit-up": {
+      "name": "Pełne brzuszki",
+      "description": "Klasyczne skłony tułowia leżąc bez sprzętu wzmacniające mięśnie proste brzucha oraz zginacze stawów biodrowych."
+    },
+    "skater-bound": {
+      "name": "Skoki łyżwiarza",
+      "description": "Boczne przeskoki pliometryczne bez sprzętu rozwijające moc boczną pośladków, czworogłowych uda oraz stabilność kostek."
+    },
+    "ski-erg": {
+      "name": "Ergometr narciarski (SkiErg)",
+      "description": "Intensywny trening kardio na ergometrze narciarskim rozwijający wydolność oraz siłę pleców, mięśni core i tricepsów."
+    },
+    "sled-pull": {
+      "name": "Ciągnięcie sanek treningowych",
+      "description": "Funkcjonalne ćwiczenie z sankami rozwijające siłę przyciągania pleców, bicepsów, mięśni czworogłowych oraz kondycję."
+    },
+    "sled-push": {
+      "name": "Pchanie sanek treningowych",
+      "description": "Dynamiczne pchanie obciążonych sanek budujące siłę napędową mięśni czworogłowych, pośladków, łydek i wydolność."
+    },
+    "slider-adductor-slide": {
+      "name": "Rozsuwanie nogi na dysku poślizgowym (przywodziciele)",
+      "description": "Kontrolowane ćwiczenie na dyskach poślizgowych oceniające oraz wzmacniające ekscentryczną siłę mięśni przywodzicieli uda."
+    },
+    "slider-leg-curl": {
+      "name": "Uginanie nóg na dyskach poślizgowych",
+      "description": "Wymagające ćwiczenie w leżeniu na plecach z dyskami poślizgowymi mocno angażujące dwugłowe uda i pośladki."
+    },
+    "smith-machine-bench-press": {
+      "name": "Wyciskanie na ławce płaskiej na suwnicy Smitha",
+      "description": "Prowadzone wyciskanie sztangi na suwnicy Smitha stabilnie rozwijające mięśnie klatki piersiowej, tricepsy i barki."
+    },
+    "smith-machine-bent-over-row": {
+      "name": "Wiosłowanie w opadzie na suwnicy Smitha",
+      "description": "Prowadzone wiosłowanie w opadzie tułowia na suwnicy Smitha budujące siłę mięśni pleców, czworobocznych i bicepsów."
+    },
+    "smith-machine-bulgarian-split-squat": {
+      "name": "Przysiad bułgarski na suwnicy Smitha",
+      "description": "Stabilny przysiad bułgarski z tylną stopą na ławce na suwnicy Smitha mocno rozwijający uda i pośladki."
+    },
+    "smith-machine-calf-raise": {
+      "name": "Wspięcia na palce na suwnicy Smitha",
+      "description": "Ciężkie wspięcia stojąc na podwyższeniu na suwnicy Smitha skutecznie rozbudowujące mięśnie łydek."
+    },
+    "smith-machine-close-grip-bench-press": {
+      "name": "Wyciskanie wąskim chwytem na suwnicy Smitha",
+      "description": "Prowadzone wyciskanie w wąskim chwycie na ławce mocno koncentrujące obciążenie na mięśniach tricepsów."
+    },
+    "smith-machine-decline-bench-press": {
+      "name": "Wyciskanie na ławce skośnej ujemnej na suwnicy Smitha",
+      "description": "Stabilne wyciskanie na ławce ujemnej na suwnicy Smitha rozwijające dolne włókna klatki piersiowej i tricepsy."
+    },
+    "smith-machine-front-squat": {
+      "name": "Przysiad przedni na suwnicy Smitha",
+      "description": "Prowadzony przysiad przedni na suwnicy Smitha silnie izolujący pracę mięśni czworogłowych uda oraz pośladków."
+    },
+    "smith-machine-incline-bench-press": {
+      "name": "Wyciskanie na ławce skośnej dodatniej na suwnicy Smitha",
+      "description": "Prowadzone wyciskanie w skosie dodatnim na suwnicy Smitha rozwijające górną część klatki piersiowej, barki i tricepsy."
+    },
+    "smith-machine-overhead-press": {
+      "name": "Wyciskanie nad głowę na suwnicy Smitha",
+      "description": "Prowadzone pionowe wyciskanie na suwnicy Smitha skutecznie wzmacniające mięśnie naramienne oraz tricepsy."
+    },
+    "smith-machine-seated-overhead-press": {
+      "name": "Wyciskanie nad głowę w siadzie na suwnicy Smitha",
+      "description": "Stabilne wyciskanie pionowe siedząc na ławce na suwnicy Smitha budujące siłę mięśni naramiennych i tricepsów."
+    },
+    "smith-machine-single-arm-shoulder-press-seated-side-on": {
+      "name": "Jednorącz wyciskanie na barki siedząc bokiem na suwnicy Smitha",
+      "description": "Jednostronne wyciskanie na suwnicy Smitha z ustawieniem bokiem precyzyjnie wzmacniające mięsień naramienny i triceps."
+    },
+    "smith-machine-squat": {
+      "name": "Przysiad na suwnicy Smitha",
+      "description": "Prowadzony przysiad na suwnicy Smitha pozwalający bezpiecznie skupić pracę na czworogłowych uda i pośladkach."
+    },
+    "smith-machine-standing-shrugs": {
+      "name": "Szrugsy stojąc na suwnicy Smitha",
+      "description": "Izolowane unoszenie barków w prowadzonym torze na suwnicy Smitha budujące masę mięśni czworobocznych."
+    },
+    "smith-machine-sumo-romanian-deadlift": {
+      "name": "Rumuński martwy ciąg sumo na suwnicy Smitha",
+      "description": "Wariant zawiasu biodrowego w szerokim rozstawie na suwnicy Smitha mocno angażujący pośladki i dwugłowe uda."
+    },
+    "snap-down-landing": {
+      "name": "Dynamiczne lądowanie do półprzysiadu (snap-down)",
+      "description": "Podstawowe ćwiczenie pliometryczne bez sprzętu uczące amortyzacji siły uderzenia oraz kontroli nóg i bioder."
+    },
+    "snatch-grip-deadlift": {
+      "name": "Martwy ciąg chwytem rwaniowym",
+      "description": "Zaawansowany martwy ciąg ze sztangą w szerokim chwycie mocniej angażujący dwugłowe uda, pośladki i górne plecy."
+    },
+    "snatch-grip-high-pull": {
+      "name": "Wysokie podciąganie sztangi chwytem rwaniowym",
+      "description": "Eksplozywne ćwiczenie ciężarowe ze sztangą rozwijające moc bioder, mięśnie czworoboczne oraz tylne i boczne barki."
+    },
+    "snatch-pull": {
+      "name": "Ciąg rwaniowy ze sztangą",
+      "description": "Dynamiczne ćwiczenie pomocnicze ze sztangą budujące siłę wyprostu nóg, pośladków oraz mięśni czworobocznych."
+    },
+    "spider-curl": {
+      "name": "Uginanie ramion z hantlami na ławce skośnej przodem (spider curl)",
+      "description": "Izolowane uginanie hantli w leżeniu przodem na ławce skośnej maksymalnie napinające mięśnie dwugłowe ramion."
+    },
+    "spiderman-stretch": {
+      "name": "Rozciąganie Spidermana",
+      "description": "Kompleksowe ćwiczenie mobilnościowo-rozciągające w wykroku otwierające biodra, zginacze oraz mięśnie dwugłowe uda."
+    },
+    "split-jerk": {
+      "name": "Wyrzut sztangi na nożyce",
+      "description": "Klasyczny bój ciężarowy ze sztangą rozwijający moc nóg, stabilność barków oraz dynamiczną koordynację całego ciała."
+    },
+    "split-squat-isometric-hold": {
+      "name": "Izometryczny przysiad wykroczny (utrzymanie)",
+      "description": "Statyczne utrzymanie dolnej pozycji wykroku budujące wytrzymałość mięśni czworogłowych uda, pośladków i stabilność kolan."
+    },
+    "squat-thrusts": {
+      "name": "Wyrzuty nóg w podporze (squat thrust)",
+      "description": "Dynamiczne ćwiczenie kondycyjne bez sprzętu bez fazy wyskoku angażujące mięśnie czworogłowe, pośladki, core i barki."
+    },
+    "squat-to-calf-raise": {
+      "name": "Przysiad z przejściem do wspięcia na palce",
+      "description": "Płynne połączenie przysiadu ze wspięciem na palce bez sprzętu wzmacniające czworogłowe uda, łydki oraz pośladki."
+    },
+    "stability-ball-feet-elevated-push-up": {
+      "name": "Pompki ze stopami na piłce gimnastycznej",
+      "description": "Niestabilny wariant pompek z piłką gimnastyczną silnie aktywujący klatkę piersiową, barki, tricepsy oraz mięśnie core."
+    },
+    "stability-ball-leg-curl": {
+      "name": "Uginanie nóg na piłce gimnastycznej",
+      "description": "Ćwiczenie w leżeniu na plecach z piłką gimnastyczną rozwijające mięśnie dwugłowe uda, pośladki oraz stabilizację core."
+    },
+    "stair-climber": {
+      "name": "Schody treningowe",
+      "description": "Intensywny trening kardio na maszynie schodowej mocno angażujący pośladki, czworogłowe uda, dwugłowe oraz łydki."
+    },
+    "standing-alternating-dumbbell-overhead-press": {
+      "name": "Naprzemienne wyciskanie hantli nad głowę stojąc",
+      "description": "Naprzemienne pionowe wyciskanie hantli w pozycji stojącej wzmacniające mięśnie naramienne, tricepsy oraz stabilizację tułowia."
+    },
+    "standing-cable-chop": {
+      "name": "Skręt tułowia na wyciągu stojąc (chop)",
+      "description": "Ćwiczenie rotacyjne stojąc na wyciągu linowym budujące siłę skośnych mięśni brzucha oraz stabilizację bioder."
+    },
+    "standing-cable-hip-abduction": {
+      "name": "Odwodzenie biodra stojąc na wyciągu",
+      "description": "Izolowane odwodzenie nogi w pozycji stojącej z linką wyciągu wzmacniające pośladki średnie i stabilność miednicy."
+    },
+    "standing-calf-raise-machine": {
+      "name": "Wspięcia na palce stojąc na maszynie",
+      "description": "Klasyczne izolowane ćwiczenie na maszynie stojąc skutecznie rozwijające mięśnie brzuchate i płaszczkowate łydek."
+    },
+    "standing-calf-raise-machine-shrug": {
+      "name": "Szrugsy na maszynie do wspięć na palce stojąc",
+      "description": "Izolowane unoszenie barków pod poduszkami maszyny do łydek silnie rozwijające górne włókna mięśni czworobocznych."
+    },
+    "standing-dumbbell-overhead-press": {
+      "name": "Wyciskanie hantli nad głowę stojąc",
+      "description": "Podstawowe pionowe wyciskanie hantli stojąc wzmacniające mięśnie naramienne, tricepsy oraz mięśnie głębokie tułowia."
+    },
+    "standing-neutral-grip-dumbbell-overhead-press": {
+      "name": "Wyciskanie hantli nad głowę stojąc chwytem neutralnym",
+      "description": "Ergonomiczne wyciskanie hantli dłońmi do wewnątrz chroniące stawy barkowe i wzmacniające barki oraz tricepsy."
+    },
+    "standing-wall-shoulder-opening-stretch": {
+      "name": "Rozciąganie barków i klatki piersiowej przy ścianie",
+      "description": "Statyczne ćwiczenie rozciągające stojąc przy ścianie otwierające klatkę piersiową i zwiększające mobilność stawów barkowych."
+    },
+    "steady-state-ride": {
+      "name": "Spokojna jazda tlenowa na rowerze",
+      "description": "Ciągły trening kardio na rowerze w stałym tempie poprawiający wydolność tlenową i wytrzymałość mięśni nóg."
+    },
+    "step-down-to-balance": {
+      "name": "Zejście ze skrzyni do równowagi na jednej nodze",
+      "description": "Kontrolowane zejście ze skrzyni bez obciążenia rozwijające siłę ekscentryczną czworogłowych uda, pośladków i równowagę."
+    },
+    "step-up": {
+      "name": "Wejście na skrzynię",
+      "description": "Podstawowe ćwiczenie jednonóż z masą własnego ciała na skrzynię wzmacniające czworogłowe uda, pośladki oraz łydki."
+    },
+    "straight-arm-lat-pulldown": {
+      "name": "Ściąganie drążka wyciągu górnego na prostych rękach",
+      "description": "Izolowane ćwiczenie na wyciągu linowym mocno angażujące mięśnie najszersze grzbietu bez udziału bicepsów."
+    },
+    "straight-arm-rope-pulldown-light": {
+      "name": "Lekkie ściąganie sznura wyciągu na prostych rękach",
+      "description": "Aktywacyjne ćwiczenie na wyciągu ze sznurem poprawiające czucie mięśni najszerszych grzbietu oraz stabilizację łopatek."
+    },
+    "straight-bar-bench-mid-row": {
+      "name": "Wiosłowanie prostą sztangą leżąc na ławce",
+      "description": "Stabilne wiosłowanie ze sztangą w oparciu o ławkę rozwijające środkowe plecy, czworoboczne, tylne barki i bicepsy."
+    },
+    "sumo-deadlift": {
+      "name": "Martwy ciąg sumo ze sztangą",
+      "description": "Martwy ciąg w szerokim rozstawie stóp ze sztangą silnie angażujący pośladki, czworogłowe uda, przywodziciele i plecy."
+    },
+    "supermans": {
+      "name": "Unoszenie rąk i nóg leżąc przodem (superman)",
+      "description": "Podstawowe ćwiczenie bez sprzętu w leżeniu na brzuchu wzmacniające prostowniki grzbietu, dolne plecy oraz pośladki."
+    },
+    "supine-overhead-shoulder-flexion-test": {
+      "name": "Test zgięcia barków nad głowę w leżeniu na plecach",
+      "description": "Ćwiczenie mobilnościowo-diagnostyczne bez sprzętu oceniające zakres zgięcia stawów barkowych i elastyczność najszerszych grzbietu."
+    },
+    "suspension-assisted-hip-hinge": {
+      "name": "Zawias biodrowy ze wsparciem taśm podwieszanych",
+      "description": "Ćwiczenie wzorca zawiasu biodrowego z pomocą taśm podwieszanych ułatwiające naukę ruchu oraz aktywację pośladków i dwugłowych."
+    },
+    "suspension-assisted-jump-squat": {
+      "name": "Przysiad z wyskokiem ze wsparciem taśm podwieszanych",
+      "description": "Ćwiczenie pliometryczne z asekuracją taśm podwieszanych rozwijające moc eksplozywną nóg i kontrolę lądowania."
+    },
+    "suspension-assisted-lateral-lunge": {
+      "name": "Wykrok boczny ze wsparciem taśm podwieszanych",
+      "description": "Wykrok w bok ze wsparciem taśm podwieszanych wzmacniający czworogłowe uda, pośladki, przywodziciele oraz mobilność bioder."
+    },
+    "suspension-assisted-reverse-lunge": {
+      "name": "Zakrok ze wsparciem taśm podwieszanych",
+      "description": "Kontrolowany wykrok w tył ze wsparciem taśm podwieszanych wzmacniający mięśnie czworogłowe uda, pośladki i łydki."
+    },
+    "suspension-assisted-single-leg-hinge": {
+      "name": "Jednonóż zawias biodrowy ze wsparciem taśm podwieszanych",
+      "description": "Jednostronne ćwiczenie równoważne z taśmami podwieszanymi wzmacniające pośladki, dwugłowe uda oraz dolne plecy."
+    },
+    "suspension-assisted-single-leg-squat": {
+      "name": "Przysiad jednonóż ze wsparciem taśm podwieszanych",
+      "description": "Progresywny przysiad na jednej nodze ze wspomaganiem taśm podwieszanych budujący siłę czworogłowych uda i pośladków."
+    },
+    "suspension-atomic-push-up": {
+      "name": "Pompki z podciąganiem kolan na taśmach podwieszanych",
+      "description": "Zaawansowane połączenie pompki i przyciągania kolan w taśmach podwieszanych mocno angażujące klatkę piersiową i core."
+    },
+    "suspension-biceps-curl": {
+      "name": "Uginanie ramion na biceps na taśmach podwieszanych",
+      "description": "Ćwiczenie przyciągające z wykorzystaniem taśm podwieszanych rozwijające mięśnie dwugłowe ramion, przedramiona oraz stabilizację core."
+    },
+    "suspension-body-saw": {
+      "name": "Piła w desce na taśmach podwieszanych",
+      "description": "Dynamiczne ćwiczenie w desce ze stopami w taśmach podwieszanych intensywnie wzmacniające mięśnie core i stabilizację barków."
+    },
+    "suspension-burpee": {
+      "name": "Burpee na taśmach podwieszanych",
+      "description": "Zaawansowane ćwiczenie kondycyjno-pliometryczne z jedną stopą w taśmach podwieszanych angażujące nogi, klatkę piersiową i core."
+    },
+    "suspension-chest-fly": {
+      "name": "Rozpiętki na klatkę piersiową na taśmach podwieszanych",
+      "description": "Wymagające rozpiętki w pochyleniu na taśmach podwieszanych silnie rozwijające mięśnie klatki piersiowej, barki i core."
+    },
+    "suspension-chest-press": {
+      "name": "Wyciskanie na klatkę piersiową na taśmach podwieszanych",
+      "description": "Wyciskanie w pochyleniu na niestabilnych taśmach podwieszanych wzmacniające klatkę piersiową, tricepsy, barki oraz core."
+    },
+    "suspension-chest-stretch": {
+      "name": "Rozciąganie klatki piersiowej na taśmach podwieszanych",
+      "description": "Statyczne ćwiczenie rozciągające z taśmami podwieszanymi otwierające mięśnie piersiowe oraz przednie aktony stawów barkowych."
+    },
+    "suspension-clock-press": {
+      "name": "Wyciskanie zegarowe na taśmach podwieszanych",
+      "description": "Asymetryczne wyciskanie z jednym ramieniem wyprostowanym na taśmach podwieszanych rozwijające klatkę piersiową, barki i core."
+    },
+    "suspension-crossing-balance-lunge": {
+      "name": "Zakrok krzyżowy w równowadze na taśmach podwieszanych",
+      "description": "Jednonóż zakrok z przytrzymaniem taśm podwieszanych rozwijający siłę pośladków, czworogłowych uda oraz kontrolę równowagi."
+    },
+    "suspension-face-pull": {
+      "name": "Przyciąganie taśm podwieszanych do twarzy",
+      "description": "Ćwiczenie przyciągające na taśmach podwieszanych wzmacniające tylne aktony barków, mięśnie czworoboczne oraz górne plecy."
+    },
+    "suspension-feet-elevated-push-up": {
+      "name": "Pompki ze stopami w taśmach podwieszanych",
+      "description": "Zaawansowane pompki z nogami uniesionymi w taśmach podwieszanych silnie angażujące klatkę piersiową, tricepsy i core."
+    },
+    "suspension-half-kneeling-hip-flexor-stretch": {
+      "name": "Rozciąganie zginaczy biodra w klęku z taśmami podwieszanymi",
+      "description": "Ćwiczenie rozciągające w klęku jednonóż z podparciem taśm podwieszanych zwiększające elastyczność zginaczy biodra i ud."
+    },
+    "suspension-hamstring-curl": {
+      "name": "Uginanie nóg leżąc na taśmach podwieszanych",
+      "description": "Wymagające uginanie kolan z piętami w taśmach podwieszanych mocno rozwijające mięśnie dwugłowe uda, pośladki i core."
+    },
+    "suspension-hamstring-stretch": {
+      "name": "Rozciąganie dwugłowych uda z taśmami podwieszanymi",
+      "description": "Kontrolowane rozciąganie tylnej taśmy nóg ze wsparciem taśm podwieszanych wydłużające dwugłowe uda oraz łydki."
+    },
+    "suspension-high-plank": {
+      "name": "Deska wysoka ze stopami w taśmach podwieszanych",
+      "description": "Niestabilna deska na dłoniach z nogami w taśmach podwieszanych wzmacniająca mięśnie głębokie core i obręcz barkową."
+    },
+    "suspension-hip-press": {
+      "name": "Wypychanie bioder ze stopami w taśmach podwieszanych",
+      "description": "Niestabilne unoszenie bioder w leżeniu z taśmami podwieszanymi aktywujące pośladki, dwugłowe uda oraz dolne plecy."
+    },
+    "suspension-i-raise": {
+      "name": "Wznosy ramion w kształt litery I na taśmach podwieszanych",
+      "description": "Ćwiczenie z taśmami podwieszanymi unoszące ramiona nad głowę, wzmacniające mięśnie naramienne, czworoboczne i core."
+    },
+    "suspension-inverted-biceps-curl": {
+      "name": "Odwrócone uginanie na biceps na taśmach podwieszanych",
+      "description": "Wariant uginania w głębszym odchyleniu na taśmach podwieszanych intensywnie obciążający bicepsy i mięśnie przedramion."
+    },
+    "suspension-inverted-row": {
+      "name": "Podciąganie australijskie na taśmach podwieszanych",
+      "description": "Poziome przyciąganie ciała pod taśmami podwieszanymi rozwijające mięśnie pleców, czworoboczne, bicepsy oraz core."
+    },
+    "suspension-inverted-shoulder-press": {
+      "name": "Odwrócone wyciskanie na barki na taśmach podwieszanych",
+      "description": "Zaawansowane wyciskanie w pozycji pike ze stopami w taśmach podwieszanych mocno rozwijające barki i tricepsy."
+    },
+    "suspension-knee-tuck": {
+      "name": "Przyciąganie kolan do klatki w taśmach podwieszanych",
+      "description": "Dynamiczne ćwiczenie w podporze ze stopami w taśmach podwieszanych intensywnie wzmacniające mięśnie brzucha i barki."
+    },
+    "suspension-kneeling-rollout": {
+      "name": "Wyprost tułowia w klęku na taśmach podwieszanych",
+      "description": "Zaawansowane ćwiczenie antywyprostne na taśmach podwieszanych silnie wzmacniające mięśnie core, brzuch i najszersze grzbietu."
+    },
+    "suspension-kneeling-triceps-extension": {
+      "name": "Prostowanie ramion na triceps w klęku na taśmach podwieszanych",
+      "description": "Izolowany wariant prostowania ramion w klęku z taśmami podwieszanymi wzmacniający tricepsy oraz stabilizację tułowia."
+    },
+    "suspension-lunge": {
+      "name": "Wykrok ze stopą w taśmach podwieszanych",
+      "description": "Zaawansowany przysiad wykroczny z tylną stopą zawieszoną w taśmach podwieszanych wzmacniający czworogłowe uda i pośladki."
+    },
+    "suspension-mountain-climber": {
+      "name": "Bieg górski w podporze na taśmach podwieszanych",
+      "description": "Niestabilny wariant biegu górskiego ze stopami w taśmach podwieszanych mocno angażujący mięśnie core, barki i uda."
+    },
+    "suspension-pike": {
+      "name": "Unoszenie bioder do pozycji pike na taśmach podwieszanych",
+      "description": "Zaawansowane ćwiczenie gimnastyczne w podporze z taśmami podwieszanymi budujące dużą siłę brzucha, core i barków."
+    },
+    "suspension-power-pull": {
+      "name": "Rotacyjne przyciąganie jednorącz na taśmach podwieszanych",
+      "description": "Dynamiczne przyciąganie z rotacją tułowia na taśmach podwieszanych rozwijające mięśnie pleców, czworoboczne i core."
+    },
+    "suspension-resisted-rotation": {
+      "name": "Rotacja tułowia z oporem na taśmach podwieszanych",
+      "description": "Ćwiczenie rotacyjne na taśmach podwieszanych budujące siłę mięśni skośnych brzucha oraz stabilizację górnej części pleców."
+    },
+    "suspension-reverse-biceps-curl": {
+      "name": "Uginanie ramion nachwytem na taśmach podwieszanych",
+      "description": "Ćwiczenie przyciągające nachwytem na taśmach podwieszanych wzmacniające mięśnie przedramion, ramienno-promieniowe oraz bicepsy."
+    },
+    "suspension-row": {
+      "name": "Wiosłowanie na taśmach podwieszanych",
+      "description": "Podstawowe poziome przyciąganie na taśmach podwieszanych wzmacniające mięśnie pleców, bicepsy, tylne barki oraz core."
+    },
+    "suspension-shoulder-scarecrow": {
+      "name": "Rotacja zewnętrzna barków na taśmach podwieszanych",
+      "description": "Ćwiczenie posturalne na taśmach podwieszanych rozwijające tylne barki, stożek rotatorów oraz mięśnie czworoboczne."
+    },
+    "suspension-side-plank": {
+      "name": "Deska boczna ze stopami w taśmach podwieszanych",
+      "description": "Niestabilny wariant deski bocznej z taśmami podwieszanymi mocno wzmacniający skośne mięśnie brzucha, core i pośladki."
+    },
+    "suspension-single-arm-biceps-curl": {
+      "name": "Jednorącz uginanie na biceps na taśmach podwieszanych",
+      "description": "Jednostronne ćwiczenie na taśmach podwieszanych koncentrujące obciążenie na mięśniu dwugłowym ramienia i stabilizacji core."
+    },
+    "suspension-single-arm-chest-press": {
+      "name": "Jednorącz wyciskanie na klatkę na taśmach podwieszanych",
+      "description": "Zaawansowane jednostronne wyciskanie na taśmach podwieszanych intensywnie rozwijające klatkę piersiową, tricepsy i antyrotację core."
+    },
+    "suspension-single-arm-row": {
+      "name": "Jednorącz wiosłowanie na taśmach podwieszanych",
+      "description": "Jednostronne przyciąganie na taśmach podwieszanych wzmacniające mięśnie pleców, bicepsy, czworoboczne oraz stabilizację antyrotacyjną."
+    },
+    "suspension-single-leg-chest-press": {
+      "name": "Jednonóż wyciskanie na klatkę na taśmach podwieszanych",
+      "description": "Wyciskanie w pochyleniu w staniu na jednej nodze z taśmami podwieszanymi angażujące klatkę, barki i core."
+    },
+    "suspension-split-fly": {
+      "name": "Naprzemienne rozpiętki na plecy na taśmach podwieszanych",
+      "description": "Asymetryczne otwieranie ramion na taśmach podwieszanych rozwijające tylne aktony barków, mięśnie pleców oraz czworoboczne."
+    },
+    "suspension-sprinter-start": {
+      "name": "Start sprinterski na taśmach podwieszanych",
+      "description": "Dynamiczne ćwiczenie wykroczne w pochyleniu na taśmach podwieszanych rozwijające siłę napędową pośladków, ud i łydek."
+    },
+    "suspension-squat": {
+      "name": "Przysiad na taśmach podwieszanych",
+      "description": "Przyjazny technicznie przysiad ze wsparciem taśm podwieszanych wzmacniający czworogłowe uda, pośladki oraz dwugłowe uda."
+    },
+    "suspension-squat-row": {
+      "name": "Przysiad z wiosłowaniem na taśmach podwieszanych",
+      "description": "Złożone ćwiczenie całego ciała z taśmami podwieszanymi łączące przysiad z przyciąganiem na plecy i bicepsy."
+    },
+    "suspension-standing-triceps-extension": {
+      "name": "Prostowanie ramion na triceps stojąc na taśmach podwieszanych",
+      "description": "Izolowane ćwiczenie w pochyleniu na taśmach podwieszanych silnie rozwijające mięśnie trójgłowe ramion oraz stabilizację core."
+    },
+    "suspension-t-fly": {
+      "name": "Odwrotne rozpiętki w kształt litery T na taśmach podwieszanych",
+      "description": "Ćwiczenie przyciągające z otwarciem ramion w bok na taśmach podwieszanych wzmacniające tylne barki i czworoboczne."
+    },
+    "suspension-w-fly": {
+      "name": "Odwrotne rozpiętki w kształt litery W na taśmach podwieszanych",
+      "description": "Ćwiczenie posturalne na taśmach podwieszanych wzmacniające tylne aktony barków, mięśnie czworoboczne oraz rotatory zewnętrzne."
+    },
+    "suspension-y-raise": {
+      "name": "Wznosy ramion w kształt litery Y na taśmach podwieszanych",
+      "description": "Ćwiczenie posturalne z taśmami podwieszanymi aktywujące mięśnie naramienne, dolne czworoboczne oraz stabilizację core."
+    },
+    "swim-kick-drill": {
+      "name": "Ćwiczenie pracy nóg w pływaniu",
+      "description": "Specjalistyczny trening pływacki w wodzie koncentrujący pracę na mięśniach czworogłowych, pośladkach, dwugłowych i core."
+    },
+    "swim-pull-drill": {
+      "name": "Ćwiczenie pracy ramion w pływaniu",
+      "description": "Trening pływacki skupiony na fazie pociągnięcia ramion rozwijający mięśnie pleców, klatki piersiowej, barków i tricepsów."
+    },
+    "swim-sprint-intervals": {
+      "name": "Pływackie interwały sprinterskie",
+      "description": "Zaawansowany trening pływacki o maksymalnej intensywności budujący wydolność beztlenową oraz moc mięśni całego ciała."
+    },
+    "tate-press": {
+      "name": "Wyciskanie Tate z hantlami",
+      "description": "Izolowane ćwiczenie z hantlami na ławce z łokciami skierowanymi na zewnątrz mocno rozwijające boczną głowę tricepsa."
+    },
+    "tempo-run": {
+      "name": "Bieg tempowy na bieżni",
+      "description": "Trening biegowy w równym, wymagającym tempie podnoszący próg mleczanowy oraz wytrzymałość mięśni ud i łydek."
+    },
+    "thomas-test-hip-extension": {
+      "name": "Test Thomasa (ocena wyprostu biodra)",
+      "description": "Ćwiczenie diagnostyczno-mobilnościowe na ławce oceniające elastyczność zginaczy stawu biodrowego oraz mięśni czworogłowych uda."
+    },
+    "thoracic-extension-over-foam-roller": {
+      "name": "Wyprost odcinka piersiowego na wałku do rolowania",
+      "description": "Ćwiczenie mobilnościowe na wałku do rolowania zwiększające wyprost kręgosłupa piersiowego i redukujące sztywność pleców."
+    },
+    "tibialis-raise": {
+      "name": "Unoszenie palców stóp przy ścianie",
+      "description": "Izolowane ćwiczenie z masą własnego ciała przy ścianie wzmacniające mięsień piszczelowy przedni i chroniące golenie."
+    },
+    "timed-side-hop-test": {
+      "name": "Test przeskoków bocznych na czas",
+      "description": "Dynamiczne ćwiczenie pliometryczne nad ręcznikiem oceniające zwinność, moc boczną łydek oraz stabilność stawu skokowego."
+    },
+    "toes-to-bar": {
+      "name": "Przyciąganie stóp do drążka w zwisie",
+      "description": "Zaawansowane ćwiczenie na drążku do podciągania mocno wzmacniające mięśnie brzucha, najszersze grzbietu oraz chwyt."
+    },
+    "towel-doorframe-row": {
+      "name": "Wiosłowanie z ręcznikiem przy framudze",
+      "description": "Domowe ćwiczenie przyciągające z użyciem ręcznika wzmacniające mięśnie pleców, bicepsy, czworoboczne i przedramiona."
+    },
+    "towel-hang": {
+      "name": "Zwis na ręczniku na drążku",
+      "description": "Wymagający zwis z chwytem ręcznika przewieszonego przez drążek intensywnie rozwijający siłę palców oraz mięśni przedramion."
+    },
+    "towel-isometric-curls": {
+      "name": "Izometryczne uginanie ramion z ręcznikiem",
+      "description": "Domowe ćwiczenie izometryczne z ręcznikiem budujące napięcie i wytrzymałość mięśni dwugłowych ramion oraz przedramion."
+    },
+    "towel-slide-leg-curl": {
+      "name": "Uginanie nóg w ślizgu na ręczniku",
+      "description": "Domowe ćwiczenie izolowane w leżeniu na plecach z ręcznikiem wzmacniające mięśnie dwugłowe uda oraz pośladki."
+    },
+    "trail-run": {
+      "name": "Bieganie",
+      "description": "Naturalny trening biegowy bez sprzętu poprawiający wydolność sercowo-naczyniową oraz wzmacniający czworogłowe uda, pośladki i łydki."
+    },
+    "trap-bar-carry": {
+      "name": "Spacer farmera ze sztangą trap bar",
+      "description": "Ciężkie noszenie sztangi trap bar w marszu budujące siłę przedramion, mięśni czworobocznych, core i nóg."
+    },
+    "trap-bar-deadlift": {
+      "name": "Martwy ciąg ze sztangą trap bar",
+      "description": "Ergonomiczny martwy ciąg w ramie trap bar odciążający kręgosłup i rozwijający dwugłowe, pośladki oraz czworogłowe uda."
+    },
+    "trap-bar-shrug": {
+      "name": "Szrugsy ze sztangą trap bar",
+      "description": "Izolowane unoszenie barków w neutralnym chwycie sztangi trap bar skutecznie budujące górną część mięśni czworobocznych."
+    },
+    "treadmill-run": {
+      "name": "Bieg na bieżni",
+      "description": "Trening kardio na bieżni mechanicznej rozwijający wydolność tlenową oraz wytrzymałość mięśni ud, pośladków i łydek."
+    },
+    "tuck-jump": {
+      "name": "Wyskok z przyciągnięciem kolan do klatki",
+      "description": "Wysokointensywne ćwiczenie pliometryczne bez sprzętu rozwijające moc eksplozywną czworogłowych uda, pośladków, dwugłowych i łydek."
+    },
+    "turkish-get-up": {
+      "name": "Tureckie wstawanie",
+      "description": "Kompleksowe ćwiczenie z kettlebell łączące mobilność i stabilizację, wzmacniające mięśnie core, barki, pośladki i nogi."
+    },
+    "two-arm-kettlebell-military-press": {
+      "name": "Oburącz wyciskanie żołnierskie kettlebell",
+      "description": "Obustronne pionowe wyciskanie dwóch kettlebell rozwijające siłę mięśni naramiennych, tricepsów oraz przedramion."
+    },
+    "underhand-barbell-row": {
+      "name": "Wiosłowanie sztangą podchwytem",
+      "description": "Wiosłowanie sztangą podchwytem w opadzie tułowia mocniej aktywujące dolne włókna najszerszych grzbietu i bicepsy."
+    },
+    "v-up": {
+      "name": "Scyzoryki (V-up)",
+      "description": "Dynamiczne ćwiczenie bez sprzętu łączące jednoczesne unoszenie tułowia i nóg, mocno wzmacniające mięśnie brzucha."
+    },
+    "versaclimber": {
+      "name": "Trening na maszynie VersaClimber",
+      "description": "Wysokointensywne kardio w pionowym ruchu wspinaczkowym angażujące jednocześnie nogi, pośladki, plecy, barki oraz core."
+    },
+    "vertical-jump": {
+      "name": "Wyskok dosiężny z miejsca",
+      "description": "Podstawowe ćwiczenie pliometryczne z masą własnego ciała rozwijające pionową moc eksplozywną nóg, pośladków i łydek."
+    },
+    "walking-knee-hugs": {
+      "name": "Przyciąganie kolan do klatki w marszu",
+      "description": "Dynamiczne ćwiczenie rozgrzewkowo-mobilnościowe w marszu rozciągające mięśnie pośladkowe, dwugłowe uda oraz otwierające biodra."
+    },
+    "walking-lunge-with-twist": {
+      "name": "Wykroki chodzone ze skrętem tułowia",
+      "description": "Dynamiczne wykroki z rotacją tułowia bez sprzętu łączące wzmacnianie nóg i pośladków z mobilnością kręgosłupa."
+    },
+    "wall-ball": {
+      "name": "Rzuty piłką lekarską o ścianę z przysiadu (wall ball)",
+      "description": "Dynamiczne ćwiczenie kondycyjno-siłowe z piłką lekarską angażujące czworogłowe uda, pośladki, barki, tricepsy oraz core."
+    },
+    "wall-sit": {
+      "name": "Krzesełko przy ścianie",
+      "description": "Izometryczne ćwiczenie z masą własnego ciała w oparciu o ścianę budujące wysoką wytrzymałość mięśni czworogłowych uda."
+    },
+    "weighted-parallel-bar-straight-leg-raise": {
+      "name": "Unoszenie prostych nóg na poręczach z obciążeniem",
+      "description": "Obciążone hantlem unoszenie nóg na poręczach do dipów intensywnie rozwijające siłę mięśni prostych brzucha."
+    },
+    "weighted-pull-ups": {
+      "name": "Podciąganie na drążku z obciążeniem",
+      "description": "Zaawansowane podciąganie na drążku z dodatkowym talerzem maksymalnie budujące siłę pleców, bicepsów i czworobocznych."
+    },
+    "wide-grip-barbell-bench-press": {
+      "name": "Wyciskanie sztangi szerokim chwytem na ławce płaskiej",
+      "description": "Wariant wyciskania sztangi w szerokim chwycie mocniej rozciągający i angażujący mięśnie piersiowe większe."
+    },
+    "wide-grip-barbell-curl": {
+      "name": "Uginanie ramion ze sztangą szerokim chwytem",
+      "description": "Izolowany wariant uginania sztangi w szerokim chwycie mocniej akcentujący krótką głowę mięśnia dwugłowego ramienia."
+    },
+    "wide-grip-lat-pulldown": {
+      "name": "Ściąganie wyciągu górnego szerokim chwytem",
+      "description": "Pionowe przyciąganie szerokiego drążka na wyciągu skutecznie rozwijające szerokość mięśni najszerszych grzbietu i czworobocznych."
+    },
+    "wide-grip-pull-up": {
+      "name": "Podciąganie na drążku szerokim chwytem",
+      "description": "Wymagający wariant podciągania na drążku w szerokim chwycie silnie angażujący mięśnie najszersze i obłe grzbietu."
+    },
+    "wide-grip-seated-cable-row": {
+      "name": "Wiosłowanie na wyciągu dolnym w siadzie szerokim chwytem",
+      "description": "Poziome przyciąganie szerokiego drążka siedząc rozwijające górną część pleców, mięśnie czworoboczne i tylne barki."
+    },
+    "wide-incline-push-up": {
+      "name": "Pompki szerokie z rękami na podwyższeniu",
+      "description": "Łatwiejszy wariant szerokich pompek na ławce mocniej akcentujący pracę mięśni klatki piersiowej i barków."
+    },
+    "wide-push-up": {
+      "name": "Pompka szerokim rozstawem dłoni",
+      "description": "Wariant pompki w szerokim rozstawie dłoni bez sprzętu skupiający obciążenie na mięśniach piersiowych większych."
+    },
+    "wide-push-ups": {
+      "name": "Pompki szerokim rozstawem dłoni",
+      "description": "Seria pompek w szerokim rozstawie dłoni z masą własnego ciała silnie angażująca mięśnie klatki piersiowej."
+    },
+    "worlds-greatest-stretch": {
+      "name": "Najlepsze rozciąganie świata",
+      "description": "Wszechstronne ćwiczenie mobilnościowe w wykroku z rotacją otwierające biodra, dwugłowe uda, klatkę piersiową i odcinek piersiowy."
+    },
+    "wrist-roller": {
+      "name": "Zwijanie ciężaru na wałku do przedramion",
+      "description": "Izolowane ćwiczenie z wałkiem i talerzem obciążeniowym budujące wyjątkową wytrzymałość mięśni przedramion i chwytu."
+    },
+    "yates-row": {
+      "name": "Wiosłowanie sztangą Yates",
+      "description": "Wiosłowanie sztangą podchwytem w mniejszym pochyleniu tułowia mocno rozwijające grubość pleców, czworoboczne i bicepsy."
+    },
+    "z-press": {
+      "name": "Wyciskanie hantli w siadzie na podłodze (Z-press)",
+      "description": "Wymagające wyciskanie hantli nad głowę w siadzie prostym na podłodze rozwijające barki, tricepsy oraz stabilizację core."
+    },
+    "zercher-squat": {
+      "name": "Przysiad Zerchera ze sztangą",
+      "description": "Przysiad ze sztangą trzymaną w zgięciach łokci intensywnie rozwijający czworogłowe uda, pośladki, plecy oraz core."
+    },
+    "zottman-curl": {
+      "name": "Uginanie ramion Zottmana z hantlami",
+      "description": "Połączenie uginania podchwytem i opuszczania nachwytem z hantlami kompleksowo wzmacniające bicepsy oraz przedramiona."
+    }
+  }
+}

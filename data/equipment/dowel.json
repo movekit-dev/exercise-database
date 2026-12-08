@@ -39,7 +39,11 @@
       ],
       "url": "https://movekit.com/exercises/broomstick-pass-throughs",
       "poster": "https://previews.movekit.com/exercises/broomstick-pass-throughs/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/broomstick-pass-throughs/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/broomstick-pass-throughs/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     }
   ]
 }

@@ -39,7 +39,11 @@
       ],
       "url": "https://movekit.com/exercises/band-tricep-kickbacks",
       "poster": "https://previews.movekit.com/exercises/band-tricep-kickbacks/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/band-tricep-kickbacks/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/band-tricep-kickbacks/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "22",
@@ -72,7 +76,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-close-grip-bench-press",
       "poster": "https://previews.movekit.com/exercises/barbell-close-grip-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-close-grip-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-close-grip-bench-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "435",
@@ -104,7 +112,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-skullcrusher",
       "poster": "https://previews.movekit.com/exercises/barbell-skullcrusher/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-skullcrusher/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-skullcrusher/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "44",
@@ -136,7 +148,11 @@
       ],
       "url": "https://movekit.com/exercises/bench-dips",
       "poster": "https://previews.movekit.com/exercises/bench-dips/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bench-dips/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bench-dips/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "63",
@@ -165,7 +181,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-bar-pushdown",
       "poster": "https://previews.movekit.com/exercises/cable-bar-pushdown/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-bar-pushdown/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-bar-pushdown/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "445",
@@ -194,7 +214,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-overhead-straight-bar-extensions",
       "poster": "https://previews.movekit.com/exercises/cable-overhead-straight-bar-extensions/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-overhead-straight-bar-extensions/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-overhead-straight-bar-extensions/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "599",
@@ -222,7 +246,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-overhead-tricep-press",
       "poster": "https://previews.movekit.com/exercises/cable-overhead-tricep-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-overhead-tricep-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-overhead-tricep-press/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "240",
@@ -253,7 +281,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-rope-overhead-tricep-extension",
       "poster": "https://previews.movekit.com/exercises/cable-rope-overhead-tricep-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-rope-overhead-tricep-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-rope-overhead-tricep-extension/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "74",
@@ -284,7 +316,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-rope-pushdown",
       "poster": "https://previews.movekit.com/exercises/cable-rope-pushdown/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-rope-pushdown/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-rope-pushdown/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "79",
@@ -314,7 +350,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-single-arm-rope-pushdown",
       "poster": "https://previews.movekit.com/exercises/cable-single-arm-rope-pushdown/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-single-arm-rope-pushdown/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-single-arm-rope-pushdown/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "448",
@@ -344,7 +384,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-tricep-kickback",
       "poster": "https://previews.movekit.com/exercises/cable-tricep-kickback/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-tricep-kickback/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-tricep-kickback/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "452",
@@ -374,7 +418,11 @@
       ],
       "url": "https://movekit.com/exercises/cross-body-cable-tricep-extension",
       "poster": "https://previews.movekit.com/exercises/cross-body-cable-tricep-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cross-body-cable-tricep-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cross-body-cable-tricep-extension/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "87",
@@ -408,7 +456,11 @@
       ],
       "url": "https://movekit.com/exercises/diamond-push-ups",
       "poster": "https://previews.movekit.com/exercises/diamond-push-ups/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/diamond-push-ups/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/diamond-push-ups/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "456",
@@ -443,7 +495,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-close-grip-push-up",
       "poster": "https://previews.movekit.com/exercises/dumbbell-close-grip-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-close-grip-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-close-grip-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "97",
@@ -476,7 +532,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-decline-skullcrusher",
       "poster": "https://previews.movekit.com/exercises/dumbbell-decline-skullcrusher/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-decline-skullcrusher/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-decline-skullcrusher/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "123",
@@ -508,7 +568,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-seated-overhead-tricep-extension",
       "poster": "https://previews.movekit.com/exercises/dumbbell-seated-overhead-tricep-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-seated-overhead-tricep-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-seated-overhead-tricep-extension/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "133",
@@ -541,7 +605,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-skullcrusher",
       "poster": "https://previews.movekit.com/exercises/dumbbell-skullcrusher/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-skullcrusher/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-skullcrusher/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "140",
@@ -573,7 +641,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-tricep-kickback",
       "poster": "https://previews.movekit.com/exercises/dumbbell-tricep-kickback/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-tricep-kickback/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-tricep-kickback/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "478",
@@ -603,7 +675,11 @@
       ],
       "url": "https://movekit.com/exercises/ez-bar-skullcrusher",
       "poster": "https://previews.movekit.com/exercises/ez-bar-skullcrusher/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/ez-bar-skullcrusher/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/ez-bar-skullcrusher/video.mp4",
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "274",
@@ -639,7 +715,11 @@
       ],
       "url": "https://movekit.com/exercises/floor-press",
       "poster": "https://previews.movekit.com/exercises/floor-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/floor-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/floor-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "295",
@@ -673,7 +753,11 @@
       ],
       "url": "https://movekit.com/exercises/jm-press",
       "poster": "https://previews.movekit.com/exercises/jm-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/jm-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/jm-press/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "179",
@@ -704,7 +788,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-cable-v-bar-push-downs",
       "poster": "https://previews.movekit.com/exercises/machine-cable-v-bar-push-downs/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-cable-v-bar-push-downs/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-cable-v-bar-push-downs/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "316",
@@ -733,7 +821,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-tricep-extension",
       "poster": "https://previews.movekit.com/exercises/machine-tricep-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-tricep-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-tricep-extension/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "572",
@@ -772,7 +864,11 @@
       ],
       "url": "https://movekit.com/exercises/medicine-ball-throw",
       "poster": "https://previews.movekit.com/exercises/medicine-ball-throw/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/medicine-ball-throw/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/medicine-ball-throw/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "504",
@@ -813,7 +909,11 @@
       ],
       "url": "https://movekit.com/exercises/muscle-up",
       "poster": "https://previews.movekit.com/exercises/muscle-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/muscle-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/muscle-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "619",
@@ -849,7 +949,11 @@
       ],
       "url": "https://movekit.com/exercises/parallel-bar-support-hold",
       "poster": "https://previews.movekit.com/exercises/parallel-bar-support-hold/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/parallel-bar-support-hold/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/parallel-bar-support-hold/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "335",
@@ -881,7 +985,11 @@
       ],
       "url": "https://movekit.com/exercises/reverse-grip-tricep-pushdown",
       "poster": "https://previews.movekit.com/exercises/reverse-grip-tricep-pushdown/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/reverse-grip-tricep-pushdown/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-tricep-pushdown/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "349",
@@ -919,7 +1027,11 @@
       ],
       "url": "https://movekit.com/exercises/shadow-boxing",
       "poster": "https://previews.movekit.com/exercises/shadow-boxing/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/shadow-boxing/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/shadow-boxing/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "354",
@@ -950,7 +1062,11 @@
       ],
       "url": "https://movekit.com/exercises/single-arm-overhead-cable-extension",
       "poster": "https://previews.movekit.com/exercises/single-arm-overhead-cable-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-arm-overhead-cable-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-arm-overhead-cable-extension/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "355",
@@ -984,7 +1100,11 @@
       ],
       "url": "https://movekit.com/exercises/single-arm-tricep-extension",
       "poster": "https://previews.movekit.com/exercises/single-arm-tricep-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-arm-tricep-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-arm-tricep-extension/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "365",
@@ -1021,7 +1141,11 @@
       ],
       "url": "https://movekit.com/exercises/ski-erg",
       "poster": "https://previews.movekit.com/exercises/ski-erg/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/ski-erg/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/ski-erg/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "200",
@@ -1054,7 +1178,11 @@
       ],
       "url": "https://movekit.com/exercises/smith-machine-close-grip-bench-press",
       "poster": "https://previews.movekit.com/exercises/smith-machine-close-grip-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/smith-machine-close-grip-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/smith-machine-close-grip-bench-press/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "646",
@@ -1087,7 +1215,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-feet-elevated-push-up",
       "poster": "https://previews.movekit.com/exercises/suspension-feet-elevated-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-feet-elevated-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-feet-elevated-push-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "653",
@@ -1121,7 +1253,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-inverted-shoulder-press",
       "poster": "https://previews.movekit.com/exercises/suspension-inverted-shoulder-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-inverted-shoulder-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-inverted-shoulder-press/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "655",
@@ -1155,7 +1291,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-kneeling-triceps-extension",
       "poster": "https://previews.movekit.com/exercises/suspension-kneeling-triceps-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-kneeling-triceps-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-kneeling-triceps-extension/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "668",
@@ -1190,7 +1330,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-standing-triceps-extension",
       "poster": "https://previews.movekit.com/exercises/suspension-standing-triceps-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-standing-triceps-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-standing-triceps-extension/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "389",
@@ -1226,7 +1370,11 @@
       ],
       "url": "https://movekit.com/exercises/tate-press",
       "poster": "https://previews.movekit.com/exercises/tate-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/tate-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/tate-press/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     }
   ]
 }

@@ -38,7 +38,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-wrist-curl",
       "poster": "https://previews.movekit.com/exercises/barbell-wrist-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-wrist-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-wrist-curl/video.mp4",
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "597",
@@ -70,7 +74,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-bar-reverse-grip-curl",
       "poster": "https://previews.movekit.com/exercises/cable-bar-reverse-grip-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-bar-reverse-grip-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-bar-reverse-grip-curl/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "243",
@@ -99,7 +107,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-wrist-curl",
       "poster": "https://previews.movekit.com/exercises/cable-wrist-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-wrist-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-wrist-curl/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "450",
@@ -131,7 +143,11 @@
       ],
       "url": "https://movekit.com/exercises/controlled-forearm-pronation-supination",
       "poster": "https://previews.movekit.com/exercises/controlled-forearm-pronation-supination/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/controlled-forearm-pronation-supination/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/controlled-forearm-pronation-supination/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "256",
@@ -168,7 +184,11 @@
       ],
       "url": "https://movekit.com/exercises/dead-hang",
       "poster": "https://previews.movekit.com/exercises/dead-hang/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dead-hang/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dead-hang/video.mp4",
+      "met": 2.3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "568",
@@ -204,7 +224,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-farmer-carry",
       "poster": "https://previews.movekit.com/exercises/dumbbell-farmer-carry/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-farmer-carry/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-farmer-carry/video.mp4",
+      "met": 6,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "136",
@@ -237,7 +261,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "142",
@@ -270,7 +298,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-wrist-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-wrist-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-wrist-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-wrist-curl/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "143",
@@ -303,7 +335,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-wrist-extension",
       "poster": "https://previews.movekit.com/exercises/dumbbell-wrist-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-wrist-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-wrist-extension/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "146",
@@ -334,7 +370,11 @@
       ],
       "url": "https://movekit.com/exercises/ez-bar-reverse-preacher-curl",
       "poster": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/ez-bar-reverse-preacher-curl/video.mp4",
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "159",
@@ -365,7 +405,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-farmers-carry",
       "poster": "https://previews.movekit.com/exercises/kettlebell-farmers-carry/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-farmers-carry/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-farmers-carry/video.mp4",
+      "met": 6,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "497",
@@ -397,7 +441,11 @@
       ],
       "url": "https://movekit.com/exercises/loaded-wrist-extensor-eccentric",
       "poster": "https://previews.movekit.com/exercises/loaded-wrist-extensor-eccentric/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/loaded-wrist-extensor-eccentric/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/loaded-wrist-extensor-eccentric/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "498",
@@ -430,7 +478,11 @@
       ],
       "url": "https://movekit.com/exercises/loaded-wrist-flexor-eccentric",
       "poster": "https://previews.movekit.com/exercises/loaded-wrist-flexor-eccentric/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/loaded-wrist-flexor-eccentric/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/loaded-wrist-flexor-eccentric/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "330",
@@ -459,7 +511,11 @@
       ],
       "url": "https://movekit.com/exercises/plate-pinch",
       "poster": "https://previews.movekit.com/exercises/plate-pinch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/plate-pinch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/plate-pinch/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": true
     },
     {
       "id": "334",
@@ -490,7 +546,11 @@
       ],
       "url": "https://movekit.com/exercises/reverse-grip-barbell-curl",
       "poster": "https://previews.movekit.com/exercises/reverse-grip-barbell-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/reverse-grip-barbell-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-barbell-curl/video.mp4",
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "588",
@@ -522,7 +582,11 @@
       ],
       "url": "https://movekit.com/exercises/seated-wrist-extensor-stretch",
       "poster": "https://previews.movekit.com/exercises/seated-wrist-extensor-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/seated-wrist-extensor-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/seated-wrist-extensor-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "525",
@@ -554,7 +618,11 @@
       ],
       "url": "https://movekit.com/exercises/seated-wrist-flexor-stretch",
       "poster": "https://previews.movekit.com/exercises/seated-wrist-flexor-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/seated-wrist-flexor-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/seated-wrist-flexor-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "659",
@@ -587,7 +655,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-reverse-biceps-curl",
       "poster": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-reverse-biceps-curl/video.mp4",
+      "met": 3.1,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "696",
@@ -616,7 +688,11 @@
       ],
       "url": "https://movekit.com/exercises/towel-hang",
       "poster": "https://previews.movekit.com/exercises/towel-hang/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/towel-hang/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/towel-hang/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "554",
@@ -650,7 +726,11 @@
       ],
       "url": "https://movekit.com/exercises/trap-bar-carry",
       "poster": "https://previews.movekit.com/exercises/trap-bar-carry/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/trap-bar-carry/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/trap-bar-carry/video.mp4",
+      "met": 6,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "408",
@@ -680,7 +760,11 @@
       ],
       "url": "https://movekit.com/exercises/wrist-roller",
       "poster": "https://previews.movekit.com/exercises/wrist-roller/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wrist-roller/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wrist-roller/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     }
   ]
 }

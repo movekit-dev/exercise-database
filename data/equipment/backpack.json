@@ -40,7 +40,11 @@
       ],
       "url": "https://movekit.com/exercises/backpack-curls",
       "poster": "https://previews.movekit.com/exercises/backpack-curls/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/backpack-curls/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/backpack-curls/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "420",
@@ -73,7 +77,11 @@
       ],
       "url": "https://movekit.com/exercises/backpack-row",
       "poster": "https://previews.movekit.com/exercises/backpack-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/backpack-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/backpack-row/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     }
   ]
 }

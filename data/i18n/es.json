@@ -1,0 +1,2875 @@
+{
+  "locale": "es",
+  "nativeName": "Español",
+  "englishName": "Spanish",
+  "rtl": false,
+  "license": "CC BY 4.0",
+  "source": "https://movekit.com/catalog.json",
+  "coverage": {
+    "exercises": 697,
+    "muscles": 16,
+    "equipment": 29,
+    "movementPatterns": 14,
+    "difficulties": 3
+  },
+  "muscles": {
+    "Adductors": "Aductores",
+    "Back": "Espalda",
+    "Biceps": "Bíceps",
+    "Calves": "Pantorrillas",
+    "Chest": "Pecho",
+    "Core": "Abdomen y Core",
+    "Forearms": "Antebrazos",
+    "Glutes": "Glúteos",
+    "Hamstrings": "Isquiotibiales",
+    "Lower Back": "Zona Lumbar",
+    "Neck": "Cuello",
+    "Quadriceps": "Cuádriceps",
+    "Shoulders": "Hombros",
+    "Tibialis": "Tibial Anterior",
+    "Trapezius": "Trapecio",
+    "Triceps": "Tríceps"
+  },
+  "equipment": {
+    "Backpack": "Mochila",
+    "Band": "Banda Elástica",
+    "Barbell": "Barra",
+    "Battle Ropes": "Cuerdas de Batalla",
+    "Bench": "Banco",
+    "Bicycle": "Bicicleta",
+    "Bodyweight": "Peso Corporal",
+    "Box": "Cajón",
+    "Cable Machine": "Máquina de Poleas",
+    "Chair": "Silla",
+    "Dip Bars": "Barras Paralelas",
+    "Dowel": "Bastón",
+    "Dumbbell": "Mancuerna",
+    "Foam Roller": "Rodillo de Espuma",
+    "Kettlebell": "Pesa Rusa",
+    "Landmine": "Soporte Landmine",
+    "Machine": "Máquina",
+    "Medicine Ball": "Balón Medicinal",
+    "Pole": "Poste",
+    "Pull-up Bar": "Barra de Dominadas",
+    "Sled": "Trineo de Fuerza",
+    "Slider": "Deslizador",
+    "Squat Rack": "Jaula de Sentadillas",
+    "Stability Ball": "Balón Suizo",
+    "Suspension Straps": "Correas de Suspensión",
+    "Towel": "Toalla",
+    "Wall": "Pared",
+    "Weight Plate": "Disco de Peso",
+    "Wrist Roller": "Rodillo de Muñeca"
+  },
+  "movementPatterns": {
+    "Cardio": "Cardio",
+    "Carry": "Transporte de Carga",
+    "Core": "Estabilidad de Core",
+    "Hinge": "Bisagra de Cadera",
+    "Hip Abduction": "Abducción de Cadera",
+    "Isolation": "Aislamiento",
+    "Lunge": "Zancada",
+    "Mobility": "Movilidad",
+    "Plyometric": "Pliometría",
+    "Pull": "Tracción",
+    "Push": "Empuje",
+    "Rotation": "Rotación",
+    "Squat": "Sentadilla",
+    "Stretch": "Estiramiento"
+  },
+  "difficulties": {
+    "beginner": "Principiante",
+    "intermediate": "Intermedio",
+    "advanced": "Avanzado"
+  },
+  "exercises": {
+    "2-to-1-landing": {
+      "name": "Aterrizaje de Dos a Un Pie",
+      "description": "Ejercicio pliométrico con peso corporal que entrena la absorción de impacto unilateral en cuádriceps, glúteos y pantorrillas."
+    },
+    "90-90-hip-switches": {
+      "name": "Cambios de Cadera 90/90",
+      "description": "Transición de movilidad en el suelo para mejorar la rotación interna y externa de cadera, glúteos y aductores."
+    },
+    "abdominals-stretch-variation-four": {
+      "name": "Estiramiento Abdominal en Balón Suizo (Variación 4)",
+      "description": "Estiramiento de extensión abdominal sobre balón suizo enfocado en liberar la tensión de la pared anterior del core."
+    },
+    "abdominals-stretch-variation-one": {
+      "name": "Estiramiento Abdominal (Variación 1)",
+      "description": "Ejercicio de movilidad corporal para elongar la musculatura abdominal y mejorar la extensión suave del tronco."
+    },
+    "abdominals-stretch-variation-three": {
+      "name": "Estiramiento Abdominal (Variación 3)",
+      "description": "Estiramiento con peso corporal orientado a flexibilizar la pared abdominal y aliviar la rigidez anterior del tronco."
+    },
+    "abdominals-stretch-variation-two": {
+      "name": "Estiramiento Abdominal (Variación 2)",
+      "description": "Variante de movilidad abdominal con peso corporal para ampliar la extensión anterior del core y el torso."
+    },
+    "adductor-groin-stretch": {
+      "name": "Estiramiento de Aductores e Ingle",
+      "description": "Estiramiento de flexibilidad con peso corporal dirigido a relajar los aductores, la ingle y los isquiotibiales."
+    },
+    "alternating-hammer-curl": {
+      "name": "Curl Martillo Alterno con Mancuernas",
+      "description": "Flexión alterna de codos con agarre neutro y mancuernas enfocada en el bíceps braquial y los antebrazos."
+    },
+    "anti-gravity-press": {
+      "name": "Press Antigravedad con Mancuernas",
+      "description": "Empuje de hombros con mancuernas apoyado en banco inclinado que combina fuerza deltoidea y estabilidad escapular."
+    },
+    "arc-trainer": {
+      "name": "Entrenador de Arco (Arc Trainer)",
+      "description": "Trabajo cardiovascular de bajo impacto en máquina con trayectoria en arco para cuádriceps, glúteos y resistencia aeróbica."
+    },
+    "archer-push-up": {
+      "name": "Flexión Arquero",
+      "description": "Flexión unilateral avanzada con peso corporal que concentra la carga de empuje en pecho, tríceps, hombros y core."
+    },
+    "arm-circles-front-back": {
+      "name": "Círculos de Brazos (Adelante y Atrás)",
+      "description": "Ejercicio de movilidad articular con peso corporal para lubricar y activar los hombros en ambos sentidos."
+    },
+    "arnold-press": {
+      "name": "Press Arnold",
+      "description": "Empuje vertical sentado con mancuernas y rotación de brazos que trabaja las tres cabezas del hombro y tríceps."
+    },
+    "assault-bike": {
+      "name": "Bicicleta de Aire (Assault Bike)",
+      "description": "Acondicionamiento cardiovascular de cuerpo completo en máquina de resistencia por aire para piernas, hombros y core."
+    },
+    "assisted-pistol-squat": {
+      "name": "Sentadilla Pistol Asistida",
+      "description": "Sentadilla unilateral con apoyo en poste que desarrolla fuerza en cuádriceps y glúteos mientras facilita el equilibrio."
+    },
+    "b-stance-hip-thrust": {
+      "name": "Empuje de Cadera en Postura B",
+      "description": "Empuje de cadera en banco con apoyo escalonado para concentrar el trabajo de glúteos e isquiotibiales."
+    },
+    "back-extension": {
+      "name": "Extensión Lumbar en Banco",
+      "description": "Bisagra de cadera con peso corporal en banco romano dirigida a fortalecer la zona lumbar, glúteos e isquiotibiales."
+    },
+    "backpack-curls": {
+      "name": "Curl de Bíceps con Mochila",
+      "description": "Ejercicio de aislamiento casero con mochila cargada enfocado en la flexión de bíceps y antebrazos."
+    },
+    "backpack-row": {
+      "name": "Remo con Mochila",
+      "description": "Tracción horizontal con mochila cargada orientada a fortalecer los músculos de la espalda, bíceps y deltoides posterior."
+    },
+    "backstroke-swim": {
+      "name": "Natación Estilo Espalda",
+      "description": "Ejercicio cardiovascular acuático en decúbito supino que trabaja espalda, hombros, core y piernas de forma continua."
+    },
+    "band-assisted-pull-up": {
+      "name": "Dominadas Asistidas con Banda Elástica",
+      "description": "Tracción vertical en barra fija con asistencia elástica para desarrollar fuerza en espalda, bíceps y trapecio."
+    },
+    "band-curl": {
+      "name": "Curl de Bíceps con Banda Elástica",
+      "description": "Aislamiento de flexión de codo con resistencia elástica progresiva dirigido al desarrollo de los bíceps."
+    },
+    "band-external-rotation": {
+      "name": "Rotación Externa de Hombro con Banda Elástica",
+      "description": "Ejercicio de aislamiento con banda elástica enfocado en fortalecer el manguito rotador y estabilizar los hombros."
+    },
+    "band-glute-bridge": {
+      "name": "Puente de Glúteos con Banda Elástica",
+      "description": "Extensión de cadera en el suelo con resistencia elástica orientada a activar glúteos, isquiotibiales y core."
+    },
+    "band-good-morning": {
+      "name": "Buenos Días con Banda Elástica",
+      "description": "Bisagra de cadera de pie con banda elástica que fortalece la cadena posterior, glúteos e isquiotibiales."
+    },
+    "band-high-face-pull": {
+      "name": "Face Pull Alto con Banda Elástica",
+      "description": "Tracción hacia el rostro con banda elástica enfocada en deltoides posterior, trapecio y salud escapular."
+    },
+    "band-hip-abduction": {
+      "name": "Abducción de Cadera con Banda Elástica",
+      "description": "Ejercicio de abducción lateral con banda anclada a la jaula para aislar y fortalecer el glúteo medio."
+    },
+    "band-internal-rotation-endurance-test": {
+      "name": "Prueba de Resistencia de Rotación Interna del Manguito Rotador con Banda",
+      "description": "Evaluación rotacional de hombro con banda elástica para medir la resistencia de los rotadores internos y estabilizadores."
+    },
+    "band-kneeling-pulldown": {
+      "name": "Jalón de Rodillas con Banda Elástica",
+      "description": "Tracción vertical de rodillas con resistencia elástica dirigida a activar los dorsales y los bíceps."
+    },
+    "band-lateral-raise": {
+      "name": "Elevación Lateral con Banda Elástica",
+      "description": "Ejercicio de aislamiento con banda elástica enfocado en el desarrollo y la resistencia del deltoides lateral."
+    },
+    "band-leg-curl": {
+      "name": "Curl Femoral con Banda Elástica",
+      "description": "Flexión de rodilla en banco con resistencia elástica dirigida a aislar y fortalecer los isquiotibiales."
+    },
+    "band-overhead-press": {
+      "name": "Press por Encima de la Cabeza con Banda Elástica",
+      "description": "Empuje vertical de pie con banda elástica orientado a trabajar hombros, tríceps, trapecio y core."
+    },
+    "band-pull-through": {
+      "name": "Pull-Through con Banda Elástica",
+      "description": "Bisagra de cadera con banda elástica entre las piernas enfocada en glúteos, isquiotibiales y zona lumbar."
+    },
+    "band-pullover": {
+      "name": "Pullover con Banda Elástica",
+      "description": "Tracción con brazos extendidos y banda elástica dirigida a fortalecer la musculatura dorsal de la espalda."
+    },
+    "band-romanian-deadlift": {
+      "name": "Peso Muerto Rumano con Banda Elástica",
+      "description": "Bisagra de cadera con tensión elástica progresiva diseñada para trabajar glúteos, isquiotibiales y estabilidad del core."
+    },
+    "band-row": {
+      "name": "Remo con Banda Elástica",
+      "description": "Tracción horizontal con banda elástica orientada a fortalecer la espalda media, los dorsales y los bíceps."
+    },
+    "band-seated-pulldown": {
+      "name": "Jalón Sentado con Banda Elástica",
+      "description": "Tracción vertical sentado con banda elástica enfocada en trabajar espalda dorsal, bíceps y antebrazos."
+    },
+    "band-shoulder-dislocates": {
+      "name": "Pasadas de Hombro con Banda Elástica",
+      "description": "Ejercicio de movilidad articular con banda elástica para ampliar el rango de movimiento de hombros y pecho."
+    },
+    "band-shrug": {
+      "name": "Encogimientos de Hombros con Banda Elástica",
+      "description": "Aislamiento vertical de escápulas con banda elástica enfocado en fortalecer la porción superior del trapecio."
+    },
+    "band-single-arm-lateral-raise": {
+      "name": "Elevación Lateral a Un Brazo con Banda Elástica",
+      "description": "Aislamiento unilateral de hombro con banda elástica que desarrolla simetría y control en el deltoides lateral."
+    },
+    "band-squat": {
+      "name": "Sentadilla con Banda Elástica",
+      "description": "Sentadilla con resistencia elástica progresiva orientada a fortalecer cuádriceps, glúteos, isquiotibiales y core."
+    },
+    "band-straight-arm-pulldown": {
+      "name": "Jalón con Brazos Rectos y Banda Elástica",
+      "description": "Tracción vertical de espalda con brazos extendidos y banda elástica que activa dorsales, hombros y tríceps."
+    },
+    "band-tricep-kickbacks": {
+      "name": "Patada de Tríceps con Banda Elástica",
+      "description": "Ejercicio de aislamiento de extensión de codo con banda elástica enfocado en la contracción final del tríceps."
+    },
+    "band-wood-chopper": {
+      "name": "Leñador con Banda Elástica",
+      "description": "Movimiento diagonal de rotación con banda elástica diseñado para potenciar la fuerza rotacional del core y oblicuos."
+    },
+    "banded-ankle-dorsiflexion-mobilization": {
+      "name": "Movilización de Dorsiflexión de Tobillo con Banda Elástica",
+      "description": "Ejercicio de movilidad con banda y cajón destinado a mejorar el deslizamiento articular y la dorsiflexión del tobillo."
+    },
+    "banded-clamshell": {
+      "name": "Almeja con Banda Elástica",
+      "description": "Abducción de cadera recostado de lado con banda elástica para activar el glúteo medio y estabilizar la pelvis."
+    },
+    "banded-eccentric-tibialis-raise": {
+      "name": "Elevación Excéntrica de Tibial con Banda Elástica",
+      "description": "Aislamiento con énfasis excéntrico y banda elástica enfocado en fortalecer el tibial anterior y proteger el tobillo."
+    },
+    "banded-monster-walk": {
+      "name": "Caminata Lateral con Banda Elástica (Monster Walk)",
+      "description": "Desplazamiento con resistencia elástica alrededor de las piernas dirigido a activar glúteos y estabilizadores de cadera."
+    },
+    "barbell-banded-back-squat": {
+      "name": "Sentadilla Trasera con Barra y Bandas Elásticas",
+      "description": "Sentadilla con barra y resistencia acomodada mediante bandas para potenciar fuerza explosiva en cuádriceps y glúteos."
+    },
+    "barbell-behind-the-back-30-degree-shrug": {
+      "name": "Encogimientos de Hombros con Barra por Detrás a 30 Grados",
+      "description": "Aislamiento con barra detrás del cuerpo orientado a trabajar el trapecio superior desde un ángulo posterior."
+    },
+    "barbell-bench-press": {
+      "name": "Press de Banca con Barra",
+      "description": "Empuje horizontal clásico con barra sobre banco plano para desarrollar fuerza y masa en pecho, tríceps y hombros."
+    },
+    "barbell-bent-over-row": {
+      "name": "Remo Inclinado con Barra",
+      "description": "Tracción horizontal compuesta con barra libre orientada a construir grosor y fuerza en espalda y bíceps."
+    },
+    "barbell-bent-over-row-overhand": {
+      "name": "Remo Inclinado con Barra (Agarre Prono)",
+      "description": "Remo con barra y agarre prono que enfatiza la espalda alta, el trapecio, los deltoides posteriores y bíceps."
+    },
+    "barbell-box-squats": {
+      "name": "Sentadilla al Cajón con Barra",
+      "description": "Sentadilla con barra sentándose sobre un cajón para desarrollar potencia desde parado en cuádriceps, glúteos e isquiotibiales."
+    },
+    "barbell-bulgarian-split-squat": {
+      "name": "Sentadilla Búlgara con Barra",
+      "description": "Zancada unilateral exigente con barra y pie trasero elevado en banco para cuádriceps, glúteos y estabilidad."
+    },
+    "barbell-clean-and-jerk": {
+      "name": "Cargada y Envión con Barra",
+      "description": "Levantamiento olímpico completo con barra que integra potencia de piernas, cadera y empuje explosivo sobre la cabeza."
+    },
+    "barbell-clean-and-press": {
+      "name": "Cargada y Press con Barra",
+      "description": "Ejercicio compuesto de cuerpo completo con barra que combina tirón explosivo desde el suelo y empuje vertical."
+    },
+    "barbell-close-grip-bench-press": {
+      "name": "Press de Banca con Barra y Agarre Cerrado",
+      "description": "Variante de press de banca con barra y agarre estrecho centrada en potenciar la fuerza de tríceps y pecho."
+    },
+    "barbell-curl": {
+      "name": "Curl de Bíceps con Barra",
+      "description": "Ejercicio fundamental de aislamiento con barra recta enfocado en la hipertrofia y fuerza de bíceps y antebrazos."
+    },
+    "barbell-deadlift": {
+      "name": "Peso Muerto con Barra",
+      "description": "Bisagra de cadera fundamental con barra libre que desarrolla fuerza total en glúteos, isquiotibiales, zona lumbar y agarre."
+    },
+    "barbell-drag-curl": {
+      "name": "Curl Arrastre con Barra",
+      "description": "Variante de curl con barra deslizada cerca del torso para aislar la cabeza larga del bíceps."
+    },
+    "barbell-floor-press": {
+      "name": "Press de Suelo con Barra",
+      "description": "Empuje horizontal con barra desde el suelo que limita el recorrido para fortalecer el bloqueo de pecho y tríceps."
+    },
+    "barbell-forward-lunges": {
+      "name": "Zancadas con Barra",
+      "description": "Zancada hacia adelante con barra sobre la espalda orientada a fortalecer cuádriceps, glúteos, isquiotibiales y core."
+    },
+    "barbell-front-rack-step-up-knee-drive": {
+      "name": "Subida al Cajón con Barra en Rack Frontal y Elevación de Rodilla",
+      "description": "Subida unilateral al cajón con barra frontal y empuje de rodilla para potencia en cuádriceps y glúteos."
+    },
+    "barbell-front-raise": {
+      "name": "Elevación Frontal con Barra",
+      "description": "Ejercicio de aislamiento con barra libre enfocado en el deltoides anterior, la parte superior del pecho y trapecio."
+    },
+    "barbell-glute-bridge": {
+      "name": "Puente de Glúteos con Barra",
+      "description": "Extensión de cadera desde el suelo con carga en barra enfocada en la fuerza máxima de glúteos e isquiotibiales."
+    },
+    "barbell-hack-squat": {
+      "name": "Sentadilla Hack con Barra",
+      "description": "Sentadilla con barra sujeta por detrás de las piernas dirigida a enfatizar el trabajo de los cuádriceps."
+    },
+    "barbell-high-incline-bench-press": {
+      "name": "Press de Banca muy Inclinado con Barra",
+      "description": "Empuje con barra en banco de inclinación pronunciada enfocado en el haz clavicular del pecho, hombros y tríceps."
+    },
+    "barbell-hip-thrust": {
+      "name": "Empuje de Cadera con Barra",
+      "description": "Extensión de cadera con espalda apoyada en banco y barra cargada para máximo desarrollo de glúteos."
+    },
+    "barbell-incline-bench-press": {
+      "name": "Press de Banca Inclinado con Barra",
+      "description": "Empuje inclinado con barra en banco orientado a fortalecer la parte superior del pecho, deltoides anterior y tríceps."
+    },
+    "barbell-landmine-row": {
+      "name": "Remo Landmine con Barra",
+      "description": "Tracción inclinada con barra anclada en soporte landmine enfocada en espalda media, dorsales, bíceps y core."
+    },
+    "barbell-lunge": {
+      "name": "Zancada con Barra",
+      "description": "Ejercicio unilateral de piernas con barra sobre los hombros para desarrollar cuádriceps, glúteos e isquiotibiales."
+    },
+    "barbell-muscle-snatch": {
+      "name": "Arrancada de Fuerza con Barra",
+      "description": "Variante olímpica con barra sin desplazamiento de pies enfocada en potencia de extensión en hombros, glúteos y piernas."
+    },
+    "barbell-overhead-press": {
+      "name": "Press Militar con Barra",
+      "description": "Empuje vertical estricto de pie con barra libre para desarrollar fuerza en hombros y tríceps."
+    },
+    "barbell-power-snatch": {
+      "name": "Arrancada de Potencia con Barra",
+      "description": "Levantamiento explosivo con barra recibido en media sentadilla para entrenar potencia en piernas, cadera y hombros."
+    },
+    "barbell-pullover": {
+      "name": "Pullover con Barra",
+      "description": "Ejercicio de tracción en banco con barra que trabaja la extensión de hombro, dorsales y expansión torácica."
+    },
+    "barbell-rack-pull": {
+      "name": "Peso Muerto Parcial en Jaula (Rack Pull)",
+      "description": "Bisagra de cadera con barra elevada en jaula enfocada en el bloqueo superior, trapecio, espalda y glúteos."
+    },
+    "barbell-rear-delt-row": {
+      "name": "Remo para Deltoides Posterior con Barra",
+      "description": "Tracción inclinada con barra dirigida a la parte alta del torso para fortalecer deltoides posterior y trapecio."
+    },
+    "barbell-reverse-lunge": {
+      "name": "Zancada Inversa con Barra",
+      "description": "Zancada hacia atrás con barra en la espalda que trabaja cuádriceps, glúteos e isquiotibiales con menor estrés rotuliano."
+    },
+    "barbell-romanian-deadlift": {
+      "name": "Peso Muerto Rumano con Barra",
+      "description": "Bisagra de cadera con barra libre centrada en el estiramiento bajo carga y la fuerza de isquiotibiales y glúteos."
+    },
+    "barbell-shrug": {
+      "name": "Encogimientos de Hombros con Barra",
+      "description": "Ejercicio de aislamiento con barra pesada orientado al desarrollo de fuerza y volumen del trapecio superior."
+    },
+    "barbell-skullcrusher": {
+      "name": "Press Francés con Barra",
+      "description": "Extensión de codos tumbado en banco con barra libre dirigida a aislar y fortalecer las cabezas del tríceps."
+    },
+    "barbell-snatch": {
+      "name": "Arrancada con Barra",
+      "description": "Levantamiento olímpico técnico y explosivo con barra desde el suelo hasta por encima de la cabeza en un solo tiempo."
+    },
+    "barbell-spinal-jefferson-curl": {
+      "name": "Curl Jefferson con Barra",
+      "description": "Flexión vertebral controlada con barra ligera orientada a mejorar la movilidad y resistencia de espalda baja e isquiotibiales."
+    },
+    "barbell-split-squat": {
+      "name": "Sentadilla Dividida con Barra",
+      "description": "Ejercicio unilateral estacionario con barra sobre la espalda dirigido a fortalecer glúteos, cuádriceps e isquiotibiales."
+    },
+    "barbell-squat": {
+      "name": "Sentadilla con Barra",
+      "description": "Ejercicio básico compuesto con barra sobre la espalda para construir fuerza y masa en cuádriceps, glúteos e isquiotibiales."
+    },
+    "barbell-step-up-knee-drive": {
+      "name": "Subida al Cajón con Barra y Elevación de Rodilla",
+      "description": "Subida unilateral al cajón con barra trasera rematada con impulso de rodilla para cuádriceps y glúteos."
+    },
+    "barbell-stiff-leg-deadlifts": {
+      "name": "Peso Muerto con Piernas Rígidas y Barra",
+      "description": "Bisagra de cadera profunda con barra y mínima flexión de rodilla enfocada en isquiotibiales, glúteos y zona lumbar."
+    },
+    "barbell-thruster": {
+      "name": "Thruster con Barra",
+      "description": "Combinación continua de sentadilla frontal y press vertical con barra para acondicionamiento y fuerza de piernas y hombros."
+    },
+    "barbell-upright-row": {
+      "name": "Remo al Mentón con Barra",
+      "description": "Tracción vertical con barra frente al torso enfocada en fortalecer los hombros y la porción superior del trapecio."
+    },
+    "barbell-walking-lunge": {
+      "name": "Zancadas Caminando con Barra",
+      "description": "Desplazamiento dinámico en zancadas con barra cargada para desarrollar resistencia, equilibrio y fuerza en piernas y glúteos."
+    },
+    "barbell-wrist-curl": {
+      "name": "Curl de Muñeca con Barra",
+      "description": "Aislamiento en banco con barra orientado a fortalecer los músculos flexores del antebrazo y la fuerza de agarre."
+    },
+    "battle-ropes": {
+      "name": "Cuerdas de Batalla",
+      "description": "Acondicionamiento metabólico intenso con cuerdas pesadas que desafía la resistencia de hombros, core, brazos y piernas."
+    },
+    "bayesian-curl": {
+      "name": "Curl Bayesiano en Polea",
+      "description": "Aislamiento de bíceps en polea baja de espaldas a la máquina para maximizar el estiramiento y la tensión muscular."
+    },
+    "bear-crawl": {
+      "name": "Paso del Oso",
+      "description": "Locomoción cuadrúpeda con peso corporal orientada a fortalecer la estabilidad del core, hombros, cuádriceps y acondicionamiento."
+    },
+    "behind-the-neck-press": {
+      "name": "Press Tras Nuca con Barra",
+      "description": "Empuje vertical avanzado con barra por detrás de la cabeza para fortalecer hombros, tríceps y trapecio."
+    },
+    "belt-squat": {
+      "name": "Sentadilla con Cinturón",
+      "description": "Sentadilla en máquina con carga suspendida de la cadera que trabaja cuádriceps y glúteos sin compresión espinal."
+    },
+    "bench-dips": {
+      "name": "Fondos en Banco",
+      "description": "Empuje con peso corporal apoyado en un banco enfocado en el fortalecimiento directo de los tríceps."
+    },
+    "bench-dragon-flag": {
+      "name": "Bandera del Dragón en Banco",
+      "description": "Ejercicio avanzado de control corporal en banco que exige una enorme fuerza isométrica y excéntrica del core."
+    },
+    "bent-knee-soleus-raise": {
+      "name": "Elevación de Sóleo con Rodillas Flexionadas",
+      "description": "Elevación de talones con rodillas flexionadas sobre cajón para aislar el músculo sóleo en la parte inferior de la pantorrilla."
+    },
+    "bicycle-crunches": {
+      "name": "Abdominales Bicicleta",
+      "description": "Ejercicio abdominal con peso corporal que combina flexión y rotación del tronco para trabajar recto abdominal y oblicuos."
+    },
+    "bird-dog": {
+      "name": "Bird Dog",
+      "description": "Estabilización cuadrúpeda con peso corporal enfocada en el control del core, la zona lumbar, los glúteos y hombros."
+    },
+    "body-saw": {
+      "name": "Sierra Corporal en Plancha",
+      "description": "Plancha avanzada con deslizadores en los pies que desafía intensamente la resistencia antiextensión del core y hombros."
+    },
+    "bodyweight-alternating-lateral-lunge": {
+      "name": "Zancada Lateral Alterna con Peso Corporal",
+      "description": "Zancada lateral alternando lados sin carga externa para fortalecer glúteos, cuádriceps y movilidad de cadera."
+    },
+    "bodyweight-alternating-reverse-lunges": {
+      "name": "Zancadas Inversas Alternas con Peso Corporal",
+      "description": "Zancadas hacia atrás alternando piernas con peso corporal para trabajar glúteos, cuádriceps y control del equilibrio."
+    },
+    "bodyweight-box-squat": {
+      "name": "Sentadilla al Cajón con Peso Corporal",
+      "description": "Sentadilla básica con referencia en cajón orientada a aprender la mecánica de cadera y fortalecer glúteos y cuádriceps."
+    },
+    "bodyweight-deadlift": {
+      "name": "Peso Muerto con Peso Corporal",
+      "description": "Patrón básico de bisagra de cadera sin carga externa para activar glúteos, isquiotibiales y zona lumbar."
+    },
+    "bodyweight-deficit-reverse-lunge": {
+      "name": "Zancada Inversa en Déficit con Peso Corporal",
+      "description": "Zancada hacia atrás desde un cajón elevado que amplía el rango de movimiento para glúteos y cuádriceps."
+    },
+    "bodyweight-donkey-calf-raise": {
+      "name": "Elevación de Talones Tipo Burro con Peso Corporal",
+      "description": "Aislamiento de pantorrillas con torso inclinado sobre banco y pies en cajón para lograr un estiramiento profundo."
+    },
+    "bodyweight-elevated-push-up": {
+      "name": "Flexión Elevada con Peso Corporal",
+      "description": "Variante de flexión con apoyo elevado en cajón enfocada en desarrollar fuerza de empuje en pecho y tríceps."
+    },
+    "bodyweight-hip-abduction": {
+      "name": "Abducción de Cadera con Peso Corporal",
+      "description": "Ejercicio de abducción lateral sin carga externa dirigido a activar y fortalecer los músculos glúteos."
+    },
+    "bodyweight-knee-push-ups": {
+      "name": "Flexiones de Rodillas",
+      "description": "Variante accesible de flexión con rodillas apoyadas para iniciar el desarrollo de fuerza en pecho y tríceps."
+    },
+    "bodyweight-reverse-lunge": {
+      "name": "Zancada Inversa con Peso Corporal",
+      "description": "Ejercicio unilateral hacia atrás sin carga externa que fortalece glúteos, cuádriceps, isquiotibiales y core."
+    },
+    "bodyweight-russian-twist": {
+      "name": "Giro Ruso con Peso Corporal",
+      "description": "Ejercicio rotacional sentado con peso corporal enfocado en fortalecer los oblicuos y el control del core."
+    },
+    "bodyweight-spinal-jefferson-curl": {
+      "name": "Curl Jefferson con Peso Corporal",
+      "description": "Estiramiento segmentado de la columna sin carga externa enfocado en la movilidad lumbar y posterior."
+    },
+    "bodyweight-squat": {
+      "name": "Sentadilla con Peso Corporal",
+      "description": "Sentadilla fundamental sin equipo externo orientada a fortalecer glúteos y cuádriceps en cualquier lugar."
+    },
+    "bodyweight-squat-to-stand": {
+      "name": "Sentadilla a Extensión de Isquiotibiales",
+      "description": "Secuencia dinámica de movilidad con peso corporal que combina sentadilla profunda y estiramiento de isquiotibiales y aductores."
+    },
+    "bodyweight-step-up": {
+      "name": "Subida al Cajón con Peso Corporal",
+      "description": "Ejercicio unilateral funcional subiendo a un cajón enfocado en fortalecer cuádriceps, glúteos y estabilidad de rodilla."
+    },
+    "bounds": {
+      "name": "Saltos Horizontales Alternos (Bounds)",
+      "description": "Desplazamiento pliométrico con zancadas explosivas para desarrollar potencia horizontal en cuádriceps, glúteos y pantorrillas."
+    },
+    "box-jump": {
+      "name": "Salto al Cajón",
+      "description": "Ejercicio pliométrico vertical saltando sobre un cajón para entrenar la potencia explosiva de piernas y glúteos."
+    },
+    "bradford-press": {
+      "name": "Press Bradford con Barra",
+      "description": "Empuje alterno de barra por delante y detrás de la cabeza manteniendo tensión constante en hombros y tríceps."
+    },
+    "breaststroke-swim": {
+      "name": "Natación Estilo Braza",
+      "description": "Nado cardiovascular simétrico que combina tracción de espalda y pecho con patada intensa de aductores y piernas."
+    },
+    "broad-jump": {
+      "name": "Salto de Longitud sin Impulso",
+      "description": "Salto horizontal pliométrico con ambos pies que desarrolla potencia explosiva en cuádriceps, glúteos, pantorrillas y core."
+    },
+    "broomstick-pass-throughs": {
+      "name": "Pasadas de Hombro con Bastón",
+      "description": "Ejercicio de movilidad articular con bastón orientado a abrir el pecho y mejorar la amplitud de hombros."
+    },
+    "bulgarian-split-squat": {
+      "name": "Sentadilla Búlgara",
+      "description": "Zancada unilateral con peso corporal y pie posterior elevado en banco enfocada en glúteos, cuádriceps e isquiotibiales."
+    },
+    "burpee": {
+      "name": "Burpee",
+      "description": "Ejercicio cardiovascular de cuerpo completo que encadena sentadilla, flexión y salto vertical para máxima demanda metabólica."
+    },
+    "butterfly-swim": {
+      "name": "Natación Estilo Mariposa",
+      "description": "Estilo de natación exigente y explosivo que trabaja espalda, pecho, hombros, tríceps y coordinación del core."
+    },
+    "cable-30-degree-shrug": {
+      "name": "Encogimientos de Hombros en Polea a 30 Grados",
+      "description": "Aislamiento de trapecio en máquina de poleas aprovechando un ángulo diagonal de tracción para mayor estímulo."
+    },
+    "cable-bar-curl": {
+      "name": "Curl de Bíceps con Barra en Polea",
+      "description": "Flexión de codos en polea baja con barra recta que proporciona tensión constante durante todo el recorrido del bíceps."
+    },
+    "cable-bar-face-pull": {
+      "name": "Face Pull con Barra en Polea",
+      "description": "Tracción horizontal hacia el rostro con barra en polea orientada a fortalecer deltoides posterior y espalda alta."
+    },
+    "cable-bar-pushdown": {
+      "name": "Extensión de Tríceps con Barra en Polea",
+      "description": "Aislamiento clásico en polea alta con barra recta enfocado en la fuerza y definición de los tríceps."
+    },
+    "cable-bar-reverse-grip-curl": {
+      "name": "Curl con Agarre Prono y Barra en Polea",
+      "description": "Flexión de codos con agarre inverso en polea baja dirigida a fortalecer los antebrazos, braquiorradial y bíceps."
+    },
+    "cable-bench-chest-fly": {
+      "name": "Aperturas de Pecho en Banco con Poleas",
+      "description": "Aislamiento de aducción horizontal sobre banco con máquina de poleas para mantener tensión continua en el pecho."
+    },
+    "cable-bench-press": {
+      "name": "Press de Pecho en Polea",
+      "description": "Empuje horizontal en máquina de poleas que trabaja pecho y tríceps con resistencia uniforme y control escapular."
+    },
+    "cable-bench-straight-leg-kickback": {
+      "name": "Patada de Glúteo con Pierna Recta en Banco y Polea",
+      "description": "Aislamiento de extensión de cadera en polea con apoyo en banco enfocado en glúteos, isquiotibiales y core."
+    },
+    "cable-chest-press": {
+      "name": "Press de Pecho de Pie en Polea",
+      "description": "Empuje horizontal de pie en máquina de poleas orientado a fortalecer pecho, hombros y tríceps con estabilidad."
+    },
+    "cable-chop": {
+      "name": "Corte Diagonal en Polea",
+      "description": "Ejercicio de rotación diagonal con máquina de poleas diseñado para desarrollar fuerza rotacional en el core y oblicuos."
+    },
+    "cable-crossover-rear-delt-fly": {
+      "name": "Aperturas Posteriores Cruzadas en Polea a la Altura del Hombro",
+      "description": "Aislamiento cruzado en máquina de poleas dirigido a trabajar el deltoides posterior y el trapecio medio."
+    },
+    "cable-decline-bench-press": {
+      "name": "Press Declinado Sentado en Polea",
+      "description": "Empuje sentado en ángulo descendente con máquina de poleas y banco enfocado en la zona inferior del pecho y tríceps."
+    },
+    "cable-external-rotation": {
+      "name": "Rotación Externa de Hombro en Polea",
+      "description": "Aislamiento controlado en máquina de poleas para fortalecer los rotadores externos y proteger la articulación del hombro."
+    },
+    "cable-front-raise": {
+      "name": "Elevación Frontal en Polea",
+      "description": "Aislamiento en polea baja que mantiene tensión continua sobre el deltoides anterior, el trapecio y el core."
+    },
+    "cable-high-to-low-fly": {
+      "name": "Cruces en Polea de Arriba hacia Abajo",
+      "description": "Aperturas descendentes en máquina de poleas enfocadas en enfatizar las fibras inferiores del pecho y deltoides anterior."
+    },
+    "cable-hip-abduction": {
+      "name": "Abducción de Cadera en Polea",
+      "description": "Aislamiento de abducción lateral con tobillera en polea baja dirigido a fortalecer el glúteo medio y estabilizadores."
+    },
+    "cable-incline-bench-press": {
+      "name": "Press Inclinado en Banco con Poleas",
+      "description": "Empuje en banco inclinado utilizando poleas bajas para trabajar la porción superior del pecho, tríceps y hombros."
+    },
+    "cable-kickback": {
+      "name": "Patada de Glúteo en Polea",
+      "description": "Extensión de cadera hacia atrás en polea baja orientada al aislamiento directo de glúteos e isquiotibiales."
+    },
+    "cable-low-single-arm-lateral-raise": {
+      "name": "Elevación Lateral a Un Brazo en Polea Baja",
+      "description": "Aislamiento unilateral en polea baja que ofrece tensión constante en el deltoides lateral durante todo el arco."
+    },
+    "cable-low-to-high-fly": {
+      "name": "Cruces en Polea de Abajo hacia Arriba",
+      "description": "Aperturas ascendentes en máquina de poleas enfocadas en estimular las fibras claviculares superiores del pecho y hombros."
+    },
+    "cable-overhead-press": {
+      "name": "Press por Encima de la Cabeza en Polea",
+      "description": "Empuje vertical con máquina de poleas orientado a desarrollar fuerza continua en hombros y tríceps."
+    },
+    "cable-overhead-straight-bar-extensions": {
+      "name": "Extensión de Tríceps sobre la Cabeza con Barra Recta en Polea",
+      "description": "Aislamiento de tríceps sobre la cabeza con barra en polea que enfatiza el estiramiento de la cabeza larga."
+    },
+    "cable-overhead-tricep-press": {
+      "name": "Press de Tríceps sobre la Cabeza en Polea",
+      "description": "Extensión potente de tríceps por encima de la cabeza en máquina de poleas para fuerza y volumen braquial."
+    },
+    "cable-pallof-press": {
+      "name": "Press Pallof en Polea",
+      "description": "Empuje isométrico antirrotación con máquina de poleas enfocado en fortalecer la estabilidad profunda del core."
+    },
+    "cable-pec-fly": {
+      "name": "Aperturas de Pecho en Polea",
+      "description": "Aislamiento horizontal en máquina de poleas dirigido a trabajar la aducción del pecho y deltoides anterior."
+    },
+    "cable-pull-through": {
+      "name": "Pull-Through en Polea",
+      "description": "Bisagra de cadera en polea baja entre las piernas enfocada en glúteos, isquiotibiales y zona lumbar."
+    },
+    "cable-rope-hammer-curl": {
+      "name": "Curl Martillo con Cuerda en Polea",
+      "description": "Aislamiento de bíceps y antebrazos con agarre neutro en cuerda y polea baja bajo tensión constante."
+    },
+    "cable-rope-kneeling-face-pull": {
+      "name": "Face Pull de Rodillas con Cuerda en Polea",
+      "description": "Tracción de rodillas hacia el rostro con cuerda en polea para aislar deltoides posterior y trapecio."
+    },
+    "cable-rope-overhead-tricep-extension": {
+      "name": "Extensión de Tríceps sobre la Cabeza con Cuerda en Polea",
+      "description": "Aislamiento con cuerda en polea por encima de la cabeza enfocado en la cabeza larga del tríceps y el core."
+    },
+    "cable-rope-pullover": {
+      "name": "Pullover con Cuerda en Polea",
+      "description": "Tracción con brazos extendidos y cuerda en polea alta orientada a trabajar los dorsales y estabilizar el core."
+    },
+    "cable-rope-pushdown": {
+      "name": "Extensión de Tríceps con Cuerda en Polea",
+      "description": "Aislamiento clásico en polea alta con cuerda que permite abrir las manos al final para contraer los tríceps."
+    },
+    "cable-rope-upright-row": {
+      "name": "Remo al Mentón con Cuerda en Polea",
+      "description": "Tracción vertical con cuerda en polea baja enfocada en fortalecer hombros, trapecio y bíceps."
+    },
+    "cable-row-bar-standing-row": {
+      "name": "Remo de Pie con Barra en Polea",
+      "description": "Tracción horizontal de pie con barra en polea dirigida a fortalecer espalda media, dorsales y bíceps."
+    },
+    "cable-seated-rope-face-pull": {
+      "name": "Face Pull Sentado con Cuerda en Polea",
+      "description": "Tracción sentado con cuerda hacia la cara para aislar el deltoides posterior y los retractores escapulares."
+    },
+    "cable-seated-single-arm-row": {
+      "name": "Remo Sentado a Un Brazo en Polea",
+      "description": "Tracción horizontal unilateral sentado en polea para desarrollar simetría en espalda, trapecio, bíceps y hombros."
+    },
+    "cable-side-bend": {
+      "name": "Flexión Lateral de Tronco en Polea",
+      "description": "Inclinación lateral con resistencia constante en polea baja dirigida a fortalecer los músculos oblicuos del core."
+    },
+    "cable-single-arm-high-row-bench-supported": {
+      "name": "Remo Alto a Un Brazo en Polea con Pecho Apoyado en Banco",
+      "description": "Tracción unilateral desde polea alta sentado con apoyo pectoral en banco para enfocar espalda y deltoides posterior."
+    },
+    "cable-single-arm-neutral-grip-row": {
+      "name": "Remo a Un Brazo con Agarre Neutro en Polea",
+      "description": "Tracción unilateral en polea con palma hacia adentro orientada a trabajar dorsales y bíceps."
+    },
+    "cable-single-arm-rear-delt-row": {
+      "name": "Remo a Un Brazo para Deltoides Posterior en Polea",
+      "description": "Tracción unilateral en máquina de poleas centrada en aislar el deltoides posterior, el trapecio y la espalda alta."
+    },
+    "cable-single-arm-rope-pushdown": {
+      "name": "Extensión de Tríceps a Un Brazo con Cuerda en Polea",
+      "description": "Aislamiento unilateral en polea alta con cuerda enfocado en corregir asimetrías y fortalecer el tríceps."
+    },
+    "cable-single-arm-underhand-grip-row": {
+      "name": "Remo a Un Brazo con Agarre Supino en Polea",
+      "description": "Tracción unilateral con agarre supino en máquina de poleas dirigida a la parte baja del dorsal y bíceps."
+    },
+    "cable-single-leg-laying-leg-curl": {
+      "name": "Curl Femoral Tumbado a Una Pierna en Máquina",
+      "description": "Aislamiento unilateral de flexión de rodilla en máquina tumbada enfocado en fortalecer isquiotibiales y pantorrillas."
+    },
+    "cable-standing-low-to-high-wood-chopper": {
+      "name": "Leñador de Pie de Abajo hacia Arriba en Polea",
+      "description": "Rotación diagonal ascendente de pie en polea baja dirigida a trabajar los oblicuos y la potencia del core."
+    },
+    "cable-standing-single-arm-chest-press": {
+      "name": "Press de Pecho de Pie a Un Brazo en Polea",
+      "description": "Empuje unilateral de pie en máquina de poleas que combina trabajo de pecho y tríceps con control antirrotación."
+    },
+    "cable-supinating-row": {
+      "name": "Remo con Supinación en Polea",
+      "description": "Tracción en polea con giro progresivo de muñeca hacia supinación para trabajar espalda, hombros y bíceps."
+    },
+    "cable-tricep-kickback": {
+      "name": "Patada de Tríceps en Polea",
+      "description": "Extensión de codo hacia atrás en polea baja que mantiene tensión continua durante el aislamiento del tríceps."
+    },
+    "cable-upright-row": {
+      "name": "Remo al Mentón en Polea",
+      "description": "Tracción vertical en polea baja orientada al desarrollo de hombros, trapecio superior y bíceps."
+    },
+    "cable-wood-chopper": {
+      "name": "Leñador en Polea",
+      "description": "Movimiento diagonal de rotación con máquina de poleas enfocado en fortalecer los oblicuos y el core."
+    },
+    "cable-wrist-curl": {
+      "name": "Curl de Muñeca en Polea",
+      "description": "Aislamiento de flexión de muñeca en máquina de poleas enfocado en desarrollar los antebrazos y el agarre."
+    },
+    "calf-raise-seated": {
+      "name": "Elevación de Talones Sentado en Máquina",
+      "description": "Ejercicio de aislamiento en máquina sentado dirigido a fortalecer el sóleo y la porción inferior de las pantorrillas."
+    },
+    "captains-chair-knee-raise": {
+      "name": "Elevación de Rodillas en Silla del Capitán",
+      "description": "Flexión de cadera suspendido en barras paralelas enfocada en fortalecer el abdomen inferior y la estabilidad del core."
+    },
+    "cat-camel": {
+      "name": "Gato-Camello",
+      "description": "Secuencia suave de flexión y extensión espinal en cuadrupedia para mejorar la movilidad lumbar y torácica."
+    },
+    "chest-supported-dumbbell-row": {
+      "name": "Remo con Mancuernas con Pecho Apoyado",
+      "description": "Tracción horizontal apoyando el pecho en banco inclinado para aislar espalda, trapecio y bíceps sin fatiga lumbar."
+    },
+    "chest-supported-t-bar-row": {
+      "name": "Remo en Barra T con Pecho Apoyado",
+      "description": "Remo en máquina con soporte pectoral diseñado para cargar con intensidad la espalda media, el trapecio y bíceps."
+    },
+    "chin-ups": {
+      "name": "Dominadas Supinas",
+      "description": "Tracción vertical en barra fija con palmas hacia el cuerpo que fortalece dorsales y enfatiza los bíceps."
+    },
+    "close-grip-barbell-curl": {
+      "name": "Curl de Bíceps con Barra y Agarre Cerrado",
+      "description": "Aislamiento de bíceps con barra y manos próximas orientado a enfatizar la cabeza larga y los antebrazos."
+    },
+    "close-grip-incline-push-up": {
+      "name": "Flexión Inclinada con Agarre Cerrado",
+      "description": "Flexión con manos juntas apoyadas sobre banco que facilita el trabajo de empuje en pecho, tríceps y hombros."
+    },
+    "controlled-forearm-pronation-supination": {
+      "name": "Pronación y Supinación Controlada de Antebrazo",
+      "description": "Ejercicio de rotación controlada con mancuerna enfocado en fortalecer los pronadores, supinadores y la estabilidad de muñeca."
+    },
+    "copenhagen-plank": {
+      "name": "Plancha Copenhague",
+      "description": "Plancha lateral avanzada apoyando la pierna superior en banco para desarrollar fuerza isométrica en aductores y core."
+    },
+    "cossack-squat": {
+      "name": "Sentadilla Cosaca",
+      "description": "Sentadilla lateral profunda con peso corporal que combina fuerza unilateral de piernas con movilidad de aductores y cadera."
+    },
+    "cross-body-cable-tricep-extension": {
+      "name": "Extensión Cruzada de Tríceps en Polea",
+      "description": "Aislamiento unilateral cruzando el torso en máquina de poleas para alinear óptimamente las fibras del tríceps."
+    },
+    "cross-body-hammer-curl": {
+      "name": "Curl Martillo Cruzado con Mancuernas",
+      "description": "Flexión de codo cruzando el torso con agarre neutro y mancuernas enfocada en braquial, bíceps y antebrazos."
+    },
+    "crunches": {
+      "name": "Encogimientos Abdominales (Crunch)",
+      "description": "Ejercicio clásico de flexión de tronco en el suelo enfocado en el fortalecimiento directo del recto abdominal."
+    },
+    "cuban-press": {
+      "name": "Press Cubano con Mancuernas",
+      "description": "Movimiento combinado de remo, rotación externa y press con mancuernas para fortalecer hombros, trapecio y manguito rotador."
+    },
+    "cycling-cooldown": {
+      "name": "Vuelta a la Calma en Bicicleta",
+      "description": "Pedaleo suave y progresivo en bicicleta orientado a reducir la frecuencia cardíaca y favorecer la recuperación muscular."
+    },
+    "cycling-intervals": {
+      "name": "Intervalos en Bicicleta",
+      "description": "Sesión cardiovascular en bicicleta alternando bloques de alta intensidad y recuperación para mejorar potencia y resistencia."
+    },
+    "cycling-sprint": {
+      "name": "Esprint en Bicicleta",
+      "description": "Esfuerzos máximos cortos de pedaleo enfocados en desarrollar potencia anaeróbica en cuádriceps, glúteos, isquiotibiales y pantorrillas."
+    },
+    "cycling-warmup": {
+      "name": "Calentamiento en Bicicleta",
+      "description": "Pedaleo ligero en bicicleta diseñado para elevar la temperatura corporal y preparar piernas y sistema cardiovascular."
+    },
+    "dead-bug": {
+      "name": "Bicho Muerto (Dead Bug)",
+      "description": "Ejercicio de estabilidad del core en decúbito supino que entrena el control lumbopélvico frente al movimiento de extremidades."
+    },
+    "dead-bug-weighted": {
+      "name": "Bicho Muerto con Peso (Dead Bug)",
+      "description": "Variante con mancuerna del bicho muerto que aumenta la demanda antiextensión sobre el abdomen y el core."
+    },
+    "dead-hang": {
+      "name": "Suspensión Pasiva en Barra",
+      "description": "Ejercicio isométrico colgado de la barra de dominadas que fortalece el agarre y estira espalda y hombros."
+    },
+    "decline-barbell-bench-press": {
+      "name": "Press de Banca Declinado con Barra",
+      "description": "Empuje con barra en banco declinado dirigido a enfatizar la porción inferior del pecho, tríceps y hombros."
+    },
+    "decline-crunch": {
+      "name": "Crunch Abdominal Declinado",
+      "description": "Flexión abdominal en banco declinado con peso corporal que incrementa la resistencia gravitatoria sobre el core."
+    },
+    "decline-machine-chest-press": {
+      "name": "Press de Pecho Declinado en Máquina",
+      "description": "Empuje guiado en ángulo descendente en máquina enfocado en las fibras inferiores del pecho, tríceps y hombros."
+    },
+    "decline-push-up": {
+      "name": "Flexión Declinada",
+      "description": "Flexión con pies elevados sobre un cajón que desplaza mayor carga hacia el pecho superior, hombros y tríceps."
+    },
+    "decline-sit-up": {
+      "name": "Abdominales Completos Declinados",
+      "description": "Incorporación completa del tronco en banco declinado orientada a fortalecer el abdomen y los flexores de cadera."
+    },
+    "deficit-barbell-romanian-deadlift": {
+      "name": "Peso Muerto Rumano en Déficit con Barra",
+      "description": "Bisagra de cadera con barra de pie sobre discos para ampliar el rango de estiramiento en isquiotibiales y glúteos."
+    },
+    "deficit-deadlift": {
+      "name": "Peso Muerto en Déficit",
+      "description": "Peso muerto con barra de pie sobre plataforma elevada para potenciar la fuerza inicial desde el suelo."
+    },
+    "deficit-dumbbell-romanian-deadlift": {
+      "name": "Peso Muerto Rumano en Déficit con Mancuernas",
+      "description": "Bisagra de cadera con mancuernas desde cajón elevado que profundiza el recorrido de trabajo para isquiotibiales y glúteos."
+    },
+    "devil-press": {
+      "name": "Devil Press con Mancuernas",
+      "description": "Ejercicio metabólico avanzado con mancuernas que une burpee y arrancada por encima de la cabeza para cuerpo completo."
+    },
+    "diamond-push-ups": {
+      "name": "Flexiones con Agarre Cerrado",
+      "description": "Flexiones con manos muy juntas en el suelo centradas en intensificar el trabajo de los tríceps y pecho interno."
+    },
+    "dip-bar-knee-raise": {
+      "name": "Elevación de Rodillas en Barras Paralelas",
+      "description": "Elevación de piernas flexionadas en soporte sobre barras paralelas dirigida a trabajar el abdomen y estabilizadores de hombro."
+    },
+    "double-kettlebell-clean-and-press": {
+      "name": "Cargada y Press con Dos Pesas Rusas",
+      "description": "Ejercicio compuesto explosivo con dos pesas rusas que combina potencia de cadera y empuje vertical de hombros."
+    },
+    "dumbbell-alternating-forward-lunge": {
+      "name": "Zancada Frontal Alterna con Mancuernas",
+      "description": "Zancadas hacia adelante alternando piernas con mancuernas para desarrollar fuerza unilateral en cuádriceps y glúteos."
+    },
+    "dumbbell-back-extension": {
+      "name": "Extensión Lumbar con Mancuerna",
+      "description": "Bisagra de cadera en banco de hiperextensiones con carga en mancuerna para fortalecer zona lumbar, glúteos e isquiotibiales."
+    },
+    "dumbbell-bench-press": {
+      "name": "Press de Banca con Mancuernas",
+      "description": "Empuje horizontal en banco plano con mancuernas que permite mayor rango articular en pecho, tríceps y hombros."
+    },
+    "dumbbell-bulgarian-split-squat": {
+      "name": "Sentadilla Búlgara con Mancuernas",
+      "description": "Ejercicio unilateral con mancuernas y pie trasero sobre cajón enfocado en glúteos, cuádriceps y equilibrio."
+    },
+    "dumbbell-chest-fly": {
+      "name": "Aperturas de Pecho con Mancuernas",
+      "description": "Aislamiento de aducción horizontal en banco plano con mancuernas dirigido a estirar y desarrollar el pectoral."
+    },
+    "dumbbell-close-grip-push-up": {
+      "name": "Flexión con Agarre Cerrado sobre Mancuerna",
+      "description": "Flexión con ambas manos apoyadas en una mancuerna enfocada en pecho interno, tríceps y estabilidad de hombros."
+    },
+    "dumbbell-concentration-curl": {
+      "name": "Curl Concentrado con Mancuerna",
+      "description": "Aislamiento unilateral sentado con codo apoyado en el muslo para concentrar al máximo la contracción del bíceps."
+    },
+    "dumbbell-cossack-squat": {
+      "name": "Sentadilla Cosaca con Mancuerna",
+      "description": "Sentadilla lateral profunda cargada con mancuerna que fortalece cuádriceps, aductores y movilidad de cadera."
+    },
+    "dumbbell-cross-body-romanian-deadlift": {
+      "name": "Peso Muerto Rumano Cruzado con Mancuerna",
+      "description": "Bisagra de cadera unilateral con carga cruzada en mancuerna enfocada en glúteos, isquiotibiales y estabilidad antirrotación."
+    },
+    "dumbbell-curl": {
+      "name": "Curl de Bíceps con Mancuernas",
+      "description": "Ejercicio básico de aislamiento con mancuernas orientado a fortalecer y desarrollar bíceps y antebrazos."
+    },
+    "dumbbell-deadlift": {
+      "name": "Peso Muerto con Mancuernas",
+      "description": "Bisagra de cadera con mancuernas a los lados para fortalecer isquiotibiales, glúteos, zona lumbar y agarre."
+    },
+    "dumbbell-decline-bench-press": {
+      "name": "Press de Banca Declinado con Mancuernas",
+      "description": "Empuje con mancuernas en banco declinado orientado a trabajar las fibras inferiores del pecho, tríceps y hombros."
+    },
+    "dumbbell-decline-chest-fly": {
+      "name": "Aperturas Declinadas con Mancuernas",
+      "description": "Aislamiento de pecho con mancuernas sobre banco declinado enfocado en la zona inferior del pectoral y hombros."
+    },
+    "dumbbell-decline-crunch-behind-head": {
+      "name": "Crunch Declinado con Mancuerna Detrás de la Cabeza",
+      "description": "Flexión abdominal lastrada en banco declinado sosteniendo una mancuerna detrás de la cabeza para mayor intensidad en el core."
+    },
+    "dumbbell-decline-skullcrusher": {
+      "name": "Press Francés Declinado con Mancuernas",
+      "description": "Extensión de codos con mancuernas en banco declinado dirigida a intensificar el aislamiento del tríceps."
+    },
+    "dumbbell-farmer-carry": {
+      "name": "Paseo del Granjero con Mancuernas",
+      "description": "Caminata cargada sosteniendo mancuernas pesadas para fortalecer agarre, antebrazos, trapecio y estabilidad del core."
+    },
+    "dumbbell-feet-elevated-glute-bridge": {
+      "name": "Puente de Glúteos con Pies Elevados y Mancuerna",
+      "description": "Extensión de cadera con pies en cajón y mancuerna sobre la pelvis para ampliar el recorrido de trabajo glúteo."
+    },
+    "dumbbell-figure-four-heels-elevated-hip-thrust": {
+      "name": "Empuje de Cadera en Cuatro con Talones Elevados y Mancuerna",
+      "description": "Empuje de cadera unilateral en postura de cuatro con talón elevado y mancuerna centrado en aislar el glúteo."
+    },
+    "dumbbell-front-raise": {
+      "name": "Elevación Frontal con Mancuernas",
+      "description": "Aislamiento de flexión de hombro con mancuernas enfocado directamente en el desarrollo del deltoides anterior."
+    },
+    "dumbbell-front-squat": {
+      "name": "Sentadilla Frontal con Mancuernas",
+      "description": "Sentadilla con mancuernas apoyadas sobre los hombros que enfatiza cuádriceps, glúteos y postura erguida del core."
+    },
+    "dumbbell-front-squat-tempo": {
+      "name": "Sentadilla Frontal con Mancuernas a Tempo Controlado",
+      "description": "Sentadilla frontal con mancuernas ejecutada a ritmo lento para incrementar el tiempo bajo tensión en cuádriceps y glúteos."
+    },
+    "dumbbell-goblet-alternating-curtsy-lunge": {
+      "name": "Zancada Reverencia Alterna Goblet con Mancuerna",
+      "description": "Zancada diagonal trasera alternando lados en agarre goblet enfocada en los glúteos laterales y cuádriceps."
+    },
+    "dumbbell-goblet-bulgarian-split-squat": {
+      "name": "Sentadilla Búlgara Goblet con Mancuerna",
+      "description": "Sentadilla búlgara sujetando una mancuerna frente al pecho para trabajar glúteos, cuádriceps e isquiotibiales."
+    },
+    "dumbbell-goblet-forward-lunge": {
+      "name": "Zancada Frontal Goblet con Mancuerna",
+      "description": "Zancada hacia adelante sosteniendo una mancuerna en el pecho orientada a fortalecer glúteos y cuádriceps."
+    },
+    "dumbbell-goblet-reverse-lunge": {
+      "name": "Zancada Inversa Goblet con Mancuerna",
+      "description": "Zancada hacia atrás con mancuerna en agarre frontal que fortalece glúteos, cuádriceps y estabilidad del torso."
+    },
+    "dumbbell-goblet-split-squat": {
+      "name": "Sentadilla Dividida Goblet con Mancuerna",
+      "description": "Sentadilla en postura dividida sosteniendo una mancuerna frente al pecho para desarrollar glúteos, cuádriceps e isquiotibiales."
+    },
+    "dumbbell-goblet-squat": {
+      "name": "Sentadilla Goblet con Mancuerna",
+      "description": "Sentadilla frontal sosteniendo una mancuerna al pecho que facilita una mecánica profunda para cuádriceps y glúteos."
+    },
+    "dumbbell-good-morning": {
+      "name": "Buenos Días con Mancuerna",
+      "description": "Bisagra de cadera de pie con mancuerna orientada a fortalecer isquiotibiales, glúteos y zona lumbar."
+    },
+    "dumbbell-halo": {
+      "name": "Halo con Mancuerna",
+      "description": "Movimiento circular con mancuerna alrededor de la cabeza enfocado en la movilidad de hombros y estabilidad del core."
+    },
+    "dumbbell-hammer-curl": {
+      "name": "Curl Martillo con Mancuernas",
+      "description": "Aislamiento de codo con agarre neutro y mancuernas dirigido a fortalecer bíceps, braquial y antebrazos."
+    },
+    "dumbbell-hammer-preacher-curl": {
+      "name": "Curl Martillo en Banco Predicador con Mancuernas",
+      "description": "Flexión con agarre neutro apoyado en banco predicador para aislar estrictamente braquial, bíceps y antebrazos."
+    },
+    "dumbbell-heels-elevated-hip-thrust": {
+      "name": "Empuje de Cadera con Pies Elevados y Mancuerna",
+      "description": "Empuje de cadera en banco con pies sobre discos y carga en mancuerna para intensificar el trabajo de glúteos."
+    },
+    "dumbbell-incline-bench-press": {
+      "name": "Press de Banca Inclinado con Mancuernas",
+      "description": "Empuje en banco inclinado con mancuernas enfocado en desarrollar la parte superior del pecho, hombros y tríceps."
+    },
+    "dumbbell-incline-chest-fly": {
+      "name": "Aperturas Inclinadas con Mancuernas",
+      "description": "Aislamiento con mancuernas en banco inclinado dirigido a estirar y fortalecer las fibras superiores del pecho."
+    },
+    "dumbbell-incline-curl": {
+      "name": "Curl Inclinado con Mancuernas",
+      "description": "Aislamiento de bíceps recostado en banco inclinado que coloca la cabeza larga en mayor estiramiento inicial."
+    },
+    "dumbbell-incline-front-raise": {
+      "name": "Elevación Frontal Inclinada con Mancuernas",
+      "description": "Aislamiento de deltoides anterior con mancuernas apoyado en banco inclinado para evitar el impulso del torso."
+    },
+    "dumbbell-incline-hammer-curl": {
+      "name": "Curl Martillo Inclinado con Mancuernas",
+      "description": "Flexión de codos con agarre neutro en banco inclinado orientada a trabajar la cabeza larga del bíceps y braquial."
+    },
+    "dumbbell-incline-row": {
+      "name": "Remo Inclinado en Banco con Mancuernas",
+      "description": "Tracción horizontal con pecho apoyado en banco inclinado y mancuernas enfocada en espalda, bíceps y trapecio."
+    },
+    "dumbbell-lateral-lunge": {
+      "name": "Zancada Lateral con Mancuernas",
+      "description": "Desplazamiento lateral con mancuernas diseñado para fortalecer cuádriceps, aductores, glúteos y estabilidad en plano frontal."
+    },
+    "dumbbell-lateral-raise": {
+      "name": "Elevaciones Laterales con Mancuernas",
+      "description": "Aislamiento clásico con mancuernas enfocado en el desarrollo y la amplitud del deltoides lateral."
+    },
+    "dumbbell-laying-reverse-fly": {
+      "name": "Remo para Deltoides Posterior con Pecho Apoyado y Mancuernas",
+      "description": "Tracción boca abajo en banco con mancuernas orientada a aislar el deltoides posterior y la musculatura escapular."
+    },
+    "dumbbell-leg-curl": {
+      "name": "Curl Femoral con Mancuerna",
+      "description": "Flexión de rodillas tumbado boca abajo en banco sujetando una mancuerna entre los pies para aislar isquiotibiales."
+    },
+    "dumbbell-lying-single-arm-rear-lateral-raise": {
+      "name": "Elevación Posterior Tumbado a Un Brazo con Mancuerna",
+      "description": "Aislamiento unilateral recostado de lado sobre banco con mancuerna enfocado en el deltoides posterior y trapecio."
+    },
+    "dumbbell-neutral-grip-bent-over-row": {
+      "name": "Remo Inclinado con Dos Mancuernas y Agarre Neutro",
+      "description": "Tracción horizontal inclinada con palmas enfrentadas dirigida a fortalecer dorsales, espalda media, trapecio y bíceps."
+    },
+    "dumbbell-neutral-high-incline-bench-press": {
+      "name": "Press muy Inclinado con Mancuernas y Agarre Neutro",
+      "description": "Empuje con agarre neutro en banco de inclinación alta que protege los hombros mientras trabaja pecho superior y tríceps."
+    },
+    "dumbbell-overhead-squat": {
+      "name": "Sentadilla por Encima de la Cabeza con Mancuernas",
+      "description": "Sentadilla técnica avanzada sosteniendo mancuernas arriba para desafiar fuerza de piernas, movilidad torácica y estabilidad del core."
+    },
+    "dumbbell-preacher-curl": {
+      "name": "Curl Predicador con Mancuerna",
+      "description": "Aislamiento estricto de bíceps y antebrazos con el brazo apoyado sobre banco predicador usando mancuerna."
+    },
+    "dumbbell-pullover": {
+      "name": "Pullover con Mancuerna",
+      "description": "Movimiento de arco sobre banco con mancuerna que trabaja dorsales, expansión del pecho, tríceps y estabilidad del core."
+    },
+    "dumbbell-push-press": {
+      "name": "Push Press con Mancuernas",
+      "description": "Empuje vertical con mancuernas asistido por un impulso corto de piernas para mover mayor carga en hombros y tríceps."
+    },
+    "dumbbell-rear-delt-fly": {
+      "name": "Aperturas Posteriores con Mancuernas (Pájaros)",
+      "description": "Aislamiento con torso inclinado y mancuernas dirigido a fortalecer el deltoides posterior y el trapecio medio."
+    },
+    "dumbbell-reverse-lunge": {
+      "name": "Zancada Inversa con Mancuernas",
+      "description": "Zancada hacia atrás sosteniendo mancuernas a los lados para fortalecer cuádriceps, glúteos, isquiotibiales y estabilidad."
+    },
+    "dumbbell-row-bilateral": {
+      "name": "Remo Bilateral con Mancuernas",
+      "description": "Tracción simultánea con dos mancuernas enfocada en desarrollar fuerza y grosor en trapecio, espalda media y bíceps."
+    },
+    "dumbbell-row-unilateral": {
+      "name": "Remo Unilateral en Banco con Mancuerna",
+      "description": "Remo a un brazo apoyado sobre banco con mancuerna para concentrar el estímulo en trapecio, dorsales y bíceps."
+    },
+    "dumbbell-russian-twist": {
+      "name": "Giro Ruso con Mancuerna",
+      "description": "Rotación de tronco sentado sujetando una mancuerna enfocada en fortalecer los oblicuos y el control del core."
+    },
+    "dumbbell-seated-full-lateral-raise": {
+      "name": "Elevación Lateral Completa Sentado con Mancuernas",
+      "description": "Elevación lateral de rango amplio sentado en banco con mancuernas orientada a trabajar hombros y trapecio."
+    },
+    "dumbbell-seated-lateral-raises": {
+      "name": "Elevaciones Laterales Sentado con Mancuernas",
+      "description": "Aislamiento sentado en banco con mancuernas que elimina el impulso de piernas para concentrar el deltoides lateral."
+    },
+    "dumbbell-seated-overhead-press": {
+      "name": "Press Militar Sentado con Mancuernas",
+      "description": "Empuje vertical sentado en banco con mancuernas enfocado en desarrollar fuerza y masa en hombros y tríceps."
+    },
+    "dumbbell-seated-overhead-tricep-extension": {
+      "name": "Extensión de Tríceps sobre la Cabeza Sentado con Mancuerna",
+      "description": "Aislamiento sentado con mancuerna detrás de la cabeza dirigido a estirar y fortalecer la cabeza larga del tríceps."
+    },
+    "dumbbell-seated-rear-delt-fly": {
+      "name": "Aperturas Posteriores Sentado con Mancuernas",
+      "description": "Aislamiento inclinado hacia adelante sentado sobre cajón con mancuernas para trabajar deltoides posterior y trapecio."
+    },
+    "dumbbell-seated-shrug": {
+      "name": "Encogimientos de Hombros Sentado con Mancuernas",
+      "description": "Elevación escapular sentado en banco con mancuernas orientada a aislar estrictamente el trapecio superior."
+    },
+    "dumbbell-shrug": {
+      "name": "Encogimientos de Hombros con Mancuernas",
+      "description": "Aislamiento de pie con mancuernas a los lados enfocado en desarrollar fuerza y volumen del trapecio superior."
+    },
+    "dumbbell-side-bend": {
+      "name": "Flexión Lateral de Tronco con Mancuerna",
+      "description": "Inclinación lateral de pie sosteniendo una mancuerna orientada a trabajar los oblicuos y la estabilidad lateral del core."
+    },
+    "dumbbell-side-plank": {
+      "name": "Plancha Lateral con Mancuerna",
+      "description": "Estabilización lateral isométrica añadiendo carga en mancuerna para incrementar el desafío sobre oblicuos, hombros y glúteos."
+    },
+    "dumbbell-single-arm-chest-press": {
+      "name": "Press de Pecho a Un Brazo con Mancuerna",
+      "description": "Empuje unilateral en banco plano con mancuerna que trabaja pecho y tríceps mientras exige control antirrotación."
+    },
+    "dumbbell-single-arm-clean-and-press": {
+      "name": "Cargada y Press a Un Brazo con Mancuerna",
+      "description": "Movimiento explosivo unilateral con mancuerna que combina extensión de cadera y empuje vertical sobre la cabeza."
+    },
+    "dumbbell-single-arm-incline-bench-preacher-curl": {
+      "name": "Curl Predicador a Un Brazo con Mancuerna en Respaldo Inclinado",
+      "description": "Aislamiento unilateral de bíceps y antebrazos apoyando el brazo sobre el respaldo de un banco inclinado."
+    },
+    "dumbbell-single-arm-neutral-overhead-press": {
+      "name": "Press Vertical a Un Brazo con Mancuerna y Agarre Neutro",
+      "description": "Empuje unilateral de pie con palma hacia adentro enfocado en hombros, tríceps y estabilidad lateral del core."
+    },
+    "dumbbell-single-arm-row": {
+      "name": "Remo a Un Brazo con Mancuerna",
+      "description": "Tracción horizontal unilateral clásica con mancuerna y apoyo en banco para construir espalda dorsal y bíceps."
+    },
+    "dumbbell-single-arm-upright-row": {
+      "name": "Remo al Mentón a Un Brazo con Mancuerna",
+      "description": "Tracción vertical unilateral con mancuerna orientada a fortalecer hombros, trapecio superior y bíceps."
+    },
+    "dumbbell-single-leg-calf-raise": {
+      "name": "Elevación de Talón a Una Pierna con Mancuerna",
+      "description": "Aislamiento unilateral de pantorrilla de pie sobre disco sujetando mancuerna y apoyándose en la jaula."
+    },
+    "dumbbell-single-leg-hip-thrust": {
+      "name": "Empuje de Cadera a Una Pierna con Mancuerna",
+      "description": "Extensión de cadera unilateral en banco con mancuerna sobre la pelvis enfocada en glúteos, isquiotibiales y core."
+    },
+    "dumbbell-situp": {
+      "name": "Abdominales Completos con Mancuerna",
+      "description": "Flexión completa del tronco desde el suelo sosteniendo una mancuerna para potenciar la fuerza abdominal."
+    },
+    "dumbbell-skullcrusher": {
+      "name": "Press Francés con Mancuernas",
+      "description": "Extensión de codos tumbado en banco con mancuernas que aísla los tríceps con trayectoria independiente por brazo."
+    },
+    "dumbbell-spinal-jefferson-curl": {
+      "name": "Curl Jefferson con Mancuernas",
+      "description": "Flexión vertebral controlada sosteniendo mancuernas ligeras para trabajar la movilidad y resistencia de la zona lumbar."
+    },
+    "dumbbell-squat": {
+      "name": "Sentadilla con Mancuernas",
+      "description": "Sentadilla bilateral sosteniendo mancuernas a los costados orientada a fortalecer cuádriceps, glúteos e isquiotibiales."
+    },
+    "dumbbell-standing-single-arm-curl": {
+      "name": "Curl de Bíceps de Pie a Un Brazo con Mancuerna",
+      "description": "Aislamiento unilateral de pie con mancuerna enfocado en la simetría y contracción controlada del bíceps."
+    },
+    "dumbbell-standing-single-arm-hammer-curl": {
+      "name": "Curl Martillo de Pie a Un Brazo con Mancuerna",
+      "description": "Flexión de codo unilateral de pie con agarre neutro dirigida a fortalecer bíceps, braquial y antebrazos."
+    },
+    "dumbbell-step-up-high": {
+      "name": "Subida al Cajón Alto con Mancuernas",
+      "description": "Subida unilateral a un cajón elevado con mancuernas que exige mayor rango de cadera para cuádriceps y glúteos."
+    },
+    "dumbbell-step-up-low": {
+      "name": "Subida al Cajón Bajo con Mancuernas",
+      "description": "Subida unilateral controlada a un cajón bajo con mancuernas orientada a fortalecer cuádriceps, glúteos y equilibrio."
+    },
+    "dumbbell-stiff-leg-deadlift": {
+      "name": "Peso Muerto con Piernas Rígidas y Mancuernas",
+      "description": "Bisagra de cadera con mancuernas y mínima flexión de rodilla centrada en estirar y fortalecer los isquiotibiales."
+    },
+    "dumbbell-suitcase-carry": {
+      "name": "Paseo de la Maleta con Mancuerna",
+      "description": "Caminata cargada sosteniendo una mancuerna en un solo lado para desafiar los oblicuos, el agarre y el trapecio."
+    },
+    "dumbbell-sumo-squat": {
+      "name": "Sentadilla Sumo con Mancuerna",
+      "description": "Sentadilla con postura amplia sosteniendo una mancuerna al centro enfocada en glúteos, cuádriceps y aductores."
+    },
+    "dumbbell-superman": {
+      "name": "Superman con Mancuernas",
+      "description": "Extensión posterior boca abajo con mancuernas ligeras enfocada en fortalecer la zona lumbar y los glúteos."
+    },
+    "dumbbell-thruster": {
+      "name": "Thruster con Mancuernas",
+      "description": "Combinación fluida de sentadilla frontal y press vertical con mancuernas para piernas, glúteos, hombros y tríceps."
+    },
+    "dumbbell-tibialis-raise": {
+      "name": "Elevación de Tibial con Mancuerna",
+      "description": "Aislamiento de dorsiflexión sentado en banco sujetando una mancuerna con los pies para fortalecer el tibial anterior."
+    },
+    "dumbbell-tricep-kickback": {
+      "name": "Patada de Tríceps con Mancuerna",
+      "description": "Extensión de codo con torso inclinado y mancuerna dirigida a aislar el tríceps en su contracción final."
+    },
+    "dumbbell-turkish-get-up": {
+      "name": "Levantamiento Turco con Mancuerna",
+      "description": "Secuencia completa desde el suelo hasta ponerse de pie sosteniendo una mancuerna arriba para hombros, core y movilidad."
+    },
+    "dumbbell-upright-row": {
+      "name": "Remo al Mentón con Mancuernas",
+      "description": "Tracción vertical con mancuernas frente al cuerpo enfocada en fortalecer los hombros y el trapecio superior."
+    },
+    "dumbbell-walking-lunges": {
+      "name": "Zancadas Caminando con Mancuernas",
+      "description": "Desplazamiento continuo en zancadas con mancuernas para desarrollar fuerza, resistencia y estabilidad en cuádriceps y glúteos."
+    },
+    "dumbbell-windmill": {
+      "name": "Molino con Mancuerna",
+      "description": "Bisagra lateral con rotación sosteniendo una mancuerna por encima de la cabeza para oblicuos, hombros y cadena posterior."
+    },
+    "dumbbell-wrist-curl": {
+      "name": "Curl de Muñeca con Mancuerna",
+      "description": "Aislamiento en banco con mancuerna enfocado en desarrollar los músculos flexores del antebrazo."
+    },
+    "dumbbell-wrist-extension": {
+      "name": "Extensión de Muñeca con Mancuerna",
+      "description": "Aislamiento en banco con mancuerna dirigido a fortalecer los extensores del antebrazo y equilibrar la muñeca."
+    },
+    "eccentric-calf-lowers": {
+      "name": "Descensos Excéntricos de Pantorrilla",
+      "description": "Aislamiento sobre cajón centrado en la fase excéntrica lenta para fortalecer las pantorrillas y el tendón de Aquiles."
+    },
+    "eccentric-nordic-assisted": {
+      "name": "Curl Nórdico Excéntrico Asistido",
+      "description": "Ejercicio excéntrico avanzado asistido enfocado en desarrollar fuerza resistente y protección contra lesiones en los isquiotibiales."
+    },
+    "elbow-side-plank": {
+      "name": "Plancha Lateral sobre Antebrazo",
+      "description": "Estabilización isométrica lateral apoyado sobre el antebrazo orientada a fortalecer oblicuos y estabilidad del core."
+    },
+    "elliptical": {
+      "name": "Bicicleta Elíptica",
+      "description": "Ejercicio cardiovascular de bajo impacto en máquina que integra piernas, glúteos y brazos en movimiento continuo."
+    },
+    "ez-bar-preacher-curl": {
+      "name": "Curl Predicador con Barra Z",
+      "description": "Aislamiento de bíceps en banco predicador con barra Z que proporciona una posición cómoda para las muñecas."
+    },
+    "ez-bar-reverse-preacher-curl": {
+      "name": "Curl Predicador con Agarre Prono y Barra Z",
+      "description": "Flexión con agarre invertido sobre banco predicador y barra Z dirigida a fortalecer braquiorradial, antebrazos y bíceps."
+    },
+    "ez-bar-skullcrusher": {
+      "name": "Press Francés con Barra Z",
+      "description": "Extensión de codos tumbado en banco con barra Z para aislar los tríceps reduciendo la tensión en las muñecas."
+    },
+    "ez-bar-upright-row": {
+      "name": "Remo al Mentón con Barra Z",
+      "description": "Tracción vertical con barra Z enfocada en fortalecer hombros, trapecio superior, bíceps y antebrazos."
+    },
+    "fire-hydrants": {
+      "name": "Abducción de Cadera en Cuadrupedia (Hidrante)",
+      "description": "Abducción lateral de pierna en cuadrupedia con peso corporal dirigida a activar y fortalecer los glúteos."
+    },
+    "floor-press": {
+      "name": "Press de Suelo con Mancuernas",
+      "description": "Empuje horizontal tumbado en el suelo con mancuernas que protege los hombros mientras fortalece pecho y tríceps."
+    },
+    "foot-assisted-pull-up": {
+      "name": "Dominadas Asistidas con Pies",
+      "description": "Tracción vertical usando una barra en jaula con apoyo de pies para progresar fuerza en espalda y bíceps."
+    },
+    "forward-lunge": {
+      "name": "Zancada Frontal",
+      "description": "Zancada hacia adelante con peso corporal orientada a desarrollar fuerza unilateral y control en glúteos y cuádriceps."
+    },
+    "freestyle-swim": {
+      "name": "Natación Estilo Crol",
+      "description": "Nado cardiovascular eficiente y continuo que trabaja espalda, pecho, hombros, tríceps y resistencia aeróbica."
+    },
+    "frog-pump": {
+      "name": "Puente de Glúteos Rana",
+      "description": "Extensión de cadera en el suelo con plantas de los pies juntas enfocada en la activación intensa de glúteos."
+    },
+    "frog-rock-backs": {
+      "name": "Balanceos de Cadera en Postura de Rana",
+      "description": "Ejercicio de movilidad y estiramiento en cuadrupedia amplia para liberar aductores y mejorar la profundidad de cadera."
+    },
+    "front-foot-elevated-split-squat": {
+      "name": "Sentadilla Dividida con Pie Delantero Elevado",
+      "description": "Zancada con mancuernas y pie frontal sobre cajón que amplía la flexión de rodilla para enfocar cuádriceps y glúteos."
+    },
+    "front-plank": {
+      "name": "Plancha Frontal sobre Antebrazos",
+      "description": "Ejercicio isométrico fundamental con peso corporal orientado a fortalecer la resistencia antiextensión del core y estabilizadores."
+    },
+    "front-raise-and-pullover": {
+      "name": "Elevación Frontal y Pullover con Mancuernas",
+      "description": "Ejercicio combinado con mancuernas que integra flexión anterior de hombro y recorrido de pullover para hombros y pecho."
+    },
+    "front-squat": {
+      "name": "Sentadilla Frontal con Barra",
+      "description": "Sentadilla con barra apoyada sobre los deltoides anteriores enfocada en cuádriceps, glúteos y fuerza del tronco."
+    },
+    "glute-bridge": {
+      "name": "Puente de Glúteos",
+      "description": "Extensión de cadera tumbado boca arriba con peso corporal diseñada para activar glúteos, isquiotibiales y core."
+    },
+    "glute-kickback-machine": {
+      "name": "Patada de Glúteo en Máquina",
+      "description": "Aislamiento guiado de extensión de cadera en máquina enfocado en desarrollar fuerza y forma en glúteos e isquiotibiales."
+    },
+    "goblet-squat-prying-hold": {
+      "name": "Sentadilla Goblet con Apertura Isométrica de Cadera",
+      "description": "Posición baja de sentadilla con pesa rusa enfocada en abrir caderas, aductores y mejorar la movilidad de sentadilla."
+    },
+    "good-mornings": {
+      "name": "Buenos Días con Peso Corporal",
+      "description": "Patrón de bisagra de cadera sin carga externa orientado a activar glúteos, isquiotibiales y musculatura lumbar."
+    },
+    "half-kneeling-hip-flexor-rock": {
+      "name": "Balanceo de Flexor de Cadera en Media Rodilla",
+      "description": "Ejercicio dinámico de movilidad y estiramiento en media rodilla dirigido a liberar flexores de cadera y cuádriceps."
+    },
+    "hammer-strength-high-row": {
+      "name": "Remo Alto en Máquina Hammer Strength",
+      "description": "Tracción descendente en máquina de discos convergentes enfocada en fortalecer espalda dorsal, hombros y bíceps."
+    },
+    "hammer-strength-iso-lateral-bench-press": {
+      "name": "Press de Banca Isolateral en Máquina Hammer Strength",
+      "description": "Empuje de pecho en máquina de brazos independientes que permite carga pesada y equilibrio bilateral en pecho y tríceps."
+    },
+    "hammer-strength-iso-lateral-row": {
+      "name": "Remo Isolateral en Máquina Hammer Strength",
+      "description": "Tracción horizontal en máquina de brazos independientes orientada al desarrollo simétrico de espalda media, trapecio y bíceps."
+    },
+    "hammer-strength-single-arm-high-row": {
+      "name": "Remo Alto a Un Brazo en Máquina Hammer Strength",
+      "description": "Tracción unilateral en máquina de discos dirigida a aislar y equilibrar la fuerza de dorsales y bíceps."
+    },
+    "hammer-strength-single-arm-iso-lateral-row": {
+      "name": "Remo Isolateral a Un Brazo en Máquina Hammer Strength",
+      "description": "Remo unilateral con apoyo pectoral en máquina que maximiza la contracción de espalda media y trapecio."
+    },
+    "hamstring-curl": {
+      "name": "Curl Femoral con Mancuerna en el Suelo",
+      "description": "Aislamiento de flexión de rodilla boca abajo sujetando una mancuerna entre los pies para fortalecer isquiotibiales."
+    },
+    "hand-plank": {
+      "name": "Plancha Alta sobre Manos",
+      "description": "Plancha isométrica con brazos extendidos que fortalece la estabilidad del core, hombros y glúteos."
+    },
+    "hang-clean": {
+      "name": "Cargada Colgante con Barra",
+      "description": "Levantamiento olímpico con barra desde posición colgante para desarrollar potencia explosiva en piernas, cadera y trapecio."
+    },
+    "hang-power-clean": {
+      "name": "Cargada de Potencia Colgante con Barra",
+      "description": "Variante explosiva de cargada colgante recibida en media sentadilla enfocada en potencia de cuádriceps, glúteos y trapecio."
+    },
+    "hang-snatch": {
+      "name": "Arrancada Colgante con Barra",
+      "description": "Levantamiento técnico avanzado desde posición colgante que entrena velocidad y potencia de cuerpo completo con barra."
+    },
+    "hanging-knee-raises": {
+      "name": "Elevación de Rodillas Colgado",
+      "description": "Flexión abdominal colgado de la barra de dominadas enfocada en fortalecer el recto abdominal y el core."
+    },
+    "hanging-leg-raise": {
+      "name": "Elevación de Piernas Colgado",
+      "description": "Ejercicio exigente colgado de la barra fija con piernas extendidas para trabajar intensamente el core y el agarre."
+    },
+    "heel-and-toe-walks": {
+      "name": "Caminata sobre Talones y Puntas",
+      "description": "Desplazamiento alterno de movilidad y activación sin equipo para fortalecer pantorrillas, tibial anterior y tobillos."
+    },
+    "heel-elevated-dumbbell-front-squat": {
+      "name": "Sentadilla Frontal con Mancuernas y Talones Elevados",
+      "description": "Sentadilla frontal con talones sobre discos que aumenta la profundidad y concentra la carga en los cuádriceps."
+    },
+    "high-knees-running": {
+      "name": "Carrera con Rodillas Arriba (Skipping)",
+      "description": "Ejercicio cardiovascular y pliométrico en el sitio enfocado en frecuencia de zancada, cuádriceps, pantorrillas y core."
+    },
+    "hiking": {
+      "name": "Senderismo",
+      "description": "Actividad cardiovascular de resistencia al aire libre con bastones que trabaja cuádriceps, glúteos, pantorrillas y postura."
+    },
+    "hill-climb-repeats": {
+      "name": "Series de Subida en Bicicleta",
+      "description": "Repeticiones de ascenso en bicicleta diseñadas para mejorar la fuerza específica de piernas y la resistencia cardiovascular."
+    },
+    "hip-circles": {
+      "name": "Círculos de Cadera",
+      "description": "Ejercicio básico de movilidad articular de pie para soltar la pelvis, el core, los glúteos y aductores."
+    },
+    "hip-hinge-drill": {
+      "name": "Práctica de Bisagra de Cadera",
+      "description": "Ejercicio técnico fundamental con peso corporal para dominar la flexión de cadera activando glúteos e isquiotibiales."
+    },
+    "hip-hinge-speed-romanian-deadlift": {
+      "name": "Peso Muerto Rumano Rápido con Mancuernas",
+      "description": "Bisagra de cadera dinámica con mancuernas enfocada en desarrollar velocidad de extensión en isquiotibiales y glúteos."
+    },
+    "hollow-body-hold": {
+      "name": "Plancha Hueca (Hollow Hold)",
+      "description": "Posición isométrica gimnástica boca arriba que desarrolla una sólida tensión y estabilidad integral del core."
+    },
+    "horizontal-leg-press-calf-press": {
+      "name": "Empuje de Pantorrillas en Prensa Horizontal",
+      "description": "Aislamiento de flexión plantar en prensa de piernas horizontal dirigido a fortalecer las pantorrillas."
+    },
+    "incline-dumbbell-fly-with-twist": {
+      "name": "Aperturas Inclinadas con Mancuernas y Giro",
+      "description": "Aperturas en banco inclinado con rotación de muñecas al cerrar para enfatizar la contracción del pecho superior."
+    },
+    "incline-machine-chest-press": {
+      "name": "Press de Pecho Inclinado en Máquina",
+      "description": "Empuje guiado en máquina inclinada orientado a fortalecer las fibras superiores del pecho, hombros y tríceps."
+    },
+    "incline-push-up": {
+      "name": "Flexión Inclinada",
+      "description": "Flexión con manos apoyadas en cajón que reduce la carga para trabajar pecho, tríceps y hombros de forma progresiva."
+    },
+    "incline-push-up-depth-jump": {
+      "name": "Flexión Pliométrica Declinada con Salto",
+      "description": "Empuje pliométrico avanzado con cajón orientado a desarrollar fuerza explosiva en pecho, tríceps, hombros y core."
+    },
+    "incline-treadmill-walk": {
+      "name": "Caminata en Cinta Inclinada",
+      "description": "Ejercicio cardiovascular de bajo impacto en cinta con pendiente que potencia glúteos, cuádriceps, isquiotibiales y pantorrillas."
+    },
+    "indoor-cycling-spin": {
+      "name": "Ciclismo Indoor (Bicicleta de Spinning)",
+      "description": "Entrenamiento cardiovascular en bicicleta estática enfocado en resistencia aeróbica y fuerza de piernas y glúteos."
+    },
+    "inverted-row": {
+      "name": "Remo Invertido",
+      "description": "Tracción horizontal con peso corporal bajo barra en jaula orientada a fortalecer trapecio, espalda media y bíceps."
+    },
+    "jm-press": {
+      "name": "Press JM con Barra",
+      "description": "Híbrido avanzado entre press cerrado y press francés con barra enfocado en la fuerza máxima de los tríceps."
+    },
+    "jump-rope": {
+      "name": "Salto a la Comba",
+      "description": "Ejercicio cardiovascular y pliométrico rítmico que desarrolla resistencia, coordinación y potencia en pantorrillas, cuádriceps y hombros."
+    },
+    "jump-squats": {
+      "name": "Sentadillas con Salto",
+      "description": "Sentadilla pliométrica con peso corporal diseñada para entrenar potencia explosiva en glúteos, cuádriceps e isquiotibiales."
+    },
+    "jumping-jack": {
+      "name": "Saltos de Tijera (Jumping Jacks)",
+      "description": "Ejercicio cardiovascular clásico de cuerpo completo que activa cuádriceps, hombros, pantorrillas y sistema aeróbico."
+    },
+    "kettlebell-alternating-curtsy-lunge": {
+      "name": "Zancada Reverencia Alterna con Pesa Rusa",
+      "description": "Zancada diagonal trasera alternando piernas con pesa rusa enfocada en el glúteo medio, glúteo mayor y cuádriceps."
+    },
+    "kettlebell-assisted-bulgarian-split-squat": {
+      "name": "Sentadilla Búlgara Asistida con Pesa Rusa",
+      "description": "Sentadilla búlgara cargada con pesa rusa usando apoyo en poste para concentrar fuerza en glúteos y cuádriceps."
+    },
+    "kettlebell-bench-press": {
+      "name": "Press de Banca con Pesas Rusas",
+      "description": "Empuje horizontal en banco plano con pesas rusas que exige estabilidad adicional en pecho, tríceps y hombros."
+    },
+    "kettlebell-calf-raise": {
+      "name": "Elevación de Talones con Pesa Rusa",
+      "description": "Aislamiento de pie cargando pesa rusa orientado a fortalecer los músculos de las pantorrillas."
+    },
+    "kettlebell-curl": {
+      "name": "Curl de Bíceps con Pesa Rusa",
+      "description": "Aislamiento de flexión de codo con pesa rusa cuya distribución de masa desafía bíceps y antebrazos."
+    },
+    "kettlebell-farmers-carry": {
+      "name": "Paseo del Granjero con Pesas Rusas",
+      "description": "Transporte de carga caminando con pesas rusas enfocado en fortalecer agarre, antebrazos y estabilidad postural."
+    },
+    "kettlebell-floor-press": {
+      "name": "Press de Suelo con Dos Pesas Rusas",
+      "description": "Empuje horizontal bilateral desde el suelo con pesas rusas orientado a desarrollar pecho, hombros y tríceps."
+    },
+    "kettlebell-front-raise": {
+      "name": "Elevación Frontal con Pesa Rusa",
+      "description": "Aislamiento de hombro con pesa rusa enfocado en fortalecer y dar estabilidad al deltoides anterior."
+    },
+    "kettlebell-goblet-curl": {
+      "name": "Curl Goblet con Pesa Rusa",
+      "description": "Flexión de codos sujetando una pesa rusa por el cuerpo o asas para aislar intensamente los bíceps."
+    },
+    "kettlebell-goblet-squat": {
+      "name": "Sentadilla Goblet con Pesa Rusa",
+      "description": "Sentadilla frontal sosteniendo una pesa rusa al pecho para fortalecer cuádriceps, glúteos y postura del core."
+    },
+    "kettlebell-gorilla-row": {
+      "name": "Remo Gorila con Pesas Rusas",
+      "description": "Remo alterno explosivo desde el suelo en postura de bisagra que fortalece espalda, bíceps y estabilidad lumbar."
+    },
+    "kettlebell-halo": {
+      "name": "Halo con Pesa Rusa",
+      "description": "Giro circular con pesa rusa alrededor de la cabeza enfocado en la movilidad de hombros y control del core."
+    },
+    "kettlebell-hip-thrust": {
+      "name": "Empuje de Cadera con Pesa Rusa",
+      "description": "Extensión de cadera con espalda en banco y pesa rusa sobre la pelvis dirigida a fortalecer los glúteos."
+    },
+    "kettlebell-incline-bench-press": {
+      "name": "Press de Banca Inclinado con Pesas Rusas",
+      "description": "Empuje inclinado en banco con pesas rusas enfocado en pecho superior, deltoides anterior y tríceps."
+    },
+    "kettlebell-push-press": {
+      "name": "Push Press con Pesa Rusa",
+      "description": "Empuje vertical impulsado por las piernas con pesa rusa que desarrolla potencia en hombros, tríceps y cuádriceps."
+    },
+    "kettlebell-renegade-rows": {
+      "name": "Remo Renegado con Pesas Rusas",
+      "description": "Tracción alterna desde posición de plancha sobre pesas rusas que combina espalda, bíceps y estabilidad antirrotación del core."
+    },
+    "kettlebell-romanian-deadlift": {
+      "name": "Peso Muerto Rumano con Pesa Rusa",
+      "description": "Bisagra de cadera con pesa rusa dirigida a trabajar glúteos, isquiotibiales, zona lumbar y estabilidad del core."
+    },
+    "kettlebell-row": {
+      "name": "Remo con Pesa Rusa",
+      "description": "Tracción horizontal inclinada con pesa rusa enfocada en desarrollar fuerza y resistencia en espalda y brazos."
+    },
+    "kettlebell-row-single": {
+      "name": "Remo Unilateral en Banco con Pesa Rusa",
+      "description": "Remo a un brazo apoyado en banco con pesa rusa para concentrar el trabajo en dorsales, bíceps y antebrazos."
+    },
+    "kettlebell-seated-overhead-press": {
+      "name": "Press Militar Sentado con Pesa Rusa",
+      "description": "Empuje vertical sentado en banco con pesa rusa enfocado en fortalecer hombros, tríceps y estabilizadores de espalda."
+    },
+    "kettlebell-shrug": {
+      "name": "Encogimientos de Hombros con Pesas Rusas",
+      "description": "Elevación escapular de pie sosteniendo pesas rusas orientada a aislar y fortalecer el trapecio superior."
+    },
+    "kettlebell-single-arm-row": {
+      "name": "Remo a Un Brazo con Pesa Rusa",
+      "description": "Tracción horizontal unilateral de pie con pesa rusa dirigida a trabajar espalda dorsal y bíceps."
+    },
+    "kettlebell-spinal-jefferson-curl": {
+      "name": "Curl Jefferson con Pesa Rusa",
+      "description": "Flexión vertebral controlada cargando una pesa rusa ligera para fortalecer la zona lumbar y mejorar la movilidad."
+    },
+    "kettlebell-suitcase-carry": {
+      "name": "Paseo de la Maleta con Pesa Rusa",
+      "description": "Caminata unilateral cargando una pesa rusa a un costado para desafiar oblicuos, agarre y estabilidad lateral."
+    },
+    "kettlebell-sumo-deadlift": {
+      "name": "Peso Muerto Sumo con Pesa Rusa",
+      "description": "Bisagra de cadera con pies abiertos y pesa rusa al centro orientada a fortalecer glúteos, cuádriceps y aductores."
+    },
+    "kettlebell-swing": {
+      "name": "Balanceo con Pesa Rusa (Swing)",
+      "description": "Bisagra de cadera balística con pesa rusa para desarrollar potencia explosiva en glúteos, isquiotibiales, core y resistencia."
+    },
+    "kettlebell-thruster": {
+      "name": "Thruster con Pesa Rusa",
+      "description": "Combinación dinámica de sentadilla frontal y press vertical con pesa rusa enfocada en piernas, glúteos y hombros."
+    },
+    "kettlebell-turkish-get-up": {
+      "name": "Levantamiento Turco con Pesa Rusa",
+      "description": "Movimiento integral desde el suelo hasta bipedestación con pesa rusa arriba que entrena core, hombros, glúteos y movilidad."
+    },
+    "kettlebell-walking-lunges": {
+      "name": "Zancadas Caminando con Pesas Rusas",
+      "description": "Desplazamiento en zancadas cargando pesas rusas para desarrollar fuerza de piernas, glúteos, estabilidad y resistencia de agarre."
+    },
+    "kettlebell-windmill": {
+      "name": "Molino con Pesa Rusa",
+      "description": "Bisagra lateral con rotación sosteniendo una pesa rusa por encima de la cabeza para core, oblicuos y estabilidad de hombro."
+    },
+    "kickstand-dumbbell-romanian-deadlift": {
+      "name": "Peso Muerto Rumano en Postura Escalada con Mancuernas",
+      "description": "Bisagra de cadera casi unilateral con pie trasero de apoyo y mancuernas para enfocar isquiotibiales y glúteos."
+    },
+    "knee-flexion-extension-range-of-motion": {
+      "name": "Rango de Movimiento de Flexión y Extensión de Rodilla",
+      "description": "Ejercicio suave sentado en silla orientado a mantener y mejorar la movilidad articular de rodilla y activación de cuádriceps."
+    },
+    "knee-to-wall-ankle-dorsiflexion-test": {
+      "name": "Prueba de Rodilla a la Pared (Dorsiflexión de Tobillo)",
+      "description": "Evaluación en carga frente a la pared para medir la movilidad de dorsiflexión del tobillo, pantorrillas y tibial."
+    },
+    "kneeling-cable-crunch": {
+      "name": "Crunch Abdominal de Rodillas en Polea",
+      "description": "Flexión espinal de rodillas con resistencia en polea alta orientada al desarrollo de fuerza e hipertrofia del abdomen."
+    },
+    "l-sit-hold-parallel-bars": {
+      "name": "Mantenimiento en L en Barras Paralelas",
+      "description": "Ejercicio isométrico suspendido en barras paralelas que exige gran fuerza en core, flexores de cadera, cuádriceps y tríceps."
+    },
+    "l-sit-pull-up": {
+      "name": "Dominadas en L",
+      "description": "Variante avanzada de dominadas manteniendo las piernas horizontales para combinar tracción de espalda con intensa tensión abdominal."
+    },
+    "landmine-press": {
+      "name": "Press Landmine",
+      "description": "Empuje diagonal con barra en soporte landmine que trabaja hombros, pecho superior y tríceps en un ángulo amigable."
+    },
+    "landmine-t-bar-rows": {
+      "name": "Remo en Barra T (Landmine)",
+      "description": "Tracción horizontal pesada con barra anclada en soporte landmine orientada a construir densidad en espalda y bíceps."
+    },
+    "lat-pulldown": {
+      "name": "Jalón al Pecho en Polea",
+      "description": "Tracción vertical clásica en máquina de poleas enfocada en el desarrollo de la amplitud de espalda dorsal y bíceps."
+    },
+    "lateral-raise-to-front-raise": {
+      "name": "Elevación Lateral a Elevación Frontal con Mancuernas",
+      "description": "Aislamiento continuo de hombros con mancuernas que combina abducción lateral y flexión anterior para mayor tiempo bajo tensión."
+    },
+    "leaning-cable-lateral-raise": {
+      "name": "Elevación Lateral Inclinado en Polea",
+      "description": "Aislamiento unilateral inclinado en máquina de poleas para maximizar la tensión y el recorrido del deltoides lateral."
+    },
+    "leaning-single-arm-dumbbell-lateral-raise": {
+      "name": "Elevación Lateral Inclinado a Un Brazo con Mancuerna",
+      "description": "Aislamiento unilateral con mancuerna sujetándose a un poste para cambiar la curva de resistencia sobre el deltoides lateral."
+    },
+    "leg-press-calf-raise": {
+      "name": "Elevación de Talones en Prensa de Piernas",
+      "description": "Aislamiento de pantorrillas empujando la plataforma de la prensa de piernas con las puntas de los pies."
+    },
+    "leg-swings": {
+      "name": "Balanceos de Pierna",
+      "description": "Ejercicio dinámico de movilidad apoyado en la pared para activar caderas, isquiotibiales, glúteos y cuádriceps antes de entrenar."
+    },
+    "leg-swings-front-to-back": {
+      "name": "Balanceos de Pierna Adelante y Atrás",
+      "description": "Movilidad dinámica sagital apoyado en la pared dirigida a soltar isquiotibiales, flexores de cadera y glúteos."
+    },
+    "lever-incline-single-arm-chest-press": {
+      "name": "Press Inclinado a Un Brazo en Máquina de Palanca",
+      "description": "Empuje unilateral guiado en máquina inclinada de palanca enfocado en la porción superior del pecho, hombros y tríceps."
+    },
+    "lever-lateral-wide-pulldown": {
+      "name": "Jalón Ancho en Máquina de Palanca",
+      "description": "Tracción vertical guiada en máquina de palanca con agarre amplio orientada a trabajar la espalda dorsal y bíceps."
+    },
+    "lever-lying-chest-press-plate-loaded": {
+      "name": "Press de Pecho Tumbado en Máquina de Palanca con Discos",
+      "description": "Empuje horizontal tumbado en máquina cargada con discos enfocado en desarrollar fuerza en pecho, tríceps y hombros."
+    },
+    "lever-romanian-deadlift-plate-loaded": {
+      "name": "Peso Muerto Rumano en Máquina de Palanca con Discos",
+      "description": "Bisagra de cadera guiada en máquina de palanca enfocada en sobrecargar isquiotibiales, glúteos y zona lumbar con seguridad."
+    },
+    "loaded-wrist-extensor-eccentric": {
+      "name": "Excéntrico de Extensores de Muñeca con Mancuerna",
+      "description": "Ejercicio terapéutico y de aislamiento sentado en silla enfocado en fortalecer los extensores del antebrazo en fase excéntrica."
+    },
+    "loaded-wrist-flexor-eccentric": {
+      "name": "Excéntrico de Flexores de Muñeca con Mancuerna",
+      "description": "Aislamiento excéntrico controlado sentado con mancuerna orientado a fortalecer los flexores de muñeca y el antebrazo."
+    },
+    "long-run": {
+      "name": "Carrera Larga",
+      "description": "Entrenamiento cardiovascular aeróbico prolongado en cinta orientado a mejorar la resistencia de pantorrillas, cuádriceps, glúteos y corazón."
+    },
+    "lunge-sprint": {
+      "name": "Zancada de Esprint",
+      "description": "Zancada dinámica explosiva con peso corporal diseñada para potenciar aceleración, cuádriceps, glúteos y pantorrillas."
+    },
+    "lunge-walking": {
+      "name": "Zancadas Caminando",
+      "description": "Desplazamiento continuo en zancadas con peso corporal enfocado en fortalecer glúteos, cuádriceps y coordinación."
+    },
+    "lying-cambered-barbell-row": {
+      "name": "Remo Tumbado con Barra Arqueada",
+      "description": "Tracción boca abajo en banco con barra arqueada que amplía el recorrido para espalda media, trapecio y bíceps."
+    },
+    "lying-leg-curl": {
+      "name": "Curl Femoral Tumbado en Máquina",
+      "description": "Ejercicio clásico de aislamiento boca abajo en máquina enfocado en la flexión de rodilla para isquiotibiales y pantorrillas."
+    },
+    "lying-single-arm-lateral-raise": {
+      "name": "Elevación Lateral Tumbado a Un Brazo con Mancuerna",
+      "description": "Aislamiento unilateral recostado de lado con mancuerna que aumenta la tensión inicial sobre el deltoides lateral."
+    },
+    "lying-straight-leg-raise": {
+      "name": "Elevación de Piernas Rectas Tumbado",
+      "description": "Ejercicio abdominal boca arriba con piernas extendidas orientado a fortalecer el abdomen inferior, core y flexores de cadera."
+    },
+    "machine-45-degree-back-extension": {
+      "name": "Extensión Lumbar en Banco a 45 Grados",
+      "description": "Bisagra de cadera en banco inclinado a 45 grados enfocada en fortalecer zona lumbar, glúteos e isquiotibiales."
+    },
+    "machine-45-degree-single-leg-press": {
+      "name": "Prensa de Piernas a 45 Grados a Una Pierna",
+      "description": "Empuje unilateral en prensa inclinada orientado a desarrollar fuerza equilibrada en cuádriceps, glúteos e isquiotibiales."
+    },
+    "machine-assisted-pull-up": {
+      "name": "Dominadas Asistidas en Máquina",
+      "description": "Tracción vertical en máquina con contrapeso diseñada para construir progresivamente fuerza en espalda, bíceps y trapecio."
+    },
+    "machine-back-extension": {
+      "name": "Extensión Lumbar en Máquina",
+      "description": "Aislamiento guiado sentado en máquina enfocado en fortalecer la musculatura extensora de la zona lumbar y glúteos."
+    },
+    "machine-cable-v-bar-push-downs": {
+      "name": "Extensión de Tríceps con Barra en V en Polea",
+      "description": "Aislamiento en polea alta con agarre en V que ofrece una posición cómoda para sobrecargar los tríceps."
+    },
+    "machine-chest-press": {
+      "name": "Press de Pecho en Máquina",
+      "description": "Empuje horizontal guiado en máquina enfocado en trabajar pecho, tríceps y hombros con alta estabilidad."
+    },
+    "machine-crunch": {
+      "name": "Crunch Abdominal en Máquina",
+      "description": "Flexión abdominal con carga ajustable en máquina orientada a fortalecer y desarrollar el recto abdominal."
+    },
+    "machine-dips": {
+      "name": "Fondos en Máquina",
+      "description": "Empuje descendente sentado en máquina diseñado para trabajar pecho inferior y tríceps con carga controlada."
+    },
+    "machine-face-pulls": {
+      "name": "Face Pull con Cuerda en Polea",
+      "description": "Tracción hacia la cara con cuerda en máquina de poleas enfocada en deltoides posterior, trapecio y espalda alta."
+    },
+    "machine-front-military-press": {
+      "name": "Press Militar Frontal en Máquina de Discos",
+      "description": "Empuje vertical guiado en máquina cargada con discos orientado a desarrollar fuerza y masa en hombros y tríceps."
+    },
+    "machine-goblet-sissy-squat": {
+      "name": "Sentadilla Sissy Goblet en Máquina",
+      "description": "Sentadilla en soporte sissy sujetando una mancuerna al pecho para aislar intensamente los cuádriceps."
+    },
+    "machine-hack-squat": {
+      "name": "Sentadilla Hack en Máquina",
+      "description": "Sentadilla guiada sobre carro inclinado que proporciona estabilidad dorsal para sobrecargar al máximo cuádriceps y glúteos."
+    },
+    "machine-hip-abduction": {
+      "name": "Abducción de Cadera en Máquina",
+      "description": "Aislamiento sentado en máquina enfocado en fortalecer el glúteo medio, el glúteo menor y los abductores."
+    },
+    "machine-hip-adduction": {
+      "name": "Aducción de Cadera en Máquina",
+      "description": "Aislamiento sentado en máquina dirigido específicamente a fortalecer la musculatura interna del muslo y los aductores."
+    },
+    "machine-hip-thrust": {
+      "name": "Empuje de Cadera en Máquina",
+      "description": "Extensión de cadera guiada en máquina específica diseñada para cargar cómodamente glúteos e isquiotibiales."
+    },
+    "machine-horizontal-leg-press": {
+      "name": "Prensa de Piernas Horizontal en Máquina",
+      "description": "Empuje horizontal sentado en máquina enfocado en fortalecer cuádriceps y glúteos con soporte completo de espalda."
+    },
+    "machine-lat-pullover": {
+      "name": "Pullover Dorsal en Máquina",
+      "description": "Tracción guiada en arco circular en máquina orientada a aislar los dorsales y el pecho con tensión continua."
+    },
+    "machine-lateral-raise": {
+      "name": "Elevaciones Laterales en Máquina",
+      "description": "Aislamiento guiado sentado en máquina enfocado en desarrollar el deltoides lateral con trayectoria constante."
+    },
+    "machine-leg-extension": {
+      "name": "Extensión de Cuádriceps en Máquina",
+      "description": "Ejercicio fundamental de aislamiento sentado en máquina dirigido a fortalecer y definir los cuatro haces del cuádriceps."
+    },
+    "machine-leg-press": {
+      "name": "Prensa de Piernas en Máquina",
+      "description": "Empuje compuesto bilateral en máquina orientado a desarrollar fuerza y masa en cuádriceps y glúteos."
+    },
+    "machine-neutral-row": {
+      "name": "Remo con Agarre Neutro en Máquina",
+      "description": "Tracción horizontal guiada con palmas enfrentadas enfocada en fortalecer espalda media, dorsales y bíceps."
+    },
+    "machine-pec-fly": {
+      "name": "Aperturas de Pecho en Máquina (Pec Deck)",
+      "description": "Aislamiento guiado sentado en máquina orientado a maximizar la aducción horizontal y congestión del pecho."
+    },
+    "machine-plate-loaded-leg-extension": {
+      "name": "Extensión de Cuádriceps en Máquina de Discos",
+      "description": "Aislamiento de cuádriceps en máquina cargada con discos libres que permite sobrecarga progresiva y trabajo preciso."
+    },
+    "machine-plate-loaded-t-bar-row": {
+      "name": "Remo en Barra T en Máquina de Discos",
+      "description": "Tracción horizontal pesada en máquina de barra T con discos dirigida a construir densidad y fuerza en la espalda."
+    },
+    "machine-preacher-curl": {
+      "name": "Curl Predicador en Máquina",
+      "description": "Aislamiento guiado de bíceps y antebrazos con brazos apoyados en almohadilla para mantener tensión constante."
+    },
+    "machine-pulldown": {
+      "name": "Jalón en Polea",
+      "description": "Tracción vertical clásica en máquina de poleas dirigida a fortalecer la espalda dorsal y los bíceps."
+    },
+    "machine-seated-cable-row": {
+      "name": "Remo Sentado en Polea Baja",
+      "description": "Tracción horizontal sentado en máquina de poleas enfocada en el grosor de la espalda media, dorsales y bíceps."
+    },
+    "machine-seated-calf-raises": {
+      "name": "Elevaciones de Talones Sentado en Máquina",
+      "description": "Aislamiento sentado en máquina con rodillas flexionadas dirigido específicamente al desarrollo del sóleo y las pantorrillas."
+    },
+    "machine-tricep-extension": {
+      "name": "Extensión de Tríceps en Máquina",
+      "description": "Aislamiento guiado en máquina enfocado en trabajar la extensión de codo y la fuerza directa de los tríceps."
+    },
+    "machine-underhand-row": {
+      "name": "Remo con Agarre Supino en Máquina",
+      "description": "Tracción horizontal guiada con palmas hacia arriba enfocada en la porción baja del dorsal y los bíceps."
+    },
+    "man-maker": {
+      "name": "Man Maker con Mancuernas",
+      "description": "Circuito avanzado en un solo ejercicio con mancuernas que integra flexión, remo renegado, sentadilla y press vertical."
+    },
+    "meadows-row": {
+      "name": "Remo Meadows",
+      "description": "Remo unilateral explosivo con barra en soporte landmine diseñado para un estiramiento profundo y fuerza dorsal."
+    },
+    "medicine-ball-throw": {
+      "name": "Lanzamiento de Balón Medicinal contra la Pared",
+      "description": "Empuje pliométrico explosivo con balón medicinal contra la pared enfocado en potencia de pecho, tríceps y core."
+    },
+    "mountain-climber": {
+      "name": "Escaladores",
+      "description": "Ejercicio cardiovascular y de estabilidad en plancha alta con rodillas alternas al pecho para core y resistencia."
+    },
+    "muscle-up": {
+      "name": "Muscle-Up en Barra",
+      "description": "Movimiento avanzado de calistenia que combina dominada explosiva y fondo sobre barra para espalda, pecho y tríceps."
+    },
+    "narrow-pulldown": {
+      "name": "Jalón con Agarre Estrecho en Polea",
+      "description": "Tracción vertical en polea alta con manos próximas enfocada en el estiramiento completo del dorsal, trapecio y bíceps."
+    },
+    "neck-curl": {
+      "name": "Flexión de Cuello con Disco",
+      "description": "Aislamiento tumbado boca arriba en banco con disco ligero orientado a fortalecer los músculos flexores del cuello."
+    },
+    "neck-extension": {
+      "name": "Extensión de Cuello",
+      "description": "Aislamiento boca abajo en banco con peso corporal dirigido a fortalecer la musculatura posterior del cuello y trapecio."
+    },
+    "neutral-grip-dumbbell-bench-press": {
+      "name": "Press de Banca con Mancuernas y Agarre Neutro",
+      "description": "Empuje horizontal en banco con palmas enfrentadas que cuida los hombros mientras trabaja pecho y tríceps."
+    },
+    "neutral-grip-lat-pulldown": {
+      "name": "Jalón al Pecho con Agarre Neutro",
+      "description": "Tracción vertical en polea con palmas paralelas orientada a maximizar la activación de los dorsales y bíceps."
+    },
+    "neutral-grip-pull-up": {
+      "name": "Dominadas con Agarre Neutro",
+      "description": "Tracción vertical en barra con palmas enfrentadas que equilibra el trabajo de espalda, bíceps y antebrazos."
+    },
+    "nordic-hamstring-curl": {
+      "name": "Curl Nórdico de Isquiotibiales",
+      "description": "Ejercicio excéntrico avanzado de rodillas con tobillos sujetos enfocado en máxima fuerza y prevención de lesiones en isquiotibiales."
+    },
+    "open-book-rotation": {
+      "name": "Rotación Torácica Libro Abierto",
+      "description": "Ejercicio de movilidad recostado de lado con toalla para mejorar la rotación torácica y abrir pecho y hombros."
+    },
+    "open-book-rotations": {
+      "name": "Rotaciones Torácicas Libro Abierto",
+      "description": "Secuencia repetida de movilidad rotacional en decúbito lateral orientada a liberar la columna torácica, pecho y hombros."
+    },
+    "overhead-hold-with-load": {
+      "name": "Mantenimiento Isométrico por Encima de la Cabeza con Mancuernas",
+      "description": "Sujeción estática con carga elevada sobre la cabeza para fortalecer estabilidad de hombros, tríceps, trapecio y core."
+    },
+    "pallof-press": {
+      "name": "Press Pallof con Banda Elástica",
+      "description": "Ejercicio antirrotación con banda elástica enfocado en desarrollar estabilidad profunda del core frente a fuerzas laterales."
+    },
+    "parallel-bar-support-hold": {
+      "name": "Mantenimiento de Apoyo en Barras Paralelas",
+      "description": "Posición isométrica suspendida con brazos extendidos sobre paralelas para fortalecer tríceps, hombros, pecho y core."
+    },
+    "parralel-bar-dips": {
+      "name": "Fondos en Barras Paralelas",
+      "description": "Empuje vertical clásico con peso corporal en barras paralelas enfocado en desarrollar fuerza y masa en pecho y tríceps."
+    },
+    "pause-squat": {
+      "name": "Sentadilla con Pausa",
+      "description": "Sentadilla con peso corporal incluyendo una detención controlada abajo para mejorar fuerza de arranque y control en piernas."
+    },
+    "pendlay-row": {
+      "name": "Remo Pendlay con Barra",
+      "description": "Tracción horizontal estricta desde el suelo en cada repetición con barra para potencia en espalda, trapecio y bíceps."
+    },
+    "pendulum-squat-v-squat": {
+      "name": "Sentadilla Péndulo",
+      "description": "Sentadilla guiada en máquina de arco pendular que ofrece máxima estabilidad y flexión profunda para sobrecargar cuádriceps y glúteos."
+    },
+    "pike-push-up": {
+      "name": "Flexión en Pica",
+      "description": "Empuje con peso corporal y caderas elevadas que traslada la carga hacia hombros, tríceps y pecho superior."
+    },
+    "pilates-mermaid": {
+      "name": "Estiramiento Sirena de Pilates",
+      "description": "Flexión lateral suave en el suelo orientada a elongar la espalda, el core lateral y mejorar la movilidad costal."
+    },
+    "pistol-squat": {
+      "name": "Sentadilla Pistol",
+      "description": "Sentadilla completa a una sola pierna con peso corporal que exige fuerza avanzada, movilidad y equilibrio en cuádriceps y glúteos."
+    },
+    "plate-forward-lunge": {
+      "name": "Zancada Frontal con Disco",
+      "description": "Zancada hacia adelante sosteniendo un disco de peso dirigida a fortalecer cuádriceps, glúteos y estabilidad del torso."
+    },
+    "plate-front-raise": {
+      "name": "Elevación Frontal con Disco",
+      "description": "Aislamiento de hombro sosteniendo un disco con ambas manos enfocado en el deltoides anterior y el control del core."
+    },
+    "plate-pinch": {
+      "name": "Agarre de Disco con Una Mano",
+      "description": "Ejercicio isométrico sujetando un disco en pinza con los dedos para desarrollar fuerza de agarre y antebrazos."
+    },
+    "plyometric-kettlebell-push-up": {
+      "name": "Flexiones Pliométricas sobre Pesas Rusas",
+      "description": "Flexión explosiva avanzada apoyada en pesas rusas que entrena potencia de empuje en pecho, hombros, tríceps y core."
+    },
+    "plyometric-push-up-test": {
+      "name": "Prueba de Flexión Pliométrica (Manos Despegadas del Suelo)",
+      "description": "Flexión explosiva con despegue de manos para evaluar y desarrollar potencia superior en pecho, tríceps y hombros."
+    },
+    "pogo-hops": {
+      "name": "Saltos Pogo",
+      "description": "Rebotes pliométricos rápidos y elásticos sobre las puntas de los pies para fortalecer pantorrillas, tobillos y reactividad."
+    },
+    "power-clean": {
+      "name": "Cargada de Potencia sin Press",
+      "description": "Levantamiento olímpico explosivo con barra desde el suelo hasta los hombros para potencia en glúteos, piernas y trapecio."
+    },
+    "press-sit-up": {
+      "name": "Abdominales Completos con Press de Barra",
+      "description": "Incorporación de tronco sosteniendo barra y disco sobre la cabeza que integra fuerza de core, hombros y tríceps."
+    },
+    "prone-lateral-raises": {
+      "name": "Elevaciones Laterales Boca Abajo en Banco",
+      "description": "Aislamiento tumbado boca abajo en banco con mancuernas dirigido a fortalecer el deltoides posterior y trapecio."
+    },
+    "prone-press-up-spinal-extension": {
+      "name": "Movilidad de Extensión Espinal Boca Abajo",
+      "description": "Extensión suave del tronco desde el suelo orientada a mejorar la movilidad de la zona lumbar y descargar la columna."
+    },
+    "prone-y-t-raises": {
+      "name": "Elevaciones en Y y T Boca Abajo",
+      "description": "Ejercicio de activación en el suelo con brazos en Y y T para fortalecer trapecio medio, inferior y hombros."
+    },
+    "prying-goblet-squat": {
+      "name": "Sentadilla Goblet con Apertura de Cadera",
+      "description": "Sentadilla profunda con pesa rusa empleando los codos para abrir caderas y mejorar la movilidad de cuádriceps y glúteos."
+    },
+    "pull-ups": {
+      "name": "Dominadas",
+      "description": "Tracción vertical clásica con agarre prono en barra fija orientada a construir fuerza en espalda dorsal, bíceps y trapecio."
+    },
+    "push-jerk": {
+      "name": "Envión de Empuje (Push Jerk)",
+      "description": "Levantamiento explosivo con barra por encima de la cabeza aprovechando doble flexión de piernas para hombros y cuádriceps."
+    },
+    "push-up": {
+      "name": "Flexiones",
+      "description": "Empuje horizontal fundamental con peso corporal enfocado en desarrollar fuerza y resistencia en pecho, hombros y tríceps."
+    },
+    "push-up-plus": {
+      "name": "Flexión Plus en el Suelo",
+      "description": "Variante de flexión con protracción escapular añadida al final para fortalecer pecho, hombros y serrato anterior."
+    },
+    "quadruped-bent-knee-hip-extension": {
+      "name": "Extensión de Cadera en Cuadrupedia con Rodilla Flexionada",
+      "description": "Aislamiento en cuatro apoyos con peso corporal dirigido a activar y fortalecer glúteos e isquiotibiales."
+    },
+    "quadruped-thoracic-rotation": {
+      "name": "Rotación Torácica en Cuadrupedia",
+      "description": "Ejercicio de movilidad articular en cuatro apoyos orientado a ampliar la rotación dorsal y liberar hombros y espalda."
+    },
+    "reverse-crunch": {
+      "name": "Crunch Inverso",
+      "description": "Flexión pélvica tumbado boca arriba con peso corporal enfocada en el trabajo directo de la porción inferior del abdomen."
+    },
+    "reverse-grip-barbell-bench-press": {
+      "name": "Press de Banca con Barra y Agarre Supino",
+      "description": "Empuje horizontal con palmas hacia arriba en barra que enfatiza el pecho superior, tríceps y comodidad articular."
+    },
+    "reverse-grip-barbell-curl": {
+      "name": "Curl con Barra y Agarre Prono",
+      "description": "Aislamiento de flexión de codo con palmas hacia abajo orientado a fortalecer antebrazos, braquiorradial y bíceps."
+    },
+    "reverse-grip-incline-push-up": {
+      "name": "Flexión Inclinada con Agarre Supino",
+      "description": "Flexión inclinada con dedos orientados hacia atrás para variar el estímulo en pecho, tríceps y hombros."
+    },
+    "reverse-grip-tricep-pushdown": {
+      "name": "Extensión de Tríceps en Polea con Agarre Supino",
+      "description": "Aislamiento en polea alta con palmas hacia arriba orientado a enfatizar la cabeza medial del tríceps."
+    },
+    "reverse-hack-squat": {
+      "name": "Sentadilla Hack Inversa en Máquina",
+      "description": "Sentadilla de frente al respaldo en máquina hack que enfatiza glúteos, cuádriceps e isquiotibiales con apoyo guiado."
+    },
+    "reverse-hyperextension": {
+      "name": "Hiperextensión Inversa",
+      "description": "Extensión de cadera elevando las piernas desde un banco enfocada en glúteos e isquiotibiales sin compresión lumbar."
+    },
+    "reverse-pec-deck": {
+      "name": "Aperturas Posteriores en Máquina (Pec Deck Inverso)",
+      "description": "Aislamiento guiado sentado de frente a la máquina dirigido a fortalecer el deltoides posterior, trapecio y espalda alta."
+    },
+    "rkc-plank": {
+      "name": "Plancha RKC",
+      "description": "Variante isométrica de máxima tensión corporal en plancha sobre antebrazos para reclutar intensamente core, glúteos y hombros."
+    },
+    "roman-chair-45-degree-side-bend": {
+      "name": "Flexión Lateral en Silla Romana a 45 Grados",
+      "description": "Hiperextensión oblicua de costado en banco a 45 grados enfocada en fortalecer los oblicuos y estabilizadores lumbares."
+    },
+    "romanian-deadlift-hamstring-sweeps": {
+      "name": "Barridos de Isquiotibiales en Peso Muerto Rumano",
+      "description": "Ejercicio dinámico de movilidad con peso corporal para estirar activamente isquiotibiales, pantorrillas y cadena posterior."
+    },
+    "rowing-intervals": {
+      "name": "Intervalos en Máquina de Remo",
+      "description": "Bloques alternos de remo intenso y recuperación enfocados en potencia aeróbica y resistencia de piernas y espalda."
+    },
+    "rowing-machine-steady-state": {
+      "name": "Remo a Ritmo Constante en Máquina",
+      "description": "Trabajo cardiovascular continuo de cuerpo completo en remoergómetro que entrena piernas, espalda, brazos y fondo aeróbico."
+    },
+    "rowing-sprint": {
+      "name": "Esprint en Máquina de Remo",
+      "description": "Series máximas cortas en máquina de remo orientadas a desarrollar potencia explosiva en cuádriceps, espalda y tracción."
+    },
+    "running-cooldown": {
+      "name": "Vuelta a la Calma Corriendo",
+      "description": "Trote muy suave al finalizar la sesión para normalizar el pulso y relajar pantorrillas, piernas y glúteos."
+    },
+    "running-intervals": {
+      "name": "Intervalos de Carrera",
+      "description": "Entrenamiento de carrera alternando tramos rápidos y descansos para potenciar velocidad, capacidad aeróbica y resistencia de piernas."
+    },
+    "scapular-pull-up": {
+      "name": "Dominada Escapular",
+      "description": "Movimiento corto de depresión y retracción escapular colgado de la barra para fortalecer espalda alta, trapecio inferior y control."
+    },
+    "seal-row": {
+      "name": "Remo Foca (Seal Row)",
+      "description": "Tracción horizontal tumbado boca abajo en banco elevado con barra para aislar espalda y trapecio sin inercia."
+    },
+    "seated-ankle-circles": {
+      "name": "Círculos de Tobillo Sentado",
+      "description": "Ejercicio suave de movilidad articular sentado en silla dirigido a lubricar el tobillo y activar pantorrillas y tibial."
+    },
+    "seated-barbell-military-press": {
+      "name": "Press Militar Sentado con Barra",
+      "description": "Empuje vertical estricto sentado en banco con barra libre enfocado en desarrollar fuerza en hombros, tríceps y trapecio."
+    },
+    "seated-calf-raise": {
+      "name": "Elevación de Talones Sentado con Mancuernas",
+      "description": "Aislamiento sentado sobre cajón con mancuernas apoyadas en los muslos para fortalecer el sóleo y las pantorrillas."
+    },
+    "seated-chin-tuck-neck-retraction": {
+      "name": "Retracción Cervical Sentado (Mentón Adentro)",
+      "description": "Ejercicio postural suave sentado en silla orientado a fortalecer flexores profundos del cuello y alinear la columna cervical."
+    },
+    "seated-dumbbell-curl": {
+      "name": "Curl de Bíceps Sentado con Mancuernas",
+      "description": "Aislamiento sentado en banco con mancuernas que limita el balanceo para enfocar estrictamente bíceps y antebrazos."
+    },
+    "seated-hip-rotation-range-test": {
+      "name": "Prueba de Rotación de Cadera Sentado",
+      "description": "Evaluación de movilidad sentado que mide la amplitud de rotación interna y externa de cadera, glúteos y aductores."
+    },
+    "seated-lateral-neck-flexion-hold": {
+      "name": "Estiramiento Lateral de Cuello Sentado",
+      "description": "Estiramiento estático suave sentado en silla orientado a liberar tensión en el cuello y trapecio superior."
+    },
+    "seated-leg-curl": {
+      "name": "Curl Femoral Sentado en Máquina",
+      "description": "Aislamiento sentado en máquina que estira previamente los isquiotibiales en la cadera para una hipertrofia eficaz."
+    },
+    "seated-pelvic-tilt-anterior-posterior": {
+      "name": "Basculación Pélvica Sentado (Anterior y Posterior)",
+      "description": "Ejercicio de movilidad y control motor sentado en silla para movilizar pelvis, zona lumbar y core."
+    },
+    "seated-shoulder-rolls-scapular-retraction": {
+      "name": "Retracción Escapular Sentado",
+      "description": "Ejercicio de movilidad postural sentado en silla enfocado en activar el trapecio medio y liberar la tensión de hombros."
+    },
+    "seated-thoracic-extension-chest-opener": {
+      "name": "Extensión Torácica Sentado (Apertura de Pecho)",
+      "description": "Movilidad postural sentado en silla dirigida a contrarrestar la cifosis, extender la espalda alta y abrir el pecho."
+    },
+    "seated-wrist-extensor-stretch": {
+      "name": "Estiramiento de Extensores de Muñeca Sentado",
+      "description": "Estiramiento estático sentado en silla enfocado en aliviar la tensión de la parte dorsal del antebrazo."
+    },
+    "seated-wrist-flexor-stretch": {
+      "name": "Estiramiento de Flexores de Muñeca Sentado",
+      "description": "Estiramiento estático sentado en silla dirigido a flexibilizar los músculos flexores del antebrazo y la muñeca."
+    },
+    "selectorized-overhead-press-machine": {
+      "name": "Press Militar en Máquina de Placas",
+      "description": "Empuje vertical guiado en máquina selectorizada enfocado en fortalecer hombros y tríceps con ajuste rápido de carga."
+    },
+    "selectorized-torso-rotation-machine": {
+      "name": "Rotación de Torso en Máquina de Placas",
+      "description": "Ejercicio rotacional guiado en máquina selectorizada orientado a trabajar los oblicuos y la fuerza rotatoria del core."
+    },
+    "shadow-boxing": {
+      "name": "Boxeo de Sombra",
+      "description": "Acondicionamiento cardiovascular dinámico con golpes al aire que trabaja hombros, tríceps, core, agilidad y resistencia."
+    },
+    "side-plank-lateral-raise": {
+      "name": "Plancha Lateral con Elevación Lateral",
+      "description": "Ejercicio combinado que une estabilización en plancha lateral y abducción con mancuerna para hombro, oblicuos y glúteos."
+    },
+    "single-arm-cable-fly": {
+      "name": "Aperturas a Un Brazo en Polea",
+      "description": "Aislamiento unilateral en máquina de poleas que permite cruzar la línea media para una contracción completa del pecho."
+    },
+    "single-arm-dumbbell-bench-press": {
+      "name": "Press de Banca a Un Brazo con Mancuerna",
+      "description": "Empuje horizontal unilateral en banco con mancuerna que trabaja pecho, hombros y tríceps exigiendo estabilidad del tronco."
+    },
+    "single-arm-dumbbell-overhead-press": {
+      "name": "Press Militar a Un Brazo con Mancuerna",
+      "description": "Empuje vertical unilateral de pie con mancuerna enfocado en fuerza de hombros, tríceps y estabilización lateral del core."
+    },
+    "single-arm-dumbbell-snatch": {
+      "name": "Arrancada a Un Brazo con Mancuerna",
+      "description": "Levantamiento explosivo unilateral desde el suelo hasta por encima de la cabeza para potencia de cadera, piernas y hombro."
+    },
+    "single-arm-incline-lateral-raise": {
+      "name": "Elevación Lateral Inclinada a Un Brazo con Mancuerna",
+      "description": "Aislamiento unilateral recostado de lado sobre banco inclinado con mancuerna dirigido al deltoides lateral."
+    },
+    "single-arm-kettlebell-military-press-to-side": {
+      "name": "Press Militar Lateral a Un Brazo con Pesa Rusa",
+      "description": "Empuje vertical unilateral con pesa rusa abriendo el brazo lateralmente para trabajar hombros, tríceps y trapecio."
+    },
+    "single-arm-landmine-press": {
+      "name": "Press Landmine a Un Brazo",
+      "description": "Empuje diagonal unilateral con barra en soporte landmine que fortalece hombros, tríceps, trapecio y estabilidad del core."
+    },
+    "single-arm-landmine-row": {
+      "name": "Remo Inclinado a Un Brazo con Barra Larga",
+      "description": "Tracción unilateral con un extremo de la barra orientada a fortalecer dorsales, trapecio, bíceps y zona lumbar."
+    },
+    "single-arm-lat-pulldown": {
+      "name": "Jalón al Pecho a Un Brazo en Polea",
+      "description": "Tracción vertical unilateral en máquina de poleas que optimiza la alineación y contracción del dorsal ancho y bíceps."
+    },
+    "single-arm-overhead-cable-extension": {
+      "name": "Extensión de Tríceps sobre la Cabeza a Un Brazo en Polea",
+      "description": "Aislamiento unilateral en máquina de poleas por encima de la cabeza enfocado en la cabeza larga del tríceps."
+    },
+    "single-arm-tricep-extension": {
+      "name": "Extensión de Tríceps a Un Brazo con Mancuerna",
+      "description": "Aislamiento unilateral sentado en banco con mancuerna por encima de la cabeza dirigido al desarrollo del tríceps."
+    },
+    "single-leg-back-extension": {
+      "name": "Extensión Lumbar a Una Pierna",
+      "description": "Bisagra de cadera unilateral en banco romano enfocada en glúteos, isquiotibiales y estabilidad de la zona lumbar."
+    },
+    "single-leg-balance": {
+      "name": "Equilibrio a Una Pierna (Propiocepción de Tobillo)",
+      "description": "Ejercicio estático unilateral con peso corporal orientado a mejorar la propiocepción de tobillo y estabilidad de pierna."
+    },
+    "single-leg-balance-reach": {
+      "name": "Equilibrio a Una Pierna con Alcance",
+      "description": "Desafío dinámico de estabilidad unilateral con alcance dirigido a fortalecer cuádriceps, glúteos, tobillos y control postural."
+    },
+    "single-leg-barbell-squat": {
+      "name": "Sentadilla a Una Pierna con Barra",
+      "description": "Sentadilla unilateral avanzada con barra y apoyo en cajón enfocada en fuerza máxima de cuádriceps, glúteos y aductores."
+    },
+    "single-leg-bound": {
+      "name": "Saltos Horizontales a Una Pierna",
+      "description": "Ejercicio pliométrico unilateral encadenando impulsos largos para desarrollar potencia horizontal en cuádriceps, glúteos y pantorrillas."
+    },
+    "single-leg-dumbbell-romanian-deadlift": {
+      "name": "Peso Muerto Rumano a Una Pierna con Mancuernas",
+      "description": "Bisagra de cadera unilateral avanzada con mancuernas orientada a fortalecer isquiotibiales, glúteos y equilibrio."
+    },
+    "single-leg-glute-bridge": {
+      "name": "Puente de Glúteos a Una Pierna",
+      "description": "Extensión de cadera unilateral tumbado boca arriba enfocada en aislar y equilibrar la fuerza de glúteos e isquiotibiales."
+    },
+    "single-leg-hip-thrust": {
+      "name": "Empuje de Cadera a Una Pierna",
+      "description": "Extensión de cadera unilateral con peso corporal diseñada para intensificar la activación de glúteos, isquiotibiales y core."
+    },
+    "single-leg-hop": {
+      "name": "Saltos a Una Pierna",
+      "description": "Ejercicio pliométrico unilateral con peso corporal que entrena fuerza reactiva, estabilidad y potencia en piernas y tobillos."
+    },
+    "single-leg-kettlebell-romanian-deadlift-deficit": {
+      "name": "Peso Muerto Rumano a Una Pierna en Déficit con Pesa Rusa",
+      "description": "Bisagra unilateral avanzada con pesa rusa sobre cajón para ampliar el recorrido de trabajo en isquiotibiales y glúteos."
+    },
+    "single-leg-press": {
+      "name": "Prensa de Piernas a Una Pierna",
+      "description": "Empuje unilateral en máquina de prensa orientado a corregir desequilibrios y fortalecer cuádriceps, glúteos e isquiotibiales."
+    },
+    "single-leg-standing-calf-raise": {
+      "name": "Elevación de Talón de Pie a Una Pierna con Mancuerna",
+      "description": "Aislamiento unilateral de pie sosteniendo una mancuerna enfocado en la fuerza y resistencia de cada pantorrilla."
+    },
+    "single-leg-step-down": {
+      "name": "Descenso Controlado de Cajón a Una Pierna",
+      "description": "Ejercicio unilateral excéntrico desde un cajón enfocado en fortalecer cuádriceps, glúteos y estabilidad rotuliana."
+    },
+    "single-legged-romanian-deadlifts": {
+      "name": "Peso Muerto Rumano a Una Pierna con Peso Corporal",
+      "description": "Bisagra de cadera unilateral sin equipo dirigida a entrenar equilibrio, coordinación y activación de glúteos e isquiotibiales."
+    },
+    "sissy-squat": {
+      "name": "Sentadilla Sissy en Máquina",
+      "description": "Sentadilla con sujeción de piernas en soporte específico que aísla intensamente los cuádriceps bajo gran estiramiento."
+    },
+    "sit-up": {
+      "name": "Abdominales Completos (Sit-Up)",
+      "description": "Flexión completa del tronco desde el suelo con peso corporal enfocada en trabajar el abdomen y flexores de cadera."
+    },
+    "skater-bound": {
+      "name": "Salto de Patinador",
+      "description": "Salto pliométrico lateral de una pierna a otra que entrena potencia lateral, equilibrio, glúteos y cuádriceps."
+    },
+    "ski-erg": {
+      "name": "Máquina de Esquí (SkiErg)",
+      "description": "Ejercicio cardiovascular de tracción superior en máquina de esquí enfocado en espalda, core, tríceps y capacidad aeróbica."
+    },
+    "sled-pull": {
+      "name": "Arrastre de Trineo",
+      "description": "Tracción funcional con trineo de fuerza orientada a desarrollar resistencia y potencia en espalda, bíceps, cuádriceps y piernas."
+    },
+    "sled-push": {
+      "name": "Empuje de Trineo",
+      "description": "Empuje horizontal con trineo de fuerza enfocado en aceleración, acondicionamiento y fuerza concéntrica de cuádriceps y glúteos."
+    },
+    "slider-adductor-slide": {
+      "name": "Deslizamiento de Aductores con Deslizador",
+      "description": "Ejercicio de aislamiento con deslizador enfocado en evaluar y fortalecer los aductores y la estabilidad pélvica."
+    },
+    "slider-leg-curl": {
+      "name": "Curl Femoral con Deslizadores",
+      "description": "Flexión de rodillas en puente de cadera usando deslizadores en los pies para trabajar isquiotibiales, glúteos y core."
+    },
+    "smith-machine-bench-press": {
+      "name": "Press de Banca en Máquina Smith",
+      "description": "Empuje horizontal guiado en máquina Smith con banco plano enfocado en sobrecargar pecho, tríceps y hombros con estabilidad."
+    },
+    "smith-machine-bent-over-row": {
+      "name": "Remo Inclinado en Máquina Smith",
+      "description": "Tracción horizontal guiada en máquina Smith dirigida a fortalecer espalda media, trapecio, bíceps y deltoides posterior."
+    },
+    "smith-machine-bulgarian-split-squat": {
+      "name": "Sentadilla Búlgara en Máquina Smith",
+      "description": "Zancada unilateral guiada con pie trasero sobre banco que ofrece estabilidad para cargar intensamente cuádriceps y glúteos."
+    },
+    "smith-machine-calf-raise": {
+      "name": "Elevación de Talones en Máquina Smith",
+      "description": "Aislamiento de pie sobre cajón bajo barra guiada orientado a desarrollar fuerza y volumen en las pantorrillas."
+    },
+    "smith-machine-close-grip-bench-press": {
+      "name": "Press de Banca con Agarre Cerrado en Máquina Smith",
+      "description": "Empuje guiado con manos próximas en banco plano enfocado en aislar y sobrecargar los tríceps y el pecho."
+    },
+    "smith-machine-decline-bench-press": {
+      "name": "Press de Banca Declinado en Máquina Smith",
+      "description": "Empuje en banco declinado con barra guiada enfocado en trabajar la porción inferior del pecho, hombros y tríceps."
+    },
+    "smith-machine-front-squat": {
+      "name": "Sentadilla Frontal en Máquina Smith",
+      "description": "Sentadilla guiada con barra al frente que permite mantener el torso vertical y concentrar el esfuerzo en cuádriceps."
+    },
+    "smith-machine-incline-bench-press": {
+      "name": "Press de Banca Inclinado en Máquina Smith",
+      "description": "Empuje guiado sobre banco inclinado orientado a desarrollar el haz superior del pecho, deltoides anterior y tríceps."
+    },
+    "smith-machine-overhead-press": {
+      "name": "Press Militar en Máquina Smith",
+      "description": "Empuje vertical guiado en máquina Smith enfocado en fortalecer hombros y tríceps con trayectoria controlada."
+    },
+    "smith-machine-seated-overhead-press": {
+      "name": "Press Militar Sentado en Máquina Smith",
+      "description": "Empuje vertical sentado en banco dentro de máquina Smith que proporciona máxima estabilidad para sobrecargar hombros y tríceps."
+    },
+    "smith-machine-single-arm-shoulder-press-seated-side-on": {
+      "name": "Press de Hombro a Un Brazo Sentado de Lado en Máquina Smith",
+      "description": "Empuje vertical unilateral sentado de costado en máquina Smith enfocado en aislar hombro y tríceps."
+    },
+    "smith-machine-squat": {
+      "name": "Sentadilla en Máquina Smith",
+      "description": "Sentadilla guiada en máquina Smith que permite colocar los pies adelantados para enfocar cuádriceps y glúteos con seguridad."
+    },
+    "smith-machine-standing-shrugs": {
+      "name": "Encogimientos de Hombros de Pie en Máquina Smith",
+      "description": "Aislamiento vertical guiado de pie en máquina Smith dirigido al desarrollo directo del trapecio superior."
+    },
+    "smith-machine-sumo-romanian-deadlift": {
+      "name": "Peso Muerto Rumano Sumo en Máquina Smith",
+      "description": "Bisagra de cadera con pies abiertos en barra guiada orientada a enfatizar glúteos e isquiotibiales."
+    },
+    "snap-down-landing": {
+      "name": "Aterrizaje Rápido (Snap-Down)",
+      "description": "Ejercicio pliométrico de base enfocado en aprender una absorción rápida, estable y segura en cuádriceps, glúteos y pantorrillas."
+    },
+    "snatch-grip-deadlift": {
+      "name": "Peso Muerto con Agarre de Arrancada",
+      "description": "Variante exigente con agarre muy ancho en barra que aumenta el recorrido para isquiotibiales, glúteos, espalda alta y trapecio."
+    },
+    "snatch-grip-high-pull": {
+      "name": "Tirón Alto con Agarre de Arrancada",
+      "description": "Tirón explosivo con barra y agarre amplio enfocado en potencia de extensión para trapecio, hombros, glúteos y piernas."
+    },
+    "snatch-pull": {
+      "name": "Tirón de Arrancada con Barra",
+      "description": "Ejercicio derivado de halterofilia con barra que desarrolla fuerza explosiva en trapecio, glúteos, cuádriceps e isquiotibiales."
+    },
+    "spider-curl": {
+      "name": "Curl Araña con Mancuernas",
+      "description": "Aislamiento de bíceps boca abajo sobre banco inclinado con brazos verticales para máxima tensión en el acortamiento."
+    },
+    "spiderman-stretch": {
+      "name": "Estiramiento Spiderman",
+      "description": "Zancada profunda de movilidad corporal enfocada en flexibilizar flexores de cadera, cuádriceps, isquiotibiales e ingle."
+    },
+    "split-jerk": {
+      "name": "Envión en Tijera (Split Jerk)",
+      "description": "Levantamiento olímpico con barra por encima de la cabeza recibido en postura dividida para potencia en hombros y piernas."
+    },
+    "split-squat-isometric-hold": {
+      "name": "Mantenimiento Isométrico en Sentadilla Dividida",
+      "description": "Sujeción estática en posición baja de zancada para fortalecer cuádriceps, glúteos y resistencia tendinosa sin equipo."
+    },
+    "squat-thrusts": {
+      "name": "Impulsos de Sentadilla (Squat Thrusts)",
+      "description": "Ejercicio cardiovascular dinámico que alterna sentadilla y plancha alta para activar piernas, glúteos, core y resistencia."
+    },
+    "squat-to-calf-raise": {
+      "name": "Sentadilla a Elevación de Talones",
+      "description": "Movimiento fluido con peso corporal que une sentadilla y extensión de tobillo para cuádriceps, pantorrillas y glúteos."
+    },
+    "stability-ball-feet-elevated-push-up": {
+      "name": "Flexiones con Pies sobre Balón Suizo",
+      "description": "Flexión declinada con pies sobre balón suizo que añade inestabilidad para trabajar pecho, hombros, tríceps y core."
+    },
+    "stability-ball-leg-curl": {
+      "name": "Curl Femoral en Balón Suizo",
+      "description": "Flexión de rodillas en puente de glúteo con talones sobre balón suizo orientada a fortalecer isquiotibiales, glúteos y core."
+    },
+    "stair-climber": {
+      "name": "Escaladora",
+      "description": "Entrenamiento cardiovascular continuo subiendo escalones en máquina que potencia glúteos, cuádriceps, pantorrillas y resistencia aeróbica."
+    },
+    "standing-alternating-dumbbell-overhead-press": {
+      "name": "Press Militar Alterno de Pie con Mancuernas",
+      "description": "Empuje vertical alternando brazos de pie con mancuernas para trabajar hombros, tríceps y estabilidad del torso."
+    },
+    "standing-cable-chop": {
+      "name": "Corte Diagonal de Pie en Polea",
+      "description": "Movimiento rotacional de pie en máquina de poleas diseñado para potenciar el core, los oblicuos y el control de cadera."
+    },
+    "standing-cable-hip-abduction": {
+      "name": "Abducción de Cadera de Pie en Polea",
+      "description": "Abducción lateral de pie con polea baja enfocada en fortalecer el glúteo medio y la estabilidad monopodal."
+    },
+    "standing-calf-raise-machine": {
+      "name": "Elevación de Talones de Pie en Máquina",
+      "description": "Aislamiento vertical en máquina específica con rodillas extendidas enfocado principalmente en el gastrocnemio y pantorrillas."
+    },
+    "standing-calf-raise-machine-shrug": {
+      "name": "Encogimientos de Hombros en Máquina de Pantorrillas de Pie",
+      "description": "Aislamiento de trapecio utilizando las almohadillas de hombros de la máquina de pantorrillas sin fatigar el agarre."
+    },
+    "standing-dumbbell-overhead-press": {
+      "name": "Press Militar de Pie con Mancuernas",
+      "description": "Empuje vertical clásico de pie con mancuernas orientado a fortalecer hombros, tríceps y estabilidad corporal."
+    },
+    "standing-neutral-grip-dumbbell-overhead-press": {
+      "name": "Press Militar de Pie con Mancuernas y Agarre Neutro",
+      "description": "Empuje vertical de pie con palmas enfrentadas que cuida las articulaciones del hombro mientras trabaja deltoides y tríceps."
+    },
+    "standing-wall-shoulder-opening-stretch": {
+      "name": "Estiramiento de Apertura de Hombros de Pie en Pared",
+      "description": "Estiramiento estático apoyado en la pared enfocado en flexibilizar pectorales y abrir la articulación del hombro."
+    },
+    "steady-state-ride": {
+      "name": "Pedaleo a Ritmo Constante",
+      "description": "Sesión cardiovascular continua en bicicleta a intensidad moderada para mejorar resistencia aeróbica, cuádriceps y glúteos."
+    },
+    "step-down-to-balance": {
+      "name": "Descenso de Cajón con Equilibrio",
+      "description": "Ejercicio unilateral desde un cajón rematado en equilibrio monopodal para cuádriceps, glúteos y control de rodilla."
+    },
+    "step-up": {
+      "name": "Subida al Cajón",
+      "description": "Ejercicio unilateral básico subiendo a un cajón con peso corporal enfocado en cuádriceps, glúteos y pantorrillas."
+    },
+    "straight-arm-lat-pulldown": {
+      "name": "Jalón Dorsal con Brazos Rectos en Polea",
+      "description": "Aislamiento de extensión de hombro en polea alta con brazos extendidos para enfocar estrictamente el dorsal ancho."
+    },
+    "straight-arm-rope-pulldown-light": {
+      "name": "Jalón Ligero con Cuerda y Brazos Rectos",
+      "description": "Tracción controlada en polea alta con cuerda y carga moderada orientada a activar dorsales, hombros y core."
+    },
+    "straight-bar-bench-mid-row": {
+      "name": "Remo Medio en Banco con Barra Recta",
+      "description": "Tracción horizontal con apoyo en banco y barra libre dirigida a fortalecer espalda media, trapecio y bíceps."
+    },
+    "sumo-deadlift": {
+      "name": "Peso Muerto Sumo con Barra",
+      "description": "Variante de peso muerto con postura amplia y agarre interno que enfatiza glúteos, cuádriceps, aductores e isquiotibiales."
+    },
+    "supermans": {
+      "name": "Superman",
+      "description": "Extensión posterior tumbado boca abajo con peso corporal orientada a fortalecer la zona lumbar, glúteos e isquiotibiales."
+    },
+    "supine-overhead-shoulder-flexion-test": {
+      "name": "Prueba de Flexión de Hombro Boca Arriba",
+      "description": "Evaluación de movilidad tumbado boca arriba llevando los brazos hacia el suelo para valorar hombros, dorsales y core."
+    },
+    "suspension-assisted-hip-hinge": {
+      "name": "Bisagra de Cadera Asistida con Correas de Suspensión",
+      "description": "Patrón de bisagra de cadera asistido mediante correas de suspensión para aprender control posterior en glúteos e isquiotibiales."
+    },
+    "suspension-assisted-jump-squat": {
+      "name": "Sentadilla con Salto Asistida con Correas de Suspensión",
+      "description": "Salto vertical desde sentadilla asistido con correas de suspensión para desarrollar potencia en cuádriceps y glúteos con menor impacto."
+    },
+    "suspension-assisted-lateral-lunge": {
+      "name": "Zancada Lateral Asistida con Correas de Suspensión",
+      "description": "Zancada lateral guiada con correas de suspensión que facilita la profundidad para cuádriceps, glúteos y aductores."
+    },
+    "suspension-assisted-reverse-lunge": {
+      "name": "Zancada Inversa Asistida con Correas de Suspensión",
+      "description": "Zancada hacia atrás con apoyo en correas de suspensión orientada a fortalecer cuádriceps y glúteos con equilibrio asistido."
+    },
+    "suspension-assisted-single-leg-hinge": {
+      "name": "Bisagra a Una Pierna Asistida con Correas de Suspensión",
+      "description": "Bisagra unilateral asistida mediante correas de suspensión enfocada en glúteos, isquiotibiales y estabilidad pélvica."
+    },
+    "suspension-assisted-single-leg-squat": {
+      "name": "Sentadilla a Una Pierna Asistida con Correas de Suspensión",
+      "description": "Sentadilla unilateral apoyada en correas de suspensión para progresar fuerza y control en cuádriceps y glúteos."
+    },
+    "suspension-atomic-push-up": {
+      "name": "Flexión Atómica con Correas de Suspensión",
+      "description": "Ejercicio avanzado con pies en correas de suspensión que combina flexión pectoral y recogida de rodillas para el core."
+    },
+    "suspension-biceps-curl": {
+      "name": "Curl de Bíceps con Correas de Suspensión",
+      "description": "Tracción corporal inclinada con correas de suspensión orientada a trabajar bíceps, antebrazos y tensión del core."
+    },
+    "suspension-body-saw": {
+      "name": "Sierra Corporal con Correas de Suspensión",
+      "description": "Plancha sobre antebrazos con pies en correas de suspensión y vaivén controlado para desafiar intensamente el core."
+    },
+    "suspension-burpee": {
+      "name": "Burpee con Correas de Suspensión",
+      "description": "Variante pliométrica avanzada a una pierna con pie suspendido en correas de suspensión para potencia de piernas y cardio."
+    },
+    "suspension-chest-fly": {
+      "name": "Aperturas de Pecho con Correas de Suspensión",
+      "description": "Aislamiento inestable de aducción pectoral con correas de suspensión que trabaja pecho, hombros y estabilidad del core."
+    },
+    "suspension-chest-press": {
+      "name": "Press de Pecho con Correas de Suspensión",
+      "description": "Empuje corporal inclinado en correas de suspensión enfocado en pecho, tríceps, hombros y estabilización abdominal."
+    },
+    "suspension-chest-stretch": {
+      "name": "Estiramiento de Pecho con Correas de Suspensión",
+      "description": "Estiramiento asistido con correas de suspensión orientado a abrir los pectorales y liberar la parte anterior del hombro."
+    },
+    "suspension-clock-press": {
+      "name": "Press Reloj con Correas de Suspensión",
+      "description": "Variante asimétrica de empuje con correas de suspensión que combina press en un brazo y apertura en el otro."
+    },
+    "suspension-crossing-balance-lunge": {
+      "name": "Zancada Cruzada en Equilibrio con Correas de Suspensión",
+      "description": "Zancada diagonal trasera sin apoyar el pie libre usando correas de suspensión para glúteos, cuádriceps y equilibrio."
+    },
+    "suspension-face-pull": {
+      "name": "Face Pull con Correas de Suspensión",
+      "description": "Tracción corporal hacia el rostro con correas de suspensión dirigida a fortalecer deltoides posterior, trapecio y espalda alta."
+    },
+    "suspension-feet-elevated-push-up": {
+      "name": "Flexión con Pies Elevados en Correas de Suspensión",
+      "description": "Flexión avanzada con los pies suspendidos en correas de suspensión para intensificar el trabajo de pecho, tríceps y core."
+    },
+    "suspension-half-kneeling-hip-flexor-stretch": {
+      "name": "Estiramiento de Flexor de Cadera en Media Rodilla con Correas de Suspensión",
+      "description": "Estiramiento en media rodilla apoyado con correas de suspensión para elongar flexores de cadera y cuádriceps."
+    },
+    "suspension-hamstring-curl": {
+      "name": "Curl Femoral con Correas de Suspensión",
+      "description": "Flexión de rodillas boca arriba con talones en correas de suspensión orientada a trabajar isquiotibiales, glúteos y core."
+    },
+    "suspension-hamstring-stretch": {
+      "name": "Estiramiento de Isquiotibiales con Correas de Suspensión",
+      "description": "Estiramiento de bisagra asistido mediante correas de suspensión dirigido a flexibilizar isquiotibiales y pantorrillas."
+    },
+    "suspension-high-plank": {
+      "name": "Plancha Alta con Correas de Suspensión",
+      "description": "Plancha sobre manos con pies suspendidos en correas de suspensión que eleva la demanda sobre core y hombros."
+    },
+    "suspension-hip-press": {
+      "name": "Empuje de Cadera con Correas de Suspensión",
+      "description": "Extensión de cadera boca arriba con pies en correas de suspensión enfocada en glúteos, isquiotibiales y core."
+    },
+    "suspension-i-raise": {
+      "name": "Elevación en I con Correas de Suspensión",
+      "description": "Tracción vertical corporal en forma de I con correas de suspensión dirigida a fortalecer hombros, trapecio y core."
+    },
+    "suspension-inverted-biceps-curl": {
+      "name": "Curl de Bíceps Invertido con Correas de Suspensión",
+      "description": "Flexión de codos con cuerpo inclinado y correas de suspensión enfocada en desarrollar fuerza en bíceps y antebrazos."
+    },
+    "suspension-inverted-row": {
+      "name": "Remo Invertido con Correas de Suspensión",
+      "description": "Tracción horizontal corporal en ángulo pronunciado con correas de suspensión para fortalecer espalda, trapecio, bíceps y core."
+    },
+    "suspension-inverted-shoulder-press": {
+      "name": "Press de Hombro Invertido con Correas de Suspensión",
+      "description": "Empuje vertical avanzado en pica con pies en correas de suspensión dirigido a hombros, tríceps y control del core."
+    },
+    "suspension-knee-tuck": {
+      "name": "Recogida de Rodillas con Correas de Suspensión",
+      "description": "Flexión dinámica de rodillas hacia el pecho en plancha con pies en correas de suspensión para core y hombros."
+    },
+    "suspension-kneeling-rollout": {
+      "name": "Extensión Abdominal de Rodillas con Correas de Suspensión",
+      "description": "Extensión progresiva del cuerpo de rodillas sujetando correas de suspensión para potenciar la fuerza antiextensión del core."
+    },
+    "suspension-kneeling-triceps-extension": {
+      "name": "Extensión de Tríceps de Rodillas con Correas de Suspensión",
+      "description": "Aislamiento corporal de tríceps de rodillas usando correas de suspensión que combina extensión de codo y estabilidad abdominal."
+    },
+    "suspension-lunge": {
+      "name": "Zancada con Correas de Suspensión",
+      "description": "Zancada unilateral avanzada con el pie trasero colocado en correas de suspensión para desafiar cuádriceps, glúteos y equilibrio."
+    },
+    "suspension-mountain-climber": {
+      "name": "Escaladores con Correas de Suspensión",
+      "description": "Movimiento alterno de rodillas en plancha con pies en correas de suspensión enfocado en core, hombros y resistencia."
+    },
+    "suspension-pike": {
+      "name": "Pica Abdominal con Correas de Suspensión",
+      "description": "Elevación avanzada de caderas con piernas rectas en correas de suspensión para exigir máxima fuerza en core y hombros."
+    },
+    "suspension-power-pull": {
+      "name": "Tracción de Potencia con Correas de Suspensión",
+      "description": "Remo unilateral rotacional con correas de suspensión que integra fuerza de espalda, trapecio, bíceps y rotación del core."
+    },
+    "suspension-resisted-rotation": {
+      "name": "Rotación Resistida con Correas de Suspensión",
+      "description": "Ejercicio de rotación y control corporal con correas de suspensión enfocado en oblicuos, espalda y hombros."
+    },
+    "suspension-reverse-biceps-curl": {
+      "name": "Curl de Bíceps Prono con Correas de Suspensión",
+      "description": "Tracción con palmas hacia abajo en correas de suspensión dirigida a fortalecer antebrazos, braquiorradial y bíceps."
+    },
+    "suspension-row": {
+      "name": "Remo con Correas de Suspensión",
+      "description": "Tracción horizontal corporal clásica con correas de suspensión enfocada en fortalecer espalda, bíceps, hombros y core."
+    },
+    "suspension-shoulder-scarecrow": {
+      "name": "Espantapájaros de Hombro con Correas de Suspensión",
+      "description": "Tracción combinada con rotación externa en correas de suspensión para deltoides posterior, trapecio y salud del hombro."
+    },
+    "suspension-side-plank": {
+      "name": "Plancha Lateral con Correas de Suspensión",
+      "description": "Estabilización lateral isométrica con pies en correas de suspensión que intensifica el trabajo de oblicuos, hombros y glúteos."
+    },
+    "suspension-single-arm-biceps-curl": {
+      "name": "Curl de Bíceps a Un Brazo con Correas de Suspensión",
+      "description": "Aislamiento unilateral inclinado con correas de suspensión orientado a fortalecer bíceps, antebrazos y control antirrotación."
+    },
+    "suspension-single-arm-chest-press": {
+      "name": "Press de Pecho a Un Brazo con Correas de Suspensión",
+      "description": "Empuje unilateral avanzado con correas de suspensión que exige fuerza de pecho, tríceps y gran control antirrotación del core."
+    },
+    "suspension-single-arm-row": {
+      "name": "Remo a Un Brazo con Correas de Suspensión",
+      "description": "Tracción horizontal unilateral con correas de suspensión enfocada en espalda dorsal, bíceps, agarre y estabilidad rotacional."
+    },
+    "suspension-single-leg-chest-press": {
+      "name": "Press de Pecho a Una Pierna con Correas de Suspensión",
+      "description": "Empuje inclinado en correas de suspensión apoyado en un solo pie para sumar desafío de equilibrio a pecho y core."
+    },
+    "suspension-split-fly": {
+      "name": "Apertura Asimétrica Posterior con Correas de Suspensión",
+      "description": "Tracción opuesta de brazos con correas de suspensión dirigida a trabajar deltoides posterior, espalda alta, trapecio y core."
+    },
+    "suspension-sprinter-start": {
+      "name": "Salida de Velocista con Correas de Suspensión",
+      "description": "Zancada inclinada explosiva con apoyo en correas de suspensión para potenciar aceleración en glúteos, cuádriceps y pantorrillas."
+    },
+    "suspension-squat": {
+      "name": "Sentadilla con Correas de Suspensión",
+      "description": "Sentadilla guiada sujetando correas de suspensión que facilita mantener la postura vertical para cuádriceps y glúteos."
+    },
+    "suspension-squat-row": {
+      "name": "Sentadilla con Remo en Correas de Suspensión",
+      "description": "Movimiento combinado de cuerpo completo con correas de suspensión que enlaza sentadilla de piernas y tracción de espalda."
+    },
+    "suspension-standing-triceps-extension": {
+      "name": "Extensión de Tríceps de Pie con Correas de Suspensión",
+      "description": "Aislamiento corporal inclinado de pie con correas de suspensión enfocado en tríceps y tensión continua del core."
+    },
+    "suspension-t-fly": {
+      "name": "Apertura Posterior en T con Correas de Suspensión",
+      "description": "Tracción con brazos abiertos en forma de T usando correas de suspensión para deltoides posterior, trapecio y postura."
+    },
+    "suspension-w-fly": {
+      "name": "Apertura Posterior en W con Correas de Suspensión",
+      "description": "Tracción corporal formando una W con correas de suspensión dirigida a fortalecer hombros posteriores, trapecio y rotadores."
+    },
+    "suspension-y-raise": {
+      "name": "Elevación en Y con Correas de Suspensión",
+      "description": "Tracción diagonal ascendente formando una Y con correas de suspensión enfocada en hombros, trapecio inferior y core."
+    },
+    "swim-kick-drill": {
+      "name": "Ejercicio de Patada de Natación",
+      "description": "Trabajo acuático enfocado en la propulsión continua de piernas para fortalecer cuádriceps, glúteos, isquiotibiales y resistencia."
+    },
+    "swim-pull-drill": {
+      "name": "Ejercicio de Brazada de Natación",
+      "description": "Trabajo cardiovascular acuático centrado en la tracción del tren superior para espalda, pecho, hombros y tríceps."
+    },
+    "swim-sprint-intervals": {
+      "name": "Intervalos de Esprint en Natación",
+      "description": "Series cortas de nado a máxima velocidad alternadas con descanso para potencia aeróbica y anaeróbica de cuerpo completo."
+    },
+    "tate-press": {
+      "name": "Press Tate con Mancuernas",
+      "description": "Aislamiento de tríceps tumbado en banco con mancuernas flexionando los codos hacia afuera para un estímulo único."
+    },
+    "tempo-run": {
+      "name": "Carrera a Ritmo Controlado (Tempo Run)",
+      "description": "Carrera sostenida en cinta a ritmo exigente orientada a elevar el umbral anaeróbico y la resistencia de piernas."
+    },
+    "thomas-test-hip-extension": {
+      "name": "Prueba de Extensión de Cadera (Test de Thomas)",
+      "description": "Evaluación de movilidad tumbado en banco para valorar la flexibilidad de los flexores de cadera y cuádriceps."
+    },
+    "thoracic-extension-over-foam-roller": {
+      "name": "Extensión Torácica sobre Rodillo de Espuma",
+      "description": "Ejercicio de movilidad dorsal sobre rodillo de espuma orientado a mejorar la extensión de espalda alta y postura."
+    },
+    "tibialis-raise": {
+      "name": "Elevación de Tibial en Pared",
+      "description": "Aislamiento apoyado contra la pared enfocado en fortalecer el tibial anterior y proteger rodillas y espinillas."
+    },
+    "timed-side-hop-test": {
+      "name": "Prueba Cronometrada de Saltos Laterales",
+      "description": "Evaluación pliométrica saltando lateralmente sobre una toalla para medir agilidad, potencia reactiva de pantorrillas y cuádriceps."
+    },
+    "toes-to-bar": {
+      "name": "Pies a la Barra",
+      "description": "Ejercicio avanzado colgado de la barra de dominadas llevando los pies arriba para máxima fuerza abdominal y de agarre."
+    },
+    "towel-doorframe-row": {
+      "name": "Remo con Toalla en Marco de Puerta",
+      "description": "Tracción horizontal casera usando una toalla en el marco de una puerta para fortalecer espalda, bíceps y agarre."
+    },
+    "towel-hang": {
+      "name": "Suspensión en Toalla",
+      "description": "Ejercicio isométrico colgado de toallas sobre barra fija orientado a desarrollar fuerza extrema de agarre y antebrazos."
+    },
+    "towel-isometric-curls": {
+      "name": "Curl Isométrico con Toalla",
+      "description": "Aislamiento estático generando tensión máxima contra una toalla enfocado en activar bíceps y antebrazos sin pesas."
+    },
+    "towel-slide-leg-curl": {
+      "name": "Curl Femoral Deslizante con Toalla",
+      "description": "Flexión de rodillas en el suelo deslizando los pies sobre una toalla para fortalecer isquiotibiales, glúteos y core."
+    },
+    "trail-run": {
+      "name": "Carrera al Aire Libre",
+      "description": "Entrenamiento cardiovascular natural de carrera con peso corporal que fortalece cuádriceps, glúteos, pantorrillas y resistencia aeróbica."
+    },
+    "trap-bar-carry": {
+      "name": "Paseo con Barra Hexagonal",
+      "description": "Transporte de carga caminando dentro de una barra hexagonal para desarrollar agarre, trapecio, estabilidad del core y piernas."
+    },
+    "trap-bar-deadlift": {
+      "name": "Peso Muerto con Barra Hexagonal",
+      "description": "Levantamiento de bisagra con barra hexagonal que centra la carga y fortalece isquiotibiales, glúteos, cuádriceps y espalda."
+    },
+    "trap-bar-shrug": {
+      "name": "Encogimientos de Hombros con Barra Hexagonal",
+      "description": "Aislamiento vertical con agarre neutro dentro de barra hexagonal enfocado en sobrecargar el trapecio superior y hombros."
+    },
+    "treadmill-run": {
+      "name": "Carrera en Cinta",
+      "description": "Ejercicio cardiovascular clásico en cinta de correr orientado a mejorar resistencia aeróbica y fortalecer piernas y glúteos."
+    },
+    "tuck-jump": {
+      "name": "Saltos con Rodillas al Pecho",
+      "description": "Ejercicio pliométrico vertical recogiendo rodillas en el aire para entrenar potencia explosiva en cuádriceps, glúteos e isquiotibiales."
+    },
+    "turkish-get-up": {
+      "name": "Levantamiento Turco",
+      "description": "Transición integral desde el suelo hasta ponerse de pie con pesa rusa elevada para core, hombros, glúteos y movilidad."
+    },
+    "two-arm-kettlebell-military-press": {
+      "name": "Press Militar con Dos Pesas Rusas",
+      "description": "Empuje vertical bilateral estricto con pesas rusas enfocado en desarrollar fuerza de hombros, tríceps y antebrazos."
+    },
+    "underhand-barbell-row": {
+      "name": "Remo con Barra y Agarre Supino",
+      "description": "Tracción inclinada con barra y palmas hacia arriba orientada a trabajar dorsales bajos, trapecio y bíceps."
+    },
+    "v-up": {
+      "name": "Abdominales en V (V-Up)",
+      "description": "Flexión simultánea de tronco y piernas extendidas en el suelo para trabajar de forma intensa todo el abdomen."
+    },
+    "versaclimber": {
+      "name": "Escalador Vertical (VersaClimber)",
+      "description": "Acondicionamiento cardiovascular de cuerpo completo en escalador vertical que involucra piernas, glúteos, espalda, hombros y core."
+    },
+    "vertical-jump": {
+      "name": "Salto Vertical",
+      "description": "Ejercicio pliométrico fundamental con peso corporal orientado a medir y desarrollar potencia explosiva en cuádriceps, glúteos y pantorrillas."
+    },
+    "walking-knee-hugs": {
+      "name": "Abrazos de Rodilla Caminando",
+      "description": "Ejercicio dinámico de movilidad y calentamiento caminando dirigido a estirar glúteos, isquiotibiales y activar el equilibrio."
+    },
+    "walking-lunge-with-twist": {
+      "name": "Zancadas Caminando con Giro de Tronco",
+      "description": "Desplazamiento en zancadas integrando rotación torácica para trabajar cuádriceps, glúteos, core y movilidad."
+    },
+    "wall-ball": {
+      "name": "Lanzamiento de Balón a la Pared (Wall Ball)",
+      "description": "Ejercicio dinámico combinando sentadilla y lanzamiento vertical de balón medicinal contra la pared para piernas, hombros y acondicionamiento."
+    },
+    "wall-sit": {
+      "name": "Sentadilla Isométrica en Pared",
+      "description": "Mantenimiento estático de sentadilla con espalda apoyada en la pared enfocado en la resistencia muscular de los cuádriceps."
+    },
+    "weighted-parallel-bar-straight-leg-raise": {
+      "name": "Elevación de Piernas Rectas con Peso en Barras Paralelas",
+      "description": "Elevación de piernas extendidas sujetando mancuerna en barras paralelas para sobrecargar intensamente el abdomen y el core."
+    },
+    "weighted-pull-ups": {
+      "name": "Dominadas Lastradas",
+      "description": "Tracción vertical avanzada en barra fija añadiendo disco de lastre para desarrollar fuerza máxima en espalda y bíceps."
+    },
+    "wide-grip-barbell-bench-press": {
+      "name": "Press de Banca con Barra y Agarre Ancho",
+      "description": "Empuje horizontal en banco plano con agarre amplio orientado a incrementar la implicación del pecho sobre los tríceps."
+    },
+    "wide-grip-barbell-curl": {
+      "name": "Curl de Bíceps con Barra y Agarre Ancho",
+      "description": "Aislamiento con barra y manos separadas enfocado en enfatizar la cabeza corta del bíceps y antebrazos."
+    },
+    "wide-grip-lat-pulldown": {
+      "name": "Jalón al Pecho con Agarre Ancho",
+      "description": "Tracción vertical clásica en polea alta con agarre amplio diseñada para desarrollar amplitud en espalda dorsal y bíceps."
+    },
+    "wide-grip-pull-up": {
+      "name": "Dominadas con Agarre Ancho",
+      "description": "Tracción vertical en barra fija con manos separadas orientada a potenciar la amplitud de los dorsales, bíceps y trapecio."
+    },
+    "wide-grip-seated-cable-row": {
+      "name": "Remo Sentado en Polea con Agarre Ancho",
+      "description": "Tracción horizontal sentado con barra amplia en polea dirigida a trabajar espalda alta, trapecio y deltoides posterior."
+    },
+    "wide-incline-push-up": {
+      "name": "Flexión Inclinada con Agarre Ancho",
+      "description": "Flexión con manos abiertas apoyadas en banco que facilita el empuje enfatizando pecho, hombros y tríceps."
+    },
+    "wide-push-up": {
+      "name": "Flexión con Agarre Ancho",
+      "description": "Variante de flexión en el suelo con manos más separadas orientada a aumentar la activación del pecho."
+    },
+    "wide-push-ups": {
+      "name": "Flexiones con Agarre Ancho",
+      "description": "Flexiones con apoyo amplio de manos en el suelo enfocadas en pecho, hombros, tríceps y estabilidad del core."
+    },
+    "worlds-greatest-stretch": {
+      "name": "El Mejor Estiramiento del Mundo",
+      "description": "Secuencia integral de movilidad y estiramiento que trabaja caderas, glúteos, isquiotibiales, columna torácica, pecho y hombros."
+    },
+    "wrist-roller": {
+      "name": "Rodillo de Muñeca",
+      "description": "Ejercicio de aislamiento enrollando un disco con rodillo de muñeca para desarrollar resistencia extrema en los antebrazos."
+    },
+    "yates-row": {
+      "name": "Remo Yates con Barra",
+      "description": "Remo con barra con torso más erguido y agarre supino enfocado en cargar con potencia espalda, trapecio y bíceps."
+    },
+    "z-press": {
+      "name": "Press Z con Mancuernas",
+      "description": "Empuje vertical sentado en el suelo con piernas extendidas y mancuernas para hombros, tríceps y exigente estabilidad del core."
+    },
+    "zercher-squat": {
+      "name": "Sentadilla Zercher",
+      "description": "Sentadilla sosteniendo la barra en el pliegue de los codos orientada a fortalecer cuádriceps, glúteos, espalda alta y core."
+    },
+    "zottman-curl": {
+      "name": "Curl Zottman con Mancuernas",
+      "description": "Curl con mancuernas subiendo en supinación y bajando en pronación para trabajar de forma completa bíceps y antebrazos."
+    }
+  }
+}

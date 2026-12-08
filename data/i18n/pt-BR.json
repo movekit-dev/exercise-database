@@ -1,0 +1,2875 @@
+{
+  "locale": "pt-BR",
+  "nativeName": "Português (Brasil)",
+  "englishName": "Portuguese (Brazil)",
+  "rtl": false,
+  "license": "CC BY 4.0",
+  "source": "https://movekit.com/catalog.json",
+  "coverage": {
+    "exercises": 697,
+    "muscles": 16,
+    "equipment": 29,
+    "movementPatterns": 14,
+    "difficulties": 3
+  },
+  "muscles": {
+    "Adductors": "Adutores",
+    "Back": "Costas",
+    "Biceps": "Bíceps",
+    "Calves": "Panturrilhas",
+    "Chest": "Peitoral",
+    "Core": "Core",
+    "Forearms": "Antebraços",
+    "Glutes": "Glúteos",
+    "Hamstrings": "Posteriores de Coxa",
+    "Lower Back": "Lombar",
+    "Neck": "Pescoço",
+    "Quadriceps": "Quadríceps",
+    "Shoulders": "Ombros",
+    "Tibialis": "Tibial Anterior",
+    "Trapezius": "Trapézio",
+    "Triceps": "Tríceps"
+  },
+  "equipment": {
+    "Backpack": "Mochila",
+    "Band": "Faixa Elástica",
+    "Barbell": "Barra",
+    "Battle Ropes": "Corda Naval",
+    "Bench": "Banco",
+    "Bicycle": "Bicicleta",
+    "Bodyweight": "Peso Corporal",
+    "Box": "Caixa",
+    "Cable Machine": "Polia",
+    "Chair": "Cadeira",
+    "Dip Bars": "Barras Paralelas",
+    "Dowel": "Bastão",
+    "Dumbbell": "Halter",
+    "Foam Roller": "Rolo de Espuma",
+    "Kettlebell": "Kettlebell",
+    "Landmine": "Landmine",
+    "Machine": "Máquina",
+    "Medicine Ball": "Bola Medicinal",
+    "Pole": "Barra de Apoio",
+    "Pull-up Bar": "Barra Fixa",
+    "Sled": "Trenó de Treino",
+    "Slider": "Disco Deslizante",
+    "Squat Rack": "Rack de Agachamento",
+    "Stability Ball": "Bola Suíça",
+    "Suspension Straps": "Fitas de Suspensão",
+    "Towel": "Toalha",
+    "Wall": "Parede",
+    "Weight Plate": "Anilha",
+    "Wrist Roller": "Rolo de Punho"
+  },
+  "movementPatterns": {
+    "Cardio": "Cardio",
+    "Carry": "Transporte de Carga",
+    "Core": "Core",
+    "Hinge": "Dobradiça de Quadril",
+    "Hip Abduction": "Abdução de Quadril",
+    "Isolation": "Isolamento",
+    "Lunge": "Afundo",
+    "Mobility": "Mobilidade",
+    "Plyometric": "Pliometria",
+    "Pull": "Puxar",
+    "Push": "Empurrar",
+    "Rotation": "Rotação",
+    "Squat": "Agachamento",
+    "Stretch": "Alongamento"
+  },
+  "difficulties": {
+    "beginner": "Iniciante",
+    "intermediate": "Intermediário",
+    "advanced": "Avançado"
+  },
+  "exercises": {
+    "2-to-1-landing": {
+      "name": "Aterrissagem de Dois para Um Pé",
+      "description": "Exercício pliométrico com peso corporal focado na absorção unilateral de impacto, estabilidade e força de quadríceps."
+    },
+    "90-90-hip-switches": {
+      "name": "Troca de Quadril 90/90",
+      "description": "Exercício de mobilidade no solo para rotação interna e externa do quadril, ativando glúteos, adutores e core."
+    },
+    "abdominals-stretch-variation-four": {
+      "name": "Alongamento Abdominal na Bola Suíça (Variação 4)",
+      "description": "Alongamento em extensão de tronco sobre a bola suíça para relaxar e alongar a parede abdominal."
+    },
+    "abdominals-stretch-variation-one": {
+      "name": "Alongamento Abdominal no Solo (Variação 1)",
+      "description": "Mobilidade e extensão suave do tronco com peso corporal voltada para alongar os músculos do core."
+    },
+    "abdominals-stretch-variation-three": {
+      "name": "Alongamento Abdominal no Solo (Variação 3)",
+      "description": "Variação de alongamento estático com peso corporal para descomprimir e alongar a região anterior do core."
+    },
+    "abdominals-stretch-variation-two": {
+      "name": "Alongamento Abdominal no Solo (Variação 2)",
+      "description": "Exercício de mobilidade com peso corporal focado na abertura do tronco e alongamento dos músculos abdominais."
+    },
+    "adductor-groin-stretch": {
+      "name": "Alongamento de Adutores e Virilha",
+      "description": "Alongamento com peso corporal voltado para aumentar a flexibilidade dos adutores, região da virilha e posteriores de coxa."
+    },
+    "alternating-hammer-curl": {
+      "name": "Rosca Martelo Alternada com Halteres",
+      "description": "Exercício unilateral alternado com halteres em pegada neutra para fortalecer bíceps, braquial e antebraços."
+    },
+    "anti-gravity-press": {
+      "name": "Desenvolvimento Antigravidade com Halteres",
+      "description": "Variação inclinada de empurrar com halteres no banco que recruta intensamente ombros, tríceps e parte superior das costas."
+    },
+    "arc-trainer": {
+      "name": "Arc Trainer",
+      "description": "Exercício cardiovascular de baixo impacto na máquina focado em resistência aeróbica e trabalho de quadríceps e glúteos."
+    },
+    "archer-push-up": {
+      "name": "Flexão de Braço Arqueiro",
+      "description": "Variação avançada e assimétrica de flexão com peso corporal que exige força unilateral de peitoral, ombros e tríceps."
+    },
+    "arm-circles-front-back": {
+      "name": "Círculos de Braço (Frente e Trás)",
+      "description": "Movimento circular de mobilidade articular com peso corporal para aquecer e soltar a articulação dos ombros."
+    },
+    "arnold-press": {
+      "name": "Desenvolvimento Arnold com Halteres",
+      "description": "Desenvolvimento sentado com halteres e rotação dos braços para trabalhar todas as porções dos ombros e tríceps."
+    },
+    "assault-bike": {
+      "name": "Bicicleta de Ar (Assault Bike)",
+      "description": "Treino cardiovascular de alta intensidade na máquina de resistência a ar envolvendo pernas, braços, ombros e core."
+    },
+    "assisted-pistol-squat": {
+      "name": "Agachamento Pistol Assistido",
+      "description": "Agachamento unilateral com apoio vertical para desenvolver força de quadríceps, glúteos, equilíbrio e controle de core."
+    },
+    "b-stance-hip-thrust": {
+      "name": "Elevação Pélvica em Base B",
+      "description": "Variação assimétrica de elevação pélvica apoiada no banco com peso corporal para enfatizar glúteos e posteriores."
+    },
+    "back-extension": {
+      "name": "Extensão Lombar no Banco",
+      "description": "Exercício de dobradiça de quadril no banco romano com peso corporal para fortalecer lombar, glúteos e posteriores."
+    },
+    "backpack-curls": {
+      "name": "Rosca Bíceps com Mochila",
+      "description": "Exercício caseiro de isolamento usando uma mochila carregada para treinar a força dos bíceps e antebraços."
+    },
+    "backpack-row": {
+      "name": "Remada Curvada com Mochila",
+      "description": "Puxada horizontal adaptada com mochila para trabalhar músculos das costas, bíceps, ombros e antebraços em casa."
+    },
+    "backstroke-swim": {
+      "name": "Nado Costas",
+      "description": "Exercício aeróbico de natação em decúbito dorsal que fortalece costas, ombros, core e membros inferiores."
+    },
+    "band-assisted-pull-up": {
+      "name": "Barra Fixa Assistida com Faixa Elástica",
+      "description": "Puxada vertical na barra fixa com suporte de faixa elástica para desenvolver força de costas e bíceps."
+    },
+    "band-curl": {
+      "name": "Rosca Bíceps com Faixa Elástica",
+      "description": "Exercício de isolamento com resistência elástica progressiva focado no fortalecimento dos músculos do bíceps."
+    },
+    "band-external-rotation": {
+      "name": "Rotação Externa de Ombro com Faixa Elástica",
+      "description": "Exercício de isolamento e estabilidade com faixa elástica para fortalecer o manguito rotador e os ombros."
+    },
+    "band-glute-bridge": {
+      "name": "Ponte de Glúteos com Faixa Elástica",
+      "description": "Elevação de quadril no solo com faixa elástica para intensificar a ativação de glúteos, posteriores e core."
+    },
+    "band-good-morning": {
+      "name": "Bom Dia com Faixa Elástica",
+      "description": "Exercício de dobradiça de quadril com faixa elástica voltado para fortalecer glúteos, posteriores de coxa e lombar."
+    },
+    "band-high-face-pull": {
+      "name": "Face Pull Alto com Faixa Elástica",
+      "description": "Puxada alta com faixa elástica direcionada para deltoide posterior, trapézio e estabilidade escapular dos ombros."
+    },
+    "band-hip-abduction": {
+      "name": "Abdução de Quadril com Faixa Elástica",
+      "description": "Exercício unilateral em pé com faixa elástica presa ao suporte para isolar e fortalecer os glúteos."
+    },
+    "band-internal-rotation-endurance-test": {
+      "name": "Teste de Resistência de Rotação Interna com Faixa Elástica",
+      "description": "Avaliação funcional de resistência rotacional com faixa elástica focada no manguito rotador e estabilidade do ombro."
+    },
+    "band-kneeling-pulldown": {
+      "name": "Puxada Ajoelhada com Faixa Elástica",
+      "description": "Puxada vertical ajoelhada utilizando faixa elástica para ativar latíssimo do dorso, costas e bíceps."
+    },
+    "band-lateral-raise": {
+      "name": "Elevação Lateral com Faixa Elástica",
+      "description": "Exercício de isolamento com resistência elástica voltado para o fortalecimento da porção lateral dos ombros."
+    },
+    "band-leg-curl": {
+      "name": "Flexão de Pernas com Faixa Elástica",
+      "description": "Exercício de isolamento no banco com faixa elástica direcionado ao fortalecimento dos posteriores de coxa."
+    },
+    "band-overhead-press": {
+      "name": "Desenvolvimento com Faixa Elástica",
+      "description": "Empurrada vertical acima da cabeça com faixa elástica para fortalecer ombros, tríceps, trapézio e core."
+    },
+    "band-pull-through": {
+      "name": "Pull-Through com Faixa Elástica",
+      "description": "Exercício de extensão de quadril com faixa elástica focado no fortalecimento de glúteos, posteriores e lombar."
+    },
+    "band-pullover": {
+      "name": "Pullover com Faixa Elástica",
+      "description": "Puxada com braços estendidos usando faixa elástica para recrutar o latíssimo do dorso e fortalecer as costas."
+    },
+    "band-romanian-deadlift": {
+      "name": "Levantamento Terra Romeno com Faixa Elástica",
+      "description": "Dobradiça de quadril com resistência elástica progressiva para trabalhar glúteos, posteriores de coxa e core."
+    },
+    "band-row": {
+      "name": "Remada com Faixa Elástica",
+      "description": "Puxada horizontal com faixa elástica voltada para o fortalecimento dos músculos das costas e bíceps."
+    },
+    "band-seated-pulldown": {
+      "name": "Puxada Sentada com Faixa Elástica",
+      "description": "Puxada vertical na posição sentada usando faixa elástica para treinar costas, bíceps e antebraços."
+    },
+    "band-shoulder-dislocates": {
+      "name": "Mobilidade de Ombros com Faixa Elástica",
+      "description": "Exercício dinâmico de passagem com faixa elástica para ampliar a mobilidade dos ombros e abertura peitoral."
+    },
+    "band-shrug": {
+      "name": "Encolhimento de Ombros com Faixa Elástica",
+      "description": "Exercício de isolamento em pé com faixa elástica focado no fortalecimento da porção superior do trapézio."
+    },
+    "band-single-arm-lateral-raise": {
+      "name": "Elevação Lateral Unilateral com Faixa Elástica",
+      "description": "Variação unilateral de elevação lateral com faixa elástica para isolar a porção lateral de cada ombro."
+    },
+    "band-squat": {
+      "name": "Agachamento com Faixa Elástica",
+      "description": "Agachamento com resistência elástica crescente para fortalecer quadríceps, glúteos, posteriores de coxa e core."
+    },
+    "band-straight-arm-pulldown": {
+      "name": "Pulldown com Braços Estendidos na Faixa Elástica",
+      "description": "Puxada com braços estendidos utilizando faixa elástica para isolar dorsais, com suporte de ombros e tríceps."
+    },
+    "band-tricep-kickbacks": {
+      "name": "Tríceps Coice com Faixa Elástica",
+      "description": "Exercício de isolamento com faixa elástica em tronco inclinado focado na extensão completa do tríceps."
+    },
+    "band-wood-chopper": {
+      "name": "Lenhador com Faixa Elástica",
+      "description": "Exercício rotacional diagonal com faixa elástica para desenvolver potência, estabilidade e força do core."
+    },
+    "banded-ankle-dorsiflexion-mobilization": {
+      "name": "Mobilização de Dorsiflexão de Tornozelo com Faixa Elástica",
+      "description": "Exercício de mobilidade articular usando faixa elástica e caixa para melhorar a amplitude de dorsiflexão do tornozelo."
+    },
+    "banded-clamshell": {
+      "name": "Ostra com Faixa Elástica",
+      "description": "Exercício lateral no solo com faixa elástica focado na ativação do glúteo médio e estabilidade pélvica."
+    },
+    "banded-eccentric-tibialis-raise": {
+      "name": "Elevação Excêntrica do Tibial com Faixa Elástica",
+      "description": "Exercício de isolamento com ênfase excêntrica usando faixa elástica para fortalecer o músculo tibial anterior."
+    },
+    "banded-monster-walk": {
+      "name": "Caminhada Monstro com Faixa Elástica",
+      "description": "Deslocamento com faixa elástica nas pernas voltado para abdução de quadril, glúteo médio e estabilidade de joelhos."
+    },
+    "barbell-banded-back-squat": {
+      "name": "Agachamento Livre com Barra e Faixas Elásticas",
+      "description": "Agachamento com barra nas costas combinado a resistência elástica acomodada para maximizar força de quadríceps e glúteos."
+    },
+    "barbell-behind-the-back-30-degree-shrug": {
+      "name": "Encolhimento com Barra por Trás a 30 Graus",
+      "description": "Variação de encolhimento com a barra atrás do corpo em ângulo leve para isolar o trapézio."
+    },
+    "barbell-bench-press": {
+      "name": "Supino Reto com Barra",
+      "description": "Exercício clássico de empurrar no banco com barra focado no ganho de força em peitoral, tríceps e ombros."
+    },
+    "barbell-bent-over-row": {
+      "name": "Remada Curvada com Barra",
+      "description": "Exercício composto de puxada horizontal com barra para desenvolver espessura nas costas e força nos bíceps."
+    },
+    "barbell-bent-over-row-overhand": {
+      "name": "Remada Curvada com Barra (Pegada Pronada)",
+      "description": "Remada curvada com pegada pronada na barra enfatizando parte superior das costas, trapézio, ombros e core."
+    },
+    "barbell-box-squats": {
+      "name": "Agachamento na Caixa com Barra",
+      "description": "Agachamento com barra utilizando uma caixa como referência de profundidade para potência em quadríceps, glúteos e posteriores."
+    },
+    "barbell-bulgarian-split-squat": {
+      "name": "Agachamento Búlgaro com Barra",
+      "description": "Exercício unilateral avançado com barra nas costas e pé traseiro no banco para quadríceps, glúteos e estabilidade."
+    },
+    "barbell-clean-and-jerk": {
+      "name": "Arremesso com Barra (Clean & Jerk)",
+      "description": "Levantamento olímpico completo com barra que desenvolve potência explosiva em pernas, glúteos, ombros, trapézio e core."
+    },
+    "barbell-clean-and-press": {
+      "name": "Clean e Desenvolvimento com Barra",
+      "description": "Exercício combinado de corpo inteiro com barra unindo puxada explosiva e empurrada vertical para pernas e ombros."
+    },
+    "barbell-close-grip-bench-press": {
+      "name": "Supino Fechado com Barra",
+      "description": "Variação de supino no banco com pegada estreita na barra para priorizar a força dos tríceps e peitoral."
+    },
+    "barbell-curl": {
+      "name": "Rosca Direta com Barra",
+      "description": "Exercício clássico de isolamento em pé com barra voltado para hipertrofia e força de bíceps e antebraços."
+    },
+    "barbell-deadlift": {
+      "name": "Levantamento Terra com Barra",
+      "description": "Exercício fundamental de dobradiça de quadril com barra para construir força total em posteriores, glúteos, lombar e costas."
+    },
+    "barbell-drag-curl": {
+      "name": "Rosca Drag com Barra",
+      "description": "Variação de rosca direta deslizando a barra junto ao tronco para enfatizar a cabeça longa do bíceps."
+    },
+    "barbell-floor-press": {
+      "name": "Supino no Chão com Barra",
+      "description": "Supino com barra realizado no solo com amplitude reduzida para focar força de peitoral, tríceps e bloqueio final."
+    },
+    "barbell-forward-lunges": {
+      "name": "Avanço Frontal com Barra",
+      "description": "Exercício unilateral de avanço com barra nas costas focado em força e equilíbrio de quadríceps, glúteos e posteriores."
+    },
+    "barbell-front-rack-step-up-knee-drive": {
+      "name": "Subida na Caixa com Barra Frontal e Elevação de Joelho",
+      "description": "Step-up com barra em apoio frontal finalizado com elevação de joelho para força unilateral de quadríceps e glúteos."
+    },
+    "barbell-front-raise": {
+      "name": "Elevação Frontal com Barra",
+      "description": "Exercício de isolamento em pé com barra direcionado ao deltoide anterior, com auxílio de peitoral e trapézio."
+    },
+    "barbell-glute-bridge": {
+      "name": "Ponte de Glúteos com Barra",
+      "description": "Extensão de quadril no solo com barra sobre a pelve para fortalecer intensamente glúteos, posteriores e core."
+    },
+    "barbell-hack-squat": {
+      "name": "Agachamento Hack com Barra",
+      "description": "Variação de agachamento segurando a barra atrás das pernas para concentrar o trabalho nos quadríceps e glúteos."
+    },
+    "barbell-high-incline-bench-press": {
+      "name": "Supino Muito Inclinado com Barra",
+      "description": "Supino com barra em banco de alta inclinação focado na porção superior do peitoral, deltoide anterior e tríceps."
+    },
+    "barbell-hip-thrust": {
+      "name": "Elevação Pélvica com Barra",
+      "description": "Exercício principal de extensão de quadril apoiado no banco com barra para hipertrofia e força de glúteos."
+    },
+    "barbell-incline-bench-press": {
+      "name": "Supino Inclinado com Barra",
+      "description": "Supino com barra em banco inclinado voltado para o desenvolvimento da parte clavicular do peitoral, ombros e tríceps."
+    },
+    "barbell-landmine-row": {
+      "name": "Remada Landmine com Barra",
+      "description": "Remada com barra encaixada no landmine voltada para fortalecer costas, bíceps, trapézio, ombros e core."
+    },
+    "barbell-lunge": {
+      "name": "Afundo com Barra",
+      "description": "Exercício unilateral com barra nas costas focado no fortalecimento de quadríceps, glúteos, posteriores e estabilidade."
+    },
+    "barbell-muscle-snatch": {
+      "name": "Arranco de Força (Muscle Snatch) com Barra",
+      "description": "Variação técnica do arranco sem agachar sob a barra para desenvolver potência de puxada, ombros, glúteos e trapézio."
+    },
+    "barbell-overhead-press": {
+      "name": "Desenvolvimento Militar com Barra",
+      "description": "Exercício composto em pé de empurrada vertical com barra para construir força em ombros e tríceps."
+    },
+    "barbell-power-snatch": {
+      "name": "Arranco de Potência (Power Snatch) com Barra",
+      "description": "Levantamento olímpico explosivo com barra recebida em meio agachamento para potência em pernas, glúteos e ombros."
+    },
+    "barbell-pullover": {
+      "name": "Pullover com Barra",
+      "description": "Exercício no banco com barra para alongar e fortalecer o latíssimo do dorso e a musculatura do peitoral."
+    },
+    "barbell-rack-pull": {
+      "name": "Rack Pull com Barra",
+      "description": "Levantamento terra parcial iniciado no suporte do rack para sobrecarregar trapézio, costas, glúteos e lombar."
+    },
+    "barbell-rear-delt-row": {
+      "name": "Remada para Deltoide Posterior com Barra",
+      "description": "Remada curvada com barra puxada mais alta para enfatizar deltoide posterior, trapézio e parte superior das costas."
+    },
+    "barbell-reverse-lunge": {
+      "name": "Afundo Reverso com Barra",
+      "description": "Variação de afundo com passo para trás e barra nas costas focada em quadríceps, glúteos e controle articular."
+    },
+    "barbell-romanian-deadlift": {
+      "name": "Levantamento Terra Romeno com Barra",
+      "description": "Exercício de dobradiça de quadril com barra focado no alongamento sob carga e força de posteriores e glúteos."
+    },
+    "barbell-shrug": {
+      "name": "Encolhimento de Ombros com Barra",
+      "description": "Exercício de isolamento em pé com barra para fortalecer e hipertrofiar a porção superior do trapézio."
+    },
+    "barbell-skullcrusher": {
+      "name": "Tríceps Testa com Barra",
+      "description": "Exercício clássico de isolamento deitado no banco com barra voltado para o desenvolvimento completo dos tríceps."
+    },
+    "barbell-snatch": {
+      "name": "Arranco Olímpico com Barra (Snatch)",
+      "description": "Levantamento olímpico avançado em movimento único com barra exigindo potência, mobilidade e coordenação de corpo inteiro."
+    },
+    "barbell-spinal-jefferson-curl": {
+      "name": "Jefferson Curl com Barra",
+      "description": "Exercício de flexão segmentada da coluna com barra para mobilidade lombar e alongamento sob carga dos posteriores."
+    },
+    "barbell-split-squat": {
+      "name": "Agachamento Afundo Estático com Barra",
+      "description": "Exercício unilateral em base dividida com barra nas costas voltado para força de glúteos, quadríceps e posteriores."
+    },
+    "barbell-squat": {
+      "name": "Agachamento Livre com Barra",
+      "description": "Exercício composto fundamental com barra nas costas para construir força e massa muscular em quadríceps, glúteos e posteriores."
+    },
+    "barbell-step-up-knee-drive": {
+      "name": "Subida na Caixa com Barra e Elevação de Joelho",
+      "description": "Step-up com barra nas costas combinado a elevação do joelho para fortalecer quadríceps, glúteos e equilíbrio."
+    },
+    "barbell-stiff-leg-deadlifts": {
+      "name": "Stiff com Barra",
+      "description": "Dobradiça de quadril com pernas quase estendidas e barra voltada para posteriores de coxa, glúteos e lombar."
+    },
+    "barbell-thruster": {
+      "name": "Thruster com Barra",
+      "description": "Movimento composto que une agachamento frontal e desenvolvimento com barra para glúteos, quadríceps, ombros e tríceps."
+    },
+    "barbell-upright-row": {
+      "name": "Remada Alta com Barra",
+      "description": "Puxada vertical com barra junto ao corpo direcionada ao desenvolvimento dos ombros e da porção superior do trapézio."
+    },
+    "barbell-walking-lunge": {
+      "name": "Passada Caminhando com Barra",
+      "description": "Deslocamento contínuo em afundo com barra nas costas para desafiar força, resistência e equilíbrio de quadríceps e glúteos."
+    },
+    "barbell-wrist-curl": {
+      "name": "Rosca de Punho com Barra",
+      "description": "Exercício de isolamento com antebraços apoiados no banco e barra focado nos músculos flexores do punho."
+    },
+    "battle-ropes": {
+      "name": "Corda Naval",
+      "description": "Exercício cardiovascular e metabólico de ondas contínuas com corda naval recrutando ombros, core, braços e pernas."
+    },
+    "bayesian-curl": {
+      "name": "Rosca Bayesiana na Polia",
+      "description": "Rosca na polia baixa com braço atrás do tronco para máximo alongamento da cabeça longa do bíceps."
+    },
+    "bear-crawl": {
+      "name": "Caminhada do Urso",
+      "description": "Deslocamento quadrúpede com peso corporal que trabalha condicionamento, estabilidade do core, ombros, quadríceps e glúteos."
+    },
+    "behind-the-neck-press": {
+      "name": "Desenvolvimento por Trás da Nuca com Barra",
+      "description": "Variação avançada de empurrada vertical com barra atrás da cabeça exigindo mobilidade e força de ombros e tríceps."
+    },
+    "belt-squat": {
+      "name": "Agachamento com Cinto (Belt Squat)",
+      "description": "Agachamento na máquina com carga presa à cintura para trabalhar quadríceps e glúteos sem comprimir a coluna."
+    },
+    "bench-dips": {
+      "name": "Mergulho no Banco",
+      "description": "Exercício de empurrar com peso corporal e mãos apoiadas no banco focado no fortalecimento dos tríceps."
+    },
+    "bench-dragon-flag": {
+      "name": "Dragon Flag no Banco",
+      "description": "Exercício avançado de controle corporal no banco voltado para força extrema do core e estabilização das costas."
+    },
+    "bent-knee-soleus-raise": {
+      "name": "Elevação de Panturrilha com Joelhos Flexionados",
+      "description": "Elevação de calcanhares com peso corporal na caixa e joelhos dobrados para isolar o músculo sóleo das panturrilhas."
+    },
+    "bicycle-crunches": {
+      "name": "Abdominal Bicicleta",
+      "description": "Exercício rotacional de core no solo com peso corporal focado no reto abdominal e nos músculos oblíquos."
+    },
+    "bird-dog": {
+      "name": "Perdigueiro (Bird Dog)",
+      "description": "Exercício de estabilização em quatro apoios com peso corporal para fortalecer core, lombar, glúteos e ombros."
+    },
+    "body-saw": {
+      "name": "Prancha Serra com Disco Deslizante",
+      "description": "Variação avançada de prancha usando discos deslizantes nos pés para desafiar intensamente o controle do core."
+    },
+    "bodyweight-alternating-lateral-lunge": {
+      "name": "Afundo Lateral Alternado com Peso Corporal",
+      "description": "Afundo alternado para os lados com peso corporal para desenvolver força e mobilidade em glúteos e quadríceps."
+    },
+    "bodyweight-alternating-reverse-lunges": {
+      "name": "Afundo Reverso Alternado com Peso Corporal",
+      "description": "Passos alternados para trás com peso corporal focados no fortalecimento equilibrado de glúteos e quadríceps."
+    },
+    "bodyweight-box-squat": {
+      "name": "Agachamento na Caixa com Peso Corporal",
+      "description": "Agachamento livre com toque controlado em uma caixa para ensinar mecânica de quadril e trabalhar glúteos e quadríceps."
+    },
+    "bodyweight-deadlift": {
+      "name": "Levantamento Terra com Peso Corporal",
+      "description": "Padrão básico de dobradiça de quadril sem carga voltado para ativação de glúteos, posteriores de coxa e lombar."
+    },
+    "bodyweight-deficit-reverse-lunge": {
+      "name": "Afundo Reverso no Déficit com Peso Corporal",
+      "description": "Afundo reverso sobre caixa elevada para aumentar a amplitude de movimento e recrutar mais glúteos e quadríceps."
+    },
+    "bodyweight-donkey-calf-raise": {
+      "name": "Panturrilha Burrinho com Peso Corporal",
+      "description": "Elevação de panturrilha com tronco inclinado sobre o banco e pés na caixa para alongar e fortalecer panturrilhas."
+    },
+    "bodyweight-elevated-push-up": {
+      "name": "Flexão de Braço com Pés Elevados",
+      "description": "Flexão de braço com pés apoiados na caixa para aumentar a sobrecarga no peitoral superior e nos tríceps."
+    },
+    "bodyweight-hip-abduction": {
+      "name": "Abdução de Quadril com Peso Corporal",
+      "description": "Movimento lateral de abertura da perna sem equipamento voltado para ativação e fortalecimento dos glúteos."
+    },
+    "bodyweight-knee-push-ups": {
+      "name": "Flexão de Braço com Joelhos Apoiados",
+      "description": "Variação acessível de flexão de braço com peso corporal focada em construir força inicial de peitoral e tríceps."
+    },
+    "bodyweight-reverse-lunge": {
+      "name": "Afundo Reverso com Peso Corporal",
+      "description": "Exercício unilateral de passo para trás com peso corporal para fortalecer glúteos, quadríceps, posteriores e core."
+    },
+    "bodyweight-russian-twist": {
+      "name": "Giro Russo com Peso Corporal",
+      "description": "Exercício rotacional sentado no solo sem carga para trabalhar oblíquos e resistência geral do core."
+    },
+    "bodyweight-spinal-jefferson-curl": {
+      "name": "Jefferson Curl com Peso Corporal",
+      "description": "Alongamento dinâmico em flexão gradual da coluna sem carga para mobilidade lombar e cadeia posterior."
+    },
+    "bodyweight-squat": {
+      "name": "Agachamento Livre com Peso Corporal",
+      "description": "Exercício fundamental sem equipamento para fortalecer glúteos e quadríceps e melhorar a mobilidade inferior."
+    },
+    "bodyweight-squat-to-stand": {
+      "name": "Agachamento para Extensão (Squat to Stand)",
+      "description": "Exercício dinâmico de mobilidade com peso corporal que combina alongamento de posteriores, abertura de quadril e agachamento."
+    },
+    "bodyweight-step-up": {
+      "name": "Subida na Caixa com Peso Corporal",
+      "description": "Step-up unilateral sobre caixa sem carga para fortalecer quadríceps, glúteos, posteriores e estabilidade do core."
+    },
+    "bounds": {
+      "name": "Saltos em Passadas Amplas (Bounds)",
+      "description": "Exercício pliométrico de saltos horizontais alternados para desenvolver potência explosiva de quadríceps, glúteos e panturrilhas."
+    },
+    "box-jump": {
+      "name": "Salto na Caixa (Box Jump)",
+      "description": "Exercício pliométrico explosivo de salto bilateral sobre caixa voltado para potência de glúteos, quadríceps e posteriores."
+    },
+    "bradford-press": {
+      "name": "Desenvolvimento Bradford com Barra",
+      "description": "Desenvolvimento alternado à frente e atrás da cabeça com barra mantendo tensão contínua sobre ombros e tríceps."
+    },
+    "breaststroke-swim": {
+      "name": "Nado Peito",
+      "description": "Estilo clássico de natação aeróbica que trabalha costas, peitoral, adutores, ombros e condicionamento cardiovascular."
+    },
+    "broad-jump": {
+      "name": "Salto Horizontal",
+      "description": "Salto pliométrico de distância à frente com peso corporal para desenvolver potência explosiva de pernas e glúteos."
+    },
+    "broomstick-pass-throughs": {
+      "name": "Passagem de Bastão sobre os Ombros",
+      "description": "Exercício de mobilidade articular com bastão para ampliar a flexibilidade dos ombros e da região peitoral."
+    },
+    "bulgarian-split-squat": {
+      "name": "Agachamento Búlgaro com Peso Corporal",
+      "description": "Agachamento unilateral com pé traseiro apoiado no banco para fortalecer glúteos, quadríceps, posteriores e equilíbrio."
+    },
+    "burpee": {
+      "name": "Burpee",
+      "description": "Exercício cardiovascular de corpo inteiro com peso corporal que combina agachamento, flexão e salto explosivo."
+    },
+    "butterfly-swim": {
+      "name": "Nado Borboleta",
+      "description": "Estilo avançado e intenso de natação que exige alta potência de costas, peitoral, ombros e core."
+    },
+    "cable-30-degree-shrug": {
+      "name": "Encolhimento na Polia a 30 Graus",
+      "description": "Variação de encolhimento na polia com tração levemente angulada para isolar as fibras superiores do trapézio."
+    },
+    "cable-bar-curl": {
+      "name": "Rosca Direta na Polia com Barra",
+      "description": "Exercício de isolamento na polia baixa com barra mantendo tensão constante nos bíceps em toda a amplitude."
+    },
+    "cable-bar-face-pull": {
+      "name": "Face Pull na Polia com Barra",
+      "description": "Puxada na polia alta com barra direcionada ao rosto para trabalhar deltoide posterior e parte superior das costas."
+    },
+    "cable-bar-pushdown": {
+      "name": "Tríceps Pulley com Barra",
+      "description": "Exercício clássico de isolamento na polia alta com barra reta focado no fortalecimento dos tríceps."
+    },
+    "cable-bar-reverse-grip-curl": {
+      "name": "Rosca Inversa na Polia com Barra",
+      "description": "Rosca na polia baixa com pegada pronada na barra voltada para fortalecer antebraços, braquiorradial e bíceps."
+    },
+    "cable-bench-chest-fly": {
+      "name": "Crucifixo no Banco na Polia",
+      "description": "Exercício de isolamento deitado no banco entre polias com tensão contínua sobre as fibras do peitoral."
+    },
+    "cable-bench-press": {
+      "name": "Supino na Polia",
+      "description": "Exercício de empurrar com cabos na polia voltado para o desenvolvimento de peitoral e tríceps com tensão constante."
+    },
+    "cable-bench-straight-leg-kickback": {
+      "name": "Coice de Glúteo com Perna Estendida no Banco e Polia",
+      "description": "Extensão de quadril com perna reta apoiado no banco e tornozeleira na polia para isolar glúteos."
+    },
+    "cable-chest-press": {
+      "name": "Supino em Pé na Polia",
+      "description": "Empurrada horizontal em pé na polia que combina trabalho de peitoral, ombros e tríceps com estabilização corporal."
+    },
+    "cable-chop": {
+      "name": "Rotação Diagonal na Polia (Chop)",
+      "description": "Movimento diagonal de rotação com cabo na polia focado no fortalecimento funcional dos oblíquos e do core."
+    },
+    "cable-crossover-rear-delt-fly": {
+      "name": "Crucifixo Inverso Cruzado na Polia",
+      "description": "Abertura cruzada na polia na altura dos ombros para isolar deltoide posterior e trapézio médio."
+    },
+    "cable-decline-bench-press": {
+      "name": "Supino Declinado Sentado na Polia",
+      "description": "Empurrada sentado no banco com polias altas em trajetória descendente para enfatizar peitoral inferior e tríceps."
+    },
+    "cable-external-rotation": {
+      "name": "Rotação Externa de Ombro na Polia",
+      "description": "Exercício de isolamento com resistência constante na polia para fortalecer o manguito rotador dos ombros."
+    },
+    "cable-front-raise": {
+      "name": "Elevação Frontal na Polia",
+      "description": "Exercício de isolamento na polia baixa voltado para a porção anterior dos ombros, com suporte de core."
+    },
+    "cable-high-to-low-fly": {
+      "name": "Crossover Alto para Baixo na Polia",
+      "description": "Crucifixo em pé com polias altas convergindo para baixo, focado na porção inferior do peitoral."
+    },
+    "cable-hip-abduction": {
+      "name": "Abdução de Quadril na Polia",
+      "description": "Abertura lateral de perna com cabo na polia baixa para isolar glúteo médio e estabilidade pélvica."
+    },
+    "cable-incline-bench-press": {
+      "name": "Supino Inclinado no Banco na Polia",
+      "description": "Empurrada em banco inclinado com polias baixas para desenvolver peitoral superior, ombros e tríceps."
+    },
+    "cable-kickback": {
+      "name": "Glúteo Coice na Polia",
+      "description": "Extensão de quadril em pé na polia baixa com tornozeleira voltada para isolar glúteos e posteriores."
+    },
+    "cable-low-single-arm-lateral-raise": {
+      "name": "Elevação Lateral Unilateral na Polia Baixa",
+      "description": "Exercício unilateral de isolamento na polia baixa mantendo tensão contínua na porção lateral do ombro."
+    },
+    "cable-low-to-high-fly": {
+      "name": "Crossover Baixo para Alto na Polia",
+      "description": "Crucifixo em pé puxando cabos de baixo para cima para enfatizar as fibras superiores do peitoral."
+    },
+    "cable-overhead-press": {
+      "name": "Desenvolvimento na Polia",
+      "description": "Empurrada vertical acima da cabeça utilizando cabos na polia para trabalhar ombros e tríceps com resistência uniforme."
+    },
+    "cable-overhead-straight-bar-extensions": {
+      "name": "Tríceps Francês na Polia com Barra Reta",
+      "description": "Extensão de tríceps acima da cabeça com barra reta na polia para enfatizar a cabeça longa do tríceps."
+    },
+    "cable-overhead-tricep-press": {
+      "name": "Extensão de Tríceps Acima da Cabeça na Polia",
+      "description": "Variação de empurrada acima da cabeça na polia focada no isolamento intenso e alongamento dos tríceps."
+    },
+    "cable-pallof-press": {
+      "name": "Pallof Press na Polia",
+      "description": "Exercício antirrotacional na polia que desafia a estabilidade lateral do core contra a tração do cabo."
+    },
+    "cable-pec-fly": {
+      "name": "Crucifixo na Polia (Crossover)",
+      "description": "Adução horizontal de braços em pé nas polias focado no isolamento do peitoral com tensão constante."
+    },
+    "cable-pull-through": {
+      "name": "Pull-Through na Polia",
+      "description": "Dobradiça de quadril com cabo entre as pernas na polia baixa para fortalecer glúteos, posteriores e lombar."
+    },
+    "cable-rope-hammer-curl": {
+      "name": "Rosca Martelo na Polia com Corda",
+      "description": "Flexão de cotovelos na polia baixa com corda em pegada neutra para trabalhar bíceps, braquial e antebraços."
+    },
+    "cable-rope-kneeling-face-pull": {
+      "name": "Face Pull Ajoelhado na Polia com Corda",
+      "description": "Puxada na polia com corda na posição ajoelhada voltada para deltoide posterior, trapézio e estabilidade escapular."
+    },
+    "cable-rope-overhead-tricep-extension": {
+      "name": "Tríceps Francês na Polia com Corda",
+      "description": "Extensão de tríceps acima da cabeça usando corda na polia para alongamento profundo e contração dos tríceps."
+    },
+    "cable-rope-pullover": {
+      "name": "Pullover na Polia com Corda",
+      "description": "Puxada com braços estendidos na polia alta com corda focada no latíssimo do dorso e estabilidade do core."
+    },
+    "cable-rope-pushdown": {
+      "name": "Tríceps Corda na Polia",
+      "description": "Exercício clássico de isolamento na polia alta usando corda para trabalhar todas as cabeças do tríceps."
+    },
+    "cable-rope-upright-row": {
+      "name": "Remada Alta na Polia com Corda",
+      "description": "Puxada vertical na polia baixa com corda voltada para o fortalecimento de ombros, trapézio e bíceps."
+    },
+    "cable-row-bar-standing-row": {
+      "name": "Remada em Pé na Polia com Barra",
+      "description": "Puxada horizontal em pé na polia usando barra reta para desenvolver força das costas e bíceps."
+    },
+    "cable-seated-rope-face-pull": {
+      "name": "Face Pull Sentado na Polia com Corda",
+      "description": "Puxada facial na posição sentada com corda na polia para isolar deltoide posterior e trapézio médio."
+    },
+    "cable-seated-single-arm-row": {
+      "name": "Remada Unilateral Sentada na Polia",
+      "description": "Puxada horizontal unilateral sentado na polia para corrigir assimetrias e fortalecer costas, trapézio e bíceps."
+    },
+    "cable-side-bend": {
+      "name": "Flexão Lateral de Tronco na Polia",
+      "description": "Exercício de inclinação lateral em pé na polia baixa focado no fortalecimento dos oblíquos e do core."
+    },
+    "cable-single-arm-high-row-bench-supported": {
+      "name": "Remada Alta Unilateral na Polia com Peito Apoiado",
+      "description": "Puxada unilateral alta sentado com tronco apoiado no banco na polia para isolar dorsais, trapézio e ombros."
+    },
+    "cable-single-arm-neutral-grip-row": {
+      "name": "Remada Unilateral na Polia com Pegada Neutra",
+      "description": "Puxada unilateral na polia com pegada neutra direcionada ao latíssimo do dorso, costas e bíceps."
+    },
+    "cable-single-arm-rear-delt-row": {
+      "name": "Remada Unilateral para Deltoide Posterior na Polia",
+      "description": "Remada unilateral com cotovelo aberto na polia para concentrar o estímulo em deltoide posterior e trapézio."
+    },
+    "cable-single-arm-rope-pushdown": {
+      "name": "Tríceps Corda Unilateral na Polia",
+      "description": "Extensão unilateral de cotovelo na polia alta com corda para trabalhar o tríceps de forma independente."
+    },
+    "cable-single-arm-underhand-grip-row": {
+      "name": "Remada Unilateral Supinada na Polia",
+      "description": "Puxada unilateral na polia com pegada supinada para enfatizar a porção inferior das costas e os bíceps."
+    },
+    "cable-single-leg-laying-leg-curl": {
+      "name": "Mesa Flexora Unilateral na Máquina",
+      "description": "Flexão de joelho deitado de bruços na máquina com uma perna por vez para isolar posteriores de coxa."
+    },
+    "cable-standing-low-to-high-wood-chopper": {
+      "name": "Lenhador em Pé de Baixo para Cima na Polia",
+      "description": "Rotação diagonal ascendente em pé na polia baixa voltada para potência rotacional e fortalecimento do core."
+    },
+    "cable-standing-single-arm-chest-press": {
+      "name": "Supino Unilateral em Pé na Polia",
+      "description": "Empurrada unilateral em pé na polia que combina trabalho de peitoral, ombros e tríceps com antirrotação."
+    },
+    "cable-supinating-row": {
+      "name": "Remada com Supinação na Polia",
+      "description": "Puxada na polia com rotação gradual dos punhos para supinação, recrutando costas, ombros posteriores e bíceps."
+    },
+    "cable-tricep-kickback": {
+      "name": "Tríceps Coice na Polia",
+      "description": "Extensão de cotovelo com tronco inclinado na polia baixa oferecendo tensão contínua para isolar o tríceps."
+    },
+    "cable-upright-row": {
+      "name": "Remada Alta na Polia",
+      "description": "Puxada vertical na polia baixa com barra voltada para o desenvolvimento de ombros, trapézio e bíceps."
+    },
+    "cable-wood-chopper": {
+      "name": "Lenhador na Polia",
+      "description": "Exercício clássico de rotação diagonal na polia focado no fortalecimento dos oblíquos e estabilidade do core."
+    },
+    "cable-wrist-curl": {
+      "name": "Rosca de Punho na Polia",
+      "description": "Exercício de isolamento na polia baixa com tensão contínua voltado para fortalecer os flexores dos antebraços."
+    },
+    "calf-raise-seated": {
+      "name": "Panturrilha Sentado na Máquina",
+      "description": "Exercício de isolamento sentado na máquina com joelhos flexionados para enfatizar o músculo sóleo das panturrilhas."
+    },
+    "captains-chair-knee-raise": {
+      "name": "Elevação de Joelhos nas Paralelas com Apoio",
+      "description": "Exercício suspenso nas barras paralelas com apoio lombar voltado para fortalecer a porção inferior do core."
+    },
+    "cat-camel": {
+      "name": "Gato-Camelo",
+      "description": "Exercício clássico de mobilidade da coluna em quatro apoios alternando flexão e extensão para lombar e core."
+    },
+    "chest-supported-dumbbell-row": {
+      "name": "Remada com Halteres com Peito Apoiado",
+      "description": "Puxada horizontal no banco inclinado com peito apoiado para isolar costas, trapézio, ombros e bíceps sem sobrecarga lombar."
+    },
+    "chest-supported-t-bar-row": {
+      "name": "Remada Cavalinho com Peito Apoiado",
+      "description": "Remada na máquina cavalinho com apoio de peito focada na espessura das costas, trapézio e bíceps."
+    },
+    "chin-ups": {
+      "name": "Barra Fixa Supinada",
+      "description": "Puxada vertical na barra fixa com pegada supinada para desenvolver força das costas e grande ativação dos bíceps."
+    },
+    "close-grip-barbell-curl": {
+      "name": "Rosca Direta com Barra (Pegada Fechada)",
+      "description": "Variação de rosca direta com mãos próximas na barra voltada para enfatizar a cabeça longa do bíceps."
+    },
+    "close-grip-incline-push-up": {
+      "name": "Flexão de Braço Inclinada com Pegada Fechada",
+      "description": "Flexão inclinada no banco com mãos próximas para focar peitoral interno, tríceps e estabilidade dos ombros."
+    },
+    "controlled-forearm-pronation-supination": {
+      "name": "Pronação e Supinação Controlada de Antebraço com Halter",
+      "description": "Exercício rotacional de isolamento com halter focado na força e controle dos músculos pronadores e supinadores do antebraço."
+    },
+    "copenhagen-plank": {
+      "name": "Prancha de Copenhague",
+      "description": "Prancha lateral avançada apoiada no banco voltada para fortalecer intensamente os músculos adutores da coxa e o core."
+    },
+    "cossack-squat": {
+      "name": "Agachamento Cossaco",
+      "description": "Agachamento lateral profundo com peso corporal que combina força unilateral de quadríceps com mobilidade de adutores e quadril."
+    },
+    "cross-body-cable-tricep-extension": {
+      "name": "Extensão Cruzada de Tríceps na Polia",
+      "description": "Extensão unilateral em trajetória diagonal na polia com excelente alinhamento mecânico para isolar as cabeças do tríceps."
+    },
+    "cross-body-hammer-curl": {
+      "name": "Rosca Martelo Cruzada com Halteres",
+      "description": "Rosca com halteres em pegada neutra cruzando o tronco para enfatizar braquial, bíceps e antebraços."
+    },
+    "crunches": {
+      "name": "Abdominal Supra",
+      "description": "Exercício clássico de flexão de tronco no solo com peso corporal focado no fortalecimento do reto abdominal."
+    },
+    "cuban-press": {
+      "name": "Desenvolvimento Cubano com Halteres",
+      "description": "Movimento combinado de remada, rotação externa e desenvolvimento com halteres para manguito rotador, ombros e trapézio."
+    },
+    "cycling-cooldown": {
+      "name": "Desaquecimento no Ciclismo",
+      "description": "Pedalada leve e progressiva na bicicleta voltada para recuperação ativa, relaxamento muscular e desaceleração cardíaca."
+    },
+    "cycling-intervals": {
+      "name": "Treino Intervalado no Ciclismo",
+      "description": "Sessão aeróbica na bicicleta alternando blocos intensos e recuperação para condicionamento cardiovascular e resistência de pernas."
+    },
+    "cycling-sprint": {
+      "name": "Sprint no Ciclismo",
+      "description": "Arrancada de máxima velocidade e potência na bicicleta focada em capacidade anaeróbica, quadríceps e glúteos."
+    },
+    "cycling-warmup": {
+      "name": "Aquecimento no Ciclismo",
+      "description": "Pedalada inicial em ritmo moderado na bicicleta para elevar a temperatura corporal e preparar pernas e articulações."
+    },
+    "dead-bug": {
+      "name": "Inseto Morto (Dead Bug)",
+      "description": "Exercício de estabilidade de core deitado de costas com peso corporal para controle lombar e coordenação cruzada."
+    },
+    "dead-bug-weighted": {
+      "name": "Inseto Morto com Halteres",
+      "description": "Variação intermediária do inseto morto com carga em halteres para intensificar a estabilização profunda do core."
+    },
+    "dead-hang": {
+      "name": "Suspensão Passiva na Barra Fixa",
+      "description": "Sustentação estática pendurado na barra fixa para desenvolver força de pegada nos antebraços e descompressão dos ombros."
+    },
+    "decline-barbell-bench-press": {
+      "name": "Supino Declinado com Barra",
+      "description": "Supino com barra em banco declinado voltado para enfatizar a porção inferior do peitoral, tríceps e ombros."
+    },
+    "decline-crunch": {
+      "name": "Abdominal Supra Declinado",
+      "description": "Flexão abdominal no banco declinado com peso corporal aumentando a resistência gravitacional sobre o core."
+    },
+    "decline-machine-chest-press": {
+      "name": "Supino Declinado na Máquina",
+      "description": "Empurrada em trajetória declinada na máquina focada na porção inferior do peitoral com estabilidade guiada."
+    },
+    "decline-push-up": {
+      "name": "Flexão de Braço Declinada",
+      "description": "Flexão de braço com pés elevados na caixa para intensificar o trabalho em peitoral superior, ombros e tríceps."
+    },
+    "decline-sit-up": {
+      "name": "Abdominal Completo Declinado",
+      "description": "Abdominal com amplitude completa no banco declinado recrutando intensamente o core e os flexores do quadril."
+    },
+    "deficit-barbell-romanian-deadlift": {
+      "name": "Levantamento Terra Romeno no Déficit com Barra",
+      "description": "Terra romeno com barra sobre anilhas ampliando a amplitude de alongamento de posteriores de coxa e glúteos."
+    },
+    "deficit-deadlift": {
+      "name": "Levantamento Terra no Déficit com Barra",
+      "description": "Variação avançada do levantamento terra em plataforma elevada para ganhar força de saída em glúteos, posteriores e quadríceps."
+    },
+    "deficit-dumbbell-romanian-deadlift": {
+      "name": "Levantamento Terra Romeno no Déficit com Halteres",
+      "description": "Dobradiça de quadril com halteres sobre caixa para aprofundar o trabalho de posteriores de coxa, glúteos e core."
+    },
+    "devil-press": {
+      "name": "Devil Press com Halteres",
+      "description": "Exercício avançado de corpo inteiro combinando burpee e arranco duplo com halteres para ombros, peitoral, glúteos e condicionamento."
+    },
+    "diamond-push-ups": {
+      "name": "Flexão de Braço Diamante (Pegada Fechada)",
+      "description": "Flexão de braço com mãos juntas no solo direcionada principalmente aos tríceps, peitoral interno e ombros."
+    },
+    "dip-bar-knee-raise": {
+      "name": "Elevação de Joelhos nas Barras Paralelas",
+      "description": "Flexão de quadris suspenso nas barras paralelas voltada para fortalecer o core com estabilização de ombros e tríceps."
+    },
+    "double-kettlebell-clean-and-press": {
+      "name": "Clean e Desenvolvimento com Dois Kettlebells",
+      "description": "Movimento avançado com dois kettlebells unindo puxada explosiva de quadril e empurrada vertical para ombros, glúteos e core."
+    },
+    "dumbbell-alternating-forward-lunge": {
+      "name": "Avanço Frontal Alternado com Halteres",
+      "description": "Exercício unilateral alternado à frente com halteres para fortalecer glúteos, quadríceps e controle de desaceleração."
+    },
+    "dumbbell-back-extension": {
+      "name": "Extensão Lombar com Halter",
+      "description": "Extensão de tronco no banco romano com sobrecarga em halter para fortalecer lombar, glúteos e posteriores."
+    },
+    "dumbbell-bench-press": {
+      "name": "Supino Reto com Halteres",
+      "description": "Exercício clássico de empurrar no banco com halteres que oferece maior amplitude para peitoral, tríceps e ombros."
+    },
+    "dumbbell-bulgarian-split-squat": {
+      "name": "Agachamento Búlgaro com Halteres",
+      "description": "Agachamento unilateral com halteres e pé traseiro apoiado na caixa focado em hipertrofia de glúteos e quadríceps."
+    },
+    "dumbbell-chest-fly": {
+      "name": "Crucifixo Reto com Halteres",
+      "description": "Exercício de isolamento no banco horizontal com halteres voltado para alongamento e fortalecimento do peitoral."
+    },
+    "dumbbell-close-grip-push-up": {
+      "name": "Flexão de Braço Fechada sobre Halter",
+      "description": "Variação instável de flexão com mãos juntas sobre um halter para intensificar peitoral interno, tríceps e ombros."
+    },
+    "dumbbell-concentration-curl": {
+      "name": "Rosca Concentrada com Halter",
+      "description": "Exercício unilateral de isolamento sentado no banco com cotovelo apoiado na coxa para pico de contração do bíceps."
+    },
+    "dumbbell-cossack-squat": {
+      "name": "Agachamento Cossaco com Halter",
+      "description": "Agachamento lateral profundo com sobrecarga em halter unindo força de quadríceps e mobilidade de adutores e quadril."
+    },
+    "dumbbell-cross-body-romanian-deadlift": {
+      "name": "Levantamento Terra Romeno Cruzado com Halter",
+      "description": "Variação unilateral de terra romeno levando o halter na diagonal para desafiar glúteos, posteriores e antirrotação."
+    },
+    "dumbbell-curl": {
+      "name": "Rosca Direta com Halteres",
+      "description": "Exercício fundamental de isolamento com halteres para construir força e hipertrofia nos bíceps e antebraços."
+    },
+    "dumbbell-deadlift": {
+      "name": "Levantamento Terra com Halteres",
+      "description": "Dobradiça de quadril com halteres voltada para fortalecer posteriores de coxa, glúteos, lombar e pegada."
+    },
+    "dumbbell-decline-bench-press": {
+      "name": "Supino Declinado com Halteres",
+      "description": "Empurrada em banco declinado com halteres para enfatizar a porção inferior do peitoral, tríceps e ombros."
+    },
+    "dumbbell-decline-chest-fly": {
+      "name": "Crucifixo Declinado com Halteres",
+      "description": "Abertura de braços com halteres no banco declinado focada no isolamento da região inferior do peitoral."
+    },
+    "dumbbell-decline-crunch-behind-head": {
+      "name": "Abdominal Declinado com Halter Atrás da Cabeça",
+      "description": "Variação sobrecarregada de abdominal no banco declinado segurando halter atrás da cabeça para intensificar o core."
+    },
+    "dumbbell-decline-skullcrusher": {
+      "name": "Tríceps Testa Declinado com Halteres",
+      "description": "Extensão de tríceps com halteres em banco declinado para forte alongamento e isolamento das cabeças do tríceps."
+    },
+    "dumbbell-farmer-carry": {
+      "name": "Caminhada do Fazendeiro com Halteres",
+      "description": "Exercício funcional de transporte de carga com halteres nas mãos para força de pegada, trapézio, ombros e core."
+    },
+    "dumbbell-feet-elevated-glute-bridge": {
+      "name": "Ponte de Glúteos com Pés Elevados e Halter",
+      "description": "Extensão de quadril com halter na pelve e pés na caixa ampliando o trabalho dos glúteos."
+    },
+    "dumbbell-figure-four-heels-elevated-hip-thrust": {
+      "name": "Elevação Pélvica em Quatro com Calcanhares Elevados e Halter",
+      "description": "Elevação pélvica unilateral no banco com calcanhar elevado e halter para ativação intensa dos glúteos."
+    },
+    "dumbbell-front-raise": {
+      "name": "Elevação Frontal com Halteres",
+      "description": "Exercício de isolamento em pé com halteres voltado para o desenvolvimento da porção anterior dos ombros."
+    },
+    "dumbbell-front-squat": {
+      "name": "Agachamento Frontal com Halteres",
+      "description": "Agachamento segurando halteres apoiados nos ombros com ênfase em quadríceps, glúteos e postura ereta do core."
+    },
+    "dumbbell-front-squat-tempo": {
+      "name": "Agachamento Frontal com Halteres (Cadenciado)",
+      "description": "Agachamento frontal com halteres em ritmo controlado para aumentar tempo sob tensão em quadríceps, glúteos e core."
+    },
+    "dumbbell-goblet-alternating-curtsy-lunge": {
+      "name": "Afundo Cruzado Alternado Goblet com Halter",
+      "description": "Afundo diagonal alternado segurando halter junto ao peito com foco no glúteo médio, glúteo máximo e quadríceps."
+    },
+    "dumbbell-goblet-bulgarian-split-squat": {
+      "name": "Agachamento Búlgaro Goblet com Halter",
+      "description": "Agachamento unilateral com pé traseiro no banco e halter à frente do peito para glúteos, quadríceps e posteriores."
+    },
+    "dumbbell-goblet-forward-lunge": {
+      "name": "Avanço Frontal Goblet com Halter",
+      "description": "Passo à frente segurando halter junto ao peito para fortalecer glúteos e quadríceps com tronco estabilizado."
+    },
+    "dumbbell-goblet-reverse-lunge": {
+      "name": "Afundo Reverso Goblet com Halter",
+      "description": "Passo para trás com halter na posição goblet para desenvolver glúteos, quadríceps e estabilidade do core."
+    },
+    "dumbbell-goblet-split-squat": {
+      "name": "Afundo Estático Goblet com Halter",
+      "description": "Agachamento em base dividida com halter junto ao peito voltado para fortalecer glúteos, quadríceps e posteriores."
+    },
+    "dumbbell-goblet-squat": {
+      "name": "Agachamento Goblet com Halter",
+      "description": "Agachamento acessível segurando um halter à frente do peito, excelente para quadríceps, glúteos e mecânica postural."
+    },
+    "dumbbell-good-morning": {
+      "name": "Bom Dia com Halteres",
+      "description": "Exercício de dobradiça de quadril com halteres nos ombros voltado para fortalecer posteriores de coxa, glúteos e lombar."
+    },
+    "dumbbell-halo": {
+      "name": "Halo com Halter",
+      "description": "Movimento circular com halter ao redor da cabeça para mobilidade dos ombros, estabilidade escapular e ativação do core."
+    },
+    "dumbbell-hammer-curl": {
+      "name": "Rosca Martelo com Halteres",
+      "description": "Exercício bilateral de flexão de braços com pegada neutra em halteres para fortalecer bíceps, braquial e antebraços."
+    },
+    "dumbbell-hammer-preacher-curl": {
+      "name": "Rosca Scott Martelo com Halteres",
+      "description": "Rosca no banco Scott com pegada neutra em halteres para isolar braquial, bíceps e antebraços sem impulsos."
+    },
+    "dumbbell-heels-elevated-hip-thrust": {
+      "name": "Elevação Pélvica com Pés Elevados e Halter",
+      "description": "Elevação pélvica apoiada no banco com pés elevados sobre anilha e halter focada em glúteos, posteriores e quadríceps."
+    },
+    "dumbbell-incline-bench-press": {
+      "name": "Supino Inclinado com Halteres",
+      "description": "Supino com halteres no banco inclinado voltado para o desenvolvimento do peitoral superior, ombros e tríceps."
+    },
+    "dumbbell-incline-chest-fly": {
+      "name": "Crucifixo Inclinado com Halteres",
+      "description": "Exercício de isolamento em banco inclinado com halteres para alongar e fortalecer as fibras superiores do peitoral."
+    },
+    "dumbbell-incline-curl": {
+      "name": "Rosca Inclinada com Halteres",
+      "description": "Rosca bíceps sentado no banco inclinado com braços estendidos atrás do tronco para máximo alongamento dos bíceps."
+    },
+    "dumbbell-incline-front-raise": {
+      "name": "Elevação Frontal no Banco Inclinado com Halteres",
+      "description": "Elevação frontal apoiado no banco inclinado com halteres para isolar o deltoide anterior eliminando balanço corporal."
+    },
+    "dumbbell-incline-hammer-curl": {
+      "name": "Rosca Martelo Inclinada com Halteres",
+      "description": "Rosca martelo sentado em banco inclinado com halteres voltada para trabalhar a cabeça longa do bíceps e braquial."
+    },
+    "dumbbell-incline-row": {
+      "name": "Remada Inclinada com Halteres",
+      "description": "Remada com peito apoiado em banco inclinado usando halteres para desenvolver costas, trapézio, ombros e bíceps."
+    },
+    "dumbbell-lateral-lunge": {
+      "name": "Afundo Lateral com Halteres",
+      "description": "Deslocamento lateral com halteres focado em força no plano frontal para quadríceps, adutores, glúteos e estabilidade."
+    },
+    "dumbbell-lateral-raise": {
+      "name": "Elevação Lateral com Halteres",
+      "description": "Exercício clássico de isolamento em pé com halteres voltado para largura e definição lateral dos ombros."
+    },
+    "dumbbell-laying-reverse-fly": {
+      "name": "Remada para Deltoide Posterior com Halteres e Peito Apoiado",
+      "description": "Puxada com halteres apoiado no banco inclinado focada no deltoide posterior, parte superior das costas e bíceps."
+    },
+    "dumbbell-leg-curl": {
+      "name": "Flexão de Pernas Deitado com Halter",
+      "description": "Exercício de isolamento de bruços no banco segurando um halter entre os pés para fortalecer posteriores de coxa."
+    },
+    "dumbbell-lying-single-arm-rear-lateral-raise": {
+      "name": "Elevação Posterior Unilateral Deitado de Lado com Halter",
+      "description": "Isolamento unilateral deitado lateralmente no banco com halter direcionado ao deltoide posterior e trapézio."
+    },
+    "dumbbell-neutral-grip-bent-over-row": {
+      "name": "Remada Curvada com Halteres (Pegada Neutra)",
+      "description": "Remada curvada bilateral com palmas voltadas uma para a outra enfatizando costas, trapézio e bíceps."
+    },
+    "dumbbell-neutral-high-incline-bench-press": {
+      "name": "Supino Muito Inclinado com Halteres (Pegada Neutra)",
+      "description": "Empurrada em banco bem inclinado com pegada neutra nos halteres para peitoral superior, ombros e tríceps."
+    },
+    "dumbbell-overhead-squat": {
+      "name": "Agachamento Overhead com Halteres",
+      "description": "Agachamento avançado mantendo halteres acima da cabeça para desafiar mobilidade torácica, ombros, core, quadríceps e glúteos."
+    },
+    "dumbbell-preacher-curl": {
+      "name": "Rosca Scott com Halteres",
+      "description": "Exercício de isolamento com braços apoiados no banco Scott e halteres para trabalhar estritamente os bíceps."
+    },
+    "dumbbell-pullover": {
+      "name": "Pullover com Halter",
+      "description": "Exercício clássico no banco com halter para alongar e fortalecer dorsais, peitoral, tríceps e estabilidade do core."
+    },
+    "dumbbell-push-press": {
+      "name": "Push Press com Halteres",
+      "description": "Desenvolvimento explosivo com auxílio de leve impulso das pernas usando halteres para potência de ombros e tríceps."
+    },
+    "dumbbell-rear-delt-fly": {
+      "name": "Crucifixo Inverso com Halteres",
+      "description": "Abertura de braços com tronco inclinado usando halteres para isolar deltoide posterior e trapézio médio."
+    },
+    "dumbbell-reverse-lunge": {
+      "name": "Afundo Reverso com Halteres",
+      "description": "Passo para trás segurando halteres voltado para construir força unilateral em quadríceps, glúteos e posteriores."
+    },
+    "dumbbell-row-bilateral": {
+      "name": "Remada Curvada Bilateral com Halteres",
+      "description": "Puxada horizontal simultânea com dois halteres para desenvolver força e espessura em trapézio, costas e bíceps."
+    },
+    "dumbbell-row-unilateral": {
+      "name": "Remada Unilateral com Halter no Banco",
+      "description": "Puxada unilateral apoiada no banco com halter focada no fortalecimento assimétrico de costas, trapézio e bíceps."
+    },
+    "dumbbell-russian-twist": {
+      "name": "Giro Russo com Halter",
+      "description": "Rotação de tronco sentado segurando um halter para intensificar o trabalho dos oblíquos e resistência do core."
+    },
+    "dumbbell-seated-full-lateral-raise": {
+      "name": "Elevação Lateral Completa Sentado com Halteres",
+      "description": "Elevação lateral sentado no banco em amplitude completa acima da linha dos ombros para ombros e trapézio."
+    },
+    "dumbbell-seated-lateral-raises": {
+      "name": "Elevação Lateral Sentado com Halteres",
+      "description": "Exercício de isolamento sentado no banco com halteres para focar a porção lateral dos ombros sem impulso."
+    },
+    "dumbbell-seated-overhead-press": {
+      "name": "Desenvolvimento Sentado com Halteres",
+      "description": "Empurrada vertical sentado no banco com halteres para construir força e volume em ombros e tríceps."
+    },
+    "dumbbell-seated-overhead-tricep-extension": {
+      "name": "Tríceps Francês Sentado com Halter",
+      "description": "Extensão de tríceps acima da cabeça sentado no banco com halter focada na cabeça longa do tríceps."
+    },
+    "dumbbell-seated-rear-delt-fly": {
+      "name": "Crucifixo Inverso Sentado com Halteres",
+      "description": "Abertura de braços sentado com tronco flexionado sobre as coxas usando halteres para deltoide posterior e trapézio."
+    },
+    "dumbbell-seated-shrug": {
+      "name": "Encolhimento Sentado com Halteres",
+      "description": "Elevação escapular sentado no banco com halteres voltada para isolar as fibras superiores do trapézio."
+    },
+    "dumbbell-shrug": {
+      "name": "Encolhimento de Ombros com Halteres",
+      "description": "Exercício clássico em pé com halteres nas laterais do corpo para fortalecer a porção superior do trapézio."
+    },
+    "dumbbell-side-bend": {
+      "name": "Flexão Lateral de Tronco com Halter",
+      "description": "Inclinação lateral em pé segurando um halter para fortalecer os músculos oblíquos e a estabilidade lateral do core."
+    },
+    "dumbbell-side-plank": {
+      "name": "Prancha Lateral com Halter",
+      "description": "Prancha lateral sobrecarregada com halter para aumentar a exigência sobre o core, estabilidade de ombros e glúteos."
+    },
+    "dumbbell-single-arm-chest-press": {
+      "name": "Supino Unilateral com Halter",
+      "description": "Supino reto no banco com apenas um halter para equilibrar força de peitoral, tríceps e desafiar antirrotação."
+    },
+    "dumbbell-single-arm-clean-and-press": {
+      "name": "Clean e Desenvolvimento Unilateral com Halter",
+      "description": "Exercício explosivo unilateral com halter unindo extensão de quadril e empurrada vertical para pernas, ombros e core."
+    },
+    "dumbbell-single-arm-incline-bench-preacher-curl": {
+      "name": "Rosca Scott Unilateral com Halter no Banco Inclinado",
+      "description": "Rosca unilateral apoiando o braço no encosto inclinado do banco para isolamento rigoroso do bíceps e antebraços."
+    },
+    "dumbbell-single-arm-neutral-overhead-press": {
+      "name": "Desenvolvimento Unilateral com Halter (Pegada Neutra)",
+      "description": "Empurrada vertical unilateral em pé com pegada neutra para ombros, tríceps, trapézio e estabilização lateral do core."
+    },
+    "dumbbell-single-arm-row": {
+      "name": "Remada Serrote com Halter",
+      "description": "Remada unilateral clássica apoiada no banco com halter voltada para desenvolver latíssimo do dorso, costas e bíceps."
+    },
+    "dumbbell-single-arm-upright-row": {
+      "name": "Remada Alta Unilateral com Halter",
+      "description": "Puxada vertical unilateral com halter focada no desenvolvimento independente dos ombros, trapézio e bíceps."
+    },
+    "dumbbell-single-leg-calf-raise": {
+      "name": "Panturrilha Unilateral em Pé com Halter",
+      "description": "Elevação de calcanhar unilateral sobre anilha com sobrecarga em halter para força e equilíbrio das panturrilhas."
+    },
+    "dumbbell-single-leg-hip-thrust": {
+      "name": "Elevação Pélvica Unilateral com Halter",
+      "description": "Extensão de quadril unilateral apoiada no banco com halter sobre o quadril para isolar glúteos e posteriores."
+    },
+    "dumbbell-situp": {
+      "name": "Abdominal Completo com Halter",
+      "description": "Abdominal completo no solo segurando halter junto ao peito ou acima dele para sobrecarregar o core."
+    },
+    "dumbbell-skullcrusher": {
+      "name": "Tríceps Testa com Halteres",
+      "description": "Exercício de isolamento deitado no banco com halteres trabalhando cada tríceps de forma independente e equilibrada."
+    },
+    "dumbbell-spinal-jefferson-curl": {
+      "name": "Jefferson Curl com Halteres",
+      "description": "Flexão gradual da coluna com halteres para melhorar mobilidade lombar e flexibilidade sob carga da cadeia posterior."
+    },
+    "dumbbell-squat": {
+      "name": "Agachamento com Halteres",
+      "description": "Agachamento segurando halteres nas laterais do corpo voltado para fortalecer quadríceps, glúteos, posteriores e core."
+    },
+    "dumbbell-standing-single-arm-curl": {
+      "name": "Rosca Unilateral em Pé com Halter",
+      "description": "Flexão de cotovelo unilateral em pé com halter focada no isolamento e correção de assimetrias dos bíceps."
+    },
+    "dumbbell-standing-single-arm-hammer-curl": {
+      "name": "Rosca Martelo Unilateral em Pé com Halter",
+      "description": "Rosca unilateral em pegada neutra com halter voltada para fortalecer bíceps, braquial e músculos do antebraço."
+    },
+    "dumbbell-step-up-high": {
+      "name": "Subida na Caixa Alta com Halteres",
+      "description": "Step-up com halteres em caixa elevada exigindo maior amplitude de quadril e forte ativação de glúteos e quadríceps."
+    },
+    "dumbbell-step-up-low": {
+      "name": "Subida na Caixa Baixa com Halteres",
+      "description": "Step-up com halteres em caixa baixa focado em força unilateral controlada de quadríceps, glúteos e estabilidade."
+    },
+    "dumbbell-stiff-leg-deadlift": {
+      "name": "Stiff com Halteres",
+      "description": "Dobradiça de quadril com pernas quase estendidas e halteres focada no alongamento e força dos posteriores de coxa."
+    },
+    "dumbbell-suitcase-carry": {
+      "name": "Caminhada da Mala com Halter",
+      "description": "Transporte unilateral de carga com um halter para desafiar estabilidade lateral do core, antebraços, trapézio e lombar."
+    },
+    "dumbbell-sumo-squat": {
+      "name": "Agachamento Sumô com Halter",
+      "description": "Agachamento em base afastada segurando halter entre as pernas voltado para glúteos, quadríceps e adutores."
+    },
+    "dumbbell-superman": {
+      "name": "Super-Homem com Halteres",
+      "description": "Extensão posterior de tronco e quadris com carga leve em halteres para fortalecer lombar e glúteos."
+    },
+    "dumbbell-thruster": {
+      "name": "Thruster com Halteres",
+      "description": "Exercício composto fluido unindo agachamento e desenvolvimento com halteres para quadríceps, glúteos, ombros e tríceps."
+    },
+    "dumbbell-tibialis-raise": {
+      "name": "Elevação do Tibial com Halter",
+      "description": "Dorsiflexão de tornozelo sentado no banco segurando um halter entre os pés para fortalecer o tibial anterior."
+    },
+    "dumbbell-tricep-kickback": {
+      "name": "Tríceps Coice com Halter",
+      "description": "Extensão de cotovelo com tronco inclinado usando halter focada na contração final e isolamento dos tríceps."
+    },
+    "dumbbell-turkish-get-up": {
+      "name": "Levantamento Turco com Halter",
+      "description": "Sequência técnica do solo até ficar em pé sustentando halter acima da cabeça para ombros, core e mobilidade."
+    },
+    "dumbbell-upright-row": {
+      "name": "Remada Alta com Halteres",
+      "description": "Puxada vertical com halteres junto ao tronco permitindo trajetória natural dos punhos para ombros e trapézio."
+    },
+    "dumbbell-walking-lunges": {
+      "name": "Passada Caminhando com Halteres",
+      "description": "Avanço contínuo segurando halteres nas mãos para desenvolver força, resistência e coordenação em quadríceps e glúteos."
+    },
+    "dumbbell-windmill": {
+      "name": "Moinho de Vento com Halter (Windmill)",
+      "description": "Dobradiça lateral rotacional sustentando halter acima da cabeça para mobilidade de quadril, ombros e força do core."
+    },
+    "dumbbell-wrist-curl": {
+      "name": "Rosca de Punho com Halteres",
+      "description": "Flexão de punhos com antebraços apoiados no banco e halteres voltada para fortalecer a parte anterior dos antebraços."
+    },
+    "dumbbell-wrist-extension": {
+      "name": "Extensão de Punho com Halteres",
+      "description": "Extensão de punhos apoiada no banco com halteres focada no fortalecimento dos extensores dos antebraços."
+    },
+    "eccentric-calf-lowers": {
+      "name": "Descida Excêntrica de Panturrilha",
+      "description": "Exercício de controle excêntrico lento em caixa com peso corporal voltado para força tendínea e panturrilhas."
+    },
+    "eccentric-nordic-assisted": {
+      "name": "Flexão Nórdica Excêntrica Assistida",
+      "description": "Descida controlada ajoelhada com assistência focada em força excêntrica avançada dos posteriores de coxa."
+    },
+    "elbow-side-plank": {
+      "name": "Prancha Lateral nos Cotovelos",
+      "description": "Sustentação isométrica lateral apoiada no antebraço com peso corporal para fortalecer oblíquos e estabilidade do core."
+    },
+    "elliptical": {
+      "name": "Elíptico",
+      "description": "Treino cardiovascular contínuo de baixo impacto na máquina elíptica envolvendo quadríceps, glúteos, panturrilhas e ombros."
+    },
+    "ez-bar-preacher-curl": {
+      "name": "Rosca Scott com Barra W",
+      "description": "Rosca bíceps no banco Scott com barra W garantindo posição confortável dos punhos e isolamento máximo dos bíceps."
+    },
+    "ez-bar-reverse-preacher-curl": {
+      "name": "Rosca Scott Inversa com Barra W",
+      "description": "Rosca no banco Scott com pegada pronada na barra W focada em braquiorradial, antebraços e bíceps."
+    },
+    "ez-bar-skullcrusher": {
+      "name": "Tríceps Testa com Barra W",
+      "description": "Extensão de tríceps deitado no banco com barra W oferecendo conforto aos punhos e foco nos tríceps."
+    },
+    "ez-bar-upright-row": {
+      "name": "Remada Alta com Barra W",
+      "description": "Puxada vertical com barra W voltada para deltoides, trapézio, bíceps e antebraços com pegada ergonômica."
+    },
+    "fire-hydrants": {
+      "name": "Abdução de Quadril em Quatro Apoios (Hidrante)",
+      "description": "Abertura lateral de perna em quatro apoios com peso corporal para ativação dos glúteos e estabilização do core."
+    },
+    "floor-press": {
+      "name": "Supino no Chão com Halteres",
+      "description": "Supino deitado no solo com halteres limitando a descida dos cotovelos para enfatizar peitoral, tríceps e ombros."
+    },
+    "foot-assisted-pull-up": {
+      "name": "Barra Fixa Assistida com Apoio dos Pés",
+      "description": "Puxada vertical na barra no rack utilizando leve apoio dos pés para desenvolver força em costas e bíceps."
+    },
+    "forward-lunge": {
+      "name": "Avanço Frontal com Peso Corporal",
+      "description": "Passo à frente sem carga voltado para fortalecer glúteos, quadríceps, posteriores de coxa e equilíbrio dinâmico."
+    },
+    "freestyle-swim": {
+      "name": "Nado Livre (Crawl)",
+      "description": "Estilo aeróbico contínuo de natação que trabalha resistência cardiovascular, costas, peitoral, ombros, tríceps e core."
+    },
+    "frog-pump": {
+      "name": "Elevação Pélvica Sapo (Frog Pump)",
+      "description": "Ponte de glúteos no solo com solas dos pés unidas e joelhos abertos para máxima contração dos glúteos."
+    },
+    "frog-rock-backs": {
+      "name": "Balanço do Sapo para Mobilidade de Quadril",
+      "description": "Exercício dinâmico de mobilidade e alongamento no solo voltado para abrir quadris e alongar os adutores."
+    },
+    "front-foot-elevated-split-squat": {
+      "name": "Afundo Estático com Pé Frontal Elevado e Halteres",
+      "description": "Agachamento unilateral com halteres e pé frontal elevado aumentando a flexão de joelho para quadríceps e glúteos."
+    },
+    "front-plank": {
+      "name": "Prancha Abdominal nos Cotovelos",
+      "description": "Exercício isométrico fundamental apoiado nos antebraços com peso corporal para estabilidade do core, ombros e glúteos."
+    },
+    "front-raise-and-pullover": {
+      "name": "Elevação Frontal com Pullover em Halteres",
+      "description": "Combinação contínua com halteres integrando elevação frontal e pullover para trabalhar ombros, peitoral, costas e tríceps."
+    },
+    "front-squat": {
+      "name": "Agachamento Frontal com Barra",
+      "description": "Agachamento com barra apoiada à frente dos ombros enfatizando fortemente quadríceps, glúteos e estabilidade do core."
+    },
+    "glute-bridge": {
+      "name": "Ponte de Glúteos",
+      "description": "Elevação de quadril deitado no solo com peso corporal voltada para ativação e fortalecimento de glúteos e posteriores."
+    },
+    "glute-kickback-machine": {
+      "name": "Glúteo Coice na Máquina",
+      "description": "Exercício guiado na máquina de extensão de quadril voltado para isolar e hipertrofiar glúteos e posteriores."
+    },
+    "goblet-squat-prying-hold": {
+      "name": "Agachamento Goblet Isométrico com Abertura de Quadril",
+      "description": "Permanência no fundo do agachamento goblet com kettlebell para mobilizar quadris, adutores e fortalecer quadríceps."
+    },
+    "good-mornings": {
+      "name": "Bom Dia com Peso Corporal",
+      "description": "Exercício educativo de dobradiça de quadril sem carga voltado para ativar glúteos, posteriores de coxa e lombar."
+    },
+    "half-kneeling-hip-flexor-rock": {
+      "name": "Mobilidade de Flexor de Quadril Semiajoelhado",
+      "description": "Movimento dinâmico semiajoelhado com peso corporal para alongar flexores do quadril, quadríceps e melhorar mobilidade pélvica."
+    },
+    "hammer-strength-high-row": {
+      "name": "Remada Alta na Máquina Hammer Strength",
+      "description": "Puxada convergente alta na máquina articulada focada em dorsais, trapézio, deltoide posterior e bíceps."
+    },
+    "hammer-strength-iso-lateral-bench-press": {
+      "name": "Supino Iso-Lateral na Máquina Hammer Strength",
+      "description": "Empurrada na máquina articulada com braços independentes voltada para força equilibrada de peitoral, tríceps e ombros."
+    },
+    "hammer-strength-iso-lateral-row": {
+      "name": "Remada Iso-Lateral na Máquina Hammer Strength",
+      "description": "Puxada horizontal com braços independentes na máquina articulada para desenvolver costas, trapézio e ombros."
+    },
+    "hammer-strength-single-arm-high-row": {
+      "name": "Remada Alta Unilateral na Máquina Hammer Strength",
+      "description": "Variação unilateral na máquina articulada de remada alta para isolar cada lado das costas, bíceps e ombros."
+    },
+    "hammer-strength-single-arm-iso-lateral-row": {
+      "name": "Remada Iso-Lateral Unilateral na Máquina Hammer Strength",
+      "description": "Puxada unilateral na máquina articulada voltada para corrigir desequilíbrios musculares nas costas e no trapézio."
+    },
+    "hamstring-curl": {
+      "name": "Flexão de Pernas no Solo com Halter",
+      "description": "Exercício de isolamento de bruços segurando um halter entre os pés para trabalhar posteriores de coxa e panturrilhas."
+    },
+    "hand-plank": {
+      "name": "Prancha Alta nas Mãos",
+      "description": "Sustentação isométrica em apoio de mãos com peso corporal voltada para estabilidade do core, ombros e glúteos."
+    },
+    "hang-clean": {
+      "name": "Hang Clean com Barra",
+      "description": "Levantamento olímpico iniciado com a barra acima dos joelhos para desenvolver potência em pernas, glúteos e trapézio."
+    },
+    "hang-power-clean": {
+      "name": "Hang Power Clean com Barra",
+      "description": "Variação explosiva do hang clean recebida em meio agachamento focada em potência de quadril, quadríceps e trapézio."
+    },
+    "hang-snatch": {
+      "name": "Arranco em Suspensão com Barra (Hang Snatch)",
+      "description": "Levantamento olímpico avançado iniciado em suspensão com barra desenvolvendo velocidade, coordenação, pernas e trapézio."
+    },
+    "hanging-knee-raises": {
+      "name": "Elevação de Joelhos na Barra Fixa",
+      "description": "Flexão de quadris pendurado na barra fixa voltada para fortalecer a musculatura abdominal e flexores do quadril."
+    },
+    "hanging-leg-raise": {
+      "name": "Elevação de Pernas na Barra Fixa",
+      "description": "Exercício suspenso na barra fixa elevando pernas estendidas para trabalhar intensamente o core e a pegada."
+    },
+    "heel-and-toe-walks": {
+      "name": "Caminhada nos Calcanhares e nas Pontas dos Pés",
+      "description": "Exercício dinâmico de mobilidade e resistência sem carga alternando caminhada para fortalecer panturrilhas e tibial anterior."
+    },
+    "heel-elevated-dumbbell-front-squat": {
+      "name": "Agachamento Frontal com Halteres e Calcanhares Elevados",
+      "description": "Agachamento frontal com halteres e calcanhares sobre anilha ampliando o foco nos quadríceps e postura vertical."
+    },
+    "high-knees-running": {
+      "name": "Corrida Estacionária com Joelhos Altos",
+      "description": "Exercício cardiovascular e pliométrico rápido com peso corporal elevando os joelhos para condicionamento, quadríceps e panturrilhas."
+    },
+    "hiking": {
+      "name": "Caminhada em Trilha",
+      "description": "Atividade aeróbica ao ar livre em terreno inclinado com bastões de apoio fortalecendo pernas, glúteos e panturrilhas."
+    },
+    "hill-climb-repeats": {
+      "name": "Repetições de Subida no Ciclismo",
+      "description": "Treino cardiovascular em subidas repetidas na bicicleta para desenvolver potência de pernas, glúteos e resistência aeróbica."
+    },
+    "hip-circles": {
+      "name": "Círculos de Quadril",
+      "description": "Movimento circular em pé com peso corporal para aquecer a pelve e mobilizar quadril e core."
+    },
+    "hip-hinge-drill": {
+      "name": "Educativo de Dobradiça de Quadril",
+      "description": "Exercício técnico sem carga voltado para ensinar o padrão correto de flexão de quadril recrutando glúteos e posteriores."
+    },
+    "hip-hinge-speed-romanian-deadlift": {
+      "name": "Levantamento Terra Romeno Rápido com Halteres",
+      "description": "Dobradiça de quadril com halteres executada com extensão concêntrica veloz para potência de posteriores de coxa e glúteos."
+    },
+    "hollow-body-hold": {
+      "name": "Prancha Canoinha (Hollow Body Hold)",
+      "description": "Sustentação isométrica deitado de costas com corpo em arco leve para força máxima e controle do core."
+    },
+    "horizontal-leg-press-calf-press": {
+      "name": "Panturrilha no Leg Press Horizontal",
+      "description": "Extensão de tornozelos com pés na plataforma do leg press horizontal voltada para fortalecer e hipertrofiar panturrilhas."
+    },
+    "incline-dumbbell-fly-with-twist": {
+      "name": "Crucifixo Inclinado com Halteres e Rotação",
+      "description": "Crucifixo em banco inclinado adicionando rotação dos punhos no topo para intensificar a contração do peitoral superior."
+    },
+    "incline-machine-chest-press": {
+      "name": "Supino Inclinado na Máquina",
+      "description": "Empurrada guiada em trajetória inclinada na máquina voltada para o desenvolvimento seguro do peitoral superior, ombros e tríceps."
+    },
+    "incline-push-up": {
+      "name": "Flexão de Braço Inclinada",
+      "description": "Flexão de braço com mãos apoiadas na caixa reduzindo a carga para trabalhar peitoral, tríceps e ombros."
+    },
+    "incline-push-up-depth-jump": {
+      "name": "Flexão de Braço Pliométrica em Profundidade",
+      "description": "Exercício pliométrico avançado de membros superiores usando caixa para potência explosiva de peitoral, tríceps e ombros."
+    },
+    "incline-treadmill-walk": {
+      "name": "Caminhada Inclinada na Esteira",
+      "description": "Treino cardiovascular de baixo impacto na esteira com inclinação focado em condicionamento, glúteos, quadríceps e panturrilhas."
+    },
+    "indoor-cycling-spin": {
+      "name": "Ciclismo Indoor (Spinning)",
+      "description": "Exercício aeróbico na bicicleta estacionária voltado para resistência cardiovascular e trabalho contínuo de quadríceps, glúteos e panturrilhas."
+    },
+    "inverted-row": {
+      "name": "Remada Invertida na Barra",
+      "description": "Puxada horizontal com peso corporal sob a barra no rack para fortalecer trapézio, costas e bíceps."
+    },
+    "jm-press": {
+      "name": "Supino JM com Barra (JM Press)",
+      "description": "Exercício avançado híbrido entre supino fechado e tríceps testa com barra focado na força máxima dos tríceps."
+    },
+    "jump-rope": {
+      "name": "Pular Corda",
+      "description": "Exercício cardiovascular e pliométrico rítmico com peso corporal voltado para coordenação, panturrilhas, quadríceps e condicionamento."
+    },
+    "jump-squats": {
+      "name": "Agachamento com Salto",
+      "description": "Agachamento pliométrico explosivo com peso corporal para desenvolver potência muscular em glúteos, quadríceps e posteriores."
+    },
+    "jumping-jack": {
+      "name": "Polichinelo",
+      "description": "Exercício clássico de aquecimento e cardio com saltos alternados trabalhando quadríceps, ombros, panturrilhas e ritmo cardíaco."
+    },
+    "kettlebell-alternating-curtsy-lunge": {
+      "name": "Afundo Cruzado Alternado com Kettlebell",
+      "description": "Afundo diagonal alternado segurando kettlebell voltado para ativar glúteo médio, glúteo máximo e quadríceps."
+    },
+    "kettlebell-assisted-bulgarian-split-squat": {
+      "name": "Agachamento Búlgaro Assistido com Kettlebell",
+      "description": "Agachamento unilateral com pé no banco, barra de apoio e kettlebell para desenvolver glúteos e quadríceps com equilíbrio."
+    },
+    "kettlebell-bench-press": {
+      "name": "Supino Reto com Kettlebells",
+      "description": "Empurrada horizontal no banco utilizando kettlebells para desafiar estabilidade dos punhos, peitoral e tríceps."
+    },
+    "kettlebell-calf-raise": {
+      "name": "Panturrilha em Pé com Kettlebell",
+      "description": "Elevação de calcanhares em pé segurando kettlebell voltada para fortalecer e hipertrofiar as panturrilhas."
+    },
+    "kettlebell-curl": {
+      "name": "Rosca Direta com Kettlebell",
+      "description": "Flexão de cotovelos utilizando kettlebell com centro de gravidade deslocado para trabalhar intensamente os bíceps."
+    },
+    "kettlebell-farmers-carry": {
+      "name": "Caminhada do Fazendeiro com Kettlebells",
+      "description": "Transporte de carga em caminhada segurando kettlebells nas laterais para força de pegada e resistência dos antebraços."
+    },
+    "kettlebell-floor-press": {
+      "name": "Supino no Chão com Dois Kettlebells",
+      "description": "Empurrada bilateral no solo com dois kettlebells com amplitude controlada para peitoral, ombros e tríceps."
+    },
+    "kettlebell-front-raise": {
+      "name": "Elevação Frontal com Kettlebell",
+      "description": "Exercício de isolamento elevando um kettlebell à frente do tronco para fortalecer a porção anterior dos ombros."
+    },
+    "kettlebell-goblet-curl": {
+      "name": "Rosca Goblet com Kettlebell",
+      "description": "Rosca bíceps segurando o kettlebell pelas laterais da alça à frente do corpo para isolar os bíceps."
+    },
+    "kettlebell-goblet-squat": {
+      "name": "Agachamento Goblet com Kettlebell",
+      "description": "Agachamento segurando kettlebell junto ao peito que favorece tronco ereto e fortalece quadríceps, glúteos e core."
+    },
+    "kettlebell-gorilla-row": {
+      "name": "Remada Gorila com Kettlebells",
+      "description": "Remada curvada alternada a partir do solo com dois kettlebells para desenvolver costas, bíceps e estabilidade lombar."
+    },
+    "kettlebell-halo": {
+      "name": "Halo com Kettlebell",
+      "description": "Rotação circular controlada do kettlebell ao redor da cabeça para mobilidade dos ombros, trapézio e estabilidade do core."
+    },
+    "kettlebell-hip-thrust": {
+      "name": "Elevação Pélvica com Kettlebell",
+      "description": "Extensão de quadril apoiada no banco com kettlebell sobre a pelve voltada para fortalecimento dos glúteos."
+    },
+    "kettlebell-incline-bench-press": {
+      "name": "Supino Inclinado com Kettlebells",
+      "description": "Empurrada em banco inclinado com kettlebells focada no peitoral superior, ombros, tríceps e controle articular."
+    },
+    "kettlebell-push-press": {
+      "name": "Push Press com Kettlebell",
+      "description": "Desenvolvimento acima da cabeça com impulso das pernas usando kettlebell para potência de ombros, tríceps e quadríceps."
+    },
+    "kettlebell-renegade-rows": {
+      "name": "Remada Renegada com Kettlebells",
+      "description": "Remada alternada em posição de prancha sobre kettlebells unindo trabalho de costas, bíceps e antirrotação do core."
+    },
+    "kettlebell-romanian-deadlift": {
+      "name": "Levantamento Terra Romeno com Kettlebell",
+      "description": "Exercício de dobradiça de quadril com kettlebell focado em glúteos, posteriores de coxa, lombar e core."
+    },
+    "kettlebell-row": {
+      "name": "Remada Curvada com Kettlebell",
+      "description": "Puxada horizontal com tronco inclinado usando kettlebell para desenvolver força nas costas e nos bíceps."
+    },
+    "kettlebell-row-single": {
+      "name": "Remada Unilateral com Kettlebell no Banco",
+      "description": "Remada unilateral apoiada no banco com kettlebell voltada para trabalhar costas, bíceps, ombros e antebraços."
+    },
+    "kettlebell-seated-overhead-press": {
+      "name": "Desenvolvimento Sentado com Kettlebell",
+      "description": "Empurrada vertical sentado no banco com kettlebell focada em força dos ombros, tríceps e estabilidade das costas."
+    },
+    "kettlebell-shrug": {
+      "name": "Encolhimento de Ombros com Kettlebells",
+      "description": "Elevação escapular em pé segurando kettlebells nas laterais para isolar e fortalecer a porção superior do trapézio."
+    },
+    "kettlebell-single-arm-row": {
+      "name": "Remada Unilateral Curvada com Kettlebell",
+      "description": "Puxada unilateral livre sem apoio de banco utilizando kettlebell para costas, bíceps e controle postural."
+    },
+    "kettlebell-spinal-jefferson-curl": {
+      "name": "Jefferson Curl com Kettlebell",
+      "description": "Alongamento ativo em flexão vertebral controlada segurando kettlebell para mobilidade lombar e cadeia posterior."
+    },
+    "kettlebell-suitcase-carry": {
+      "name": "Caminhada da Mala com Kettlebell",
+      "description": "Transporte unilateral com kettlebell em uma mão para desafiar oblíquos, estabilidade lateral do core e pegada."
+    },
+    "kettlebell-sumo-deadlift": {
+      "name": "Levantamento Terra Sumô com Kettlebell",
+      "description": "Dobradiça de quadril em base afastada com kettlebell entre as pernas voltada para glúteos, adutores e quadríceps."
+    },
+    "kettlebell-swing": {
+      "name": "Swing com Kettlebell",
+      "description": "Exercício balístico clássico de extensão explosiva de quadril com kettlebell para glúteos, posteriores, core e condicionamento."
+    },
+    "kettlebell-thruster": {
+      "name": "Thruster com Kettlebells",
+      "description": "Movimento dinâmico combinando agachamento e desenvolvimento com kettlebells para glúteos, quadríceps, ombros e tríceps."
+    },
+    "kettlebell-turkish-get-up": {
+      "name": "Levantamento Turco com Kettlebell",
+      "description": "Levantamento técnico completo do solo até a posição em pé sustentando kettlebell para core, ombros, glúteos e mobilidade."
+    },
+    "kettlebell-walking-lunges": {
+      "name": "Passada Caminhando com Kettlebells",
+      "description": "Avanço contínuo segurando kettlebells nas mãos para força unilateral avançada de quadríceps, glúteos, posteriores e pegada."
+    },
+    "kettlebell-windmill": {
+      "name": "Moinho de Vento com Kettlebell (Windmill)",
+      "description": "Dobradiça lateral avançada com rotação sustentando kettlebell acima da cabeça para core, ombros e mobilidade de quadril."
+    },
+    "kickstand-dumbbell-romanian-deadlift": {
+      "name": "Levantamento Terra Romeno em Base B com Halteres",
+      "description": "Variação assimétrica de terra romeno com leve apoio do pé traseiro para sobrecarregar posteriores e glúteos."
+    },
+    "knee-flexion-extension-range-of-motion": {
+      "name": "Amplitude de Flexão e Extensão de Joelho Sentado",
+      "description": "Exercício suave de mobilidade articular sentado na cadeira para recuperar e manter amplitude de joelho e quadríceps."
+    },
+    "knee-to-wall-ankle-dorsiflexion-test": {
+      "name": "Teste de Dorsiflexão de Tornozelo na Parede",
+      "description": "Avaliação e mobilidade em afundo frente à parede para medir e melhorar dorsiflexão de tornozelo e panturrilhas."
+    },
+    "kneeling-cable-crunch": {
+      "name": "Abdominal Ajoelhado na Polia",
+      "description": "Flexão de tronco ajoelhado na polia alta com carga ajustável voltada para hipertrofia e força do core."
+    },
+    "l-sit-hold-parallel-bars": {
+      "name": "Sustentação em L-Sit nas Barras Paralelas",
+      "description": "Isometria avançada com pernas estendidas à frente nas barras paralelas exigindo força intensa de core, quadríceps e tríceps."
+    },
+    "l-sit-pull-up": {
+      "name": "Barra Fixa em L-Sit",
+      "description": "Puxada vertical avançada na barra fixa mantendo as pernas estendidas à frente para costas, core e bíceps."
+    },
+    "landmine-press": {
+      "name": "Desenvolvimento no Landmine",
+      "description": "Empurrada em arco diagonal com barra encaixada no landmine voltada para ombros, peitoral superior, tríceps e core."
+    },
+    "landmine-t-bar-rows": {
+      "name": "Remada Cavalinho no Landmine",
+      "description": "Puxada horizontal pesada com barra no landmine focada em espessura das costas e fortalecimento dos bíceps."
+    },
+    "lat-pulldown": {
+      "name": "Puxada Frontal na Polia",
+      "description": "Exercício clássico de puxada vertical na polia alta voltado para largura das costas, dorsais, bíceps e trapézio."
+    },
+    "lateral-raise-to-front-raise": {
+      "name": "Elevação Lateral para Frontal com Halteres",
+      "description": "Combinação contínua com halteres alternando elevação lateral e frontal para tempo prolongado sob tensão nos ombros."
+    },
+    "leaning-cable-lateral-raise": {
+      "name": "Elevação Lateral Inclinada na Polia",
+      "description": "Elevação lateral unilateral inclinando o corpo na estrutura da polia para tensão constante no deltoide lateral."
+    },
+    "leaning-single-arm-dumbbell-lateral-raise": {
+      "name": "Elevação Lateral Unilateral Inclinada com Halter",
+      "description": "Elevação lateral com um braço segurando uma barra de apoio para modificar o ângulo de sobrecarga no ombro."
+    },
+    "leg-press-calf-raise": {
+      "name": "Panturrilha no Leg Press",
+      "description": "Extensão de tornozelos com a ponta dos pés na plataforma do leg press para fortalecer as panturrilhas."
+    },
+    "leg-swings": {
+      "name": "Balanço de Pernas com Apoio na Parede",
+      "description": "Exercício dinâmico de aquecimento e mobilidade de quadril com apoio na parede envolvendo posteriores, glúteos e quadríceps."
+    },
+    "leg-swings-front-to-back": {
+      "name": "Balanço de Pernas Frente e Trás na Parede",
+      "description": "Mobilidade dinâmica sagital com apoio na parede para soltar posteriores de coxa, flexores do quadril e glúteos."
+    },
+    "lever-incline-single-arm-chest-press": {
+      "name": "Supino Inclinado Unilateral na Máquina Articulada",
+      "description": "Empurrada unilateral guiada em trajetória inclinada voltada para equilibrar força no peitoral superior, ombros e tríceps."
+    },
+    "lever-lateral-wide-pulldown": {
+      "name": "Puxada Aberta na Máquina Articulada",
+      "description": "Puxada vertical com pegada ampla em máquina articulada focada na expansão lateral das costas e bíceps."
+    },
+    "lever-lying-chest-press-plate-loaded": {
+      "name": "Supino Reto Deitado na Máquina Articulada",
+      "description": "Supino horizontal em máquina articulada com anilhas oferecendo trajetória estável para peitoral, tríceps e ombros."
+    },
+    "lever-romanian-deadlift-plate-loaded": {
+      "name": "Levantamento Terra Romeno na Máquina Articulada",
+      "description": "Dobradiça de quadril em máquina de alavanca com anilhas voltada para posteriores de coxa, glúteos e lombar."
+    },
+    "loaded-wrist-extensor-eccentric": {
+      "name": "Excêntrica de Extensores de Punho com Halter",
+      "description": "Exercício de isolamento sentado com ênfase na descida lenta com halter para fortalecer e reabilitar extensores do antebraço."
+    },
+    "loaded-wrist-flexor-eccentric": {
+      "name": "Excêntrica de Flexores de Punho com Halter",
+      "description": "Exercício de isolamento sentado com controle excêntrico em halter voltado para força tendínea dos flexores do antebraço."
+    },
+    "long-run": {
+      "name": "Corrida Longa na Esteira",
+      "description": "Sessão aeróbica prolongada na esteira focada em resistência cardiovascular e tolerância muscular de panturrilhas, quadríceps e glúteos."
+    },
+    "lunge-sprint": {
+      "name": "Corrida em Passadas de Afundo (Lunge Sprint)",
+      "description": "Variação dinâmica de afundo com aceleração e peso corporal para potência de quadríceps, glúteos e panturrilhas."
+    },
+    "lunge-walking": {
+      "name": "Passada Caminhando com Peso Corporal",
+      "description": "Deslocamento contínuo em afundos sem carga voltado para resistência muscular e coordenação de glúteos e quadríceps."
+    },
+    "lying-cambered-barbell-row": {
+      "name": "Remada Deitada no Banco com Barra Curva",
+      "description": "Remada com peito apoiado no banco utilizando barra curva para amplitude extra de puxada nas costas e trapézio."
+    },
+    "lying-leg-curl": {
+      "name": "Mesa Flexora",
+      "description": "Exercício clássico de isolamento deitado de bruços na máquina focado na hipertrofia dos posteriores de coxa."
+    },
+    "lying-single-arm-lateral-raise": {
+      "name": "Elevação Lateral Unilateral Deitado com Halter",
+      "description": "Elevação lateral deitado de lado com um halter maximizando a resistência na fase inicial do deltoide lateral."
+    },
+    "lying-straight-leg-raise": {
+      "name": "Elevação de Pernas Estendidas Deitado",
+      "description": "Exercício abdominal no solo elevando pernas retas com peso corporal para fortalecer core, flexores do quadril e adutores."
+    },
+    "machine-45-degree-back-extension": {
+      "name": "Extensão Lombar no Banco a 45 Graus",
+      "description": "Dobradiça de quadril no banco inclinado a 45 graus com peso corporal para fortalecer lombar, glúteos e posteriores."
+    },
+    "machine-45-degree-single-leg-press": {
+      "name": "Leg Press 45° Unilateral",
+      "description": "Empurrada unilateral na máquina leg press 45 graus voltada para corrigir assimetrias em quadríceps, glúteos e posteriores."
+    },
+    "machine-assisted-pull-up": {
+      "name": "Barra Fixa Assistida na Máquina (Graviton)",
+      "description": "Puxada vertical com contrapeso na máquina assistida para progredir força nas costas, bíceps e trapézio."
+    },
+    "machine-back-extension": {
+      "name": "Extensão Lombar na Máquina",
+      "description": "Exercício guiado sentado na máquina com resistência ajustável voltado para isolar e fortalecer a musculatura lombar."
+    },
+    "machine-cable-v-bar-push-downs": {
+      "name": "Tríceps Pulley com Barra V",
+      "description": "Extensão de cotovelos na polia alta com puxador em V oferecendo pegada ergonômica e foco nos tríceps."
+    },
+    "machine-chest-press": {
+      "name": "Supino Sentado na Máquina",
+      "description": "Empurrada horizontal guiada na máquina voltada para hipertrofia segura e controlada de peitoral, tríceps e ombros."
+    },
+    "machine-crunch": {
+      "name": "Abdominal na Máquina",
+      "description": "Flexão de tronco sentado na máquina com carga regulável para hipertrofia progressiva da musculatura abdominal."
+    },
+    "machine-dips": {
+      "name": "Mergulho na Máquina",
+      "description": "Empurrada vertical para baixo sentado na máquina voltada para desenvolver força de peitoral inferior e tríceps."
+    },
+    "machine-face-pulls": {
+      "name": "Face Pull na Polia com Corda",
+      "description": "Puxada na altura do rosto com corda na polia voltada para deltoide posterior, trapézio e saúde dos ombros."
+    },
+    "machine-front-military-press": {
+      "name": "Desenvolvimento Militar na Máquina Articulada",
+      "description": "Empurrada vertical em máquina articulada com anilhas voltada para ganho de força e estabilidade em ombros e tríceps."
+    },
+    "machine-goblet-sissy-squat": {
+      "name": "Agachamento Sissy Goblet no Banco Sissy",
+      "description": "Agachamento com tornozelos travados no aparelho sissy segurando halter junto ao peito para sobrecarga intensa nos quadríceps."
+    },
+    "machine-hack-squat": {
+      "name": "Agachamento Hack na Máquina",
+      "description": "Agachamento guiado em trilho inclinado com apoio dorsal voltado para hipertrofia intensa de quadríceps e glúteos."
+    },
+    "machine-hip-abduction": {
+      "name": "Cadeira Abdutora",
+      "description": "Exercício guiado sentado na máquina de abertura lateral das pernas voltado para isolar e fortalecer os glúteos."
+    },
+    "machine-hip-adduction": {
+      "name": "Cadeira Adutora",
+      "description": "Exercício guiado sentado na máquina de fechamento das pernas focado no isolamento dos músculos adutores da coxa."
+    },
+    "machine-hip-thrust": {
+      "name": "Elevação Pélvica na Máquina",
+      "description": "Extensão de quadril com cinto e carga guiada na máquina voltada para conforto e sobrecarga máxima nos glúteos."
+    },
+    "machine-horizontal-leg-press": {
+      "name": "Leg Press Horizontal",
+      "description": "Empurrada de pernas em plataforma horizontal na máquina oferecendo estabilidade para trabalhar quadríceps e glúteos."
+    },
+    "machine-lat-pullover": {
+      "name": "Pullover na Máquina",
+      "description": "Exercício guiado em arco na máquina voltado para isolar o latíssimo do dorso com menor envolvimento dos bíceps."
+    },
+    "machine-lateral-raise": {
+      "name": "Elevação Lateral na Máquina",
+      "description": "Abertura lateral de braços em trajetória guiada na máquina para isolar a porção lateral dos ombros."
+    },
+    "machine-leg-extension": {
+      "name": "Cadeira Extensora",
+      "description": "Exercício clássico de isolamento sentado na máquina voltado para definição e fortalecimento completo dos quadríceps."
+    },
+    "machine-leg-press": {
+      "name": "Leg Press 45°",
+      "description": "Exercício composto em máquina inclinada permitindo altas cargas para desenvolver força em quadríceps e glúteos."
+    },
+    "machine-neutral-row": {
+      "name": "Remada Sentada na Máquina (Pegada Neutra)",
+      "description": "Puxada horizontal guiada com pegada neutra voltada para espessura das costas, dorsais, bíceps e ombros."
+    },
+    "machine-pec-fly": {
+      "name": "Crucifixo na Máquina (Peck Deck)",
+      "description": "Adução horizontal sentado na máquina com tensão constante voltada para isolamento e hipertrofia do peitoral."
+    },
+    "machine-plate-loaded-leg-extension": {
+      "name": "Cadeira Extensora Articulada com Anilhas",
+      "description": "Extensão de joelhos em máquina articulada carregada com anilhas focada no isolamento progressivo dos quadríceps."
+    },
+    "machine-plate-loaded-t-bar-row": {
+      "name": "Remada Cavalinho na Máquina com Anilhas",
+      "description": "Remada pesada em aparelho cavalinho com anilhas voltada para desenvolvimento de espessura e força das costas."
+    },
+    "machine-preacher-curl": {
+      "name": "Rosca Scott na Máquina",
+      "description": "Flexão de braços guiada com apoio no banco Scott da máquina proporcionando tensão constante nos bíceps."
+    },
+    "machine-pulldown": {
+      "name": "Puxada Alta na Polia",
+      "description": "Puxada vertical na máquina de polia alta direcionada ao desenvolvimento do latíssimo do dorso e dos bíceps."
+    },
+    "machine-seated-cable-row": {
+      "name": "Remada Baixa Sentada na Polia",
+      "description": "Puxada horizontal sentado no aparelho de polia baixa voltada para fortalecer toda a região das costas e bíceps."
+    },
+    "machine-seated-calf-raises": {
+      "name": "Elevação de Panturrilha Sentado na Máquina",
+      "description": "Elevação de calcanhares sentado sob carga na máquina focada no desenvolvimento do músculo sóleo das panturrilhas."
+    },
+    "machine-tricep-extension": {
+      "name": "Extensão de Tríceps na Máquina",
+      "description": "Exercício guiado de isolamento sentado na máquina voltado para fortalecimento seguro e concentrado dos tríceps."
+    },
+    "machine-underhand-row": {
+      "name": "Remada na Máquina (Pegada Supinada)",
+      "description": "Puxada horizontal guiada com palmas voltadas para cima enfatizando dorsais inferiores, costas e bíceps."
+    },
+    "man-maker": {
+      "name": "Man Maker com Halteres",
+      "description": "Sequência avançada de corpo inteiro combinando flexão, remada renegada e thruster com halteres para força e condicionamento."
+    },
+    "meadows-row": {
+      "name": "Remada Meadows no Landmine",
+      "description": "Remada unilateral lateral na ponta da barra no landmine com grande alongamento para dorsais, trapézio e bíceps."
+    },
+    "medicine-ball-throw": {
+      "name": "Arremesso de Bola Medicinal na Parede",
+      "description": "Lançamento explosivo de bola medicinal contra a parede focado em potência de peitoral, tríceps, ombros e core."
+    },
+    "mountain-climber": {
+      "name": "Alpinista (Mountain Climber)",
+      "description": "Exercício dinâmico em posição de prancha alternando joelhos ao peito para condicionamento cardiovascular e resistência do core."
+    },
+    "muscle-up": {
+      "name": "Muscle-Up na Barra Fixa",
+      "description": "Movimento avançado de calistenia combinando puxada explosiva e transição para mergulho na barra fixa."
+    },
+    "narrow-pulldown": {
+      "name": "Puxada Fechada na Polia",
+      "description": "Puxada vertical na polia alta com pegada estreita enfatizando grande amplitude nos dorsais, bíceps e trapézio."
+    },
+    "neck-curl": {
+      "name": "Flexão de Pescoço com Anilha",
+      "description": "Exercício de isolamento deitado no banco usando anilha leve para fortalecer a musculatura anterior do pescoço."
+    },
+    "neck-extension": {
+      "name": "Extensão de Pescoço no Banco",
+      "description": "Exercício de isolamento de bruços no banco com peso corporal voltado para fortalecer extensores cervicais e trapézio."
+    },
+    "neutral-grip-dumbbell-bench-press": {
+      "name": "Supino Reto com Halteres (Pegada Neutra)",
+      "description": "Supino no banco com pegada neutra oferecendo conforto articular aos ombros e foco em peitoral e tríceps."
+    },
+    "neutral-grip-lat-pulldown": {
+      "name": "Puxada Frontal na Polia (Pegada Neutra)",
+      "description": "Puxada vertical na polia com pegada neutra recrutando eficientemente dorsais, bíceps, trapézio e ombros."
+    },
+    "neutral-grip-pull-up": {
+      "name": "Barra Fixa com Pegada Neutra",
+      "description": "Puxada vertical na barra fixa com pegada neutra unindo conforto articular e força de costas e bíceps."
+    },
+    "nordic-hamstring-curl": {
+      "name": "Flexão Nórdica de Posteriores",
+      "description": "Exercício avançado ajoelhado com pés fixos voltado para força excêntrica máxima e prevenção de lesões nos posteriores."
+    },
+    "open-book-rotation": {
+      "name": "Rotação Torácica Livro Aberto",
+      "description": "Exercício de mobilidade deitado de lado com apoio de toalha para rotação torácica, abertura peitoral e core."
+    },
+    "open-book-rotations": {
+      "name": "Rotações Torácicas Livro Aberto",
+      "description": "Série dinâmica de rotações torácicas deitado de lado com toalha para soltar coluna dorsal, peitoral e ombros."
+    },
+    "overhead-hold-with-load": {
+      "name": "Sustentação Acima da Cabeça com Halteres",
+      "description": "Isometria em pé sustentando halteres acima da cabeça para fortalecer estabilidade escapular, ombros, tríceps e core."
+    },
+    "pallof-press": {
+      "name": "Pallof Press com Faixa Elástica",
+      "description": "Exercício antirrotacional com faixa elástica voltado para fortalecer a estabilidade profunda do core contra forças laterais."
+    },
+    "parallel-bar-support-hold": {
+      "name": "Sustentação Isométrica nas Barras Paralelas",
+      "description": "Apoio estático com braços estendidos nas barras paralelas desenvolvendo estabilidade escapular, tríceps, peitoral e core."
+    },
+    "parralel-bar-dips": {
+      "name": "Mergulho nas Barras Paralelas",
+      "description": "Exercício composto com peso corporal nas barras paralelas focado em força e hipertrofia de peitoral e tríceps."
+    },
+    "pause-squat": {
+      "name": "Agachamento com Pausa (Peso Corporal)",
+      "description": "Agachamento sem carga com breve pausa no fundo para aumentar controle, estabilidade e recrutamento de quadríceps e glúteos."
+    },
+    "pendlay-row": {
+      "name": "Remada Pendlay com Barra",
+      "description": "Remada curvada explosiva com a barra retornando ao solo a cada repetição para potência de costas e trapézio."
+    },
+    "pendulum-squat-v-squat": {
+      "name": "Agachamento Pêndulo na Máquina",
+      "description": "Agachamento guiado em trajetória pendular proporcionando grande flexão de joelho e estímulo profundo nos quadríceps e glúteos."
+    },
+    "pike-push-up": {
+      "name": "Flexão de Braço Pike",
+      "description": "Flexão com quadril elevado em V invertido com peso corporal direcionada principalmente aos ombros e tríceps."
+    },
+    "pilates-mermaid": {
+      "name": "Alongamento Sereia (Pilates)",
+      "description": "Inclinação lateral fluida sentada no solo para mobilidade da coluna e alongamento de core, costas e ombros."
+    },
+    "pistol-squat": {
+      "name": "Agachamento Pistol",
+      "description": "Agachamento unilateral completo com peso corporal exigindo força avançada de quadríceps, glúteos, equilíbrio e mobilidade."
+    },
+    "plate-forward-lunge": {
+      "name": "Avanço Frontal com Anilha",
+      "description": "Passo à frente segurando uma anilha voltado para fortalecer quadríceps, glúteos e estabilidade corporal."
+    },
+    "plate-front-raise": {
+      "name": "Elevação Frontal com Anilha",
+      "description": "Exercício de isolamento em pé elevando uma anilha à frente para fortalecer ombros e estabilizar o core."
+    },
+    "plate-pinch": {
+      "name": "Pinça Unilateral com Anilha",
+      "description": "Sustentação isométrica segurando uma anilha pelos dedos com uma mão para desenvolver força de pinça e antebraços."
+    },
+    "plyometric-kettlebell-push-up": {
+      "name": "Flexão de Braço Pliométrica sobre Kettlebells",
+      "description": "Flexão explosiva avançada apoiada em kettlebells voltada para potência de empurrar em peitoral, ombros e tríceps."
+    },
+    "plyometric-push-up-test": {
+      "name": "Teste de Flexão de Braço Pliométrica",
+      "description": "Flexão explosiva retirando as mãos do solo para avaliar e desenvolver potência de peitoral, tríceps e ombros."
+    },
+    "pogo-hops": {
+      "name": "Saltitos Pliométricos de Tornozelo (Pogo Hops)",
+      "description": "Saltos verticais curtos e reativos com pernas quase estendidas para rigidez elástica de panturrilhas e quadríceps."
+    },
+    "power-clean": {
+      "name": "Power Clean com Barra",
+      "description": "Levantamento olímpico explosivo levando a barra do chão aos ombros para potência de glúteos, posteriores, quadríceps e trapézio."
+    },
+    "press-sit-up": {
+      "name": "Abdominal Completo com Desenvolvimento de Barra",
+      "description": "Abdominal combinado com empurrada vertical de barra acima da cabeça exigindo força de core, ombros e tríceps."
+    },
+    "prone-lateral-raises": {
+      "name": "Elevação Lateral em Decúbito Ventral com Halteres",
+      "description": "Elevação lateral deitado de bruços no banco inclinado com halteres para isolar deltoides e trapézio sem impulsos."
+    },
+    "prone-press-up-spinal-extension": {
+      "name": "Extensão de Coluna em Decúbito Ventral",
+      "description": "Exercício de mobilidade no solo estendendo a coluna para descomprimir a lombar e ativar o core."
+    },
+    "prone-y-t-raises": {
+      "name": "Elevação Y-T em Decúbito Ventral",
+      "description": "Exercício postural deitado de bruços formando letras Y e T com os braços para trapézio, ombros e costas."
+    },
+    "prying-goblet-squat": {
+      "name": "Agachamento Goblet com Abertura de Quadril",
+      "description": "Agachamento dinâmico com kettlebell explorando abertura ativa no fundo para mobilidade de quadril, quadríceps e glúteos."
+    },
+    "pull-ups": {
+      "name": "Barra Fixa Pronada",
+      "description": "Exercício fundamental de puxada vertical com pegada pronada na barra fixa para largura de costas, trapézio e bíceps."
+    },
+    "push-jerk": {
+      "name": "Push Jerk com Barra",
+      "description": "Levantamento explosivo com barra utilizando impulso de pernas e reencaixe rápido para potência de ombros, quadríceps e tríceps."
+    },
+    "push-up": {
+      "name": "Flexão de Braço",
+      "description": "Exercício clássico com peso corporal para construir força e resistência em peitoral, ombros e tríceps."
+    },
+    "push-up-plus": {
+      "name": "Flexão de Braço Plus",
+      "description": "Flexão de braço finalizada com protração escapular no topo para fortalecer serrátil anterior, peitoral, ombros e core."
+    },
+    "quadruped-bent-knee-hip-extension": {
+      "name": "Extensão de Quadril em Quatro Apoios (Glúteo Coice)",
+      "description": "Extensão de quadril com joelho dobrado em quatro apoios com peso corporal para isolar e ativar os glúteos."
+    },
+    "quadruped-thoracic-rotation": {
+      "name": "Rotação Torácica em Quatro Apoios",
+      "description": "Exercício de mobilidade em quatro apoios voltado para melhorar rotação da coluna torácica, core, ombros e costas."
+    },
+    "reverse-crunch": {
+      "name": "Abdominal Reverso",
+      "description": "Flexão pélvica deitado de costas com peso corporal direcionada especialmente à região inferior do abdômen e core."
+    },
+    "reverse-grip-barbell-bench-press": {
+      "name": "Supino Reto com Barra (Pegada Supinada)",
+      "description": "Supino no banco com pegada invertida na barra enfatizando peitoral superior, tríceps e menor estresse nos ombros."
+    },
+    "reverse-grip-barbell-curl": {
+      "name": "Rosca Inversa com Barra",
+      "description": "Flexão de cotovelos com pegada pronada na barra focada no fortalecimento de braquiorradial, antebraços e bíceps."
+    },
+    "reverse-grip-incline-push-up": {
+      "name": "Flexão de Braço Inclinada com Pegada Supinada",
+      "description": "Flexão inclinada segurando barra em pegada invertida para trabalhar peitoral, tríceps e ombros em ângulo diferenciado."
+    },
+    "reverse-grip-tricep-pushdown": {
+      "name": "Tríceps Pulley com Pegada Supinada",
+      "description": "Extensão de tríceps na polia alta com palmas para cima enfatizando especialmente a cabeça medial do tríceps."
+    },
+    "reverse-hack-squat": {
+      "name": "Agachamento Hack Invertido na Máquina",
+      "description": "Variação no aparelho hack de frente para o encosto aumentando o recrutamento de glúteos, quadríceps e posteriores."
+    },
+    "reverse-hyperextension": {
+      "name": "Hiperextensão Inversa no Banco",
+      "description": "Extensão de pernas deitado de bruços sobre o banco para fortalecer glúteos e posteriores sem compressão lombar."
+    },
+    "reverse-pec-deck": {
+      "name": "Crucifixo Inverso na Máquina (Peck Deck Invertido)",
+      "description": "Abertura posterior de braços sentado na máquina voltada para isolar deltoide posterior, trapézio e parte superior das costas."
+    },
+    "rkc-plank": {
+      "name": "Prancha RKC",
+      "description": "Variação avançada de prancha abdominal com contração máxima de corpo inteiro para força extrema do core e glúteos."
+    },
+    "roman-chair-45-degree-side-bend": {
+      "name": "Flexão Lateral na Cadeira Romana a 45°",
+      "description": "Inclinação lateral no banco romano a 45 graus com peso corporal voltada para fortalecer oblíquos e lombar."
+    },
+    "romanian-deadlift-hamstring-sweeps": {
+      "name": "Varredura de Posteriores em Dobradiça de Quadril",
+      "description": "Alongamento dinâmico em pé com peso corporal unindo dobradiça de quadril e mobilidade de posteriores e glúteos."
+    },
+    "rowing-intervals": {
+      "name": "Treino Intervalado no Remo Ergométrico",
+      "description": "Blocos alternados de alta intensidade e recuperação no remo ergométrico recrutando quadríceps, costas, bíceps e condicionamento."
+    },
+    "rowing-machine-steady-state": {
+      "name": "Remo Ergométrico em Ritmo Constante",
+      "description": "Exercício aeróbico contínuo na máquina de remo desenvolvendo resistência cardiovascular, força de pernas, costas e core."
+    },
+    "rowing-sprint": {
+      "name": "Sprint no Remo Ergométrico",
+      "description": "Tiros curtos de máxima potência no remo ergométrico focados em explosão de quadríceps, costas e capacidade anaeróbica."
+    },
+    "running-cooldown": {
+      "name": "Desaquecimento na Corrida",
+      "description": "Trote leve progressivo sem equipamentos voltado para desaceleração cardíaca e recuperação ativa de panturrilhas e pernas."
+    },
+    "running-intervals": {
+      "name": "Treino Intervalado de Corrida",
+      "description": "Corrida alternando tiros intensos e pausas ativas para aprimorar capacidade aeróbica, quadríceps, glúteos e panturrilhas."
+    },
+    "scapular-pull-up": {
+      "name": "Puxada Escapular na Barra Fixa",
+      "description": "Movimento isolado de depressão das escápulas pendurado na barra fixa para fortalecer trapézio inferior e costas."
+    },
+    "seal-row": {
+      "name": "Remada Seal com Barra no Banco",
+      "description": "Remada horizontal deitado de bruços em banco elevado eliminando impulso lombar para isolar costas e trapézio."
+    },
+    "seated-ankle-circles": {
+      "name": "Círculos de Tornozelo Sentado",
+      "description": "Movimento circular suave sentado na cadeira para aquecer a articulação do tornozelo, panturrilhas e tibial anterior."
+    },
+    "seated-barbell-military-press": {
+      "name": "Desenvolvimento Militar Sentado com Barra",
+      "description": "Empurrada vertical sentado no banco com barra focada no ganho de força em ombros, tríceps e trapézio."
+    },
+    "seated-calf-raise": {
+      "name": "Panturrilha Sentado com Halter",
+      "description": "Elevação de calcanhares sentado com halter sobre os joelhos e pés na caixa para isolar as panturrilhas."
+    },
+    "seated-chin-tuck-neck-retraction": {
+      "name": "Retração Cervical Sentado (Chin Tuck)",
+      "description": "Exercício postural de mobilidade sentado na cadeira voltado para alinhamento cervical e ativação dos flexores profundos do pescoço."
+    },
+    "seated-dumbbell-curl": {
+      "name": "Rosca Direta Sentado com Halteres",
+      "description": "Rosca bíceps sentado no banco com halteres limitando o impulso do tronco para isolar bíceps e antebraços."
+    },
+    "seated-hip-rotation-range-test": {
+      "name": "Teste de Rotação de Quadril Sentado",
+      "description": "Avaliação de mobilidade sentado para verificar amplitude de rotação interna e externa do quadril, glúteos e adutores."
+    },
+    "seated-lateral-neck-flexion-hold": {
+      "name": "Alongamento Lateral de Pescoço Sentado",
+      "description": "Alongamento estático suave sentado na cadeira para aliviar tensão lateral do pescoço e da porção superior do trapézio."
+    },
+    "seated-leg-curl": {
+      "name": "Cadeira Flexora",
+      "description": "Exercício clássico de isolamento sentado na máquina com quadril flexionado proporcionando forte alongamento dos posteriores de coxa."
+    },
+    "seated-pelvic-tilt-anterior-posterior": {
+      "name": "Inclinação Pélvica Sentado (Anterior e Posterior)",
+      "description": "Exercício de mobilidade sentado na cadeira alternando anteversão e retroversão pélvica para controle de core e lombar."
+    },
+    "seated-shoulder-rolls-scapular-retraction": {
+      "name": "Retração Escapular Sentado",
+      "description": "Exercício de mobilidade postural sentado na cadeira focado no controle das escápulas, trapézio e relaxamento dos ombros."
+    },
+    "seated-thoracic-extension-chest-opener": {
+      "name": "Extensão Torácica Sentado (Abertura de Peito)",
+      "description": "Mobilidade da coluna dorsal sentado na cadeira para combater postura fechada e ativar costas e trapézio."
+    },
+    "seated-wrist-extensor-stretch": {
+      "name": "Alongamento de Extensores de Punho Sentado",
+      "description": "Alongamento estático suave sentado na cadeira voltado para aliviar tensão na parte superior dos antebraços."
+    },
+    "seated-wrist-flexor-stretch": {
+      "name": "Alongamento de Flexores de Punho Sentado",
+      "description": "Alongamento estático sentado na cadeira focado na flexibilidade da face anterior dos antebraços e punhos."
+    },
+    "selectorized-overhead-press-machine": {
+      "name": "Desenvolvimento na Máquina com Blocos de Peso",
+      "description": "Empurrada vertical guiada na máquina seletorizada oferecendo ajuste rápido de carga para desenvolver ombros e tríceps."
+    },
+    "selectorized-torso-rotation-machine": {
+      "name": "Rotação de Tronco na Máquina",
+      "description": "Exercício rotacional guiado na máquina seletorizada voltado para fortalecer os músculos oblíquos e o core."
+    },
+    "shadow-boxing": {
+      "name": "Sombra de Boxe",
+      "description": "Exercício cardiovascular dinâmico de golpes no ar com peso corporal envolvendo ombros, tríceps, core e coordenação."
+    },
+    "side-plank-lateral-raise": {
+      "name": "Prancha Lateral com Elevação Lateral de Halter",
+      "description": "Combinação desafiadora unindo isometria de prancha lateral e elevação lateral com halter para ombros, core e glúteos."
+    },
+    "single-arm-cable-fly": {
+      "name": "Crucifixo Unilateral na Polia",
+      "description": "Adução unilateral na polia que combina foco intenso no peitoral com estabilização antirrotacional do core."
+    },
+    "single-arm-dumbbell-bench-press": {
+      "name": "Supino Reto Unilateral no Banco com Halter",
+      "description": "Supino no banco com um halter por vez para força unilateral de peitoral, tríceps e estabilidade."
+    },
+    "single-arm-dumbbell-overhead-press": {
+      "name": "Desenvolvimento Unilateral em Pé com Halter",
+      "description": "Empurrada vertical unilateral em pé com halter focada no desenvolvimento dos ombros, tríceps, trapézio e estabilidade."
+    },
+    "single-arm-dumbbell-snatch": {
+      "name": "Arranco Unilateral com Halter (Snatch)",
+      "description": "Levantamento explosivo unilateral do chão até acima da cabeça com halter recrutando glúteos, quadríceps, posteriores e ombros."
+    },
+    "single-arm-incline-lateral-raise": {
+      "name": "Elevação Lateral Unilateral no Banco Inclinado com Halter",
+      "description": "Elevação lateral deitado de lado em banco inclinado com halter para sobrecarga profunda no deltoide lateral."
+    },
+    "single-arm-kettlebell-military-press-to-side": {
+      "name": "Desenvolvimento Militar Lateral Unilateral com Kettlebell",
+      "description": "Empurrada vertical unilateral com kettlebell em trajetória aberta voltada para força de ombros, tríceps e antebraços."
+    },
+    "single-arm-landmine-press": {
+      "name": "Desenvolvimento Unilateral no Landmine",
+      "description": "Empurrada diagonal unilateral com barra no landmine trabalhando ombros, tríceps, trapézio e estabilidade antirrotacional do core."
+    },
+    "single-arm-landmine-row": {
+      "name": "Remada Curvada Unilateral com Barra Longa",
+      "description": "Remada unilateral com ponta da barra apoiada no solo voltada para espessura das costas, trapézio, bíceps e lombar."
+    },
+    "single-arm-lat-pulldown": {
+      "name": "Puxada Frontal Unilateral na Polia",
+      "description": "Puxada vertical unilateral na polia alta permitindo máxima amplitude e foco assimétrico nos dorsais e bíceps."
+    },
+    "single-arm-overhead-cable-extension": {
+      "name": "Tríceps Francês Unilateral na Polia",
+      "description": "Extensão unilateral de cotovelo acima da cabeça na polia oferecendo tensão constante sobre a cabeça longa do tríceps."
+    },
+    "single-arm-tricep-extension": {
+      "name": "Tríceps Francês Unilateral com Halter",
+      "description": "Extensão unilateral acima da cabeça sentado no banco com halter para isolar e equilibrar a força dos tríceps."
+    },
+    "single-leg-back-extension": {
+      "name": "Extensão Lombar Unilateral no Banco",
+      "description": "Dobradiça de quadril unilateral no banco romano com peso corporal desafiando glúteos, posteriores de coxa e lombar."
+    },
+    "single-leg-balance": {
+      "name": "Equilíbrio Unilateral (Propriocepção de Tornozelo)",
+      "description": "Sustentação em um pé sem equipamento voltada para propriocepção do tornozelo, estabilidade de joelho, glúteos e quadríceps."
+    },
+    "single-leg-balance-reach": {
+      "name": "Equilíbrio Unilateral com Alcance",
+      "description": "Exercício dinâmico de equilíbrio em uma perna com alcances multidirecionais para quadríceps, glúteos, tornozelo e core."
+    },
+    "single-leg-barbell-squat": {
+      "name": "Agachamento Unilateral com Barra na Caixa",
+      "description": "Agachamento unilateral avançado sobre caixa com barra nas costas exigindo grande força de quadríceps, glúteos e equilíbrio."
+    },
+    "single-leg-bound": {
+      "name": "Saltos Pliométricos Unilaterais",
+      "description": "Saltos horizontais consecutivos na mesma perna desenvolvendo potência unilateral de quadríceps, glúteos, posteriores e panturrilhas."
+    },
+    "single-leg-dumbbell-romanian-deadlift": {
+      "name": "Levantamento Terra Romeno Unilateral com Halteres",
+      "description": "Dobradiça de quadril avançada em uma perna com halteres para força unilateral de posteriores, glúteos e equilíbrio."
+    },
+    "single-leg-glute-bridge": {
+      "name": "Ponte de Glúteos Unilateral",
+      "description": "Elevação de quadril no solo com apenas um pé apoiado voltada para ativação intensa de glúteos e posteriores."
+    },
+    "single-leg-hip-thrust": {
+      "name": "Elevação Pélvica Unilateral",
+      "description": "Extensão de quadril unilateral com peso corporal focada em glúteos, posteriores de coxa, quadríceps e controle pélvico."
+    },
+    "single-leg-hop": {
+      "name": "Saltos Unilaterais (Single-Leg Hop)",
+      "description": "Saltos repetidos em uma só perna voltados para potência reativa, estabilidade articular e força de quadríceps e panturrilhas."
+    },
+    "single-leg-kettlebell-romanian-deadlift-deficit": {
+      "name": "Levantamento Terra Romeno Unilateral no Déficit com Kettlebell",
+      "description": "Terra romeno unilateral avançado sobre caixa com kettlebell ampliando alongamento e força de posteriores e glúteos."
+    },
+    "single-leg-press": {
+      "name": "Leg Press Unilateral",
+      "description": "Empurrada de perna unilateral na máquina leg press voltada para corrigir assimetrias em quadríceps, glúteos e posteriores."
+    },
+    "single-leg-standing-calf-raise": {
+      "name": "Elevação de Panturrilha Unilateral em Pé com Halter",
+      "description": "Extensão de tornozelo unilateral em pé segurando um halter focada em força independente e hipertrofia das panturrilhas."
+    },
+    "single-leg-step-down": {
+      "name": "Descida Unilateral da Caixa (Step-Down)",
+      "description": "Descida controlada unilateral a partir de uma caixa para fortalecer quadríceps, glúteos e alinhamento do joelho."
+    },
+    "single-legged-romanian-deadlifts": {
+      "name": "Levantamento Terra Romeno Unilateral com Peso Corporal",
+      "description": "Dobradiça de quadril em apoio unilateral sem carga para equilíbrio, controle de quadril, glúteos e posteriores de coxa."
+    },
+    "sissy-squat": {
+      "name": "Agachamento Sissy no Aparelho",
+      "description": "Agachamento com tornozelos fixos na máquina sissy focado em alongamento extremo e hipertrofia isolada dos quadríceps."
+    },
+    "sit-up": {
+      "name": "Abdominal Completo",
+      "description": "Exercício clássico de flexão completa do tronco no solo com peso corporal recrutando abdômen e flexores do quadril."
+    },
+    "skater-bound": {
+      "name": "Salto Patinador (Skater Bound)",
+      "description": "Saltos pliométricos laterais alternados com peso corporal desenvolvendo potência no plano frontal, quadríceps, glúteos e agilidade."
+    },
+    "ski-erg": {
+      "name": "SkiErg (Simulador de Esqui)",
+      "description": "Exercício cardiovascular intenso na máquina de esqui nórdico recrutando costas, core, tríceps, ombros e membros inferiores."
+    },
+    "sled-pull": {
+      "name": "Puxada de Trenó de Treino",
+      "description": "Tração horizontal pesada com trenó de treino combinando força de costas, bíceps, quadríceps e condicionamento metabólico."
+    },
+    "sled-push": {
+      "name": "Empurrada de Trenó de Treino",
+      "description": "Deslocamento explosivo empurrando trenó de treino para desenvolver aceleração, força de quadríceps, glúteos, panturrilhas e cardio."
+    },
+    "slider-adductor-slide": {
+      "name": "Deslizamento de Adutores com Disco Deslizante",
+      "description": "Exercício de isolamento e avaliação usando disco deslizante focado na força excêntrica e concêntrica dos adutores."
+    },
+    "slider-leg-curl": {
+      "name": "Flexão de Pernas com Disco Deslizante",
+      "description": "Flexão de joelhos em ponte com discos deslizantes para trabalho intenso de posteriores de coxa e glúteos."
+    },
+    "smith-machine-bench-press": {
+      "name": "Supino Reto no Smith",
+      "description": "Supino guiado na máquina Smith com banco horizontal oferecendo alta estabilidade para treinar peitoral, tríceps e ombros."
+    },
+    "smith-machine-bent-over-row": {
+      "name": "Remada Curvada no Smith",
+      "description": "Puxada horizontal com tronco inclinado na máquina Smith focada em desenvolvimento controlado de costas, trapézio e bíceps."
+    },
+    "smith-machine-bulgarian-split-squat": {
+      "name": "Agachamento Búlgaro no Smith",
+      "description": "Agachamento unilateral guiado no Smith com pé traseiro no banco facilitando alta carga sobre quadríceps e glúteos."
+    },
+    "smith-machine-calf-raise": {
+      "name": "Panturrilha em Pé no Smith",
+      "description": "Elevação de calcanhares sobre caixa utilizando a barra guiada do Smith para sobrecarga segura nas panturrilhas."
+    },
+    "smith-machine-close-grip-bench-press": {
+      "name": "Supino Fechado no Smith",
+      "description": "Supino com pegada estreita na barra guiada do Smith direcionado principalmente para força dos tríceps e peitoral."
+    },
+    "smith-machine-decline-bench-press": {
+      "name": "Supino Declinado no Smith",
+      "description": "Supino em banco declinado na máquina Smith voltado para trabalhar com estabilidade a porção inferior do peitoral."
+    },
+    "smith-machine-front-squat": {
+      "name": "Agachamento Frontal no Smith",
+      "description": "Agachamento guiado com a barra do Smith à frente dos ombros enfatizando quadríceps, glúteos e tronco vertical."
+    },
+    "smith-machine-incline-bench-press": {
+      "name": "Supino Inclinado no Smith",
+      "description": "Supino em banco inclinado na máquina Smith focado na hipertrofia estável do peitoral superior, ombros e tríceps."
+    },
+    "smith-machine-overhead-press": {
+      "name": "Desenvolvimento no Smith",
+      "description": "Empurrada vertical guiada na máquina Smith permitindo foco controlado no fortalecimento dos ombros e tríceps."
+    },
+    "smith-machine-seated-overhead-press": {
+      "name": "Desenvolvimento Sentado no Smith",
+      "description": "Desenvolvimento sentado no banco com barra guiada do Smith maximizando estabilidade para sobrecarga de ombros e tríceps."
+    },
+    "smith-machine-single-arm-shoulder-press-seated-side-on": {
+      "name": "Desenvolvimento Unilateral Lateral Sentado no Smith",
+      "description": "Variação unilateral sentado lateralmente à máquina Smith permitindo trajetória natural para isolar cada ombro e tríceps."
+    },
+    "smith-machine-squat": {
+      "name": "Agachamento no Smith",
+      "description": "Agachamento guiado na máquina Smith oferecendo trajeto fixo e seguro para trabalhar quadríceps, glúteos e posteriores."
+    },
+    "smith-machine-standing-shrugs": {
+      "name": "Encolhimento em Pé no Smith",
+      "description": "Elevação de ombros na barra guiada do Smith voltada para isolar e fortalecer a porção superior do trapézio."
+    },
+    "smith-machine-sumo-romanian-deadlift": {
+      "name": "Levantamento Terra Romeno Sumô no Smith",
+      "description": "Dobradiça de quadril em base afastada na máquina Smith com foco acentuado nos glúteos e posteriores de coxa."
+    },
+    "snap-down-landing": {
+      "name": "Aterrissagem Rápida (Snap-Down)",
+      "description": "Exercício pliométrico de desaceleração rápida com peso corporal para ensinar absorção de força em quadríceps e glúteos."
+    },
+    "snatch-grip-deadlift": {
+      "name": "Levantamento Terra com Pegada de Arranco",
+      "description": "Levantamento terra avançado com pegada bem aberta na barra ampliando amplitude e recrutamento de posteriores, glúteos e costas."
+    },
+    "snatch-grip-high-pull": {
+      "name": "Puxada Alta com Pegada de Arranco",
+      "description": "Puxada explosiva com barra em pegada aberta voltada para potência de trapézio, ombros, glúteos e cadeia posterior."
+    },
+    "snatch-pull": {
+      "name": "Puxada de Arranco (Snatch Pull)",
+      "description": "Exercício acessório do levantamento olímpico com barra desenvolvendo extensão explosiva de quadril para trapézio, glúteos e quadríceps."
+    },
+    "spider-curl": {
+      "name": "Rosca Spider com Halteres",
+      "description": "Rosca bíceps com peito apoiado no banco inclinado impedindo balanço do tronco para isolamento máximo dos bíceps."
+    },
+    "spiderman-stretch": {
+      "name": "Alongamento Homem-Aranha",
+      "description": "Alongamento dinâmico profundo em afundo baixo com peso corporal voltado para flexores de quadril, quadríceps e posteriores."
+    },
+    "split-jerk": {
+      "name": "Split Jerk com Barra",
+      "description": "Levantamento olímpico com barra finalizado em base dividida exigindo explosão de pernas, ombros, tríceps e estabilidade."
+    },
+    "split-squat-isometric-hold": {
+      "name": "Afundo Isométrico com Peso Corporal",
+      "description": "Sustentação estática em posição de afundo sem equipamento voltada para resistência muscular de quadríceps, glúteos e core."
+    },
+    "squat-thrusts": {
+      "name": "Meio Burpee (Squat Thrust)",
+      "description": "Exercício cardiovascular contínuo alternando agachamento e prancha sem flexão de braço para pernas, core e condicionamento."
+    },
+    "squat-to-calf-raise": {
+      "name": "Agachamento com Elevação de Panturrilha",
+      "description": "Agachamento com peso corporal finalizado em extensão de tornozelos trabalhando continuamente quadríceps, panturrilhas e glúteos."
+    },
+    "stability-ball-feet-elevated-push-up": {
+      "name": "Flexão de Braço com Pés na Bola Suíça",
+      "description": "Flexão declinada com pés apoiados na bola suíça adicionando instabilidade para peitoral, ombros, tríceps e core."
+    },
+    "stability-ball-leg-curl": {
+      "name": "Flexão de Pernas na Bola Suíça",
+      "description": "Flexão de joelhos com quadril elevado sobre a bola suíça fortalecendo posteriores de coxa, glúteos e estabilidade lombar."
+    },
+    "stair-climber": {
+      "name": "Simulador de Escada",
+      "description": "Exercício cardiovascular contínuo na máquina de escada com alta demanda de condicionamento aeróbico, glúteos, quadríceps e panturrilhas."
+    },
+    "standing-alternating-dumbbell-overhead-press": {
+      "name": "Desenvolvimento Alternado em Pé com Halteres",
+      "description": "Empurrada vertical alternada em pé com halteres fortalecendo ombros, tríceps e estabilidade do tronco."
+    },
+    "standing-cable-chop": {
+      "name": "Rotação Diagonal em Pé na Polia",
+      "description": "Puxada rotacional em pé na polia integrando trabalho intenso do core com estabilidade de pernas e ombros."
+    },
+    "standing-cable-hip-abduction": {
+      "name": "Abdução de Quadril em Pé na Polia",
+      "description": "Abertura lateral de perna em pé na polia baixa focada no isolamento do glúteo médio e estabilidade."
+    },
+    "standing-calf-raise-machine": {
+      "name": "Panturrilha em Pé na Máquina",
+      "description": "Elevação de calcanhares em pé com apoio nos ombros na máquina voltada para hipertrofia dos gastrocnêmios das panturrilhas."
+    },
+    "standing-calf-raise-machine-shrug": {
+      "name": "Encolhimento na Máquina de Panturrilha em Pé",
+      "description": "Variação usando o apoio de ombros da máquina de panturrilha para sobrecarregar intensamente o trapézio."
+    },
+    "standing-dumbbell-overhead-press": {
+      "name": "Desenvolvimento em Pé com Halteres",
+      "description": "Empurrada vertical bilateral em pé com halteres voltada para ganho de força em ombros, tríceps e estabilização."
+    },
+    "standing-neutral-grip-dumbbell-overhead-press": {
+      "name": "Desenvolvimento em Pé com Halteres (Pegada Neutra)",
+      "description": "Desenvolvimento em pé com palmas voltadas para dentro proporcionando conforto articular para ombros e tríceps."
+    },
+    "standing-wall-shoulder-opening-stretch": {
+      "name": "Alongamento de Abertura de Ombros na Parede",
+      "description": "Alongamento estático em pé com apoio na parede voltado para ampliar a flexibilidade de ombros e peitoral."
+    },
+    "steady-state-ride": {
+      "name": "Pedalada em Ritmo Constante",
+      "description": "Treino aeróbico contínuo em intensidade moderada na bicicleta focado em resistência cardiovascular, quadríceps, glúteos e panturrilhas."
+    },
+    "step-down-to-balance": {
+      "name": "Descida da Caixa com Equilíbrio Unilateral",
+      "description": "Descida controlada da caixa finalizada em equilíbrio unipodal para fortalecer quadríceps, glúteos e controle motor."
+    },
+    "step-up": {
+      "name": "Step-Up na Caixa",
+      "description": "Subida unilateral clássica sobre caixa com peso corporal voltada para fortalecer quadríceps, glúteos, posteriores e panturrilhas."
+    },
+    "straight-arm-lat-pulldown": {
+      "name": "Pulldown com Braços Estendidos na Polia",
+      "description": "Extensão de ombros com braços retos na polia alta isolando fortemente o latíssimo do dorso e o core."
+    },
+    "straight-arm-rope-pulldown-light": {
+      "name": "Pulldown com Corda e Braços Estendidos (Leve)",
+      "description": "Variação com carga leve e corda na polia alta voltada para ativação precisa de dorsais, ombros e core."
+    },
+    "straight-bar-bench-mid-row": {
+      "name": "Remada Média no Banco com Barra Reta",
+      "description": "Remada com tronco apoiado no banco utilizando barra reta para focar parte média das costas, trapézio e bíceps."
+    },
+    "sumo-deadlift": {
+      "name": "Levantamento Terra Sumô com Barra",
+      "description": "Levantamento terra com pernas afastadas e pegada interna na barra enfatizando glúteos, quadríceps, adutores e posteriores."
+    },
+    "supermans": {
+      "name": "Super-Homem no Solo",
+      "description": "Extensão simultânea de braços e pernas deitado de bruços com peso corporal para fortalecer lombar, glúteos e posteriores."
+    },
+    "supine-overhead-shoulder-flexion-test": {
+      "name": "Teste de Flexão de Ombros Deitado",
+      "description": "Avaliação de mobilidade deitado de costas elevando braços acima da cabeça para testar flexibilidade de dorsais e ombros."
+    },
+    "suspension-assisted-hip-hinge": {
+      "name": "Dobradiça de Quadril Assistida com Fitas de Suspensão",
+      "description": "Dobradiça de quadril com suporte nas fitas de suspensão para aprender a mecânica e ativar glúteos e posteriores."
+    },
+    "suspension-assisted-jump-squat": {
+      "name": "Agachamento com Salto Assistido nas Fitas de Suspensão",
+      "description": "Agachamento pliométrico com apoio nas fitas de suspensão aliviando impacto e estimulando potência em quadríceps e glúteos."
+    },
+    "suspension-assisted-lateral-lunge": {
+      "name": "Afundo Lateral Assistido com Fitas de Suspensão",
+      "description": "Afundo lateral profundo apoiado nas fitas de suspensão oferecendo suporte para trabalhar quadríceps, glúteos e adutores."
+    },
+    "suspension-assisted-reverse-lunge": {
+      "name": "Afundo Reverso Assistido com Fitas de Suspensão",
+      "description": "Afundo com passo para trás auxiliado pelas fitas de suspensão para equilíbrio, força de quadríceps e glúteos."
+    },
+    "suspension-assisted-single-leg-hinge": {
+      "name": "Dobradiça Unilateral Assistida com Fitas de Suspensão",
+      "description": "Levantamento unilateral com apoio das fitas de suspensão facilitando o equilíbrio ao fortalecer glúteos, posteriores e lombar."
+    },
+    "suspension-assisted-single-leg-squat": {
+      "name": "Agachamento Unilateral Assistido com Fitas de Suspensão",
+      "description": "Progressão do agachamento pistol utilizando fitas de suspensão para desenvolver força unilateral em quadríceps e glúteos."
+    },
+    "suspension-atomic-push-up": {
+      "name": "Flexão Atômica com Fitas de Suspensão",
+      "description": "Exercício avançado unindo flexão de braço e puxada de joelhos nas fitas de suspensão para peitoral e core."
+    },
+    "suspension-biceps-curl": {
+      "name": "Rosca Bíceps com Fitas de Suspensão",
+      "description": "Flexão de braços com peso corporal inclinado nas fitas de suspensão voltada para fortalecer bíceps, antebraços e core."
+    },
+    "suspension-body-saw": {
+      "name": "Prancha Serra com Fitas de Suspensão",
+      "description": "Prancha dinâmica com pés nas fitas de suspensão deslizando o corpo para desafiar intensamente o core."
+    },
+    "suspension-burpee": {
+      "name": "Burpee com Fitas de Suspensão",
+      "description": "Variação avançada de burpee com um pé nas fitas de suspensão para cardio, pernas, peitoral e core."
+    },
+    "suspension-chest-fly": {
+      "name": "Crucifixo com Fitas de Suspensão",
+      "description": "Abertura controlada de braços inclinado nas fitas de suspensão exigindo força de peitoral, ombros e estabilização do core."
+    },
+    "suspension-chest-press": {
+      "name": "Supino com Fitas de Suspensão",
+      "description": "Empurrada em suspensão com mãos nas fitas de suspensão trabalhando peitoral, tríceps, ombros e instabilidade do core."
+    },
+    "suspension-chest-stretch": {
+      "name": "Alongamento Peitoral com Fitas de Suspensão",
+      "description": "Alongamento em pé segurando as fitas de suspensão para abrir a região anterior do peitoral e os ombros."
+    },
+    "suspension-clock-press": {
+      "name": "Supino Relógio com Fitas de Suspensão",
+      "description": "Variação assimétrica de empurrada nas fitas de suspensão alternando abertura de um braço para peitoral, ombros e core."
+    },
+    "suspension-crossing-balance-lunge": {
+      "name": "Afundo Cruzado com Equilíbrio nas Fitas de Suspensão",
+      "description": "Afundo cruzado unilateral apoiado nas fitas de suspensão trabalhando glúteos, quadríceps, estabilidade de joelho e core."
+    },
+    "suspension-face-pull": {
+      "name": "Face Pull com Fitas de Suspensão",
+      "description": "Puxada alta em direção ao rosto usando fitas de suspensão voltada para deltoide posterior, costas e trapézio."
+    },
+    "suspension-feet-elevated-push-up": {
+      "name": "Flexão de Braço com Pés nas Fitas de Suspensão",
+      "description": "Flexão avançada com pés suspensos nas fitas de suspensão combinando grande instabilidade para peitoral, tríceps e core."
+    },
+    "suspension-half-kneeling-hip-flexor-stretch": {
+      "name": "Alongamento de Flexor de Quadril Semiajoelhado com Fitas de Suspensão",
+      "description": "Alongamento semiajoelhado utilizando fitas de suspensão para suporte e abertura dos flexores do quadril e quadríceps."
+    },
+    "suspension-hamstring-curl": {
+      "name": "Flexão de Pernas nas Fitas de Suspensão",
+      "description": "Flexão de joelhos em ponte com calcanhares nas fitas de suspensão para trabalho intenso de posteriores e glúteos."
+    },
+    "suspension-hamstring-stretch": {
+      "name": "Alongamento de Posteriores com Fitas de Suspensão",
+      "description": "Alongamento de cadeia posterior auxiliado pelas fitas de suspensão focado em melhorar flexibilidade de posteriores e panturrilhas."
+    },
+    "suspension-high-plank": {
+      "name": "Prancha Alta com Fitas de Suspensão",
+      "description": "Prancha alta nas mãos com pés nas fitas de suspensão intensificando ativação do core e estabilidade escapular."
+    },
+    "suspension-hip-press": {
+      "name": "Elevação de Quadril nas Fitas de Suspensão",
+      "description": "Ponte de glúteos com pés apoiados nas fitas de suspensão adicionando instabilidade para glúteos, posteriores e lombar."
+    },
+    "suspension-i-raise": {
+      "name": "Elevação em I com Fitas de Suspensão",
+      "description": "Elevação frontal de braços alinhados acima da cabeça usando fitas de suspensão para ombros, trapézio e core."
+    },
+    "suspension-inverted-biceps-curl": {
+      "name": "Rosca Bíceps Invertida com Fitas de Suspensão",
+      "description": "Variação inclinada de rosca nas fitas de suspensão ampliando a carga corporal sobre bíceps e antebraços."
+    },
+    "suspension-inverted-row": {
+      "name": "Remada Invertida com Fitas de Suspensão",
+      "description": "Puxada horizontal com corpo inclinado sob as fitas de suspensão voltada para fortalecer costas, trapézio, bíceps e core."
+    },
+    "suspension-inverted-shoulder-press": {
+      "name": "Desenvolvimento Invertido com Fitas de Suspensão",
+      "description": "Empurrada avançada em V invertido com pés nas fitas de suspensão focada em ombros, tríceps e core."
+    },
+    "suspension-knee-tuck": {
+      "name": "Flexão de Joelhos em Prancha nas Fitas de Suspensão",
+      "description": "Exercício avançado em prancha trazendo joelhos ao peito nas fitas de suspensão para força do core."
+    },
+    "suspension-kneeling-rollout": {
+      "name": "Extensão Abdominal Ajoelhado com Fitas de Suspensão",
+      "description": "Extensão frontal avançada ajoelhado segurando as fitas de suspensão voltada para força antiextensão do core, ombros e costas."
+    },
+    "suspension-kneeling-triceps-extension": {
+      "name": "Extensão de Tríceps Ajoelhado com Fitas de Suspensão",
+      "description": "Extensão de cotovelos ajoelhado nas fitas de suspensão focada no isolamento dos tríceps e estabilidade do tronco."
+    },
+    "suspension-lunge": {
+      "name": "Afundo com Pé Suspenso nas Fitas de Suspensão",
+      "description": "Agachamento unilateral avançado com pé traseiro nas fitas de suspensão exigindo equilíbrio, quadríceps, glúteos e core."
+    },
+    "suspension-mountain-climber": {
+      "name": "Alpinista nas Fitas de Suspensão",
+      "description": "Alpinista dinâmico com pés apoiados nas fitas de suspensão intensificando o trabalho do core, ombros e quadríceps."
+    },
+    "suspension-pike": {
+      "name": "Abdominal Pike nas Fitas de Suspensão",
+      "description": "Elevação avançada de quadril em V nas fitas de suspensão para força intensa do core e ombros."
+    },
+    "suspension-power-pull": {
+      "name": "Puxada Rotacional com Fitas de Suspensão",
+      "description": "Remada unilateral combinada com rotação do tronco nas fitas de suspensão recrutando costas, trapézio, bíceps e core."
+    },
+    "suspension-resisted-rotation": {
+      "name": "Rotação Resistida com Fitas de Suspensão",
+      "description": "Exercício rotacional controlado segurando as fitas de suspensão voltado para oblíquos, estabilidade do core, costas e ombros."
+    },
+    "suspension-reverse-biceps-curl": {
+      "name": "Rosca Inversa com Fitas de Suspensão",
+      "description": "Flexão de braços em pegada pronada com fitas de suspensão para fortalecer braquiorradial, antebraços, bíceps e core."
+    },
+    "suspension-row": {
+      "name": "Remada com Fitas de Suspensão",
+      "description": "Puxada horizontal versátil utilizando fitas de suspensão com intensidade ajustável para costas, bíceps, ombros e core."
+    },
+    "suspension-shoulder-scarecrow": {
+      "name": "Espantalho de Ombros com Fitas de Suspensão",
+      "description": "Remada alta seguida de rotação externa com fitas de suspensão focada no manguito rotador, ombros posteriores e trapézio."
+    },
+    "suspension-side-plank": {
+      "name": "Prancha Lateral com Fitas de Suspensão",
+      "description": "Prancha lateral desafiadora com pés suspensos nas fitas de suspensão para oblíquos, estabilidade do core, ombros e glúteos."
+    },
+    "suspension-single-arm-biceps-curl": {
+      "name": "Rosca Bíceps Unilateral com Fitas de Suspensão",
+      "description": "Rosca unilateral com peso corporal nas fitas de suspensão exigindo força do bíceps, antebraço e antirrotação do core."
+    },
+    "suspension-single-arm-chest-press": {
+      "name": "Supino Unilateral com Fitas de Suspensão",
+      "description": "Empurrada unilateral avançada nas fitas de suspensão combinando força máxima de peitoral, tríceps e grande controle do core."
+    },
+    "suspension-single-arm-row": {
+      "name": "Remada Unilateral com Fitas de Suspensão",
+      "description": "Puxada unilateral inclinada nas fitas de suspensão voltada para equilibrar força das costas, trapézio, bíceps e core."
+    },
+    "suspension-single-leg-chest-press": {
+      "name": "Supino Unipodal com Fitas de Suspensão",
+      "description": "Supino em pé nas fitas de suspensão equilibrado em uma perna para desafiar peitoral, tríceps, ombros e core."
+    },
+    "suspension-split-fly": {
+      "name": "Abertura Diagonal com Fitas de Suspensão",
+      "description": "Abertura assimétrica de braços em direções opostas com fitas de suspensão focada em ombros, costas, trapézio e core."
+    },
+    "suspension-sprinter-start": {
+      "name": "Largada de Velocista com Fitas de Suspensão",
+      "description": "Impulso unilateral inclinado com fitas de suspensão simulando aceleração para glúteos, quadríceps, panturrilhas e core."
+    },
+    "suspension-squat": {
+      "name": "Agachamento com Fitas de Suspensão",
+      "description": "Agachamento guiado com apoio das fitas de suspensão permitindo boa profundidade e foco seguro em quadríceps e glúteos."
+    },
+    "suspension-squat-row": {
+      "name": "Agachamento com Remada nas Fitas de Suspensão",
+      "description": "Exercício combinado fluido integrando agachamento e remada com fitas de suspensão para quadríceps, glúteos, costas e bíceps."
+    },
+    "suspension-standing-triceps-extension": {
+      "name": "Extensão de Tríceps em Pé com Fitas de Suspensão",
+      "description": "Extensão de cotovelos em pé nas fitas de suspensão voltada para isolamento dos tríceps e estabilidade corporal."
+    },
+    "suspension-t-fly": {
+      "name": "Abertura em T com Fitas de Suspensão",
+      "description": "Abertura horizontal de braços em formato de T usando fitas de suspensão para deltoide posterior, trapézio e postura."
+    },
+    "suspension-w-fly": {
+      "name": "Abertura em W com Fitas de Suspensão",
+      "description": "Puxada com rotação externa formando letra W nas fitas de suspensão voltada para ombros posteriores, trapézio e costas."
+    },
+    "suspension-y-raise": {
+      "name": "Elevação em Y com Fitas de Suspensão",
+      "description": "Elevação diagonal de braços em Y com fitas de suspensão para trapézio inferior, ombros e estabilidade."
+    },
+    "swim-kick-drill": {
+      "name": "Educativo de Pernada na Natação",
+      "description": "Treino focado exclusivamente na propulsão de pernas na piscina fortalecendo quadríceps, glúteos, posteriores e resistência."
+    },
+    "swim-pull-drill": {
+      "name": "Educativo de Braçada na Natação",
+      "description": "Treino focado na técnica e força de tração dos braços na água trabalhando costas, peitoral, ombros e tríceps."
+    },
+    "swim-sprint-intervals": {
+      "name": "Tiros Intervalados de Natação",
+      "description": "Séries curtas em velocidade máxima na piscina desenvolvendo potência anaeróbica, costas, peitoral, ombros e core."
+    },
+    "tate-press": {
+      "name": "Tate Press com Halteres",
+      "description": "Exercício de isolamento no banco com halteres em trajetória interna focado na força da cabeça lateral do tríceps."
+    },
+    "tempo-run": {
+      "name": "Corrida de Ritmo na Esteira (Tempo Run)",
+      "description": "Corrida sustentada em limiar aeróbico na esteira voltada para resistência cardiovascular e ritmo em quadríceps, glúteos e panturrilhas."
+    },
+    "thomas-test-hip-extension": {
+      "name": "Teste de Extensão de Quadril (Teste de Thomas)",
+      "description": "Avaliação funcional deitado na borda do banco para verificar encurtamento de flexores do quadril e quadríceps."
+    },
+    "thoracic-extension-over-foam-roller": {
+      "name": "Extensão Torácica no Rolo de Espuma",
+      "description": "Exercício de mobilidade apoiando as costas sobre o rolo de espuma para abrir a coluna torácica."
+    },
+    "tibialis-raise": {
+      "name": "Elevação do Tibial na Parede",
+      "description": "Dorsiflexão de tornozelos com costas apoiadas na parede voltada para fortalecer o músculo tibial anterior e proteger joelhos."
+    },
+    "timed-side-hop-test": {
+      "name": "Teste Cronometrado de Saltos Laterais",
+      "description": "Avaliação pliométrica cronometrada saltando lateralmente sobre uma toalha para medir agilidade, panturrilhas e estabilidade."
+    },
+    "toes-to-bar": {
+      "name": "Pés na Barra (Toes-to-Bar)",
+      "description": "Exercício avançado na barra fixa levando os pés às mãos para força máxima de core e pegada."
+    },
+    "towel-doorframe-row": {
+      "name": "Remada na Porta com Toalha",
+      "description": "Puxada horizontal caseira usando toalha apoiada na estrutura da porta para fortalecer costas, bíceps e antebraços."
+    },
+    "towel-hang": {
+      "name": "Suspensão na Toalha na Barra Fixa",
+      "description": "Sustentação isométrica segurando uma toalha enrolada na barra fixa para desenvolver força extrema de pegada e antebraços."
+    },
+    "towel-isometric-curls": {
+      "name": "Rosca Isométrica com Toalha",
+      "description": "Contração estática contra resistência de uma toalha sob os pés voltada para fortalecer bíceps e antebraços sem pesos."
+    },
+    "towel-slide-leg-curl": {
+      "name": "Flexão de Pernas Deslizante com Toalha",
+      "description": "Flexão de joelhos em ponte deslizando toalha sob os calcanhares para fortalecer posteriores de coxa e glúteos."
+    },
+    "trail-run": {
+      "name": "Corrida ao Ar Livre",
+      "description": "Atividade cardiovascular contínua ao ar livre desenvolvendo resistência aeróbica e força de quadríceps, glúteos e panturrilhas."
+    },
+    "trap-bar-carry": {
+      "name": "Caminhada com Barra Hexagonal",
+      "description": "Transporte pesado em caminhada usando barra hexagonal voltado para força de antebraços, trapézio, ombros e core."
+    },
+    "trap-bar-deadlift": {
+      "name": "Levantamento Terra com Barra Hexagonal",
+      "description": "Levantamento terra dentro da barra hexagonal reduzindo estresse lombar e distribuindo carga entre quadríceps, glúteos e posteriores."
+    },
+    "trap-bar-shrug": {
+      "name": "Encolhimento com Barra Hexagonal",
+      "description": "Elevação escapular com pegada neutra na barra hexagonal permitindo cargas elevadas para hipertrofia do trapézio."
+    },
+    "treadmill-run": {
+      "name": "Corrida na Esteira",
+      "description": "Treino aeróbico contínuo na esteira ergométrica focado em condicionamento cardiovascular e resistência de quadríceps, glúteos e panturrilhas."
+    },
+    "tuck-jump": {
+      "name": "Salto Grupado (Tuck Jump)",
+      "description": "Salto pliométrico vertical elevando joelhos ao peito com peso corporal para potência explosiva de quadríceps, glúteos e panturrilhas."
+    },
+    "turkish-get-up": {
+      "name": "Levantamento Turco (Turkish Get-Up)",
+      "description": "Exercício clássico com kettlebell do solo à posição em pé desenvolvendo estabilidade de ombros, core, glúteos e mobilidade."
+    },
+    "two-arm-kettlebell-military-press": {
+      "name": "Desenvolvimento Militar com Dois Kettlebells",
+      "description": "Empurrada vertical simultânea com dois kettlebells voltada para construir força rigorosa em ombros, tríceps e antebraços."
+    },
+    "underhand-barbell-row": {
+      "name": "Remada Curvada Supinada com Barra",
+      "description": "Remada curvada com pegada supinada na barra aumentando o recrutamento da porção inferior das costas e dos bíceps."
+    },
+    "v-up": {
+      "name": "Abdominal Canivete (V-Up)",
+      "description": "Flexão simultânea de tronco e pernas estendidas no solo com peso corporal focada no fortalecimento intenso do core."
+    },
+    "versaclimber": {
+      "name": "VersaClimber (Simulador de Escalada)",
+      "description": "Exercício cardiovascular vertical de corpo inteiro na máquina recrutando quadríceps, glúteos, costas, ombros e core."
+    },
+    "vertical-jump": {
+      "name": "Salto Vertical",
+      "description": "Salto pliométrico explosivo para cima com peso corporal voltado para potência máxima de quadríceps, glúteos, posteriores e panturrilhas."
+    },
+    "walking-knee-hugs": {
+      "name": "Abraço de Joelho Caminhando",
+      "description": "Alongamento dinâmico em deslocamento puxando o joelho ao peito para mobilidade de quadril, glúteos e posteriores."
+    },
+    "walking-lunge-with-twist": {
+      "name": "Passada Caminhando com Rotação de Tronco",
+      "description": "Deslocamento em afundo combinado com rotação torácica sem carga para quadríceps, glúteos, core e mobilidade."
+    },
+    "wall-ball": {
+      "name": "Arremesso de Bola na Parede (Wall Ball)",
+      "description": "Exercício metabólico combinando agachamento e arremesso vertical de bola medicinal na parede para pernas, glúteos e ombros."
+    },
+    "wall-sit": {
+      "name": "Agachamento Isométrico na Parede (Cadeirinha)",
+      "description": "Sustentação estática com costas apoiadas na parede voltada para resistência muscular e força isométrica dos quadríceps."
+    },
+    "weighted-parallel-bar-straight-leg-raise": {
+      "name": "Elevação de Pernas Estendidas com Halter nas Paralelas",
+      "description": "Elevação de pernas retas nas barras paralelas segurando halter entre os pés para sobrecarga avançada do core."
+    },
+    "weighted-pull-ups": {
+      "name": "Barra Fixa com Sobrecarga",
+      "description": "Puxada vertical avançada na barra fixa com anilha adicional para força máxima de costas, bíceps e trapézio."
+    },
+    "wide-grip-barbell-bench-press": {
+      "name": "Supino Reto com Barra (Pegada Aberta)",
+      "description": "Supino no banco com pegada mais larga na barra enfatizando o alongamento e recrutamento das fibras do peitoral."
+    },
+    "wide-grip-barbell-curl": {
+      "name": "Rosca Direta com Barra (Pegada Aberta)",
+      "description": "Variação de rosca direta com mãos afastadas na barra voltada para enfatizar a cabeça curta do bíceps."
+    },
+    "wide-grip-lat-pulldown": {
+      "name": "Puxada Frontal Aberta na Polia",
+      "description": "Puxada vertical na polia alta com pegada ampla focada na largura do latíssimo do dorso, costas e bíceps."
+    },
+    "wide-grip-pull-up": {
+      "name": "Barra Fixa com Pegada Aberta",
+      "description": "Puxada vertical na barra fixa com mãos bem afastadas enfatizando a expansão lateral das costas e trapézio."
+    },
+    "wide-grip-seated-cable-row": {
+      "name": "Remada Baixa Sentada com Pegada Aberta na Polia",
+      "description": "Remada sentada na polia com pegada aberta voltada para parte superior das costas, trapézio e ombros."
+    },
+    "wide-incline-push-up": {
+      "name": "Flexão de Braço Inclinada Aberta",
+      "description": "Flexão inclinada no banco com mãos afastadas para focar o trabalho do peitoral com menor dificuldade."
+    },
+    "wide-push-up": {
+      "name": "Flexão de Braço Aberta",
+      "description": "Flexão de braço no solo com mãos além da largura dos ombros aumentando a ênfase sobre o peitoral."
+    },
+    "wide-push-ups": {
+      "name": "Flexão de Braço com Mãos Afastadas",
+      "description": "Variação de flexão com mãos afastadas no solo direcionada à abertura peitoral, ombros e core."
+    },
+    "worlds-greatest-stretch": {
+      "name": "Maior Alongamento do Mundo",
+      "description": "Sequência dinâmica completa de mobilidade em afundo com rotação torácica trabalhando quadris, glúteos, posteriores, peitoral e ombros."
+    },
+    "wrist-roller": {
+      "name": "Rolo de Punho com Anilha",
+      "description": "Exercício de isolamento enrolando peso suspenso no rolo de punho para resistência e força intensa dos antebraços."
+    },
+    "yates-row": {
+      "name": "Remada Yates com Barra",
+      "description": "Remada curvada mais ereta com pegada supinada na barra focada em espessura de costas, trapézio e bíceps."
+    },
+    "z-press": {
+      "name": "Desenvolvimento Z Sentado com Halteres (Z Press)",
+      "description": "Desenvolvimento sentado no solo com pernas estendidas e halteres exigindo força rigorosa de ombros, tríceps e core."
+    },
+    "zercher-squat": {
+      "name": "Agachamento Zercher com Barra",
+      "description": "Agachamento sustentando a barra na dobra dos cotovelos para desafiar quadríceps, glúteos, core e parte superior das costas."
+    },
+    "zottman-curl": {
+      "name": "Rosca Zottman com Halteres",
+      "description": "Rosca com halteres subindo em supinação e descendo em pronação para trabalhar simultaneamente bíceps e antebraços."
+    }
+  }
+}

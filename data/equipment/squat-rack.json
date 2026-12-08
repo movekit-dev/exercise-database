@@ -40,7 +40,11 @@
       ],
       "url": "https://movekit.com/exercises/band-hip-abduction",
       "poster": "https://previews.movekit.com/exercises/band-hip-abduction/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/band-hip-abduction/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/band-hip-abduction/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "17",
@@ -73,7 +77,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-banded-back-squat",
       "poster": "https://previews.movekit.com/exercises/barbell-banded-back-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-banded-back-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-banded-back-squat/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "28",
@@ -107,7 +115,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-incline-bench-press",
       "poster": "https://previews.movekit.com/exercises/barbell-incline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-incline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-incline-bench-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "33",
@@ -144,7 +156,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-rack-pull",
       "poster": "https://previews.movekit.com/exercises/barbell-rack-pull/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-rack-pull/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-rack-pull/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "131",
@@ -178,7 +194,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-single-leg-calf-raise",
       "poster": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "681",
@@ -212,7 +232,11 @@
       ],
       "url": "https://movekit.com/exercises/foot-assisted-pull-up",
       "poster": "https://previews.movekit.com/exercises/foot-assisted-pull-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/foot-assisted-pull-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/foot-assisted-pull-up/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "152",
@@ -249,7 +273,11 @@
       ],
       "url": "https://movekit.com/exercises/inverted-row",
       "poster": "https://previews.movekit.com/exercises/inverted-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/inverted-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/inverted-row/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "519",
@@ -283,7 +311,11 @@
       ],
       "url": "https://movekit.com/exercises/seated-barbell-military-press",
       "poster": "https://previews.movekit.com/exercises/seated-barbell-military-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/seated-barbell-military-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/seated-barbell-military-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     }
   ]
 }

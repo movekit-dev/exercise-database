@@ -38,7 +38,11 @@
       ],
       "url": "https://movekit.com/exercises/thoracic-extension-over-foam-roller",
       "poster": "https://previews.movekit.com/exercises/thoracic-extension-over-foam-roller/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/thoracic-extension-over-foam-roller/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/thoracic-extension-over-foam-roller/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     }
   ]
 }

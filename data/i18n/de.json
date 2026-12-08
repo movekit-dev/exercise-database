@@ -1,0 +1,2875 @@
+{
+  "locale": "de",
+  "nativeName": "Deutsch",
+  "englishName": "German",
+  "rtl": false,
+  "license": "CC BY 4.0",
+  "source": "https://movekit.com/catalog.json",
+  "coverage": {
+    "exercises": 697,
+    "muscles": 16,
+    "equipment": 29,
+    "movementPatterns": 14,
+    "difficulties": 3
+  },
+  "muscles": {
+    "Adductors": "Adduktoren",
+    "Back": "Rücken",
+    "Biceps": "Bizeps",
+    "Calves": "Waden",
+    "Chest": "Brust",
+    "Core": "Rumpf",
+    "Forearms": "Unterarme",
+    "Glutes": "Gesäß",
+    "Hamstrings": "Beinbeuger",
+    "Lower Back": "Unterer Rücken",
+    "Neck": "Nacken",
+    "Quadriceps": "Quadrizeps",
+    "Shoulders": "Schultern",
+    "Tibialis": "Schienbeinmuskel",
+    "Trapezius": "Trapezmuskel",
+    "Triceps": "Trizeps"
+  },
+  "equipment": {
+    "Backpack": "Rucksack",
+    "Band": "Widerstandsband",
+    "Barbell": "Langhantel",
+    "Battle Ropes": "Battle Ropes",
+    "Bench": "Trainingsbank",
+    "Bicycle": "Fahrrad",
+    "Bodyweight": "Körpergewicht",
+    "Box": "Trainingsbox",
+    "Cable Machine": "Kabelzug",
+    "Chair": "Stuhl",
+    "Dip Bars": "Dip-Barren",
+    "Dowel": "Trainingsstab",
+    "Dumbbell": "Kurzhantel",
+    "Foam Roller": "Faszienrolle",
+    "Kettlebell": "Kettlebell",
+    "Landmine": "Landmine-Halterung",
+    "Machine": "Maschine",
+    "Medicine Ball": "Medizinball",
+    "Pole": "Stange",
+    "Pull-up Bar": "Klimmzugstange",
+    "Sled": "Gewichtsschlitten",
+    "Slider": "Gleitpads",
+    "Squat Rack": "Kniebeugenständer",
+    "Stability Ball": "Gymnastikball",
+    "Suspension Straps": "Schlingengurte",
+    "Towel": "Handtuch",
+    "Wall": "Wand",
+    "Weight Plate": "Hantelscheibe",
+    "Wrist Roller": "Unterarmroller"
+  },
+  "movementPatterns": {
+    "Cardio": "Ausdauer",
+    "Carry": "Tragen",
+    "Core": "Rumpf",
+    "Hinge": "Hüftscharnier",
+    "Hip Abduction": "Hüftabduktion",
+    "Isolation": "Isolation",
+    "Lunge": "Ausfallschritt",
+    "Mobility": "Mobilität",
+    "Plyometric": "Plyometrie",
+    "Pull": "Zug",
+    "Push": "Druck",
+    "Rotation": "Rotation",
+    "Squat": "Kniebeuge",
+    "Stretch": "Dehnung"
+  },
+  "difficulties": {
+    "beginner": "Anfänger",
+    "intermediate": "Fortgeschritten",
+    "advanced": "Profi"
+  },
+  "exercises": {
+    "2-to-1-landing": {
+      "name": "Beidbeiniger Absprung mit einbeiniger Landung",
+      "description": "Plyometrische Landeübung mit dem Körpergewicht für Sprungkontrolle, Quadrizeps, Gesäß und Gelenkstabilität."
+    },
+    "90-90-hip-switches": {
+      "name": "90/90-Hüftwechsel",
+      "description": "Dynamische Mobilitätsübung am Boden zur Verbesserung der Innen- und Außenrotation der Hüfte."
+    },
+    "abdominals-stretch-variation-four": {
+      "name": "Bauchdehnung auf dem Gymnastikball (Variante 4)",
+      "description": "Sanfte Dehnübung über dem Gymnastikball zur Öffnung der vorderen Rumpf- und Bauchmuskulatur."
+    },
+    "abdominals-stretch-variation-one": {
+      "name": "Bauchdehnung (Variante 1)",
+      "description": "Körpergewichtsübung zur Dehnung und Mobilisation der geraden Bauchmuskulatur und vorderen Körperkette."
+    },
+    "abdominals-stretch-variation-three": {
+      "name": "Bauchdehnung (Variante 3)",
+      "description": "Dehnübung ohne Geräte zur gezielten Entspannung und Längung der Bauch- und Rumpfmuskulatur."
+    },
+    "abdominals-stretch-variation-two": {
+      "name": "Bauchdehnung (Variante 2)",
+      "description": "Dynamische Mobilitäts- und Dehnübung mit dem Körpergewicht für eine geschmeidige Rumpf- und Bauchmuskulatur."
+    },
+    "adductor-groin-stretch": {
+      "name": "Adduktoren- und Leistendehnung",
+      "description": "Statische Dehnübung mit dem Körpergewicht für die Oberschenkelinnenseiten, Leisten und Beinbeuger."
+    },
+    "alternating-hammer-curl": {
+      "name": "Wechselseitige Kurzhantel-Hammercurls",
+      "description": "Isolationsübung mit Kurzhanteln im Neutralgriff für Bizeps, Armbeuger und kräftige Unterarme."
+    },
+    "anti-gravity-press": {
+      "name": "Anti-Gravity-Press mit Kurzhanteln",
+      "description": "Anspruchsvolles Kurzhantel-Überkopfdrücken in Bauchlage auf der Trainingsbank für Schultern, Trizeps und oberen Rücken."
+    },
+    "arc-trainer": {
+      "name": "Arc Trainer",
+      "description": "Gelenkschonendes Ausdauertraining an der Maschine mit bogenförmiger Schrittbewegung für Beine, Gesäß und Waden."
+    },
+    "archer-push-up": {
+      "name": "Bogenschützen-Liegestütze",
+      "description": "Fortgeschrittene einarmig betonte Eigengewichtsübung für Brust, Schultern, Trizeps und hohe Rumpfstabilität."
+    },
+    "arm-circles-front-back": {
+      "name": "Armkreisen vorwärts und rückwärts",
+      "description": "Klassische Aufwärm- und Mobilitätsübung ohne Geräte zur Mobilisation und Durchblutung der Schultergelenke."
+    },
+    "arnold-press": {
+      "name": "Arnold Press",
+      "description": "Rotierendes Kurzhantel-Schulterdrücken auf der Bank für alle Anteile der Schultern und den Trizeps."
+    },
+    "assault-bike": {
+      "name": "Assault Bike",
+      "description": "Intensives Ganzkörper-Ausdauertraining auf dem Luftwiderstands-Ergometer für Beine, Schultern, Rumpf und Herz-Kreislauf-System."
+    },
+    "assisted-pistol-squat": {
+      "name": "Unterstützte einbeinige Kniebeuge (Pistol Squat)",
+      "description": "Einbeinige Kniebeuge mit Haltestange zur schrittweisen Kräftigung von Quadrizeps, Gesäß und Gleichgewicht."
+    },
+    "b-stance-hip-thrust": {
+      "name": "B-Stance-Hip-Thrust",
+      "description": "Einseitig betonte Hüftstreckübung an der Trainingsbank für gezielten Muskelaufbau im Gesäß und Beinbeuger."
+    },
+    "back-extension": {
+      "name": "Rückenstrecken",
+      "description": "Klassische Hüftscharnier-Übung an der Bank zur Kräftigung von unterem Rücken, Gesäß und Beinbeugern."
+    },
+    "backpack-curls": {
+      "name": "Rucksack-Bizepscurls",
+      "description": "Einfache Heimtrainings-Isolationsübung mit einem beladenen Rucksack für Bizeps und Unterarme."
+    },
+    "backpack-row": {
+      "name": "Rucksack-Rudern",
+      "description": "Zugübung mit einem beladenen Rucksack zur Kräftigung von Rücken, Bizeps und hinteren Schultern."
+    },
+    "backstroke-swim": {
+      "name": "Rückenschwimmen",
+      "description": "Gelenkschonendes Ausdauerschwimmen in Rückenlage mit Schwerpunkt auf Rücken, Schultern, Rumpf und Beinarbeit."
+    },
+    "band-assisted-pull-up": {
+      "name": "Klimmzüge mit Widerstandsband",
+      "description": "Unterstützte Zugübung an der Klimmzugstange mit Widerstandsband für Rücken, Bizeps und Trapezmuskel."
+    },
+    "band-curl": {
+      "name": "Bizepscurls mit Widerstandsband",
+      "description": "Isolationsübung mit dem Widerstandsband für gezielten Spannungsaufbau im Bizeps im gesamten Bewegungsradius."
+    },
+    "band-external-rotation": {
+      "name": "Außenrotation der Schulter mit Widerstandsband",
+      "description": "Gezielte Isolationsübung mit dem Widerstandsband zur Kräftigung der Außenrotatoren und Schultergesundheit."
+    },
+    "band-glute-bridge": {
+      "name": "Beckenheben mit Widerstandsband",
+      "description": "Hüftstreckübung in Rückenlage mit Widerstandsband für starke Gesäßmuskeln, Beinbeuger und Rumpfstabilität."
+    },
+    "band-good-morning": {
+      "name": "Good Mornings mit Widerstandsband",
+      "description": "Hüftscharnier-Übung im Stand mit Widerstandsband für Gesäß, Beinbeuger und den unteren Rücken."
+    },
+    "band-high-face-pull": {
+      "name": "Hohe Face Pulls mit Widerstandsband",
+      "description": "Zugübung mit dem Widerstandsband für hintere Schultern, Trapezmuskel und eine stabile Körperhaltung."
+    },
+    "band-hip-abduction": {
+      "name": "Hüftabduktion mit Widerstandsband",
+      "description": "Stehende Abduktionsübung mit Widerstandsband am Kniebeugenständer zur Kräftigung der seitlichen Gesäßmuskulatur."
+    },
+    "band-internal-rotation-endurance-test": {
+      "name": "Kraftausdauertest der Rotatorenmanschette (Innenrotation mit Band)",
+      "description": "Rotationsübung mit dem Widerstandsband zur Überprüfung und Kräftigung der Schulter-Innenrotatoren."
+    },
+    "band-kneeling-pulldown": {
+      "name": "Kniender Latzug mit Widerstandsband",
+      "description": "Vertikale Zugübung im Kniestand mit Widerstandsband für den breiten Rückenmuskel und Bizeps."
+    },
+    "band-lateral-raise": {
+      "name": "Seitheben mit Widerstandsband",
+      "description": "Isolationsübung im Stand mit dem Widerstandsband für die seitliche Schultermuskulatur."
+    },
+    "band-leg-curl": {
+      "name": "Beinbeugen mit Widerstandsband",
+      "description": "Isolationsübung auf der Trainingsbank mit Widerstandsband zur Kräftigung der Oberschenkelrückseite und Waden."
+    },
+    "band-overhead-press": {
+      "name": "Schulterdrücken mit Widerstandsband",
+      "description": "Vertikale Druckübung im Stand mit Widerstandsband für Schultern, Trizeps und Rumpfspannung."
+    },
+    "band-pull-through": {
+      "name": "Pull-Through mit Widerstandsband",
+      "description": "Dynamische Hüftstreckübung mit dem Widerstandsband für Gesäß, Beinbeuger und unteren Rücken."
+    },
+    "band-pullover": {
+      "name": "Überzüge mit Widerstandsband",
+      "description": "Zugübung mit dem Widerstandsband zur gezielten Aktivierung und Kräftigung der Rückenmuskulatur."
+    },
+    "band-romanian-deadlift": {
+      "name": "Rumänisches Kreuzheben mit Widerstandsband",
+      "description": "Hüftscharnier-Übung mit dem Widerstandsband für Gesäß, Beinbeuger und stabile Rumpfmuskulatur."
+    },
+    "band-row": {
+      "name": "Rudern mit Widerstandsband",
+      "description": "Horizontale Zugübung mit dem Widerstandsband für den oberen Rücken und den Bizeps."
+    },
+    "band-seated-pulldown": {
+      "name": "Sitzender Latzug mit Widerstandsband",
+      "description": "Vertikale Zugübung im Sitzen mit Widerstandsband für Rücken, Bizeps und Unterarme."
+    },
+    "band-shoulder-dislocates": {
+      "name": "Schulterkreisen mit Widerstandsband",
+      "description": "Mobilitätsübung mit dem Widerstandsband zur Verbesserung der Schulterbeweglichkeit und Brustöffnung."
+    },
+    "band-shrug": {
+      "name": "Schulterheben mit Widerstandsband",
+      "description": "Isolationsübung im Stand mit Widerstandsband zur gezielten Kräftigung des oberen Trapezmuskels."
+    },
+    "band-single-arm-lateral-raise": {
+      "name": "Einarmiges Seitheben mit Widerstandsband",
+      "description": "Einseitige Isolationsübung mit dem Widerstandsband für präzisen Muskelreiz in der seitlichen Schulter."
+    },
+    "band-squat": {
+      "name": "Kniebeugen mit Widerstandsband",
+      "description": "Unterkörperübung mit elastischem Widerstand für Quadrizeps, Gesäß, Beinbeuger und Rumpf."
+    },
+    "band-straight-arm-pulldown": {
+      "name": "Gestreckter Latzug mit Widerstandsband",
+      "description": "Zugübung mit gestreckten Armen und Widerstandsband für den Latissimus, hintere Schultern und Trizeps."
+    },
+    "band-tricep-kickbacks": {
+      "name": "Trizeps-Kickbacks mit Widerstandsband",
+      "description": "Isolationsübung mit dem Widerstandsband zur gezielten Streckung und Kräftigung des Trizeps."
+    },
+    "band-wood-chopper": {
+      "name": "Holzhacker mit Widerstandsband",
+      "description": "Kraftvolle diagonale Rotationsübung mit dem Widerstandsband für schräge Bauchmuskeln und Rumpfkraft."
+    },
+    "banded-ankle-dorsiflexion-mobilization": {
+      "name": "Sprunggelenksmobilisation mit Widerstandsband",
+      "description": "Bandgestützte Mobilitätsübung auf der Trainingsbox zur Verbesserung der Dorsalflexion im Sprunggelenk."
+    },
+    "banded-clamshell": {
+      "name": "Muschel-Übung (Clamshell) mit Widerstandsband",
+      "description": "Seitliche Hüftabduktionsübung mit Widerstandsband zur Aktivierung der kleinen Gesäßmuskeln und Hüftstabilität."
+    },
+    "banded-eccentric-tibialis-raise": {
+      "name": "Exzentrisches Schienbeinheben mit Widerstandsband",
+      "description": "Kontrollierte Isolationsübung mit Widerstandsband zur gezielten Kräftigung der vorderen Schienbeinmuskulatur."
+    },
+    "banded-monster-walk": {
+      "name": "Monster Walk mit Widerstandsband",
+      "description": "Dynamische Gehübung mit Widerstandsband zur Kräftigung von seitlichem Gesäß, Hüftstabilisatoren und Beinen."
+    },
+    "barbell-banded-back-squat": {
+      "name": "Langhantel-Kniebeuge mit Widerstandsband",
+      "description": "Fortgeschrittene Kniebeugen-Variante mit Langhantel und progressivem Bandwiderstand für Quadrizeps und Gesäß."
+    },
+    "barbell-behind-the-back-30-degree-shrug": {
+      "name": "Langhantel-Schulterheben hinter dem Rücken (30 Grad)",
+      "description": "Isolationsübung mit der Langhantel hinter dem Körper für den oberen Trapezmuskel."
+    },
+    "barbell-bench-press": {
+      "name": "Langhantel-Bankdrücken",
+      "description": "Klassische Grundübung mit der Langhantel auf der Trainingsbank für Brust, Trizeps und vordere Schultern."
+    },
+    "barbell-bent-over-row": {
+      "name": "Vorgebeugtes Langhantelrudern",
+      "description": "Mehrgelenks-Zugübung mit der Langhantel im vorgebeugten Stand für Rücken und Bizeps."
+    },
+    "barbell-bent-over-row-overhand": {
+      "name": "Vorgebeugtes Langhantelrudern im Obergriff",
+      "description": "Kraftvolle Zugübung mit der Langhantel im Obergriff für oberen Rücken, Trapezmuskel und Arme."
+    },
+    "barbell-box-squats": {
+      "name": "Langhantel-Box-Kniebeugen",
+      "description": "Kniebeugen-Variante mit Langhantel auf eine Trainingsbox für explosive Kraft aus Quadrizeps und Gesäß."
+    },
+    "barbell-bulgarian-split-squat": {
+      "name": "Bulgarische Kniebeuge mit Langhantel",
+      "description": "Anspruchsvolle einbeinige Langhantelübung an der Trainingsbank für Quadrizeps, Gesäß, Adduktoren und Gleichgewicht."
+    },
+    "barbell-clean-and-jerk": {
+      "name": "Langhantel-Stoßen (Umsetzen und Ausstoßen)",
+      "description": "Olympische Ganzkörper-Langhantelübung für explosive Bein-, Hüft-, Rücken- und Schulterkraft."
+    },
+    "barbell-clean-and-press": {
+      "name": "Langhantel-Umsetzen und Schulterdrücken",
+      "description": "Komplexe Mehrgelenksübung mit der Langhantel für explosive Hüftstreckung, Schultern, Rumpf und Trizeps."
+    },
+    "barbell-close-grip-bench-press": {
+      "name": "Enges Langhantel-Bankdrücken",
+      "description": "Schwere Druckübung mit engem Griff auf der Bank mit Fokus auf Trizeps und innere Brust."
+    },
+    "barbell-curl": {
+      "name": "Langhantel-Bizepscurls",
+      "description": "Klassische Isolationsübung im Stand mit der Langhantel für Masse und Kraft in Bizeps und Unterarmen."
+    },
+    "barbell-deadlift": {
+      "name": "Langhantel-Kreuzheben",
+      "description": "Zentrale Ganzkörper-Grundübung mit der Langhantel für Gesäß, Beinbeuger, unteren Rücken und Griffkraft."
+    },
+    "barbell-drag-curl": {
+      "name": "Langhantel-Drag-Curls",
+      "description": "Bizeps-Isolationsübung mit körpernahem Zugweg der Langhantel für intensive Belastung des langen Bizepskopfes."
+    },
+    "barbell-floor-press": {
+      "name": "Langhantel-Floor-Press",
+      "description": "Schwere Druckübung in Rückenlage am Boden für Brust, Trizeps und Schultern mit reduziertem Bewegungsumfang."
+    },
+    "barbell-forward-lunges": {
+      "name": "Langhantel-Ausfallschritte vorwärts",
+      "description": "Dynamische einbeinige Langhantelübung für Quadrizeps, Gesäß, Beinbeuger und Rumpfstabilität."
+    },
+    "barbell-front-rack-step-up-knee-drive": {
+      "name": "Langhantel-Step-Up mit Kniehub (Front-Rack)",
+      "description": "Einbeinige Aufstiegsübung mit Langhantel in der Frontablage auf eine Box für Quadrizeps und Gesäß."
+    },
+    "barbell-front-raise": {
+      "name": "Langhantel-Frontheben",
+      "description": "Isolationsübung im Stand mit der Langhantel für vordere Schultern, obere Brust und Trapezmuskel."
+    },
+    "barbell-glute-bridge": {
+      "name": "Langhantel-Beckenheben",
+      "description": "Hüftstreckübung am Boden mit der Langhantel für kräftige Gesäßmuskulatur, Beinbeuger und Rumpf."
+    },
+    "barbell-hack-squat": {
+      "name": "Langhantel-Hackenschmidt-Kniebeuge",
+      "description": "Kniebeugen-Variante mit der Langhantel hinter den Beinen für gezielten Fokus auf den Quadrizeps."
+    },
+    "barbell-high-incline-bench-press": {
+      "name": "Steiles Langhantel-Schrägbankdrücken",
+      "description": "Druckübung auf steil eingestellter Schrägbank mit Langhantel für obere Brust, Schultern und Trizeps."
+    },
+    "barbell-hip-thrust": {
+      "name": "Langhantel-Hip-Thrust",
+      "description": "Schwere Hüftstreckübung an der Trainingsbank mit der Langhantel für maximalen Muskelreiz im Gesäß."
+    },
+    "barbell-incline-bench-press": {
+      "name": "Langhantel-Schrägbankdrücken",
+      "description": "Grundübung auf der Schrägbank mit Langhantel für die obere Brustmuskulatur, vordere Schultern und Trizeps."
+    },
+    "barbell-landmine-row": {
+      "name": "Langhantel-Landmine-Rudern",
+      "description": "Vorgebeugte Zugübung an der Landmine-Halterung für den mittleren Rücken, Bizeps und Trapezmuskel."
+    },
+    "barbell-lunge": {
+      "name": "Langhantel-Ausfallschritte",
+      "description": "Einbeinige Kraftübung mit der Langhantel für Quadrizeps, Gesäß, Beinbeuger und Koordinationsfähigkeit."
+    },
+    "barbell-muscle-snatch": {
+      "name": "Langhantel-Kraftreißen (Muscle Snatch)",
+      "description": "Dynamische Langhantel-Zugübung ohne erneutes Abtauchen für Schultern, Trapezmuskel, Hüfte und Beine."
+    },
+    "barbell-overhead-press": {
+      "name": "Langhantel-Schulterdrücken",
+      "description": "Klassische Überkopf-Druckübung im Stand mit der Langhantel für kräftige Schultern und Trizeps."
+    },
+    "barbell-power-snatch": {
+      "name": "Langhantel-Standreißen (Power Snatch)",
+      "description": "Explosive Gewichtheberübung mit der Langhantel für Ganzkörper-Schnellkraft, Beine, Hüfte und Schultern."
+    },
+    "barbell-pullover": {
+      "name": "Langhantel-Überzüge",
+      "description": "Mehrgelenksübung in Rückenlage auf der Bank mit Langhantel für Latissimus, Brustkorb und Brust."
+    },
+    "barbell-rack-pull": {
+      "name": "Langhantel-Rack-Pulls",
+      "description": "Teil-Kreuzheben aus dem Kniebeugenständer für oberen Rücken, Trapezmuskel, Gesäß und Griffkraft."
+    },
+    "barbell-rear-delt-row": {
+      "name": "Langhantelrudern für die hintere Schulter",
+      "description": "Weit gegriffene Zugübung mit der Langhantel mit Fokus auf hintere Schultern und oberen Rücken."
+    },
+    "barbell-reverse-lunge": {
+      "name": "Langhantel-Ausfallschritte rückwärts",
+      "description": "Kniegelenkschonende Ausfallschritt-Variante mit der Langhantel für Quadrizeps, Gesäß und Rumpfstabilität."
+    },
+    "barbell-romanian-deadlift": {
+      "name": "Rumänisches Langhantel-Kreuzheben",
+      "description": "Hüftscharnier-Grundübung mit der Langhantel für Beinbeuger, Gesäß und den unteren Rücken."
+    },
+    "barbell-shrug": {
+      "name": "Langhantel-Schulterheben (Shrugs)",
+      "description": "Schwere Isolationsübung im Stand mit der Langhantel zur Kräftigung des oberen Trapezmuskels."
+    },
+    "barbell-skullcrusher": {
+      "name": "Langhantel-Stirndrücken (French Press)",
+      "description": "Klassische Isolationsübung in Rückenlage auf der Bank mit Langhantel für die gesamte Trizepsmuskulatur."
+    },
+    "barbell-snatch": {
+      "name": "Langhantel-Reißen (Snatch)",
+      "description": "Anspruchsvolle olympische Langhantelübung für maximale Schnellkraft, Beweglichkeit, Beine, Rücken und Schultern."
+    },
+    "barbell-spinal-jefferson-curl": {
+      "name": "Langhantel-Jefferson-Curl",
+      "description": "Kontrollierte Wirbelsäulen-Beugeübung mit leichter Langhantel zur Dehnung und Kräftigung der hinteren Kette."
+    },
+    "barbell-split-squat": {
+      "name": "Langhantel-Split-Kniebeuge",
+      "description": "Stationäre einbeinige Kniebeuge mit der Langhantel für Quadrizeps, Gesäß und Oberschenkelrückseite."
+    },
+    "barbell-squat": {
+      "name": "Langhantel-Kniebeuge",
+      "description": "Zentrale Unterkörper-Grundübung mit der Langhantel für Quadrizeps, Gesäß und Beinbeuger."
+    },
+    "barbell-step-up-knee-drive": {
+      "name": "Langhantel-Step-Up mit Kniehub",
+      "description": "Dynamische Aufstiegsübung mit Langhantel auf eine Trainingsbox für Quadrizeps, Gesäß und Balance."
+    },
+    "barbell-stiff-leg-deadlifts": {
+      "name": "Langhantel-Kreuzheben mit gestreckten Beinen",
+      "description": "Hüftscharnier-Übung mit der Langhantel zur intensiven Dehnung und Kräftigung von Beinbeugern und Gesäß."
+    },
+    "barbell-thruster": {
+      "name": "Langhantel-Thruster",
+      "description": "Kombinierte Frontkniebeuge und Überkopfdrücken mit der Langhantel für Beine, Gesäß, Schultern und Ausdauer."
+    },
+    "barbell-upright-row": {
+      "name": "Aufrechtes Langhantelrudern",
+      "description": "Vertikale Zugübung im Stand mit der Langhantel für seitliche Schultern und oberen Trapezmuskel."
+    },
+    "barbell-walking-lunge": {
+      "name": "Gehende Langhantel-Ausfallschritte",
+      "description": "Anspruchsvolle Ausfallschritte im Gehen mit der Langhantel für Quadrizeps, Gesäß, Waden und Rumpf."
+    },
+    "barbell-wrist-curl": {
+      "name": "Langhantel-Handgelenkcurls",
+      "description": "Isolationsübung an der Trainingsbank mit der Langhantel für Unterarmbeuger und Griffkraft."
+    },
+    "battle-ropes": {
+      "name": "Battle Ropes",
+      "description": "Hochintensives Intervall- und Ausdauertraining mit schweren Trainingsseilen für Schultern, Rumpf, Arme und Kondition."
+    },
+    "bayesian-curl": {
+      "name": "Bayesian Curl am Kabelzug",
+      "description": "Bizeps-Isolationsübung am Kabelzug aus gedehnter Schulterposition für maximalen Reiz im langen Bizepskopf."
+    },
+    "bear-crawl": {
+      "name": "Bärengang",
+      "description": "Dynamische Ganzkörper-Fortbewegung auf Händen und Füßen für Rumpfstabilität, Schultern, Beine und Ausdauer."
+    },
+    "behind-the-neck-press": {
+      "name": "Nackendrücken mit Langhantel",
+      "description": "Fortgeschrittenes Langhantel-Schulterdrücken hinter dem Kopf für Schultern, Trizeps und oberen Trapezmuskel."
+    },
+    "belt-squat": {
+      "name": "Gürtelkniebeuge (Belt Squat)",
+      "description": "Wirbelsäulenentlastende Kniebeuge an der Maschine mit Hüftgurt für Quadrizeps, Gesäß und Beinbeuger."
+    },
+    "bench-dips": {
+      "name": "Bank-Dips",
+      "description": "Eigengewichts-Druckübung an der Trainingsbank zur gezielten Kräftigung der Trizepsmuskulatur."
+    },
+    "bench-dragon-flag": {
+      "name": "Dragon Flag an der Trainingsbank",
+      "description": "Hochanspruchsvolle Eigengewichtsübung an der Trainingsbank für extreme Rumpfkraft und Körperspannung."
+    },
+    "bent-knee-soleus-raise": {
+      "name": "Wadenheben mit gebeugten Knien (Soleus)",
+      "description": "Isolationsübung auf einer Erhöhung mit gebeugten Knien für den tiefen Schollenmuskel der Wade."
+    },
+    "bicycle-crunches": {
+      "name": "Fahrrad-Crunches (Käfer-Crunches)",
+      "description": "Dynamische Rotationsübung am Boden mit dem Körpergewicht für gerade und schräge Bauchmuskeln."
+    },
+    "bird-dog": {
+      "name": "Diagonaler Vierfüßlerstand (Bird Dog)",
+      "description": "Stabilisierende Eigengewichtsübung für Rumpf, unteren Rücken, Gesäß und eine ruhige Wirbelsäule."
+    },
+    "body-saw": {
+      "name": "Body Saw mit Gleitpads",
+      "description": "Intensive Unterarmstütz-Variante mit Gleitpads für hohe Bauchspannung, Rumpfstabilität und Schulterkontrolle."
+    },
+    "bodyweight-alternating-lateral-lunge": {
+      "name": "Wechselseitige seitliche Ausfallschritte",
+      "description": "Seitliche Eigengewichts-Ausfallschritte zur Kräftigung von Gesäß, Quadrizeps und Beweglichkeit der Hüfte."
+    },
+    "bodyweight-alternating-reverse-lunges": {
+      "name": "Wechselseitige Ausfallschritte rückwärts",
+      "description": "Dynamische rückwärtige Ausfallschritte mit dem Körpergewicht für Quadrizeps, Gesäß und Balance."
+    },
+    "bodyweight-box-squat": {
+      "name": "Box-Kniebeugen mit Körpergewicht",
+      "description": "Einsteigerfreundliche Kniebeugen-Variante an der Trainingsbox für saubere Technik, Gesäß und Quadrizeps."
+    },
+    "bodyweight-deadlift": {
+      "name": "Kreuzheben mit Körpergewicht",
+      "description": "Grundlegende Hüftscharnier-Übung ohne Geräte zur Aktivierung von Gesäß, Beinbeugern und unterem Rücken."
+    },
+    "bodyweight-deficit-reverse-lunge": {
+      "name": "Defizit-Ausfallschritte rückwärts",
+      "description": "Rückwärtige Ausfallschritte von einer Trainingsbox mit vergrößertem Bewegungsradius für Gesäß und Quadrizeps."
+    },
+    "bodyweight-donkey-calf-raise": {
+      "name": "Donkey-Wadenheben mit Körpergewicht",
+      "description": "Vorgebeugte Waden-Isolationsübung mit Trainingsbank und Box für intensive Dehnung der Wadenmuskulatur."
+    },
+    "bodyweight-elevated-push-up": {
+      "name": "Erhöhte Liegestütze (Füße auf Box)",
+      "description": "Anspruchsvolle Liegestütz-Variante mit erhöhten Füßen auf einer Box für Brust und Trizeps."
+    },
+    "bodyweight-hip-abduction": {
+      "name": "Hüftabduktion mit Körpergewicht",
+      "description": "Isolierte Abduktionsübung ohne Geräte zur gezielten Aktivierung und Kräftigung der seitlichen Gesäßmuskulatur."
+    },
+    "bodyweight-knee-push-ups": {
+      "name": "Knie-Liegestütze",
+      "description": "Einsteigerfreundliche Druckübung mit dem Körpergewicht zum Aufbau von Brust- und Trizepskraft."
+    },
+    "bodyweight-reverse-lunge": {
+      "name": "Ausfallschritte rückwärts mit Körpergewicht",
+      "description": "Gelenkschonende einbeinige Beinübung ohne Geräte für Gesäß, Quadrizeps, Beinbeuger und Stabilität."
+    },
+    "bodyweight-russian-twist": {
+      "name": "Russian Twist mit Körpergewicht",
+      "description": "Rotationsübung im Sitzen ohne Zusatzgewicht zur Kräftigung der schrägen und tiefen Bauchmuskulatur."
+    },
+    "bodyweight-spinal-jefferson-curl": {
+      "name": "Jefferson-Curl mit Körpergewicht",
+      "description": "Langsame segmentale Wirbelsäulendehnung ohne Geräte für Mobilität im unteren Rücken und der Rückseite."
+    },
+    "bodyweight-squat": {
+      "name": "Kniebeugen mit Körpergewicht",
+      "description": "Grundlegende Eigengewichtsübung für den Unterkörper mit Fokus auf Quadrizeps und Gesäßmuskulatur."
+    },
+    "bodyweight-squat-to-stand": {
+      "name": "Squat-to-Stand-Mobilisation",
+      "description": "Dynamische Mobilitätsübung mit dem Körpergewicht für Beinbeuger, Gesäß, Adduktoren und tiefe Kniebeuge."
+    },
+    "bodyweight-step-up": {
+      "name": "Step-Ups mit Körpergewicht",
+      "description": "Einbeinige Aufstiegsübung auf eine Trainingsbox für Quadrizeps, Gesäß, Waden und Gleichgewicht."
+    },
+    "bounds": {
+      "name": "Sprunglauf (Bounds)",
+      "description": "Explosive plyometrische Sprungserie mit dem Körpergewicht für Sprintkraft, Quadrizeps, Gesäß und Waden."
+    },
+    "box-jump": {
+      "name": "Box-Sprünge (Box Jump)",
+      "description": "Plyometrischer Strecksprung auf eine Trainingsbox zur Entwicklung von Explosivkraft in Beinen und Gesäß."
+    },
+    "bradford-press": {
+      "name": "Bradford-Press mit Langhantel",
+      "description": "Kontinuierliches Langhantel-Schulterdrücken abwechselnd vor und hinter dem Kopf für intensive Schulterspannung."
+    },
+    "breaststroke-swim": {
+      "name": "Brustschwimmen",
+      "description": "Klassisches Ausdauerschwimmen mit gleichmäßiger Beanspruchung von Rücken, Brust, Adduktoren, Schultern und Rumpf."
+    },
+    "broad-jump": {
+      "name": "Standweitsprung",
+      "description": "Explosive horizontale Sprungübung mit dem Körpergewicht für Schnellkraft in Quadrizeps, Gesäß und Waden."
+    },
+    "broomstick-pass-throughs": {
+      "name": "Schulterüberzüge mit Trainingsstab",
+      "description": "Mobilitätsübung mit einem Trainingsstab zur Verbesserung der Schulterbeweglichkeit und Dehnung der Brust."
+    },
+    "bulgarian-split-squat": {
+      "name": "Bulgarische Kniebeuge",
+      "description": "Einbeinige Eigengewichtsübung mit hinterem Fuß auf der Trainingsbank für Gesäß, Quadrizeps und Stabilität."
+    },
+    "burpee": {
+      "name": "Burpee",
+      "description": "Ganzkörper-Ausdauerübung aus Kniebeuge, Liegestütz und Strecksprung für Rumpf, Brust, Beine und Kondition."
+    },
+    "butterfly-swim": {
+      "name": "Schmetterlingsschwimmen",
+      "description": "Hochintensiver Schwimmstil für Fortgeschrittene mit starker Beanspruchung von Rücken, Brust, Schultern und Rumpf."
+    },
+    "cable-30-degree-shrug": {
+      "name": "Schulterheben am Kabelzug (30 Grad)",
+      "description": "Isolationsübung am Kabelzug mit leicht abgewinkeltem Zugwinkel für den oberen Trapezmuskel."
+    },
+    "cable-bar-curl": {
+      "name": "Bizepscurls am Kabelzug mit Stange",
+      "description": "Isolationsübung am Kabelzug mit gerader Stange für konstante Spannung in der Bizepsmuskulatur."
+    },
+    "cable-bar-face-pull": {
+      "name": "Face Pulls am Kabelzug mit Stange",
+      "description": "Zugübung am Kabelzug mit Stange für die hinteren Schultern und den oberen Rücken."
+    },
+    "cable-bar-pushdown": {
+      "name": "Trizepsdrücken am Kabelzug mit Stange",
+      "description": "Klassische Isolationsübung am Kabelzug mit gerader Stange zur gezielten Kräftigung des Trizeps."
+    },
+    "cable-bar-reverse-grip-curl": {
+      "name": "Reverse Curls am Kabelzug mit Stange",
+      "description": "Isolationsübung im Obergriff am Kabelzug für Unterarmstrecker, Oberarmspeichenmuskel und Bizeps."
+    },
+    "cable-bench-chest-fly": {
+      "name": "Fliegende am Kabelzug auf der Flachbank",
+      "description": "Isolationsübung in Rückenlage auf der Bank am Kabelzug für gleichmäßige Spannung in der Brust."
+    },
+    "cable-bench-press": {
+      "name": "Bankdrücken am Kabelzug",
+      "description": "Horizontale Druckübung am Kabelzug für Brustmuskulatur und Trizeps mit konstantem Zugwiderstand."
+    },
+    "cable-bench-straight-leg-kickback": {
+      "name": "Gestreckte Bein-Kickbacks am Kabelzug auf der Bank",
+      "description": "Isolationsübung am Kabelzug mit Bank für gezielte Hüftstreckung, Gesäß und Oberschenkelrückseite."
+    },
+    "cable-chest-press": {
+      "name": "Brustdrücken am Kabelzug",
+      "description": "Stehende Druckübung am Kabelzug für Brust, vordere Schultern, Trizeps und Rumpfstabilität."
+    },
+    "cable-chop": {
+      "name": "Kabelzug-Holzhacker",
+      "description": "Diagonale Rotationsübung am Kabelzug zur Kräftigung der schrägen Bauchmuskeln und Rumpfrotation."
+    },
+    "cable-crossover-rear-delt-fly": {
+      "name": "Überkreuztes Seitheben rückwärts am Kabelzug",
+      "description": "Isolationsübung am Kabelzug auf Schulterhöhe für die hinteren Schultern und den Trapezmuskel."
+    },
+    "cable-decline-bench-press": {
+      "name": "Sitzendes Negativ-Brustdrücken am Kabelzug",
+      "description": "Druckübung im Sitzen am Kabelzug auf der Bank mit Fokus auf die untere Brust und Trizeps."
+    },
+    "cable-external-rotation": {
+      "name": "Schulter-Außenrotation am Kabelzug",
+      "description": "Präzise Isolationsübung am Kabelzug zur Kräftigung der Außenrotatoren und Stabilisierung der Schulter."
+    },
+    "cable-front-raise": {
+      "name": "Frontheben am Kabelzug",
+      "description": "Isolationsübung am Kabelzug mit gleichmäßiger Spannung für die vordere Schultermuskulatur und Rumpf."
+    },
+    "cable-high-to-low-fly": {
+      "name": "Cable Crossover von oben nach unten",
+      "description": "Isolations- und Druckübung am Kabelzug mit Betonung der unteren Brustmuskulatur und vorderen Schultern."
+    },
+    "cable-hip-abduction": {
+      "name": "Hüftabduktion am Kabelzug",
+      "description": "Stehende Isolationsübung mit Fußschlaufe am Kabelzug für seitliches Gesäß und Hüftstabilität."
+    },
+    "cable-incline-bench-press": {
+      "name": "Schrägbankdrücken am Kabelzug",
+      "description": "Druckübung auf der Schrägbank am Kabelzug für die obere Brust, vordere Schultern und Trizeps."
+    },
+    "cable-kickback": {
+      "name": "Glute Kickbacks am Kabelzug",
+      "description": "Isolationsübung im Stand am Kabelzug zur gezielten Kräftigung von Gesäß und Beinbeugern."
+    },
+    "cable-low-single-arm-lateral-raise": {
+      "name": "Einarmiges Seitheben am tiefen Kabelzug",
+      "description": "Einseitige Isolationsübung am Kabelzug mit konstanter Spannung für die seitliche Schulter."
+    },
+    "cable-low-to-high-fly": {
+      "name": "Cable Crossover von unten nach oben",
+      "description": "Aufwärts geführte Fliegende am Kabelzug zur gezielten Betonung der oberen Brustmuskulatur."
+    },
+    "cable-overhead-press": {
+      "name": "Schulterdrücken am Kabelzug",
+      "description": "Vertikale Druckübung am Kabelzug mit gleichmäßigem Widerstand für Schultern und Trizeps."
+    },
+    "cable-overhead-straight-bar-extensions": {
+      "name": "Überkopf-Trizepsstrecken am Kabelzug mit Stange",
+      "description": "Isolationsübung über Kopf am Kabelzug mit gerader Stange für den langen Trizepskopf."
+    },
+    "cable-overhead-tricep-press": {
+      "name": "Überkopf-Trizepsdrücken am Kabelzug",
+      "description": "Intensive Trizeps-Isolationsübung über Kopf am Kabelzug mit voller Dehnung des langen Kopfes."
+    },
+    "cable-pallof-press": {
+      "name": "Pallof Press am Kabelzug",
+      "description": "Anti-Rotationsübung am Kabelzug zur Kräftigung der tiefen Rumpfmuskulatur und seitlichen Bauchspannung."
+    },
+    "cable-pec-fly": {
+      "name": "Fliegende am Kabelzug",
+      "description": "Klassische Brust-Isolationsübung im Stand am Kabelzug für kontinuierliche Spannung über die volle Bewegung."
+    },
+    "cable-pull-through": {
+      "name": "Cable Pull-Through",
+      "description": "Gelenkschonende Hüftscharnier-Übung am tiefen Kabelzug für Gesäß, Beinbeuger und unteren Rücken."
+    },
+    "cable-rope-hammer-curl": {
+      "name": "Hammercurls am Kabelzug mit Seil",
+      "description": "Isolationsübung im Neutralgriff am Kabelzug mit Seil für Bizeps, Armbeuger und Unterarme."
+    },
+    "cable-rope-kneeling-face-pull": {
+      "name": "Kniende Face Pulls am Kabelzug mit Seil",
+      "description": "Stabile Zugübung im Kniestand am Kabelzug für hintere Schultern, Trapezmuskel und Außenrotatoren."
+    },
+    "cable-rope-overhead-tricep-extension": {
+      "name": "Überkopf-Trizepsstrecken am Kabelzug mit Seil",
+      "description": "Isolationsübung mit dem Trizepsseil über Kopf für maximale Dehnung und Kraft im Trizeps."
+    },
+    "cable-rope-pullover": {
+      "name": "Überzüge am Kabelzug mit Seil",
+      "description": "Zugübung mit gestreckten Armen am Kabelzug für den Latissimus, Rumpf und hintere Schultern."
+    },
+    "cable-rope-pushdown": {
+      "name": "Trizepsdrücken am Kabelzug mit Seil",
+      "description": "Beliebte Isolationsübung am Kabelzug mit dem Seilgriff für starke Streckung im Trizeps."
+    },
+    "cable-rope-upright-row": {
+      "name": "Aufrechtes Rudern am Kabelzug mit Seil",
+      "description": "Vertikale Zugübung am Kabelzug mit Seil für seitliche Schultern, Trapezmuskel und Bizeps."
+    },
+    "cable-row-bar-standing-row": {
+      "name": "Stehendes Rudern am Kabelzug mit Stange",
+      "description": "Horizontale Zugübung im Stand am Kabelzug mit Ruderstange für Rücken und Bizeps."
+    },
+    "cable-seated-rope-face-pull": {
+      "name": "Sitzende Face Pulls am Kabelzug mit Seil",
+      "description": "Kontrollierte Zugübung im Sitzen am Kabelzug für hintere Schultern und oberen Trapezmuskel."
+    },
+    "cable-seated-single-arm-row": {
+      "name": "Einarmiges Rudern im Sitzen am Kabelzug",
+      "description": "Einseitige Zugübung am Kabelzug für ausgewogene Rückenentwicklung, Trapezmuskel und Bizeps."
+    },
+    "cable-side-bend": {
+      "name": "Seitbeugen am Kabelzug",
+      "description": "Isolierte Rumpfübung im Stand am Kabelzug zur gezielten Kräftigung der schrägen Bauchmuskulatur."
+    },
+    "cable-single-arm-high-row-bench-supported": {
+      "name": "Einarmiges hohes Kabelrudern brustgestützt auf der Bank",
+      "description": "Brustgestützte einseitige Zugübung von oben am Kabelzug für Latissimus, oberen Rücken und Bizeps."
+    },
+    "cable-single-arm-neutral-grip-row": {
+      "name": "Einarmiges Kabelrudern im Neutralgriff",
+      "description": "Einseitige horizontale Zugübung am Kabelzug im Neutralgriff für Rückenmuskulatur und Bizeps."
+    },
+    "cable-single-arm-rear-delt-row": {
+      "name": "Einarmiges Kabelrudern für die hintere Schulter",
+      "description": "Gezielte einarmige Zugübung am Kabelzug mit Fokus auf hintere Schulter und oberen Rücken."
+    },
+    "cable-single-arm-rope-pushdown": {
+      "name": "Einarmiges Trizepsdrücken am Kabelzug mit Seil",
+      "description": "Einseitige Isolationsübung am Kabelzug zum Ausgleich von Kraftunterschieden im Trizeps."
+    },
+    "cable-single-arm-underhand-grip-row": {
+      "name": "Einarmiges Kabelrudern im Untergriff",
+      "description": "Einseitige Zugübung im Untergriff am Kabelzug für den unteren Latissimus und den Bizeps."
+    },
+    "cable-single-leg-laying-leg-curl": {
+      "name": "Einbeiniger Beinbeuger liegend an der Maschine",
+      "description": "Einseitige Isolationsübung an der Beinbeuger-Maschine für ausgewogene Kraft in Beinbeugern und Waden."
+    },
+    "cable-standing-low-to-high-wood-chopper": {
+      "name": "Stehender Kabelzug-Holzhacker von unten nach oben",
+      "description": "Aufwärts gerichtete Rotationsübung im Stand am Kabelzug für schräge Bauchmuskeln und Rumpfkraft."
+    },
+    "cable-standing-single-arm-chest-press": {
+      "name": "Einarmiges Brustdrücken im Stand am Kabelzug",
+      "description": "Einseitige Druckübung im Stand am Kabelzug für Brust, Schultern, Trizeps und Anti-Rotation."
+    },
+    "cable-supinating-row": {
+      "name": "Kabelrudern mit Handgelenksdrehung",
+      "description": "Zugübung am Kabelzug mit abschließender Auswärtsdrehung der Hände für Rücken, Schultern und Bizeps."
+    },
+    "cable-tricep-kickback": {
+      "name": "Trizeps-Kickback am Kabelzug",
+      "description": "Isolationsübung am Kabelzug mit gleichbleibender Zugspannung für eine gezielte Trizepskontraktion."
+    },
+    "cable-upright-row": {
+      "name": "Aufrechtes Rudern am Kabelzug",
+      "description": "Vertikale Zugübung am Kabelzug für Schultern, Trapezmuskel und Bizeps mit konstantem Widerstand."
+    },
+    "cable-wood-chopper": {
+      "name": "Holzhacker am Kabelzug",
+      "description": "Diagonale Rumpf-Rotationsübung am Kabelzug zur Kräftigung der schrägen Bauchmuskulatur."
+    },
+    "cable-wrist-curl": {
+      "name": "Handgelenkcurls am Kabelzug",
+      "description": "Isolationsübung am Kabelzug mit gleichmäßigem Zugwiderstand für Unterarmbeuger und Griffkraft."
+    },
+    "calf-raise-seated": {
+      "name": "Wadenheben sitzend an der Maschine",
+      "description": "Geführte Isolationsübung im Sitzen an der Maschine mit Fokus auf den tiefen Schollenmuskel der Wade."
+    },
+    "captains-chair-knee-raise": {
+      "name": "Knieheben am Beinhebeständer (Captain's Chair)",
+      "description": "Rumpfübung im Unterarmstütz am Barren zur gezielten Kräftigung der unteren und geraden Bauchmuskulatur."
+    },
+    "cat-camel": {
+      "name": "Katze-Kamel-Mobilisation",
+      "description": "Sanfte Eigengewichtsübung im Vierfüßlerstand zur Mobilisation von Lenden- und Brustwirbelsäule sowie Rumpf."
+    },
+    "chest-supported-dumbbell-row": {
+      "name": "Brustgestütztes Kurzhantelrudern",
+      "description": "Rückenschonende Zugübung in Bauchlage auf der Schrägbank für den oberen Rücken, Trapezmuskel und Bizeps."
+    },
+    "chest-supported-t-bar-row": {
+      "name": "Brustgestütztes T-Bar-Rudern",
+      "description": "Geführte Zugübung an der T-Bar-Maschine mit Brustauflage für Rücken, Trapezmuskel und hintere Schultern."
+    },
+    "chin-ups": {
+      "name": "Klimmzüge im Untergriff (Chin-Ups)",
+      "description": "Klassische Eigengewichts-Zugübung an der Klimmzugstange im Untergriff für Latissimus und Bizeps."
+    },
+    "close-grip-barbell-curl": {
+      "name": "Enge Langhantel-Bizepscurls",
+      "description": "Isolationsübung mit eng gegriffener Langhantel zur Betonung des äußeren Bizepskopfes und der Unterarme."
+    },
+    "close-grip-incline-push-up": {
+      "name": "Enge Schrägliegestütze",
+      "description": "Erhöhte Eigengewichts-Druckübung an der Trainingsbank mit engem Griff für Brust, Trizeps und Schultern."
+    },
+    "controlled-forearm-pronation-supination": {
+      "name": "Kontrollierte Unterarm-Pronation und -Supination",
+      "description": "Präzise Isolationsübung mit einer Kurzhantel zur Kräftigung der Unterarmdreher und Handgelenkstabilität."
+    },
+    "copenhagen-plank": {
+      "name": "Copenhagen Plank",
+      "description": "Anspruchsvoller Seitstütz an der Trainingsbank zur gezielten Kräftigung der Adduktoren und seitlichen Rumpfmuskulatur."
+    },
+    "cossack-squat": {
+      "name": "Kosaken-Kniebeuge",
+      "description": "Tiefe seitliche Eigengewichts-Kniebeuge für Quadrizeps, Adduktoren, Hüftmobilität und geschmeidige Beinbeuger."
+    },
+    "cross-body-cable-tricep-extension": {
+      "name": "Überkreuztes Trizepsstrecken am Kabelzug",
+      "description": "Isolationsübung am Kabelzug mit überkreuztem Zugverlauf für intensive Kontraktion im Trizeps."
+    },
+    "cross-body-hammer-curl": {
+      "name": "Hammercurls quer vor dem Körper",
+      "description": "Kurzhantel-Isolationsübung mit diagonalem Bewegungsweg für Bizeps, Armbeuger und kräftige Unterarme."
+    },
+    "crunches": {
+      "name": "Crunches (Bauchpressen)",
+      "description": "Klassische Eigengewichtsübung in Rückenlage zur gezielten Kräftigung der geraden Bauchmuskulatur."
+    },
+    "cuban-press": {
+      "name": "Cuban Press mit Kurzhanteln",
+      "description": "Kombinierte Rotations- und Druckübung mit Kurzhanteln für Schultern, Rotatorenmanschette und Trapezmuskel."
+    },
+    "cycling-cooldown": {
+      "name": "Ausfahren auf dem Fahrrad (Cooldown)",
+      "description": "Lockeres Ausdauertraining auf dem Fahrrad zur aktiven Regeneration von Beinen und Herz-Kreislauf-System."
+    },
+    "cycling-intervals": {
+      "name": "Rad-Intervalltraining",
+      "description": "Wechselndes Ausdauer- und Tempotraining auf dem Fahrrad für Kraftausdauer in Quadrizeps, Gesäß und Waden."
+    },
+    "cycling-sprint": {
+      "name": "Fahrrad-Sprint",
+      "description": "Hochintensiver Sprint auf dem Fahrrad zur Steigerung von Spitzenleistung, Beinkraft und anaerober Kapazität."
+    },
+    "cycling-warmup": {
+      "name": "Einfahren auf dem Fahrrad (Warmup)",
+      "description": "Sanftes Aufwärmtraining auf dem Fahrrad zur Durchblutung der Beinmuskulatur und Gelenkmobilisation."
+    },
+    "dead-bug": {
+      "name": "Dead Bug (Käferübung)",
+      "description": "Gelenkschonende Rumpfübung in Rückenlage für tiefe Bauchspannung und stabile Kontrolle der Lendenwirbelsäule."
+    },
+    "dead-bug-weighted": {
+      "name": "Dead Bug mit Kurzhantel",
+      "description": "Erschwerte Rumpfstabilisationsübung in Rückenlage mit Zusatzgewicht für intensive Aktivierung der Bauchmuskulatur."
+    },
+    "dead-hang": {
+      "name": "Passives Aushängen (Dead Hang)",
+      "description": "Statische Hängeübung an der Klimmzugstange für Griffkraft, Unterarme, Schulterdehnung und Wirbelsäulenentlastung."
+    },
+    "decline-barbell-bench-press": {
+      "name": "Negatives Langhantel-Bankdrücken",
+      "description": "Schwere Druckübung auf der Negativbank mit Langhantel für die untere Brustmuskulatur und den Trizeps."
+    },
+    "decline-crunch": {
+      "name": "Negativ-Crunches auf der Schrägbank",
+      "description": "Intensivierte Bauchübung auf einer schräg abfallenden Trainingsbank für die gerade Bauchmuskulatur."
+    },
+    "decline-machine-chest-press": {
+      "name": "Negative Brustpresse an der Maschine",
+      "description": "Geführte Druckübung an der Maschine mit Betonung der unteren Brust, des Trizeps und der Schultern."
+    },
+    "decline-push-up": {
+      "name": "Negative Liegestütze (Füße erhöht)",
+      "description": "Eigengewichts-Druckübung mit Füßen auf einer Trainingsbox für obere Brust, Schultern und Trizeps."
+    },
+    "decline-sit-up": {
+      "name": "Negativ-Sit-Ups auf der Bank",
+      "description": "Anspruchsvolle Rumpfübung auf der Negativbank zur Kräftigung von Bauchmuskeln und Hüftbeugern."
+    },
+    "deficit-barbell-romanian-deadlift": {
+      "name": "Rumänisches Langhantel-Kreuzheben aus dem Defizit",
+      "description": "Hüftscharnier-Übung auf erhöhtem Stand mit vergrößerter Dehnung für Beinbeuger, Gesäß und unteren Rücken."
+    },
+    "deficit-deadlift": {
+      "name": "Defizit-Kreuzheben mit Langhantel",
+      "description": "Fortgeschrittene Kreuzheben-Variante von einer Erhöhung für mehr Beinkraft, Explosivität und Rückenstärke."
+    },
+    "deficit-dumbbell-romanian-deadlift": {
+      "name": "Rumänisches Kurzhantel-Kreuzheben aus dem Defizit",
+      "description": "Hüftscharnier-Übung mit Kurzhanteln auf einer Box für tiefere Dehnung in Beinbeugern und Gesäß."
+    },
+    "devil-press": {
+      "name": "Devil Press mit Kurzhanteln",
+      "description": "Hochintensive Ganzkörperübung aus Burpee und Kurzhantel-Reißen für Schultern, Brust, Gesäß und Kondition."
+    },
+    "diamond-push-ups": {
+      "name": "Enge Liegestütze (Diamant-Liegestütze)",
+      "description": "Eigengewichts-Druckübung mit eng gesetzten Händen für intensive Kräftigung von Trizeps und innerer Brust."
+    },
+    "dip-bar-knee-raise": {
+      "name": "Knieheben am Dip-Barren",
+      "description": "Rumpfübung im gestreckten Stütz am Dip-Barren für Bauchmuskeln, Schulterstabilität und Stützkraft."
+    },
+    "double-kettlebell-clean-and-press": {
+      "name": "Umsetzen und Drücken mit zwei Kettlebells",
+      "description": "Kraftvolle Ganzkörperübung mit zwei Kettlebells für Schultern, Gesäß, Rumpfspannung und Hüftstreckung."
+    },
+    "dumbbell-alternating-forward-lunge": {
+      "name": "Wechselseitige Kurzhantel-Ausfallschritte vorwärts",
+      "description": "Dynamische einbeinige Kraftübung mit Kurzhanteln für Gesäß, Quadrizeps und muskuläre Balance."
+    },
+    "dumbbell-back-extension": {
+      "name": "Rückenstrecken mit Kurzhantel",
+      "description": "Zusatzbelastete Hüftscharnier-Übung an der Bank für den unteren Rücken, Gesäß und Beinbeuger."
+    },
+    "dumbbell-bench-press": {
+      "name": "Kurzhantel-Bankdrücken",
+      "description": "Klassische freie Druckübung auf der Flachbank mit Kurzhanteln für Brust, Trizeps und Schultern."
+    },
+    "dumbbell-bulgarian-split-squat": {
+      "name": "Bulgarische Kniebeuge mit Kurzhanteln",
+      "description": "Einbeinige Kniebeugen-Variante mit Kurzhanteln und erhöhtem Hinterfuß für Gesäß und Quadrizeps."
+    },
+    "dumbbell-chest-fly": {
+      "name": "Fliegende mit Kurzhanteln",
+      "description": "Klassische Isolationsübung auf der Flachbank mit Kurzhanteln für tiefe Dehnung der Brustmuskulatur."
+    },
+    "dumbbell-close-grip-push-up": {
+      "name": "Enge Liegestütze auf einer Kurzhantel",
+      "description": "Instabile enge Liegestütz-Variante auf einer Kurzhantel für Brust, Trizeps und vordere Schultern."
+    },
+    "dumbbell-concentration-curl": {
+      "name": "Kurzhantel-Konzentrationscurls",
+      "description": "Präzise Isolationsübung im Sitzen auf der Bank für maximale Konzentration und Kontraktion im Bizeps."
+    },
+    "dumbbell-cossack-squat": {
+      "name": "Kosaken-Kniebeuge mit Kurzhantel",
+      "description": "Zusatzbelastete seitliche Kniebeuge mit Kurzhantel für Quadrizeps, Adduktoren und bewegliche Hüften."
+    },
+    "dumbbell-cross-body-romanian-deadlift": {
+      "name": "Diagonales rumänisches Kurzhantel-Kreuzheben",
+      "description": "Einseitig geführte Hüftscharnier-Übung mit Kurzhantel für Gesäß, Beinbeuger und Rumpfkontrolle."
+    },
+    "dumbbell-curl": {
+      "name": "Kurzhantel-Bizepscurls",
+      "description": "Grundlegende Isolationsübung im Stand mit Kurzhanteln für Bizeps und Unterarmmuskulatur."
+    },
+    "dumbbell-deadlift": {
+      "name": "Kurzhantel-Kreuzheben",
+      "description": "Einsteigerfreundliche Hüftscharnier-Grundübung mit Kurzhanteln für Beinbeuger, Gesäß und unteren Rücken."
+    },
+    "dumbbell-decline-bench-press": {
+      "name": "Negatives Kurzhantel-Bankdrücken",
+      "description": "Freie Druckübung auf der Negativbank mit Kurzhanteln für die untere Brust und Trizeps."
+    },
+    "dumbbell-decline-chest-fly": {
+      "name": "Negative Fliegende mit Kurzhanteln",
+      "description": "Isolationsübung auf der Negativbank mit Kurzhanteln zur Dehnung und Kräftigung der unteren Brust."
+    },
+    "dumbbell-decline-crunch-behind-head": {
+      "name": "Negativ-Crunches mit Kurzhantel hinter dem Kopf",
+      "description": "Anspruchsvolle Bauchübung auf der Schrägbank mit Zusatzgewicht für erhöhte Belastung der geraden Bauchmuskulatur."
+    },
+    "dumbbell-decline-skullcrusher": {
+      "name": "Negatives Kurzhantel-Stirndrücken",
+      "description": "Isolationsübung auf der Negativbank mit Kurzhanteln für starken Dehnreiz in der Trizepsmuskulatur."
+    },
+    "dumbbell-farmer-carry": {
+      "name": "Farmer's Walk mit Kurzhanteln",
+      "description": "Funktionelle Trageübung mit schweren Kurzhanteln für Griffkraft, Unterarme, Trapezmuskel und Rumpfstabilität."
+    },
+    "dumbbell-feet-elevated-glute-bridge": {
+      "name": "Beckenheben mit Kurzhantel und erhöhten Füßen",
+      "description": "Hüftstreckübung mit Füßen auf einer Trainingsbox und Zusatzgewicht für intensive Gesäßaktivierung."
+    },
+    "dumbbell-figure-four-heels-elevated-hip-thrust": {
+      "name": "Einbeiniger Kurzhantel-Hip-Thrust mit erhöhter Ferse (Figure Four)",
+      "description": "Anspruchsvolle einseitige Hüftstreckübung mit Kurzhantel, Bank und Hantelscheibe für gezielten Gesäßreiz."
+    },
+    "dumbbell-front-raise": {
+      "name": "Kurzhantel-Frontheben",
+      "description": "Klassische Isolationsübung im Stand mit Kurzhanteln für die vorderen Anteile der Schultermuskulatur."
+    },
+    "dumbbell-front-squat": {
+      "name": "Kurzhantel-Frontkniebeuge",
+      "description": "Aufrechte Kniebeugen-Variante mit Kurzhanteln an den Schultern für Quadrizeps, Gesäß und Rumpf."
+    },
+    "dumbbell-front-squat-tempo": {
+      "name": "Kurzhantel-Frontkniebeuge (Tempo)",
+      "description": "Kontrollierte Frontkniebeuge mit vorgegebenem Tempo für erhöhte Muskelspannung in Quadrizeps und Gesäß."
+    },
+    "dumbbell-goblet-alternating-curtsy-lunge": {
+      "name": "Wechselseitige Goblet-Knicks-Ausfallschritte mit Kurzhantel",
+      "description": "Gekreuzte Ausfallschritte mit Kurzhantel vor der Brust für Gesäß, Hüftstabilisatoren und Quadrizeps."
+    },
+    "dumbbell-goblet-bulgarian-split-squat": {
+      "name": "Bulgarische Goblet-Kniebeuge mit Kurzhantel",
+      "description": "Einbeinige Kniebeuge an der Bank mit Kurzhantel vor der Brust für Gesäß und Quadrizeps."
+    },
+    "dumbbell-goblet-forward-lunge": {
+      "name": "Goblet-Ausfallschritte vorwärts mit Kurzhantel",
+      "description": "Ausfallschritte nach vorn mit einer Kurzhantel vor der Brust für Gesäß, Quadrizeps und Haltung."
+    },
+    "dumbbell-goblet-reverse-lunge": {
+      "name": "Goblet-Ausfallschritte rückwärts mit Kurzhantel",
+      "description": "Rückwärtige Ausfallschritte mit Kurzhantel vor der Brust für gelenkschonendes Bein-, Gesäß- und Rumpftraining."
+    },
+    "dumbbell-goblet-split-squat": {
+      "name": "Goblet-Split-Kniebeuge mit Kurzhantel",
+      "description": "Stationäre einbeinige Kniebeuge mit Kurzhantel vor der Brust für Gesäß, Quadrizeps und Beinbeuger."
+    },
+    "dumbbell-goblet-squat": {
+      "name": "Goblet-Kniebeuge mit Kurzhantel",
+      "description": "Einsteigerfreundliche Kniebeuge mit Kurzhantel vor dem Oberkörper für Gesäß, Quadrizeps und aufrechte Haltung."
+    },
+    "dumbbell-good-morning": {
+      "name": "Kurzhantel-Good-Mornings",
+      "description": "Hüftscharnier-Übung mit Kurzhanteln zur Kräftigung von Beinbeugern, Gesäß und unterem Rücken."
+    },
+    "dumbbell-halo": {
+      "name": "Kurzhantel-Halo",
+      "description": "Kreisende Mobilitäts- und Stabilisationsübung mit einer Kurzhantel um den Kopf für Schultern und Rumpf."
+    },
+    "dumbbell-hammer-curl": {
+      "name": "Kurzhantel-Hammercurls",
+      "description": "Isolationsübung mit Kurzhanteln im Neutralgriff für Bizeps, Oberarmspeichenmuskel und kräftige Unterarme."
+    },
+    "dumbbell-hammer-preacher-curl": {
+      "name": "Kurzhantel-Hammercurls an der Scottbank",
+      "description": "Geführte Neutralgriff-Curls an der Scottbank für gezielten Muskelaufbau in Bizeps und Unterarmen."
+    },
+    "dumbbell-heels-elevated-hip-thrust": {
+      "name": "Kurzhantel-Hip-Thrust mit erhöhten Füßen",
+      "description": "Hüftstreckübung an der Bank mit erhöhten Fersen und Kurzhantel für Gesäß und Beinbeuger."
+    },
+    "dumbbell-incline-bench-press": {
+      "name": "Kurzhantel-Schrägbankdrücken",
+      "description": "Freie Druckübung auf der Schrägbank mit Kurzhanteln für die obere Brust, Schultern und Trizeps."
+    },
+    "dumbbell-incline-chest-fly": {
+      "name": "Schrägbank-Fliegende mit Kurzhanteln",
+      "description": "Isolationsübung auf der Schrägbank mit Kurzhanteln zur Dehnung und Formung der oberen Brust."
+    },
+    "dumbbell-incline-curl": {
+      "name": "Kurzhantel-Bizepscurls auf der Schrägbank",
+      "description": "Isolationsübung auf der Schrägbank mit maximaler Vordehnung für den langen Kopf des Bizeps."
+    },
+    "dumbbell-incline-front-raise": {
+      "name": "Kurzhantel-Frontheben auf der Schrägbank",
+      "description": "Streng geführte Isolationsübung auf der Schrägbank ohne Schwung für die vorderen Schultern."
+    },
+    "dumbbell-incline-hammer-curl": {
+      "name": "Kurzhantel-Hammercurls auf der Schrägbank",
+      "description": "Isolationsübung im Neutralgriff auf der Schrägbank für intensive Dehnung in Bizeps und Armbeuger."
+    },
+    "dumbbell-incline-row": {
+      "name": "Kurzhantelrudern auf der Schrägbank",
+      "description": "Brustgestützte Zugübung auf der Schrägbank mit Kurzhanteln für den Rücken, Trapezmuskel und Bizeps."
+    },
+    "dumbbell-lateral-lunge": {
+      "name": "Seitliche Kurzhantel-Ausfallschritte",
+      "description": "Seitliche Beinübung mit Kurzhanteln zur Kräftigung von Quadrizeps, Adduktoren, Gesäß und Hüftmobilität."
+    },
+    "dumbbell-lateral-raise": {
+      "name": "Kurzhantel-Seitheben",
+      "description": "Klassische Isolationsübung im Stand mit Kurzhanteln für eine ausgeprägte seitliche Schultermuskulatur."
+    },
+    "dumbbell-laying-reverse-fly": {
+      "name": "Brustgestütztes Kurzhantelrudern für die hintere Schulter",
+      "description": "Zugübung in Bauchlage auf der Trainingsbank für die hinteren Schultern, oberen Rücken und Bizeps."
+    },
+    "dumbbell-leg-curl": {
+      "name": "Kurzhantel-Beinbeugen liegend",
+      "description": "Isolationsübung in Bauchlage auf der Trainingsbank mit eingeklemmter Kurzhantel für die Beinbeuger."
+    },
+    "dumbbell-lying-single-arm-rear-lateral-raise": {
+      "name": "Einarmiges liegendes Seitheben rückwärts mit Kurzhantel",
+      "description": "Einseitige Isolationsübung in Seiten- oder Bauchlage auf der Bank für hintere Schultern und Trapezmuskel."
+    },
+    "dumbbell-neutral-grip-bent-over-row": {
+      "name": "Vorgebeugtes Kurzhantelrudern im Neutralgriff",
+      "description": "Beidarmige Zugübung mit Kurzhanteln im Neutralgriff für Rücken, Trapezmuskel, hintere Schultern und Bizeps."
+    },
+    "dumbbell-neutral-high-incline-bench-press": {
+      "name": "Steiles Kurzhantel-Schrägbankdrücken im Neutralgriff",
+      "description": "Schulterfreundliche Druckübung auf steiler Bank im Neutralgriff für obere Brust, Schultern und Trizeps."
+    },
+    "dumbbell-overhead-squat": {
+      "name": "Kurzhantel-Überkopfkniebeuge",
+      "description": "Anspruchsvolle Ganzkörper-Kniebeuge mit gestreckten Armen für Quadrizeps, Gesäß, Schulterstabilität und Mobilität."
+    },
+    "dumbbell-preacher-curl": {
+      "name": "Kurzhantel-Scottcurls",
+      "description": "Geführte Isolationsübung an der Scottbank mit Kurzhanteln für strikten Muskelreiz im Bizeps."
+    },
+    "dumbbell-pullover": {
+      "name": "Kurzhantel-Überzüge",
+      "description": "Traditionelle Zugübung in Rückenlage auf der Bank mit einer Kurzhantel für Latissimus und Brust."
+    },
+    "dumbbell-push-press": {
+      "name": "Kurzhantel-Schwungdrücken (Push Press)",
+      "description": "Dynamische Überkopf-Druckübung mit leichtem Beinschwung für Schultern, Trizeps und Ganzkörper-Schnellkraft."
+    },
+    "dumbbell-rear-delt-fly": {
+      "name": "Vorgebeugtes Kurzhantel-Seitheben (Reverse Flys)",
+      "description": "Isolationsübung im vorgebeugten Stand mit Kurzhanteln für die hinteren Schultern und den Trapezmuskel."
+    },
+    "dumbbell-reverse-lunge": {
+      "name": "Kurzhantel-Ausfallschritte rückwärts",
+      "description": "Einbeinige Kraftübung mit Kurzhanteln für Quadrizeps, Gesäß, Beinbeuger und stabile Kniegelenke."
+    },
+    "dumbbell-row-bilateral": {
+      "name": "Beidarmiges vorgebeugtes Kurzhantelrudern",
+      "description": "Symmetrische Zugübung im vorgebeugten Stand mit zwei Kurzhanteln für Rücken, Trapezmuskel und Bizeps."
+    },
+    "dumbbell-row-unilateral": {
+      "name": "Einarmiges Kurzhantelrudern auf der Bank",
+      "description": "Klassische einseitige Zugübung abgestützt auf der Trainingsbank für den Latissimus, Trapezmuskel und Bizeps."
+    },
+    "dumbbell-russian-twist": {
+      "name": "Russian Twist mit Kurzhantel",
+      "description": "Rotationsübung im Sitzen mit Kurzhantel für schräge Bauchmuskeln, Rumpfkraft und Rotationsstabilität."
+    },
+    "dumbbell-seated-full-lateral-raise": {
+      "name": "Sitzendes volles Kurzhantel-Seitheben",
+      "description": "Isolationsübung im Sitzen mit erweitertem Bewegungsradius über den Kopf für Schultern und Trapezmuskel."
+    },
+    "dumbbell-seated-lateral-raises": {
+      "name": "Sitzendes Kurzhantel-Seitheben",
+      "description": "Strikte Isolationsübung im Sitzen auf der Bank für die seitlichen Schultern ohne Schwungholen."
+    },
+    "dumbbell-seated-overhead-press": {
+      "name": "Sitzendes Kurzhantel-Schulterdrücken",
+      "description": "Klassische vertikale Druckübung auf der Bank mit Kurzhanteln für kräftige Schultern und Trizeps."
+    },
+    "dumbbell-seated-overhead-tricep-extension": {
+      "name": "Sitzendes Überkopf-Trizepsstrecken mit Kurzhantel",
+      "description": "Isolationsübung im Sitzen über Kopf für intensive Dehnung und Kräftigung des langen Trizepskopfes."
+    },
+    "dumbbell-seated-rear-delt-fly": {
+      "name": "Sitzendes vorgebeugtes Kurzhantel-Seitheben",
+      "description": "Stabilisierte Isolationsübung im Sitzen mit Kurzhanteln für hintere Schultern und oberen Trapezmuskel."
+    },
+    "dumbbell-seated-shrug": {
+      "name": "Sitzendes Kurzhantel-Schulterheben",
+      "description": "Isolationsübung im Sitzen auf der Bank mit Kurzhanteln für gezieltes Training des Trapezmuskels."
+    },
+    "dumbbell-shrug": {
+      "name": "Kurzhantel-Schulterheben (Shrugs)",
+      "description": "Klassische Isolationsübung im Stand mit Kurzhanteln zur Kräftigung des oberen Trapezmuskels."
+    },
+    "dumbbell-side-bend": {
+      "name": "Kurzhantel-Seitbeugen",
+      "description": "Stehende Rumpfübung mit einer Kurzhantel zur Kräftigung der seitlichen und schrägen Bauchmuskulatur."
+    },
+    "dumbbell-side-plank": {
+      "name": "Seitstütz mit Kurzhantel",
+      "description": "Erschwerte Rumpf-Halteübung mit Zusatzgewicht für schräge Bauchmuskeln, Schulterstabilität und Gesäß."
+    },
+    "dumbbell-single-arm-chest-press": {
+      "name": "Einarmiges Kurzhantel-Bankdrücken",
+      "description": "Einseitige Druckübung auf der Bank für Brust, Trizeps, Schultern und Anti-Rotation im Rumpf."
+    },
+    "dumbbell-single-arm-clean-and-press": {
+      "name": "Einarmiges Umsetzen und Drücken mit Kurzhantel",
+      "description": "Explosive einseitige Ganzkörperübung mit einer Kurzhantel für Beine, Gesäß, Schultern und Rumpf."
+    },
+    "dumbbell-single-arm-incline-bench-preacher-curl": {
+      "name": "Einarmige Kurzhantel-Scottcurls an der Schrägbanklehne",
+      "description": "Streng isolierte einarmige Bizepsübung abgestützt auf der Schrägbanklehne für Bizeps und Unterarme."
+    },
+    "dumbbell-single-arm-neutral-overhead-press": {
+      "name": "Einarmiges Kurzhantel-Schulterdrücken im Neutralgriff",
+      "description": "Gelenkschonende einseitige Überkopf-Druckübung im Stand für Schultern, Trizeps und seitliche Rumpfspannung."
+    },
+    "dumbbell-single-arm-row": {
+      "name": "Einarmiges Kurzhantelrudern",
+      "description": "Einseitige Zugübung an der Trainingsbank für eine ausgewogene Entwicklung von Rücken und Bizeps."
+    },
+    "dumbbell-single-arm-upright-row": {
+      "name": "Einarmiges aufrechtes Kurzhantelrudern",
+      "description": "Einseitige vertikale Zugübung mit einer Kurzhantel für seitliche Schultern, Trapezmuskel und Bizeps."
+    },
+    "dumbbell-single-leg-calf-raise": {
+      "name": "Einbeiniges Wadenheben mit Kurzhantel",
+      "description": "Einseitige Isolationsübung auf einer Hantelscheibe für volle Dehnung und Kraft in den Waden."
+    },
+    "dumbbell-single-leg-hip-thrust": {
+      "name": "Einbeiniger Kurzhantel-Hip-Thrust",
+      "description": "Einseitige Hüftstreckübung an der Trainingsbank mit Kurzhantel für intensiven Muskelreiz im Gesäß."
+    },
+    "dumbbell-situp": {
+      "name": "Sit-Ups mit Kurzhantel",
+      "description": "Zusatzbelastete Bauchübung am Boden mit einer Kurzhantel zur Kräftigung der geraden Bauchmuskulatur."
+    },
+    "dumbbell-skullcrusher": {
+      "name": "Kurzhantel-Stirndrücken (French Press)",
+      "description": "Klassische Isolationsübung in Rückenlage auf der Bank mit Kurzhanteln für den gesamten Trizeps."
+    },
+    "dumbbell-spinal-jefferson-curl": {
+      "name": "Kurzhantel-Jefferson-Curl",
+      "description": "Kontrollierte Wirbelsäulendehnung mit leichter Kurzhantel für Beweglichkeit im unteren Rücken und der Rückseite."
+    },
+    "dumbbell-squat": {
+      "name": "Kurzhantel-Kniebeuge",
+      "description": "Vielseitige Unterkörper-Grundübung mit Kurzhanteln neben dem Körper für Quadrizeps, Gesäß und Rumpf."
+    },
+    "dumbbell-standing-single-arm-curl": {
+      "name": "Einarmige Kurzhantel-Bizepscurls im Stand",
+      "description": "Einseitige Isolationsübung im Stand mit Kurzhantel für gezielten Muskelaufbau im Bizeps."
+    },
+    "dumbbell-standing-single-arm-hammer-curl": {
+      "name": "Einarmige Kurzhantel-Hammercurls im Stand",
+      "description": "Einseitige Isolationsübung im Neutralgriff für Bizeps, Oberarmspeichenmuskel und Unterarmkraft."
+    },
+    "dumbbell-step-up-high": {
+      "name": "Hohe Kurzhantel-Step-Ups",
+      "description": "Anspruchsvolle Aufstiegsübung mit Kurzhanteln auf eine hohe Box für intensive Gesäß- und Beinbelastung."
+    },
+    "dumbbell-step-up-low": {
+      "name": "Niedrige Kurzhantel-Step-Ups",
+      "description": "Kontrollierte einbeinige Aufstiegsübung mit Kurzhanteln auf eine niedrige Box für Quadrizeps und Gesäß."
+    },
+    "dumbbell-stiff-leg-deadlift": {
+      "name": "Kurzhantel-Kreuzheben mit gestreckten Beinen",
+      "description": "Hüftscharnier-Übung mit Kurzhanteln für starke Dehnung und Kräftigung der Beinbeuger und des Gesäßes."
+    },
+    "dumbbell-suitcase-carry": {
+      "name": "Koffertragen mit Kurzhantel (Suitcase Carry)",
+      "description": "Einseitige Trageübung mit einer Kurzhantel für seitliche Rumpfstabilität, Griffkraft und Trapezmuskel."
+    },
+    "dumbbell-sumo-squat": {
+      "name": "Kurzhantel-Sumo-Kniebeuge",
+      "description": "Breitbeinige Kniebeuge mit einer Kurzhantel zwischen den Beinen für Gesäß, Quadrizeps und Adduktoren."
+    },
+    "dumbbell-superman": {
+      "name": "Superman mit Kurzhanteln",
+      "description": "Rückenstreckübung in Bauchlage mit leichten Kurzhanteln für den unteren Rücken und das Gesäß."
+    },
+    "dumbbell-thruster": {
+      "name": "Kurzhantel-Thruster",
+      "description": "Dynamische Kombination aus Frontkniebeuge und Überkopfdrücken mit Kurzhanteln für Beine, Gesäß und Schultern."
+    },
+    "dumbbell-tibialis-raise": {
+      "name": "Schienbeinheben mit Kurzhantel",
+      "description": "Gezielte Isolationsübung auf der Trainingsbank mit Kurzhantel zur Kräftigung der vorderen Schienbeinmuskulatur."
+    },
+    "dumbbell-tricep-kickback": {
+      "name": "Kurzhantel-Trizeps-Kickbacks",
+      "description": "Isolationsübung in vorgebeugter Haltung mit Kurzhanteln für eine präzise Endkontraktion im Trizeps."
+    },
+    "dumbbell-turkish-get-up": {
+      "name": "Turkish Get-Up mit Kurzhantel",
+      "description": "Komplexe Ganzkörper-Aufstehübung mit einer Kurzhantel über Kopf für Schulterstabilität, Rumpf und Mobilität."
+    },
+    "dumbbell-upright-row": {
+      "name": "Aufrechtes Kurzhantelrudern",
+      "description": "Vertikale Zugübung im Stand mit Kurzhanteln für seitliche Schultern und oberen Trapezmuskel."
+    },
+    "dumbbell-walking-lunges": {
+      "name": "Gehende Kurzhantel-Ausfallschritte",
+      "description": "Intensive Ausfallschritte im Gehen mit Kurzhanteln für Quadrizeps, Gesäß, Adduktoren und Kraftausdauer."
+    },
+    "dumbbell-windmill": {
+      "name": "Kurzhantel-Windmill",
+      "description": "Rotations- und Hüftscharnier-Übung mit gestrecktem Arm für Rumpf, Schulterstabilität und bewegliche Beinbeuger."
+    },
+    "dumbbell-wrist-curl": {
+      "name": "Kurzhantel-Handgelenkcurls",
+      "description": "Isolationsübung an der Trainingsbank mit Kurzhanteln zur gezielten Kräftigung der Unterarmbeuger."
+    },
+    "dumbbell-wrist-extension": {
+      "name": "Kurzhantel-Handgelenkstrecken",
+      "description": "Isolationsübung an der Trainingsbank im Obergriff für kräftige Unterarmstrecker und stabile Handgelenke."
+    },
+    "eccentric-calf-lowers": {
+      "name": "Exzentrisches Wadenabsenken",
+      "description": "Langsame exzentrische Isolationsübung auf einer Trainingsbox zur Kräftigung von Waden und Achillessehne."
+    },
+    "eccentric-nordic-assisted": {
+      "name": "Unterstützter exzentrischer Nordic Hamstring Curl",
+      "description": "Anspruchsvolle exzentrische Isolationsübung mit Körpergewicht für maximale Belastbarkeit der Beinbeuger."
+    },
+    "elbow-side-plank": {
+      "name": "Seitstütz auf dem Unterarm",
+      "description": "Statische Eigengewichtsübung zur gezielten Kräftigung der seitlichen Rumpf- und schrägen Bauchmuskulatur."
+    },
+    "elliptical": {
+      "name": "Crosstrainer (Ellipsentrainer)",
+      "description": "Gelenkschonendes Ganzkörper-Ausdauertraining an der Maschine für Beine, Gesäß, Schultern und Kondition."
+    },
+    "ez-bar-preacher-curl": {
+      "name": "SZ-Scottcurls",
+      "description": "Handgelenkschonende Bizeps-Isolationsübung mit der SZ-Stange an der Scottbank für strikten Muskelaufbau."
+    },
+    "ez-bar-reverse-preacher-curl": {
+      "name": "SZ-Reverse-Scottcurls",
+      "description": "Isolationsübung im Obergriff mit der SZ-Stange an der Scottbank für Unterarme und Bizeps."
+    },
+    "ez-bar-skullcrusher": {
+      "name": "SZ-Stirndrücken (French Press)",
+      "description": "Gelenkschonende Trizeps-Isolationsübung in Rückenlage auf der Bank mit der SZ-Stange."
+    },
+    "ez-bar-upright-row": {
+      "name": "Aufrechtes Rudern mit der SZ-Stange",
+      "description": "Vertikale Zugübung mit der SZ-Stange für seitliche Schultern, Trapezmuskel und Unterarme."
+    },
+    "fire-hydrants": {
+      "name": "Hüftabduktion im Vierfüßlerstand (Fire Hydrant)",
+      "description": "Eigengewichtsübung im Vierfüßlerstand zur gezielten Aktivierung der seitlichen Gesäßmuskulatur und Rumpfstabilität."
+    },
+    "floor-press": {
+      "name": "Kurzhantel-Floor-Press",
+      "description": "Schulterfreundliche Druckübung in Rückenlage am Boden mit Kurzhanteln für Brust, Trizeps und Schultern."
+    },
+    "foot-assisted-pull-up": {
+      "name": "Fußunterstützte Klimmzüge",
+      "description": "Einsteigerfreundliche Klimmzug-Variante am Kniebeugenständer mit Fußunterstützung für Rücken, Bizeps und Trapezmuskel."
+    },
+    "forward-lunge": {
+      "name": "Ausfallschritte vorwärts",
+      "description": "Klassische einbeinige Eigengewichtsübung nach vorn für Gesäß, Quadrizeps und Oberschenkelrückseite."
+    },
+    "freestyle-swim": {
+      "name": "Kraulschwimmen (Freistil)",
+      "description": "Dynamisches Ausdauerschwimmen mit hohem Tempo und starker Beteiligung von Rücken, Brust, Schultern und Rumpf."
+    },
+    "frog-pump": {
+      "name": "Frog Pumps (Frosch-Beckenheben)",
+      "description": "Isolierte Hüftstreckübung am Boden mit aneinanderliegenden Fußsohlen für maximale Aktivierung der Gesäßmuskulatur."
+    },
+    "frog-rock-backs": {
+      "name": "Frosch-Mobilisation (Frog Rock-Backs)",
+      "description": "Dynamische Dehn- und Mobilitätsübung am Boden zur Öffnung der Hüften und Dehnung der Adduktoren."
+    },
+    "front-foot-elevated-split-squat": {
+      "name": "Split-Kniebeuge mit erhöhtem Vorderfuß",
+      "description": "Einbeinige Kurzhantelübung mit Vorderfuß auf einer Box für tiefere Kniebeugung und Quadrizeps-Fokus."
+    },
+    "front-plank": {
+      "name": "Unterarmstütz (Plank)",
+      "description": "Statische Ganzkörper-Grundübung auf den Unterarmen für tiefe Rumpfstabilität, Schultern und Gesäßspannung."
+    },
+    "front-raise-and-pullover": {
+      "name": "Frontheben mit anschließendem Überzug",
+      "description": "Fließende Kombinationsübung mit Kurzhanteln für vordere Schultern, Brust, Latissimus und Trizeps."
+    },
+    "front-squat": {
+      "name": "Langhantel-Frontkniebeuge",
+      "description": "Aufrechte Langhantel-Kniebeuge mit vorderer Ablage für starke Quadrizeps-Belastung und aufrechte Rumpfspannung."
+    },
+    "glute-bridge": {
+      "name": "Beckenheben (Glute Bridge)",
+      "description": "Einsteigerfreundliche Eigengewichtsübung in Rückenlage zur Aktivierung von Gesäß, Beinbeugern und Rumpf."
+    },
+    "glute-kickback-machine": {
+      "name": "Gesäßpresse an der Maschine (Glute Kickback)",
+      "description": "Geführte Isolationsübung an der Maschine zur gezielten Hüftstreckung für Gesäß und Beinbeuger."
+    },
+    "goblet-squat-prying-hold": {
+      "name": "Goblet-Kniebeuge mit Hüftöffnung (Prying Hold)",
+      "description": "Mobilitätsübung in tiefer Kniebeuge mit einer Kettlebell zur Öffnung von Hüften und Adduktoren."
+    },
+    "good-mornings": {
+      "name": "Good Mornings mit Körpergewicht",
+      "description": "Grundlegende Hüftscharnier-Übung ohne Zusatzgewicht für Gesäß, Beinbeuger und bewusste Rückenspannung."
+    },
+    "half-kneeling-hip-flexor-rock": {
+      "name": "Dynamische Hüftbeugerdehnung im Halbkniestand",
+      "description": "Mobilitäts- und Dehnübung im Ausfallschritt-Kniestand für geschmeidige Hüftbeuger und Oberschenkelvorderseite."
+    },
+    "hammer-strength-high-row": {
+      "name": "Hammer-Strength-Hochrudern",
+      "description": "Scheibenbeladene Zugübung von oben an der Maschine für den oberen Rücken, Latissimus und Bizeps."
+    },
+    "hammer-strength-iso-lateral-bench-press": {
+      "name": "Isolaterale Brustpresse (Hammer Strength)",
+      "description": "Geführte scheibenbeladene Druckübung mit unabhängigen Hebelarmen für Brust, Trizeps und Schultern."
+    },
+    "hammer-strength-iso-lateral-row": {
+      "name": "Isolaterales Rudern (Hammer Strength)",
+      "description": "Scheibenbeladene Zugmaschine mit getrennten Hebelarmen für ausgewogene Kraft in Rücken und Trapezmuskel."
+    },
+    "hammer-strength-single-arm-high-row": {
+      "name": "Einarmiges Hammer-Strength-Hochrudern",
+      "description": "Einseitige Zugübung an der scheibenbeladenen Hochruder-Maschine für Latissimus, Bizeps und Griffkraft."
+    },
+    "hammer-strength-single-arm-iso-lateral-row": {
+      "name": "Einarmiges isolaterales Rudern (Hammer Strength)",
+      "description": "Einseitige Zugübung an der Rudermaschine zur gezielten Kräftigung von Rücken und Trapezmuskel."
+    },
+    "hamstring-curl": {
+      "name": "Beinbeugen mit Kurzhantel",
+      "description": "Isolationsübung mit zwischen den Füßen gehaltener Kurzhantel für Beinbeuger, Waden und Gesäß."
+    },
+    "hand-plank": {
+      "name": "Hoher Stütz (Hand Plank)",
+      "description": "Statische Eigengewichtsübung in Liegestützposition zur Kräftigung von Rumpf, Schultern und Gesäß."
+    },
+    "hang-clean": {
+      "name": "Umsetzen aus dem Hang (Hang Clean)",
+      "description": "Explosive Gewichtheberübung mit der Langhantel aus dem Hang für Beine, Hüfte und Trapezmuskel."
+    },
+    "hang-power-clean": {
+      "name": "Standumsetzen aus dem Hang (Hang Power Clean)",
+      "description": "Schnellkraft-Langhantelübung aus dem Hang mit hohem Fang für Beine, Gesäß und oberen Rücken."
+    },
+    "hang-snatch": {
+      "name": "Reißen aus dem Hang (Hang Snatch)",
+      "description": "Anspruchsvolle olympische Schnellkraftübung mit der Langhantel aus dem Hang für Ganzkörper-Explosivität."
+    },
+    "hanging-knee-raises": {
+      "name": "Hängendes Knieheben",
+      "description": "Effektive Rumpfübung im Hang an der Klimmzugstange zur Kräftigung der unteren Bauchmuskulatur."
+    },
+    "hanging-leg-raise": {
+      "name": "Hängendes Beinheben",
+      "description": "Anspruchsvolle Eigengewichtsübung an der Klimmzugstange mit gestreckten Beinen für Bauch und Griffkraft."
+    },
+    "heel-and-toe-walks": {
+      "name": "Fersen- und Zehengang",
+      "description": "Einfache Mobilitäts- und Kräftigungsübung im Gehen für Waden, Schienbeinmuskulatur und Sprunggelenke."
+    },
+    "heel-elevated-dumbbell-front-squat": {
+      "name": "Kurzhantel-Frontkniebeuge mit erhöhten Fersen",
+      "description": "Kniebeugen-Variante auf Hantelscheiben mit Kurzhanteln für maximale Kniebeugung und Quadrizeps-Fokus."
+    },
+    "high-knees-running": {
+      "name": "Kniehebelauf (High Knees)",
+      "description": "Dynamische Lauf- und Ausdauerübung auf der Stelle für Quadrizeps, Waden, Rumpf und Herzfrequenz."
+    },
+    "hiking": {
+      "name": "Wandern",
+      "description": "Natürliches Ausdauertraining im Gelände mit Stöcken für Beinmuskulatur, Gesäß, Waden und Grundausdauer."
+    },
+    "hill-climb-repeats": {
+      "name": "Bergsprints auf dem Fahrrad",
+      "description": "Kraftausdauer-Intervalle bergauf auf dem Fahrrad für starke Quadrizeps, Gesäß und Waden."
+    },
+    "hip-circles": {
+      "name": "Hüftkreisen",
+      "description": "Sanfte Mobilitätsübung im Stand ohne Geräte zur Lockerung von Hüftgelenken, Rumpf und Adduktoren."
+    },
+    "hip-hinge-drill": {
+      "name": "Hüftscharnier-Übung (Hip Hinge Drill)",
+      "description": "Technikübung mit dem Körpergewicht zum Erlernen sauberer Hüftbeugung für Gesäß und Beinbeuger."
+    },
+    "hip-hinge-speed-romanian-deadlift": {
+      "name": "Dynamisches rumänisches Kurzhantel-Kreuzheben",
+      "description": "Zügige Hüftscharnier-Übung mit Kurzhanteln zur Entwicklung von Explosivität in Beinbeugern und Gesäß."
+    },
+    "hollow-body-hold": {
+      "name": "Hollow-Body-Hold (Schiffchen)",
+      "description": "Isometrische Ganzkörper-Rumpfübung in Rückenlage für tiefe Bauchspannung und turnerische Körperspannung."
+    },
+    "horizontal-leg-press-calf-press": {
+      "name": "Wadenpressen an der horizontalen Beinpresse",
+      "description": "Geführte Isolationsübung an der Beinpresse zur gezielten Kräftigung der gesamten Wadenmuskulatur."
+    },
+    "incline-dumbbell-fly-with-twist": {
+      "name": "Schrägbank-Fliegende mit Kurzhanteln und Handdrehung",
+      "description": "Brustübung auf der Schrägbank mit abschließender Drehung der Kurzhanteln für intensive obere Brustspannung."
+    },
+    "incline-machine-chest-press": {
+      "name": "Schräge Brustpresse an der Maschine",
+      "description": "Geführte Druckübung an der Maschine mit schrägem Druckwinkel für obere Brust, Schultern und Trizeps."
+    },
+    "incline-push-up": {
+      "name": "Schrägliegestütze",
+      "description": "Einsteigerfreundliche Eigengewichts-Druckübung mit Händen auf einer Trainingsbox für Brust, Trizeps und Schultern."
+    },
+    "incline-push-up-depth-jump": {
+      "name": "Negative Tiefsprung-Liegestütze",
+      "description": "Explosive plyometrische Liegestütz-Variante mit Trainingsbox für Schnellkraft in Brust, Trizeps und Schultern."
+    },
+    "incline-treadmill-walk": {
+      "name": "Steigungsgehen auf dem Laufband",
+      "description": "Gelenkschonendes Ausdauertraining auf dem Laufband mit Steigung für Gesäß, Quadrizeps, Beinbeuger und Waden."
+    },
+    "indoor-cycling-spin": {
+      "name": "Indoor-Cycling (Spinning)",
+      "description": "Ausdauer- und Intervalltraining auf dem Indoor-Bike für Kraftausdauer in Beinen, Gesäß und Herz-Kreislauf-System."
+    },
+    "inverted-row": {
+      "name": "Umgekehrtes Rudern (Körperrudern)",
+      "description": "Horizontale Eigengewichts-Zugübung an der Langhantel im Kniebeugenständer für Rücken, Trapezmuskel und Bizeps."
+    },
+    "jm-press": {
+      "name": "JM-Press mit Langhantel",
+      "description": "Kraftvolle Hybride aus engem Bankdrücken und Stirndrücken auf der Bank für maximale Trizepskraft."
+    },
+    "jump-rope": {
+      "name": "Seilspringen",
+      "description": "Klassisches plyometrisches Ausdauertraining für Waden, Sprungkraft, Koordination und hohe Herz-Kreislauf-Leistung."
+    },
+    "jump-squats": {
+      "name": "Sprungkniebeugen (Jump Squats)",
+      "description": "Explosive plyometrische Eigengewichtsübung zur Steigerung von Sprungkraft und Schnellkraft in Beinen und Gesäß."
+    },
+    "jumping-jack": {
+      "name": "Hampelmann (Jumping Jacks)",
+      "description": "Dynamische Aufwärm- und Ausdauerübung ohne Geräte für Beine, Schultern, Koordination und Herzfrequenz."
+    },
+    "kettlebell-alternating-curtsy-lunge": {
+      "name": "Wechselseitige Kettlebell-Knicks-Ausfallschritte",
+      "description": "Gekreuzte Ausfallschritte mit Kettlebell zur gezielten Kräftigung von Gesäß, Hüftstabilisatoren und Quadrizeps."
+    },
+    "kettlebell-assisted-bulgarian-split-squat": {
+      "name": "Unterstützte Bulgarische Kniebeuge mit Kettlebell",
+      "description": "Einbeinige Kniebeuge an der Bank mit Haltestange und Kettlebell für kontrollierten Muskelaufbau im Unterkörper."
+    },
+    "kettlebell-bench-press": {
+      "name": "Kettlebell-Bankdrücken",
+      "description": "Freie Druckübung auf der Trainingsbank mit Kettlebells für Brust, Trizeps und erhöhte Stabilisationsarbeit."
+    },
+    "kettlebell-calf-raise": {
+      "name": "Kettlebell-Wadenheben",
+      "description": "Stehende Isolationsübung mit Kettlebell als Zusatzgewicht zur Kräftigung der gesamten Wadenmuskulatur."
+    },
+    "kettlebell-curl": {
+      "name": "Kettlebell-Bizepscurls",
+      "description": "Isolationsübung im Stand mit Kettlebells für Bizeps, Unterarme und zusätzliche Handgelenkstabilisierung."
+    },
+    "kettlebell-farmers-carry": {
+      "name": "Farmer's Walk mit Kettlebells",
+      "description": "Funktionelle Trageübung mit schweren Kettlebells zur gezielten Stärkung von Griffkraft, Unterarmen und Rumpf."
+    },
+    "kettlebell-floor-press": {
+      "name": "Floor Press mit zwei Kettlebells",
+      "description": "Schulterfreundliche Druckübung in Rückenlage am Boden mit zwei Kettlebells für Brust, Schultern und Trizeps."
+    },
+    "kettlebell-front-raise": {
+      "name": "Kettlebell-Frontheben",
+      "description": "Isolationsübung im Stand mit einer Kettlebell zur gezielten Kräftigung der vorderen Schultermuskulatur."
+    },
+    "kettlebell-goblet-curl": {
+      "name": "Kettlebell-Goblet-Bizepscurls",
+      "description": "Beidhändige Bizeps-Isolationsübung mit vor dem Körper gehaltener Kettlebell für konstante Armspannung."
+    },
+    "kettlebell-goblet-squat": {
+      "name": "Kettlebell-Goblet-Kniebeuge",
+      "description": "Aufrechte Grundübung mit einer Kettlebell vor der Brust für Quadrizeps, Gesäß, Adduktoren und Rumpf."
+    },
+    "kettlebell-gorilla-row": {
+      "name": "Kettlebell-Gorilla-Rudern",
+      "description": "Wechselseitiges vorgebeugtes Rudern vom Boden mit zwei Kettlebells für Rücken, Bizeps und Rumpfspannung."
+    },
+    "kettlebell-halo": {
+      "name": "Kettlebell-Halo",
+      "description": "Kreisende Mobilitäts- und Kräftigungsübung mit einer Kettlebell um den Kopf für Schultern und Rumpf."
+    },
+    "kettlebell-hip-thrust": {
+      "name": "Kettlebell-Hip-Thrust",
+      "description": "Hüftstreckübung an der Trainingsbank mit Kettlebell auf der Hüfte für kräftige Gesäßmuskulatur."
+    },
+    "kettlebell-incline-bench-press": {
+      "name": "Kettlebell-Schrägbankdrücken",
+      "description": "Freie Druckübung auf der Schrägbank mit Kettlebells für obere Brust, vordere Schultern und Trizeps."
+    },
+    "kettlebell-push-press": {
+      "name": "Kettlebell-Schwungdrücken (Push Press)",
+      "description": "Dynamische Überkopf-Druckübung mit Beinimpuls und Kettlebells für Schultern, Trizeps und Schnellkraft."
+    },
+    "kettlebell-renegade-rows": {
+      "name": "Kettlebell-Renegade-Rows",
+      "description": "Kombinierte Stütz- und Ruderübung auf zwei Kettlebells für Rücken, Rumpfstabilität, Bizeps und Schultern."
+    },
+    "kettlebell-romanian-deadlift": {
+      "name": "Rumänisches Kettlebell-Kreuzheben",
+      "description": "Hüftscharnier-Übung mit Kettlebell zur Kräftigung von Gesäß, Beinbeugern und unterem Rücken."
+    },
+    "kettlebell-row": {
+      "name": "Kettlebell-Rudern",
+      "description": "Vorgebeugte Zugübung mit Kettlebell zur Kräftigung der Rückenmuskulatur und des Bizeps."
+    },
+    "kettlebell-row-single": {
+      "name": "Einarmiges Kettlebell-Rudern auf der Bank",
+      "description": "Einseitige Zugübung abgestützt auf der Trainingsbank mit einer Kettlebell für Rücken, Bizeps und Griffkraft."
+    },
+    "kettlebell-seated-overhead-press": {
+      "name": "Sitzendes Kettlebell-Schulterdrücken",
+      "description": "Strikte vertikale Druckübung im Sitzen auf der Bank mit Kettlebells für Schultern und Trizeps."
+    },
+    "kettlebell-shrug": {
+      "name": "Kettlebell-Schulterheben (Shrugs)",
+      "description": "Stehende Isolationsübung mit schweren Kettlebells zur gezielten Kräftigung des oberen Trapezmuskels."
+    },
+    "kettlebell-single-arm-row": {
+      "name": "Einarmiges Kettlebell-Rudern im Stand",
+      "description": "Freie einseitige Zugübung im vorgebeugten Stand mit einer Kettlebell für Rücken und Bizeps."
+    },
+    "kettlebell-spinal-jefferson-curl": {
+      "name": "Kettlebell-Jefferson-Curl",
+      "description": "Langsame Wirbelsäulen-Dehnübung mit leichter Kettlebell für Beweglichkeit im unteren Rücken und der Rückseite."
+    },
+    "kettlebell-suitcase-carry": {
+      "name": "Koffertragen mit Kettlebell (Suitcase Carry)",
+      "description": "Einseitige Trageübung mit einer Kettlebell für seitliche Rumpfstabilität, Unterarme und Trapezmuskel."
+    },
+    "kettlebell-sumo-deadlift": {
+      "name": "Kettlebell-Sumo-Kreuzheben",
+      "description": "Breitbeiniges Kreuzheben mit einer Kettlebell für Gesäß, Quadrizeps, Adduktoren und sicheren Rücken."
+    },
+    "kettlebell-swing": {
+      "name": "Kettlebell-Swing",
+      "description": "Explosive ballistische Hüftstreckübung mit der Kettlebell für Gesäß, Beinbeuger, Rumpf und Kraftausdauer."
+    },
+    "kettlebell-thruster": {
+      "name": "Kettlebell-Thruster",
+      "description": "Kombinierte Kniebeuge und Überkopfdrücken mit Kettlebells für Gesäß, Beine, Schultern und Ausdauer."
+    },
+    "kettlebell-turkish-get-up": {
+      "name": "Kettlebell Turkish Get-Up",
+      "description": "Anspruchsvolle Ganzkörper-Aufstehübung mit gestreckter Kettlebell für Rumpf, Schulterstabilität, Hüfte und Mobilität."
+    },
+    "kettlebell-walking-lunges": {
+      "name": "Gehende Kettlebell-Ausfallschritte",
+      "description": "Anspruchsvolle Ausfallschritte im Gehen mit Kettlebells für Quadrizeps, Gesäß, Griffkraft und Rumpf."
+    },
+    "kettlebell-windmill": {
+      "name": "Kettlebell-Windmill",
+      "description": "Fortgeschrittene Rotations- und Hüftscharnier-Übung mit Kettlebell über Kopf für Rumpf und Schulterstabilität."
+    },
+    "kickstand-dumbbell-romanian-deadlift": {
+      "name": "Kickstand-Rumänisches Kreuzheben mit Kurzhanteln",
+      "description": "Einseitig betonte Hüftscharnier-Übung im versetzten Stand mit Kurzhanteln für Beinbeuger und Gesäß."
+    },
+    "knee-flexion-extension-range-of-motion": {
+      "name": "Kniebeugung und -streckung im Sitzen (Bewegungsumfang)",
+      "description": "Gelenkschonende Mobilitäts- und Isolationsübung auf einem Stuhl zur Erhaltung der Kniebeweglichkeit."
+    },
+    "knee-to-wall-ankle-dorsiflexion-test": {
+      "name": "Knie-zur-Wand-Test (Sprunggelenksbeweglichkeit)",
+      "description": "Mobilitätstest und -übung an der Wand zur Messung und Verbesserung der Sprunggelenksbeugung."
+    },
+    "kneeling-cable-crunch": {
+      "name": "Kniende Crunches am Kabelzug",
+      "description": "Effektive Bauch-Isolationsübung im Kniestand am Kabelzug mit genau dosierbarem Zusatzgewicht."
+    },
+    "l-sit-hold-parallel-bars": {
+      "name": "L-Sitz am Dip-Barren",
+      "description": "Isometrische Stützübung am Barren mit waagerecht gestreckten Beinen für Rumpf, Hüftbeuger und Trizeps."
+    },
+    "l-sit-pull-up": {
+      "name": "L-Sitz-Klimmzüge",
+      "description": "Hochanspruchsvolle Klimmzug-Variante mit angewinkelten gestreckten Beinen für Rücken, Bizeps und maximale Bauchspannung."
+    },
+    "landmine-press": {
+      "name": "Landmine-Schulterdrücken",
+      "description": "Schulterfreundliche schräge Druckübung an der Landmine-Halterung für Schultern, obere Brust, Trizeps und Rumpf."
+    },
+    "landmine-t-bar-rows": {
+      "name": "Landmine-T-Bar-Rudern",
+      "description": "Schwere vorgebeugte Zugübung an der Landmine-Halterung für maximale Dichte in Rücken und Bizeps."
+    },
+    "lat-pulldown": {
+      "name": "Latzug am Kabelzug",
+      "description": "Klassische vertikale Zugübung am Kabelzug zur Kräftigung von Latissimus, oberem Rücken und Bizeps."
+    },
+    "lateral-raise-to-front-raise": {
+      "name": "Kombiniertes Seit- und Frontheben mit Kurzhanteln",
+      "description": "Fließende Isolationsübung mit Kurzhanteln für seitliche und vordere Schultern in einer Bewegung."
+    },
+    "leaning-cable-lateral-raise": {
+      "name": "Geneigtes Seitheben am Kabelzug",
+      "description": "Einarmige Isolationsübung in seitlicher Schräglage am Kabelzug für intensiven Reiz in der seitlichen Schulter."
+    },
+    "leaning-single-arm-dumbbell-lateral-raise": {
+      "name": "Geneigtes einarmiges Kurzhantel-Seitheben",
+      "description": "Einseitiges Seitheben mit schrägem Körperwinkel an einer Haltestange für konstante Spannung der seitlichen Schulter."
+    },
+    "leg-press-calf-raise": {
+      "name": "Wadenheben an der Beinpresse",
+      "description": "Geführte Isolationsübung an der Beinpresse für schwere, kontrollierte Kräftigung der Wadenmuskulatur."
+    },
+    "leg-swings": {
+      "name": "Beinpendel (Leg Swings)",
+      "description": "Dynamische Aufwärm- und Mobilitätsübung an der Wand zur Lockerung von Hüften und Beinbeugern."
+    },
+    "leg-swings-front-to-back": {
+      "name": "Beinpendel vorwärts und rückwärts",
+      "description": "Schwungvolle Mobilitätsübung mit Wandabstützung für geschmeidige Beinbeuger, Hüftbeuger und Gesäß."
+    },
+    "lever-incline-single-arm-chest-press": {
+      "name": "Einarmige schräge Hebelarm-Brustpresse",
+      "description": "Geführte einseitige Druckübung an der Hebelarm-Maschine für obere Brust, Schultern und Trizeps."
+    },
+    "lever-lateral-wide-pulldown": {
+      "name": "Breiter Latzug an der Hebelarm-Maschine",
+      "description": "Geführte vertikale Zugübung an der Maschine mit breitem Griff für Latissimus und oberen Rücken."
+    },
+    "lever-lying-chest-press-plate-loaded": {
+      "name": "Liegende Brustpresse an der Hebelarm-Maschine (scheibenbeladen)",
+      "description": "Schwere scheibenbeladene Druckübung in Rückenlage an der Maschine für Brust, Trizeps und Schultern."
+    },
+    "lever-romanian-deadlift-plate-loaded": {
+      "name": "Rumänisches Kreuzheben an der Hebelarm-Maschine (scheibenbeladen)",
+      "description": "Geführte scheibenbeladene Hüftscharnier-Übung an der Maschine für Beinbeuger, Gesäß und unteren Rücken."
+    },
+    "loaded-wrist-extensor-eccentric": {
+      "name": "Exzentrisches Handgelenkstrecken mit Kurzhantel",
+      "description": "Kontrollierte exzentrische Isolationsübung im Sitzen zur Kräftigung und Rehabilitation der Unterarmstrecker."
+    },
+    "loaded-wrist-flexor-eccentric": {
+      "name": "Exzentrisches Handgelenkbeugen mit Kurzhantel",
+      "description": "Langsame exzentrische Isolationsübung im Sitzen mit Kurzhantel zur Kräftigung der Unterarmbeuger."
+    },
+    "long-run": {
+      "name": "Langer Dauerlauf",
+      "description": "Ausgedehntes Ausdauertraining auf dem Laufband zur Verbesserung der Grundlagenausdauer von Beinen und Kreislauf."
+    },
+    "lunge-sprint": {
+      "name": "Ausfallschritt-Sprint",
+      "description": "Dynamische schnelle Ausfallschritt-Übung mit dem Körpergewicht für explosive Beinkraft, Gesäß und Waden."
+    },
+    "lunge-walking": {
+      "name": "Gehende Ausfallschritte",
+      "description": "Dynamische Eigengewichtsübung im Gehen zur Kräftigung von Gesäß, Quadrizeps und muskulärer Ausdauer."
+    },
+    "lying-cambered-barbell-row": {
+      "name": "Liegendes Rudern mit geschwungener Langhantel",
+      "description": "Brustgestütztes Rudern auf erhöhter Bank mit vergrößertem Zugweg für maximale Rückendichte und Trapezmuskel."
+    },
+    "lying-leg-curl": {
+      "name": "Beinbeuger liegend an der Maschine",
+      "description": "Klassische geführte Isolationsübung in Bauchlage an der Maschine für Beinbeuger und Waden."
+    },
+    "lying-single-arm-lateral-raise": {
+      "name": "Einarmiges Seitheben in Seitenlage",
+      "description": "Isolationsübung in Seitenlage mit einer Kurzhantel für frühe Spitzenlast in der seitlichen Schulter."
+    },
+    "lying-straight-leg-raise": {
+      "name": "Liegendes Beinheben mit gestreckten Beinen",
+      "description": "Eigengewichts-Rumpfübung in Rückenlage zur Kräftigung der unteren Bauchmuskulatur und Hüftbeuger."
+    },
+    "machine-45-degree-back-extension": {
+      "name": "45-Grad-Rückenstrecken",
+      "description": "Schräge Hüftscharnier-Übung am 45-Grad-Rückentrainer zur Kräftigung von unterem Rücken, Gesäß und Beinbeugern."
+    },
+    "machine-45-degree-single-leg-press": {
+      "name": "Einbeinige 45-Grad-Beinpresse",
+      "description": "Einseitige geführte Druckübung an der schrägen Beinpresse für ausgewogene Kraft in Quadrizeps und Gesäß."
+    },
+    "machine-assisted-pull-up": {
+      "name": "Unterstützte Klimmzüge an der Maschine",
+      "description": "Gegengewichtsgestützte Zugübung an der Maschine zum gezielten Aufbau von Rücken-, Bizeps- und Klimmzugkraft."
+    },
+    "machine-back-extension": {
+      "name": "Rückenstrecker-Maschine",
+      "description": "Geführte Isolationsübung im Sitzen an der Maschine für die gezielte Kräftigung des unteren Rückens."
+    },
+    "machine-cable-v-bar-push-downs": {
+      "name": "Trizepsdrücken am Kabelzug mit V-Griff",
+      "description": "Klassische Isolationsübung am Kabelzug mit V-Griff für kraftvolle Streckung im gesamten Trizeps."
+    },
+    "machine-chest-press": {
+      "name": "Brustpresse an der Maschine",
+      "description": "Einsteigerfreundliche geführte Druckübung im Sitzen für sicheren Muskelaufbau in Brust, Trizeps und Schultern."
+    },
+    "machine-crunch": {
+      "name": "Bauchpresse an der Maschine (Crunch-Maschine)",
+      "description": "Geführte Rumpfübung im Sitzen mit wählbarem Gewicht zur gezielten Kräftigung der geraden Bauchmuskulatur."
+    },
+    "machine-dips": {
+      "name": "Dip-Maschine",
+      "description": "Geführte sitzende Druckübung an der Maschine für gezielte Belastung von Brust und Trizeps."
+    },
+    "machine-face-pulls": {
+      "name": "Face Pulls am Kabelzug mit Seil",
+      "description": "Zugübung am Kabelzug mit dem Seilgriff für hintere Schultern, oberen Rücken und Schultergesundheit."
+    },
+    "machine-front-military-press": {
+      "name": "Scheibenbeladene Schulterpresse an der Maschine",
+      "description": "Geführte Überkopf-Druckübung mit Hantelscheiben für kräftige vordere und seitliche Schultern sowie Trizeps."
+    },
+    "machine-goblet-sissy-squat": {
+      "name": "Goblet-Sissy-Kniebeuge an der Maschine",
+      "description": "Kniebeugen-Variante an der Sissy-Squat-Station mit Kurzhantel vor der Brust für extremen Quadrizeps-Fokus."
+    },
+    "machine-hack-squat": {
+      "name": "Hackenschmidt-Kniebeuge an der Maschine",
+      "description": "Geführte Unterkörper-Grundübung am Schlitten für maximale Belastung von Quadrizeps und Gesäß."
+    },
+    "machine-hip-abduction": {
+      "name": "Abduktionsmaschine",
+      "description": "Geführte Isolationsübung im Sitzen an der Maschine zur gezielten Kräftigung der seitlichen Gesäßmuskulatur."
+    },
+    "machine-hip-adduction": {
+      "name": "Adduktionsmaschine",
+      "description": "Geführte Isolationsübung im Sitzen an der Maschine zur gezielten Kräftigung der Oberschenkelinnenseiten."
+    },
+    "machine-hip-thrust": {
+      "name": "Hip-Thrust-Maschine",
+      "description": "Geführte Hüftstreckübung an der Maschine mit einfachem Aufbau für hohen Muskelreiz im Gesäß."
+    },
+    "machine-horizontal-leg-press": {
+      "name": "Horizontale Beinpresse an der Maschine",
+      "description": "Geführte Druckübung im Sitzen an der Beinpresse für Quadrizeps und Gesäß ohne Rückenbelastung."
+    },
+    "machine-lat-pullover": {
+      "name": "Überzug-Maschine (Pullover-Maschine)",
+      "description": "Geführte Zugübung an der Maschine zur direkten Isolation des Latissimus ohne Armermüdung."
+    },
+    "machine-lateral-raise": {
+      "name": "Seithebemaschine",
+      "description": "Geführte Isolationsübung im Sitzen mit gleichmäßiger Widerstandskurve für die seitlichen Schultern."
+    },
+    "machine-leg-extension": {
+      "name": "Beinstrecker an der Maschine",
+      "description": "Klassische geführte Isolationsübung im Sitzen zur gezielten Kräftigung und Formung des Quadrizeps."
+    },
+    "machine-leg-press": {
+      "name": "Beinpresse an der Maschine",
+      "description": "Schwere geführte Unterkörperübung für umfassenden Kraft- und Muskelaufbau in Quadrizeps und Gesäß."
+    },
+    "machine-neutral-row": {
+      "name": "Rudermaschine im Neutralgriff",
+      "description": "Geführte horizontale Zugübung im Sitzen mit neutraler Handstellung für Rücken, Schultern und Bizeps."
+    },
+    "machine-pec-fly": {
+      "name": "Butterfly an der Maschine",
+      "description": "Klassische geführte Isolationsübung im Sitzen für gleichmäßige Spannung und Formung der Brustmuskulatur."
+    },
+    "machine-plate-loaded-leg-extension": {
+      "name": "Scheibenbeladener Beinstrecker an der Maschine",
+      "description": "Geführte Isolationsübung mit Hantelscheiben zur gezielten Kräftigung der gesamten Oberschenkelvorderseite."
+    },
+    "machine-plate-loaded-t-bar-row": {
+      "name": "Scheibenbeladenes T-Bar-Rudern an der Maschine",
+      "description": "Schwere geführte Ruderübung an der T-Bar-Maschine für ausgeprägte Dichte im oberen Rücken."
+    },
+    "machine-preacher-curl": {
+      "name": "Scottcurls an der Maschine",
+      "description": "Geführte Bizeps-Isolationsübung mit Armauflage für strikte Muskelkontraktion in Bizeps und Unterarmen."
+    },
+    "machine-pulldown": {
+      "name": "Latzug-Maschine",
+      "description": "Geführte vertikale Zugübung am Kabelzug für eine kräftige Rückenmuskulatur und Bizeps."
+    },
+    "machine-seated-cable-row": {
+      "name": "Sitzendes Rudern am Kabelzug",
+      "description": "Klassische horizontale Zugübung im Sitzen am Kabelzug für den mittleren Rücken und Bizeps."
+    },
+    "machine-seated-calf-raises": {
+      "name": "Sitzendes Wadenheben an der Maschine",
+      "description": "Geführte Isolationsübung im Sitzen mit gebeugten Knien für den tiefen Wadenmuskel."
+    },
+    "machine-tricep-extension": {
+      "name": "Trizepsstrecker an der Maschine",
+      "description": "Geführte Isolationsübung im Sitzen an der Maschine für sicheres und gezieltes Trizepstraining."
+    },
+    "machine-underhand-row": {
+      "name": "Rudermaschine im Untergriff",
+      "description": "Geführte Zugübung an der Rudermaschine im Untergriff mit verstärkter Betonung von Latissimus und Bizeps."
+    },
+    "man-maker": {
+      "name": "Man Maker mit Kurzhanteln",
+      "description": "Anspruchsvoller Ganzkörperkomplex aus Liegestütz, Rudern, Umsetzen und Thruster für Kraft und Ausdauer."
+    },
+    "meadows-row": {
+      "name": "Meadows-Rudern an der Landmine",
+      "description": "Einarmige seitliche Zugübung an der Landmine-Halterung für Latissimus, oberen Rücken und Griffkraft."
+    },
+    "medicine-ball-throw": {
+      "name": "Medizinball-Wandwurf",
+      "description": "Explosive plyometrische Wurfübung mit dem Medizinball gegen die Wand für Brust, Trizeps und Rumpf."
+    },
+    "mountain-climber": {
+      "name": "Bergsteiger (Mountain Climbers)",
+      "description": "Dynamische Ganzkörper- und Rumpfübung im hohen Stütz für Bauchmuskulatur, Ausdauer und Herzfrequenz."
+    },
+    "muscle-up": {
+      "name": "Muscle-Up an der Klimmzugstange",
+      "description": "Fortgeschrittene Calisthenics-Verbindung aus explosivem Klimmzug und Stütz-Dip für Rücken, Brust und Trizeps."
+    },
+    "narrow-pulldown": {
+      "name": "Enger Latzug am Kabelzug",
+      "description": "Vertikale Zugübung mit engem Griff am Kabelzug für den unteren Latissimus, Bizeps und Trapezmuskel."
+    },
+    "neck-curl": {
+      "name": "Nackenbeugen mit Hantelscheibe",
+      "description": "Gezielte Isolationsübung in Rückenlage auf der Bank zur Kräftigung der vorderen Hals- und Nackenmuskulatur."
+    },
+    "neck-extension": {
+      "name": "Nackenstrecken auf der Bank",
+      "description": "Isolationsübung in Bauchlage auf der Trainingsbank zur Kräftigung der hinteren Nacken- und oberen Trapezmuskulatur."
+    },
+    "neutral-grip-dumbbell-bench-press": {
+      "name": "Kurzhantel-Bankdrücken im Neutralgriff",
+      "description": "Schulterfreundliche Druckübung auf der Flachbank mit neutraler Handstellung für Brust und Trizeps."
+    },
+    "neutral-grip-lat-pulldown": {
+      "name": "Latzug im Neutralgriff",
+      "description": "Gelenkschonende vertikale Zugübung am Kabelzug mit parallelen Handflächen für Latissimus und Bizeps."
+    },
+    "neutral-grip-pull-up": {
+      "name": "Klimmzüge im Neutralgriff (Parallelgriff)",
+      "description": "Schulterfreundliche Eigengewichts-Zugübung an der Klimmzugstange im Parallelgriff für Rücken, Bizeps und Unterarme."
+    },
+    "nordic-hamstring-curl": {
+      "name": "Nordic Hamstring Curl",
+      "description": "Hochintensive exzentrische Eigengewichtsübung im Kniestand für maximale Kraft und Verletzungsprophylaxe der Beinbeuger."
+    },
+    "open-book-rotation": {
+      "name": "Open-Book-Rotation (Brustwirbelsäule)",
+      "description": "Sanfte Mobilitätsübung in Seitenlage mit Handtuch zur Verbesserung der Rotation in der Brustwirbelsäule."
+    },
+    "open-book-rotations": {
+      "name": "Open-Book-Rotationen (Brustwirbelsäule)",
+      "description": "Wiederholte Drehübung in Seitenlage mit Handtuch zur Öffnung von Brust, Schultern und Brustwirbelsäule."
+    },
+    "overhead-hold-with-load": {
+      "name": "Überkopf-Halten mit Kurzhanteln",
+      "description": "Isometrische Halteübung mit gestreckten Armen über Kopf für Schulterstabilität, Trizeps und Rumpfspannung."
+    },
+    "pallof-press": {
+      "name": "Pallof Press mit Widerstandsband",
+      "description": "Anti-Rotationsübung mit dem Widerstandsband zur gezielten Kräftigung der tiefen Rumpf- und schrägen Bauchmuskulatur."
+    },
+    "parallel-bar-support-hold": {
+      "name": "Stützhalten am Dip-Barren",
+      "description": "Isometrische Grundübung im gestreckten Stütz am Barren für Schulterstabilität, Trizeps und Rumpfspannung."
+    },
+    "parralel-bar-dips": {
+      "name": "Dips am Barren",
+      "description": "Klassische Oberkörper-Grundübung am Dip-Barren zur intensiven Kräftigung von Brust und Trizeps."
+    },
+    "pause-squat": {
+      "name": "Pausen-Kniebeuge mit Körpergewicht",
+      "description": "Kontrollierte Eigengewichts-Kniebeuge mit kurzem Stopp in der Tiefe für Quadrizeps, Gesäß und Technik."
+    },
+    "pendlay-row": {
+      "name": "Pendlay-Rudern mit Langhantel",
+      "description": "Explosive vorgebeugte Zugübung vom Boden mit der Langhantel für oberen Rücken, Trapezmuskel und Schnellkraft."
+    },
+    "pendulum-squat-v-squat": {
+      "name": "Pendulum-Kniebeuge an der Maschine",
+      "description": "Geführte bogenförmige Kniebeugen-Maschine für extreme Kniebeugung und gezielten Quadrizeps-Aufbau."
+    },
+    "pike-push-up": {
+      "name": "Pike-Liegestütze",
+      "description": "Eigengewichts-Überkopfdruckübung in umgekehrter V-Position für kräftige Schultern, Trizeps und obere Brust."
+    },
+    "pilates-mermaid": {
+      "name": "Pilates-Meerjungfrau (Seitdehnung)",
+      "description": "Fließende Dehn- und Mobilitätsübung im Sitz für seitlichen Rumpf, Rücken und Schulterbeweglichkeit."
+    },
+    "pistol-squat": {
+      "name": "Pistol Squat (Einbeinige Kniebeuge)",
+      "description": "Anspruchsvolle freie einbeinige Kniebeuge mit dem Körpergewicht für maximale Beinkraft, Balance und Mobilität."
+    },
+    "plate-forward-lunge": {
+      "name": "Ausfallschritte vorwärts mit Hantelscheibe",
+      "description": "Dynamische einbeinige Kraftübung mit einer Hantelscheibe als Zusatzgewicht für Quadrizeps und Gesäß."
+    },
+    "plate-front-raise": {
+      "name": "Frontheben mit Hantelscheibe",
+      "description": "Isolationsübung im Stand mit beidhändig gehaltener Hantelscheibe für vordere Schultern und Rumpfstabilität."
+    },
+    "plate-pinch": {
+      "name": "Einhändiges Hantelscheiben-Halten (Plate Pinch)",
+      "description": "Isometrische Isolationsübung im Zangengriff mit einer Hantelscheibe für Fingerkraft und Unterarme."
+    },
+    "plyometric-kettlebell-push-up": {
+      "name": "Plyometrische Liegestütze auf Kettlebells",
+      "description": "Explosive fortgeschrittene Druckübung an Kettlebells für Schnellkraft in Brust, Schultern, Trizeps und Rumpf."
+    },
+    "plyometric-push-up-test": {
+      "name": "Plyometrischer Liegestütz-Test (Abdrücken vom Boden)",
+      "description": "Explosive Eigengewichts-Druckübung mit Abheben der Hände zur Messung und Entwicklung von Oberkörper-Schnellkraft."
+    },
+    "pogo-hops": {
+      "name": "Pogo-Sprünge (Pogo Hops)",
+      "description": "Schnelle reaktive Sprungübung aus den Sprunggelenken für elastische Waden, Achillessehne und Reaktivkraft."
+    },
+    "power-clean": {
+      "name": "Standumsetzen mit Langhantel (Power Clean)",
+      "description": "Explosive Langhantel-Zugübung vom Boden in die Frontablage für Beine, Gesäß, Rücken und Schnellkraft."
+    },
+    "press-sit-up": {
+      "name": "Sit-Up mit Überkopfdrücken (Langhantel)",
+      "description": "Kombinierte Rumpf- und Druckübung mit Langhantel für Bauchmuskeln, Schultern und Trizeps."
+    },
+    "prone-lateral-raises": {
+      "name": "Seitheben in Bauchlage auf der Bank",
+      "description": "Strikte Kurzhantel-Isolationsübung in Bauchlage für hintere und seitliche Schultern sowie Trapezmuskel."
+    },
+    "prone-press-up-spinal-extension": {
+      "name": "Wirbelsäulenstreckung in Bauchlage (Prone Press-Up)",
+      "description": "Sanfte Mobilitätsübung am Boden zur Streckung der Lendenwirbelsäule und Entlastung des unteren Rückens."
+    },
+    "prone-y-t-raises": {
+      "name": "Y-T-Armheben in Bauchlage",
+      "description": "Präzise Eigengewichtsübung am Boden für unteren Trapezmuskel, hintere Schultern und gesunde Schulterblätter."
+    },
+    "prying-goblet-squat": {
+      "name": "Mobilitäts-Goblet-Kniebeuge (Prying Squat)",
+      "description": "Tiefe Kniebeuge mit Kettlebell zur aktiven Mobilisation von Hüftgelenken, Knöcheln und unterem Rücken."
+    },
+    "pull-ups": {
+      "name": "Klimmzüge im Obergriff",
+      "description": "Klassische Oberkörper-Grundübung an der Klimmzugstange im Obergriff für Latissimus, Trapezmuskel und Bizeps."
+    },
+    "push-jerk": {
+      "name": "Ausstoßen mit Langhantel (Push Jerk)",
+      "description": "Explosive Überkopf-Druckübung mit der Langhantel und kurzem Abtauchen für Schultern, Beine und Trizeps."
+    },
+    "push-up": {
+      "name": "Liegestütze",
+      "description": "Grundlegende Eigengewichts-Druckübung am Boden zur Kräftigung von Brust, vorderen Schultern und Trizeps."
+    },
+    "push-up-plus": {
+      "name": "Liegestütze Plus (Schulterblatt-Protraktion)",
+      "description": "Liegestütz-Variante mit zusätzlicher Schulterblattbewegung für Brust, Schultern und den vorderen Sägemuskel."
+    },
+    "quadruped-bent-knee-hip-extension": {
+      "name": "Beinheben angewinkelt im Vierfüßlerstand (Donkey Kick)",
+      "description": "Isolationsübung mit dem Körpergewicht im Vierfüßlerstand zur gezielten Aktivierung der Gesäßmuskulatur."
+    },
+    "quadruped-thoracic-rotation": {
+      "name": "Brustwirbelsäulen-Rotation im Vierfüßlerstand",
+      "description": "Kontrollierte Mobilitätsübung ohne Geräte zur Verbesserung der Drehbeweglichkeit in Brustwirbelsäule und Schultern."
+    },
+    "reverse-crunch": {
+      "name": "Umgekehrte Crunches (Reverse Crunches)",
+      "description": "Rumpfübung in Rückenlage ohne Geräte mit Fokus auf die untere Bauchmuskulatur."
+    },
+    "reverse-grip-barbell-bench-press": {
+      "name": "Langhantel-Bankdrücken im Untergriff",
+      "description": "Schulterfreundliche Bankdrück-Variante im Untergriff mit stärkerer Beteiligung von oberer Brust und Trizeps."
+    },
+    "reverse-grip-barbell-curl": {
+      "name": "Langhantel-Reverse-Curls",
+      "description": "Isolationsübung mit der Langhantel im Obergriff für Unterarmstrecker, Oberarmspeichenmuskel und Bizeps."
+    },
+    "reverse-grip-incline-push-up": {
+      "name": "Schrägliegestütze im Untergriff",
+      "description": "Erhöhte Liegestütz-Variante an einer Stange im Untergriff für Brust, Trizeps und vordere Schultern."
+    },
+    "reverse-grip-tricep-pushdown": {
+      "name": "Trizepsdrücken am Kabelzug im Untergriff",
+      "description": "Isolationsübung im Untergriff am Kabelzug zur gezielten Betonung des inneren Trizepskopfes."
+    },
+    "reverse-hack-squat": {
+      "name": "Umgekehrte Hackenschmidt-Kniebeuge an der Maschine",
+      "description": "Vorwärts gerichtete Kniebeuge an der Hackenschmidt-Maschine mit verstärktem Fokus auf Gesäß und Quadrizeps."
+    },
+    "reverse-hyperextension": {
+      "name": "Umgekehrtes Rückenstrecken (Reverse Hyperextension)",
+      "description": "Wirbelsäulenfreundliche Hüftstreckübung auf der Bank für Gesäß, Beinbeuger und Rumpfspannung."
+    },
+    "reverse-pec-deck": {
+      "name": "Reverse Butterfly an der Maschine",
+      "description": "Geführte Isolations- und Zugübung an der Maschine für die hinteren Schultern und oberen Rücken."
+    },
+    "rkc-plank": {
+      "name": "RKC-Plank (Maximalspannungs-Unterarmstütz)",
+      "description": "Hochintensiver Unterarmstütz mit maximaler Ganzkörperspannung für Rumpf, Gesäß und Schulterstabilität."
+    },
+    "roman-chair-45-degree-side-bend": {
+      "name": "Seitliches Rumpfheben am 45-Grad-Rückentrainer",
+      "description": "Seitliche Rumpfübung auf der 45-Grad-Bank für schräge Bauchmuskeln und seitliche Rückenstabilisatoren."
+    },
+    "romanian-deadlift-hamstring-sweeps": {
+      "name": "Beinbeuger-Streichen im Gehen (Hamstring Sweeps)",
+      "description": "Dynamische Mobilitäts- und Dehnübung im Stand für geschmeidige Beinbeuger, Waden und Gesäß."
+    },
+    "rowing-intervals": {
+      "name": "Intervalltraining am Rudergerät",
+      "description": "Hochintensive Ausdauerintervalle am Ruderergometer für Ganzkörper-Kondition, Beine, Rücken und Arme."
+    },
+    "rowing-machine-steady-state": {
+      "name": "Grundlagenausdauer am Rudergerät",
+      "description": "Gleichmäßiges gelenkschonendes Ausdauertraining am Ruderergometer für Beine, Rücken, Rumpf und Herz-Kreislauf."
+    },
+    "rowing-sprint": {
+      "name": "Sprint am Rudergerät",
+      "description": "Maximaler Kraftausdauer-Sprint am Ruderergometer für explosive Zug- und Beinleistung."
+    },
+    "running-cooldown": {
+      "name": "Auslaufen (Running Cooldown)",
+      "description": "Lockeres Auslaufen mit dem Körpergewicht zur schrittweisen Regeneration von Beinen und Kreislauf."
+    },
+    "running-intervals": {
+      "name": "Lauf-Intervalltraining",
+      "description": "Strukturierte Tempowechsel beim Laufen zur Steigerung von Ausdauer, Schnelligkeit und Beinkraft."
+    },
+    "scapular-pull-up": {
+      "name": "Schulterblatt-Klimmzüge (Scapular Pull-Ups)",
+      "description": "Isolierte Zugübung im Hang an der Klimmzugstange für Schulterblattkontrolle, Latissimus und unteren Trapezmuskel."
+    },
+    "seal-row": {
+      "name": "Seal-Rudern mit Langhantel",
+      "description": "Streng brustgestütztes Langhantelrudern auf einer hohen Bank ohne Schwung für Rücken und Trapezmuskel."
+    },
+    "seated-ankle-circles": {
+      "name": "Sitzendes Fußgelenkkreisen",
+      "description": "Einfache Mobilitätsübung auf einem Stuhl zur Förderung der Beweglichkeit und Durchblutung der Sprunggelenke."
+    },
+    "seated-barbell-military-press": {
+      "name": "Sitzendes Langhantel-Schulterdrücken",
+      "description": "Schwere vertikale Druckübung auf der Bank aus dem Kniebeugenständer für Schultern und Trizeps."
+    },
+    "seated-calf-raise": {
+      "name": "Sitzendes Wadenheben mit Kurzhanteln",
+      "description": "Isolationsübung im Sitzen auf einer Trainingsbox mit Kurzhanteln auf den Knien für den Schollenmuskel."
+    },
+    "seated-chin-tuck-neck-retraction": {
+      "name": "Sitzendes Kinn-Zurückziehen (Halswirbelsäulen-Retraktion)",
+      "description": "Haltungskorrigierende Mobilitätsübung auf einem Stuhl zur Entlastung und Ausrichtung der Halswirbelsäule."
+    },
+    "seated-dumbbell-curl": {
+      "name": "Sitzende Kurzhantel-Bizepscurls",
+      "description": "Kontrollierte Isolationsübung im Sitzen auf der Bank für strikten Muskelaufbau in Bizeps und Unterarmen."
+    },
+    "seated-hip-rotation-range-test": {
+      "name": "Sitzende Hüftrotation (Beweglichkeitstest)",
+      "description": "Mobilitätsübung im Sitzen zur Überprüfung und Verbesserung der Innen- und Außenrotation der Hüfte."
+    },
+    "seated-lateral-neck-flexion-hold": {
+      "name": "Seitliche Nackendehnung im Sitzen (Halten)",
+      "description": "Sanfte statische Dehnübung auf einem Stuhl zur Lockerung der seitlichen Nacken- und Trapezmuskulatur."
+    },
+    "seated-leg-curl": {
+      "name": "Beinbeuger sitzend an der Maschine",
+      "description": "Geführte Isolationsübung im Sitzen mit optimaler Vordehnung für gezielten Muskelaufbau der Beinbeuger."
+    },
+    "seated-pelvic-tilt-anterior-posterior": {
+      "name": "Beckenkippen im Sitzen (vor und zurück)",
+      "description": "Sanfte Mobilitätsübung auf einem Stuhl zur Mobilisation von Becken, Rumpf und Lendenwirbelsäule."
+    },
+    "seated-shoulder-rolls-scapular-retraction": {
+      "name": "Schulterblatt-Retraktion im Sitzen",
+      "description": "Haltungsfördernde Mobilitätsübung auf einem Stuhl zur Aktivierung von Trapezmuskel und Schultergürtel."
+    },
+    "seated-thoracic-extension-chest-opener": {
+      "name": "Brustwirbelsäulen-Streckung im Sitzen (Brustöffner)",
+      "description": "Aufrichtende Mobilitätsübung auf einem Stuhl gegen Rundrücken für Brustwirbelsäule und oberen Rücken."
+    },
+    "seated-wrist-extensor-stretch": {
+      "name": "Dehnung der Unterarmstrecker im Sitzen",
+      "description": "Einfache Dehnübung auf einem Stuhl zur Entlastung von Unterarmstreckern und Handgelenken."
+    },
+    "seated-wrist-flexor-stretch": {
+      "name": "Dehnung der Unterarmbeuger im Sitzen",
+      "description": "Sanfte statische Dehnübung auf einem Stuhl für flexible Unterarmbeuger und geschmeidige Handgelenke."
+    },
+    "selectorized-overhead-press-machine": {
+      "name": "Schulterpresse an der Steckgewichtsmaschine",
+      "description": "Geführte vertikale Druckübung mit Steckgewichten für sicheres Training von Schultern und Trizeps."
+    },
+    "selectorized-torso-rotation-machine": {
+      "name": "Rumpfrotationsmaschine",
+      "description": "Geführte Rotationsübung an der Steckgewichtsmaschine zur gezielten Kräftigung der schrägen Bauchmuskulatur."
+    },
+    "shadow-boxing": {
+      "name": "Schattenboxen",
+      "description": "Dynamisches Ausdauer- und Koordinationstraining ohne Geräte für Schultern, Trizeps, Rumpf und Schnelligkeit."
+    },
+    "side-plank-lateral-raise": {
+      "name": "Seitstütz mit Kurzhantel-Seitheben",
+      "description": "Kombinierte Rumpf- und Isolationsübung mit Kurzhantel für Schultern, schräge Bauchmuskeln und Gesäß."
+    },
+    "single-arm-cable-fly": {
+      "name": "Einarmige Fliegende am Kabelzug",
+      "description": "Einseitige Brust-Isolationsübung am Kabelzug für gleichmäßige Spannung, Brustkontraktion und Anti-Rotation."
+    },
+    "single-arm-dumbbell-bench-press": {
+      "name": "Einarmiges Bankdrücken mit Kurzhantel",
+      "description": "Einseitige Druckübung auf der Flachbank mit einer Kurzhantel für Brust, Schultern, Trizeps und Rumpfstabilität."
+    },
+    "single-arm-dumbbell-overhead-press": {
+      "name": "Einarmiges Kurzhantel-Schulterdrücken",
+      "description": "Einseitige vertikale Druckübung im Stand für Schultern, Trizeps, Trapezmuskel und seitliche Rumpfspannung."
+    },
+    "single-arm-dumbbell-snatch": {
+      "name": "Einarmiges Kurzhantel-Reißen (Snatch)",
+      "description": "Explosive einseitige Ganzkörperübung vom Boden über Kopf für Gesäß, Beine, Hüftstreckung und Schultern."
+    },
+    "single-arm-incline-lateral-raise": {
+      "name": "Einarmiges Seitheben auf der Schrägbank",
+      "description": "Isolationsübung in Seitenlage auf der Schrägbank mit Kurzhantel für gedehnte Belastung der seitlichen Schulter."
+    },
+    "single-arm-kettlebell-military-press-to-side": {
+      "name": "Einarmiges seitliches Kettlebell-Schulterdrücken",
+      "description": "Stehende einseitige Überkopf-Druckübung mit einer Kettlebell für Schultern, Trizeps und Unterarmstabilität."
+    },
+    "single-arm-landmine-press": {
+      "name": "Einarmiges Landmine-Schulterdrücken",
+      "description": "Einseitige schräge Druckübung an der Landmine-Halterung für Schultern, Trizeps und seitliche Rumpfspannung."
+    },
+    "single-arm-landmine-row": {
+      "name": "Einarmiges vorgebeugtes Langhantel-Landmine-Rudern",
+      "description": "Einseitige Zugübung mit einer einseitig gelagerten Langhantel für Latissimus, oberen Rücken und Bizeps."
+    },
+    "single-arm-lat-pulldown": {
+      "name": "Einarmiger Latzug am Kabelzug",
+      "description": "Einseitige vertikale Zugübung am Kabelzug für ausgewogene Entwicklung von Latissimus, Bizeps und Rumpf."
+    },
+    "single-arm-overhead-cable-extension": {
+      "name": "Einarmiges Überkopf-Trizepsstrecken am Kabelzug",
+      "description": "Einseitige Isolationsübung über Kopf am Kabelzug für intensive Dehnung und Streckung des Trizeps."
+    },
+    "single-arm-tricep-extension": {
+      "name": "Einarmiges Überkopf-Trizepsstrecken mit Kurzhantel",
+      "description": "Einseitige Isolationsübung auf der Trainingsbank mit Kurzhantel zur gezielten Kräftigung des Trizeps."
+    },
+    "single-leg-back-extension": {
+      "name": "Einbeiniges Rückenstrecken",
+      "description": "Einseitige Hüftscharnier-Übung an der Bank für verstärkte Belastung von Gesäß, Beinbeugern und unterem Rücken."
+    },
+    "single-leg-balance": {
+      "name": "Einbeinstand (Sprunggelenks-Propriozeption)",
+      "description": "Gleichgewichts- und Mobilitätsübung ohne Geräte zur Stärkung von Sprunggelenksstabilität, Beinen und Tiefenmuskulatur."
+    },
+    "single-leg-balance-reach": {
+      "name": "Einbeinstand mit Greifbewegung",
+      "description": "Dynamische Gleichgewichtsübung auf einem Bein zur Förderung von Hüftkontrolle, Sprunggelenksstabilität und Quadrizeps."
+    },
+    "single-leg-barbell-squat": {
+      "name": "Einbeinige Langhantel-Kniebeuge",
+      "description": "Hochanspruchsvolle einbeinige Langhantelübung an der Trainingsbox für Quadrizeps, Gesäß, Adduktoren und Gleichgewicht."
+    },
+    "single-leg-bound": {
+      "name": "Einbeiniger Sprunglauf (Single-Leg Bound)",
+      "description": "Explosive plyometrische Sprungübung auf einem Bein für einseitige Sprintkraft in Quadrizeps, Gesäß und Waden."
+    },
+    "single-leg-dumbbell-romanian-deadlift": {
+      "name": "Einbeiniges rumänisches Kurzhantel-Kreuzheben",
+      "description": "Anspruchsvolle einbeinige Hüftscharnier-Übung mit Kurzhanteln für Beinbeuger, Gesäß, Balance und Rumpfkontrolle."
+    },
+    "single-leg-glute-bridge": {
+      "name": "Einbeiniges Beckenheben (Single-Leg Glute Bridge)",
+      "description": "Einseitige Eigengewichts-Hüftstreckübung am Boden für gezielte Kräftigung von Gesäß, Beinbeugern und Rumpf."
+    },
+    "single-leg-hip-thrust": {
+      "name": "Einbeiniger Hip-Thrust",
+      "description": "Intensive einbeinige Hüftstreckübung mit dem Körpergewicht für maximale Gesäßaktivierung und Beckenstabilität."
+    },
+    "single-leg-hop": {
+      "name": "Einbeinige Sprünge (Single-Leg Hop)",
+      "description": "Plyometrische Sprungübung auf einem Bein für Sprungkraft, Landekontrolle, Quadrizeps und Waden."
+    },
+    "single-leg-kettlebell-romanian-deadlift-deficit": {
+      "name": "Einbeiniges rumänisches Kettlebell-Kreuzheben aus dem Defizit",
+      "description": "Fortgeschrittene einbeinige Hüftscharnier-Übung von einer Box mit Kettlebell für tiefe Dehnung der Beinbeuger."
+    },
+    "single-leg-press": {
+      "name": "Einbeinige Beinpresse an der Maschine",
+      "description": "Einseitige geführte Unterkörperübung an der Beinpresse zum Ausgleich von Kraftunterschieden in Beinen und Gesäß."
+    },
+    "single-leg-standing-calf-raise": {
+      "name": "Einbeiniges Wadenheben im Stand mit Kurzhantel",
+      "description": "Einseitige Isolationsübung im Stand mit Kurzhantel zur gezielten Kräftigung der Wadenmuskulatur."
+    },
+    "single-leg-step-down": {
+      "name": "Einbeiniges Herabsteigen (Step-Down)",
+      "description": "Kontrollierte exzentrische Kniebeugen-Übung von einer Trainingsbox für Quadrizeps, Kniestabilität und Beinachse."
+    },
+    "single-legged-romanian-deadlifts": {
+      "name": "Einbeiniges rumänisches Kreuzheben mit Körpergewicht",
+      "description": "Grundlegende einbeinige Hüftscharnier-Übung ohne Gewicht für Gleichgewicht, Gesäß und Oberschenkelrückseite."
+    },
+    "sissy-squat": {
+      "name": "Sissy-Kniebeuge an der Maschine",
+      "description": "Spezialisierte Kniebeugen-Variante an der Sissy-Squat-Halterung für isolierte Dehnung und Belastung des Quadrizeps."
+    },
+    "sit-up": {
+      "name": "Sit-Ups",
+      "description": "Klassische Eigengewichtsübung am Boden zur Kräftigung der geraden Bauchmuskulatur und Hüftbeuger."
+    },
+    "skater-bound": {
+      "name": "Skater-Sprünge (Skater Bound)",
+      "description": "Seitliche plyometrische Sprungübung für laterale Explosivkraft, Gesäß, Quadrizeps und Gelenkstabilität."
+    },
+    "ski-erg": {
+      "name": "SkiErg (Skilanglauf-Ergometer)",
+      "description": "Ganzkörper-Ausdauertraining am Zugergometer mit starkem Fokus auf Latissimus, Rumpf, Trizeps und Kondition."
+    },
+    "sled-pull": {
+      "name": "Schlittenziehen (Sled Pull)",
+      "description": "Kraftausdauer-Zugübung mit dem Gewichtsschlitten für Rücken, Bizeps, Quadrizeps, Gesäß und Griffkraft."
+    },
+    "sled-push": {
+      "name": "Schlittenschieben (Sled Push)",
+      "description": "Gelenkschonende Kraft- und Ausdauerübung am Gewichtsschlitten für Quadrizeps, Gesäß, Waden und Vortrieb."
+    },
+    "slider-adductor-slide": {
+      "name": "Adduktoren-Gleiten auf Gleitpads",
+      "description": "Kontrollierte Isolations- und Testübung mit Gleitpads zur Kräftigung und Belastbarkeitsprüfung der Adduktoren."
+    },
+    "slider-leg-curl": {
+      "name": "Beinbeugen auf Gleitpads (Slider Leg Curl)",
+      "description": "Intensive Eigengewichts-Isolationsübung in Rückenlage mit Gleitpads für Beinbeuger, Gesäß und Rumpfspannung."
+    },
+    "smith-machine-bench-press": {
+      "name": "Bankdrücken an der Multipresse",
+      "description": "Geführte horizontale Druckübung an der Multipresse auf der Flachbank für Brust, Trizeps und Schultern."
+    },
+    "smith-machine-bent-over-row": {
+      "name": "Vorgebeugtes Rudern an der Multipresse",
+      "description": "Geführte vorgebeugte Zugübung an der Multipresse für Rücken, Trapezmuskel, hintere Schultern und Bizeps."
+    },
+    "smith-machine-bulgarian-split-squat": {
+      "name": "Bulgarische Kniebeuge an der Multipresse",
+      "description": "Stabilisierte einbeinige Kniebeuge mit Hinterfuß auf der Bank an der Multipresse für Quadrizeps und Gesäß."
+    },
+    "smith-machine-calf-raise": {
+      "name": "Wadenheben an der Multipresse",
+      "description": "Geführte Isolationsübung im Stand auf einer Erhöhung an der Multipresse für schwere Wadenbelastung."
+    },
+    "smith-machine-close-grip-bench-press": {
+      "name": "Enges Bankdrücken an der Multipresse",
+      "description": "Geführte Druckübung mit engem Griff an der Multipresse für isolierten Fokus auf Trizeps und Brust."
+    },
+    "smith-machine-decline-bench-press": {
+      "name": "Negatives Bankdrücken an der Multipresse",
+      "description": "Geführte Druckübung auf der Negativbank an der Multipresse für untere Brust, Schultern und Trizeps."
+    },
+    "smith-machine-front-squat": {
+      "name": "Frontkniebeuge an der Multipresse",
+      "description": "Geführte aufrechte Kniebeugen-Variante an der Multipresse mit starkem Fokus auf Quadrizeps und Gesäß."
+    },
+    "smith-machine-incline-bench-press": {
+      "name": "Schrägbankdrücken an der Multipresse",
+      "description": "Geführte Druckübung auf der Schrägbank an der Multipresse für obere Brust, vordere Schultern und Trizeps."
+    },
+    "smith-machine-overhead-press": {
+      "name": "Schulterdrücken an der Multipresse",
+      "description": "Geführte vertikale Druckübung an der Multipresse zur gezielten Kräftigung von Schultern und Trizeps."
+    },
+    "smith-machine-seated-overhead-press": {
+      "name": "Sitzendes Schulterdrücken an der Multipresse",
+      "description": "Stabilisierte Überkopf-Druckübung im Sitzen auf der Bank an der Multipresse für Schultern und Trizeps."
+    },
+    "smith-machine-single-arm-shoulder-press-seated-side-on": {
+      "name": "Einarmiges seitliches Schulterdrücken an der Multipresse",
+      "description": "Einseitige sitzende Überkopf-Druckübung quer zur Multipresse für präzise Belastung von Schulter und Trizeps."
+    },
+    "smith-machine-squat": {
+      "name": "Kniebeugen an der Multipresse",
+      "description": "Geführte Unterkörper-Grundübung an der Multipresse für kontrolliertes Training von Quadrizeps, Gesäß und Beinbeugern."
+    },
+    "smith-machine-standing-shrugs": {
+      "name": "Schulterheben im Stand an der Multipresse",
+      "description": "Geführte Isolationsübung im Stand an der Multipresse zur gezielten Kräftigung des oberen Trapezmuskels."
+    },
+    "smith-machine-sumo-romanian-deadlift": {
+      "name": "Rumänisches Sumo-Kreuzheben an der Multipresse",
+      "description": "Breitbeinige geführte Hüftscharnier-Übung an der Multipresse mit starkem Fokus auf Gesäß und Beinbeuger."
+    },
+    "snap-down-landing": {
+      "name": "Snap-Down-Landung",
+      "description": "Grundlegende plyometrische Landeübung ohne Geräte zur Schulung sauberer Kraftaufnahme in Beinen und Gesäß."
+    },
+    "snatch-grip-deadlift": {
+      "name": "Kreuzheben im Reißgriff (Snatch-Grip Deadlift)",
+      "description": "Anspruchsvolle Langhantel-Grundübung mit sehr breitem Griff für oberen Rücken, Beinbeuger, Gesäß und Griffkraft."
+    },
+    "snatch-grip-high-pull": {
+      "name": "Hoher Zug im Reißgriff (Snatch-Grip High Pull)",
+      "description": "Explosive Zugübung mit der Langhantel im breiten Griff für Trapezmuskel, Schultern, Hüfte und Schnellkraft."
+    },
+    "snatch-pull": {
+      "name": "Zug breit mit Langhantel (Reißzug)",
+      "description": "Kraftvolle Gewichtheber-Zugübung im breiten Reißgriff für explosive Hüftstreckung, Trapezmuskel und Beine."
+    },
+    "spider-curl": {
+      "name": "Spider-Curls mit Kurzhanteln",
+      "description": "Brustgestützte Isolationsübung in Bauchlage auf der Schrägbank für maximale Endkontraktion im Bizeps."
+    },
+    "spiderman-stretch": {
+      "name": "Spiderman-Dehnung",
+      "description": "Tiefe Ausfallschritt-Dehnübung ohne Geräte zur Öffnung von Hüften, Quadrizeps, Beinbeugern und Leisten."
+    },
+    "split-jerk": {
+      "name": "Ausfallstoß mit Langhantel (Split Jerk)",
+      "description": "Olympische Überkopf-Druckübung mit schnellem Ausfallschritt für maximale Last in Schultern, Beinen und Trizeps."
+    },
+    "split-squat-isometric-hold": {
+      "name": "Isometrische Split-Kniebeuge (Halten)",
+      "description": "Statische Halteübung im Ausfallschritt mit dem Körpergewicht für Kraftausdauer in Quadrizeps, Gesäß und Sehnen."
+    },
+    "squat-thrusts": {
+      "name": "Hocksprünge in den Stütz (Squat Thrusts)",
+      "description": "Schnelle Ganzkörper-Ausdauerübung ohne Liegestütz für Quadrizeps, Gesäß, Rumpf und hohe Kondition."
+    },
+    "squat-to-calf-raise": {
+      "name": "Kniebeuge mit anschließendem Wadenheben",
+      "description": "Fließende Eigengewichtsübung für den gesamten Unterkörper mit Kombination aus Kniebeuge und Zehenstand."
+    },
+    "stability-ball-feet-elevated-push-up": {
+      "name": "Liegestütze mit Füßen auf dem Gymnastikball",
+      "description": "Instabile Druckübung mit erhöhten Beinen auf dem Gymnastikball für Brust, Schultern, Trizeps und Rumpfkontrolle."
+    },
+    "stability-ball-leg-curl": {
+      "name": "Beinbeugen auf dem Gymnastikball",
+      "description": "Instabile Isolationsübung in Rückenlage auf dem Gymnastikball für Beinbeuger, Gesäß und tiefe Rumpfstabilität."
+    },
+    "stair-climber": {
+      "name": "Treppensteiger (Stair Climber)",
+      "description": "Intensives Ausdauer- und Unterkörpertraining am Treppensteiger für Gesäß, Quadrizeps, Waden und Kondition."
+    },
+    "standing-alternating-dumbbell-overhead-press": {
+      "name": "Wechselseitiges Kurzhantel-Schulterdrücken im Stand",
+      "description": "Wechselseitige vertikale Druckübung im Stand mit Kurzhanteln für Schultern, Trizeps und Rumpfspannung."
+    },
+    "standing-cable-chop": {
+      "name": "Stehender Holzhacker am Kabelzug",
+      "description": "Dynamische diagonale Rotationsübung im Stand am Kabelzug für schräge Bauchmuskeln, Schultern und Hüftstabilität."
+    },
+    "standing-cable-hip-abduction": {
+      "name": "Stehende Hüftabduktion am Kabelzug",
+      "description": "Isolierte Abduktionsübung im Stand mit Fußschlaufe für seitliche Gesäßmuskulatur und Beckenkontrolle."
+    },
+    "standing-calf-raise-machine": {
+      "name": "Stehendes Wadenheben an der Maschine",
+      "description": "Klassische geführte Isolationsübung im Stand mit gestreckten Beinen für den großen Zwillingswadenmuskel."
+    },
+    "standing-calf-raise-machine-shrug": {
+      "name": "Schulterheben an der stehenden Wadenhebe-Maschine",
+      "description": "Isolationsübung mit Schulterpolstern an der Wadenmaschine für schwere Belastung des oberen Trapezmuskels."
+    },
+    "standing-dumbbell-overhead-press": {
+      "name": "Stehendes Kurzhantel-Schulterdrücken",
+      "description": "Freie vertikale Grundübung im Stand mit Kurzhanteln für kräftige Schultern und Trizeps."
+    },
+    "standing-neutral-grip-dumbbell-overhead-press": {
+      "name": "Stehendes Kurzhantel-Schulterdrücken im Neutralgriff",
+      "description": "Schulterfreundliche vertikale Druckübung im Stand mit parallelen Handflächen für Schultern und Trizeps."
+    },
+    "standing-wall-shoulder-opening-stretch": {
+      "name": "Schulter- und Brustdehnung im Stand an der Wand",
+      "description": "Statische Dehnübung an der Wand zur Öffnung von Brustmuskulatur und vorderem Schultergürtel."
+    },
+    "steady-state-ride": {
+      "name": "Grundlagenfahrt auf dem Fahrrad",
+      "description": "Gleichmäßiges Ausdauertraining auf dem Fahrrad zur Stärkung von Grundlagenausdauer, Quadrizeps und Gesäß."
+    },
+    "step-down-to-balance": {
+      "name": "Herabsteigen in den Einbeinstand",
+      "description": "Kontrollierte einbeinige Abstiegsübung von einer Box für Quadrizeps, Gesäß, Gleichgewicht und Beinachsenkontrolle."
+    },
+    "step-up": {
+      "name": "Aufsteigen auf die Box (Step-Up)",
+      "description": "Grundlegende einbeinige Eigengewichtsübung auf eine Trainingsbox für Quadrizeps, Gesäß, Beinbeuger und Waden."
+    },
+    "straight-arm-lat-pulldown": {
+      "name": "Gestreckter Latzug am Kabelzug",
+      "description": "Isolierte Rückenübung mit gestreckten Armen am Kabelzug für direkte Spannung im Latissimus."
+    },
+    "straight-arm-rope-pulldown-light": {
+      "name": "Leichter gestreckter Latzug am Kabelzug mit Seil",
+      "description": "Kontrollierte Zug- und Aktivierungsübung am Kabelzug mit Seil für Latissimus, Schultern und Rumpf."
+    },
+    "straight-bar-bench-mid-row": {
+      "name": "Brustgestütztes Langhantelrudern auf der Bank",
+      "description": "Zugübung in Bauchlage auf der Trainingsbank mit gerader Langhantel für den mittleren Rücken und Bizeps."
+    },
+    "sumo-deadlift": {
+      "name": "Sumo-Kreuzheben mit Langhantel",
+      "description": "Breitbeinige Kreuzheben-Grundübung mit der Langhantel für Gesäß, Quadrizeps, Adduktoren und Beinbeuger."
+    },
+    "supermans": {
+      "name": "Superman (Rückenstrecken am Boden)",
+      "description": "Eigengewichtsübung in Bauchlage am Boden zur Kräftigung von unterem Rücken, Gesäß und hinterer Kette."
+    },
+    "supine-overhead-shoulder-flexion-test": {
+      "name": "Schulterbeugung in Rückenlage (Überkopf-Mobilitätstest)",
+      "description": "Mobilitätstest und -übung in Rückenlage zur Prüfung der freien Überkopf-Beweglichkeit von Schultern und Rücken."
+    },
+    "suspension-assisted-hip-hinge": {
+      "name": "Hüftscharnier mit Unterstützung an den Schlingengurten",
+      "description": "Geführte Hüftbeugeübung mit Schlingengurten zum sicheren Erlernen von Gesäß- und Beinbeugeraktivierung."
+    },
+    "suspension-assisted-jump-squat": {
+      "name": "Unterstützte Sprungkniebeugen an den Schlingengurten",
+      "description": "Gelenkschonende plyometrische Sprungkniebeuge mit Schlingengurten für Explosivkraft in Quadrizeps, Gesäß und Waden."
+    },
+    "suspension-assisted-lateral-lunge": {
+      "name": "Seitliche Ausfallschritte an den Schlingengurten",
+      "description": "Geführte seitliche Beinübung mit Schlingengurten für Quadrizeps, Gesäß, Adduktoren und Hüftbeweglichkeit."
+    },
+    "suspension-assisted-reverse-lunge": {
+      "name": "Ausfallschritte rückwärts an den Schlingengurten",
+      "description": "Stabilisierte einbeinige Beinübung mit Schlingengurten für kontrollierte Kräftigung von Quadrizeps und Gesäß."
+    },
+    "suspension-assisted-single-leg-hinge": {
+      "name": "Einbeinige Hüftbeuge an den Schlingengurten",
+      "description": "Unterstützte einbeinige Hüftscharnier-Übung mit Schlingengurten für Gesäß, Beinbeuger und Gleichgewicht."
+    },
+    "suspension-assisted-single-leg-squat": {
+      "name": "Unterstützte einbeinige Kniebeuge an den Schlingengurten",
+      "description": "Einbeinige Kniebeuge mit Halt an den Schlingengurten für gezielten Kraftaufbau in Quadrizeps und Gesäß."
+    },
+    "suspension-atomic-push-up": {
+      "name": "Atomic-Liegestütze an den Schlingengurten",
+      "description": "Anspruchsvolle Kombination aus schwebendem Liegestütz und Knieanziehen in den Schlingengurten für Brust und Rumpf."
+    },
+    "suspension-biceps-curl": {
+      "name": "Bizepscurls an den Schlingengurten",
+      "description": "Eigengewichts-Zugübung in Rücklage an den Schlingengurten für Bizeps, Unterarme und durchgehende Rumpfspannung."
+    },
+    "suspension-body-saw": {
+      "name": "Body Saw an den Schlingengurten",
+      "description": "Dynamischer Unterarmstütz mit Füßen in den Schlingengurten für tiefe Bauchspannung und Schulterstabilität."
+    },
+    "suspension-burpee": {
+      "name": "Einbeiniger Burpee an den Schlingengurten",
+      "description": "Hochintensive Ganzkörper- und Ausdauerübung mit einem Fuß in den Schlingengurten für Beine, Brust und Rumpf."
+    },
+    "suspension-chest-fly": {
+      "name": "Fliegende an den Schlingengurten",
+      "description": "Anspruchsvolle Isolations- und Druckübung an den Schlingengurten für tiefe Brustdehnung und starke Rumpfstabilität."
+    },
+    "suspension-chest-press": {
+      "name": "Brustdrücken an den Schlingengurten",
+      "description": "Instabile Eigengewichts-Druckübung an den Schlingengurten für Brust, Trizeps, Schultern und hohe Rumpfspannung."
+    },
+    "suspension-chest-stretch": {
+      "name": "Brustdehnung an den Schlingengurten",
+      "description": "Geführte stehende Dehnübung mit Schlingengurten zur sanften Öffnung von Brustmuskulatur und vorderen Schultern."
+    },
+    "suspension-clock-press": {
+      "name": "Clock Press an den Schlingengurten",
+      "description": "Wechselseitige Druck- und Stabilisationsübung an den Schlingengurten für Brust, Schultern, Trizeps und Rumpf."
+    },
+    "suspension-crossing-balance-lunge": {
+      "name": "Gekreuzte Balance-Ausfallschritte an den Schlingengurten",
+      "description": "Einbeinige gekreuzte Ausfallschritte mit Halt an den Schlingengurten für Gesäß, Quadrizeps und Gleichgewicht."
+    },
+    "suspension-face-pull": {
+      "name": "Face Pulls an den Schlingengurten",
+      "description": "Zugübung in Schräglage an den Schlingengurten für hintere Schultern, Trapezmuskel und oberen Rücken."
+    },
+    "suspension-feet-elevated-push-up": {
+      "name": "Liegestütze mit Füßen in den Schlingengurten",
+      "description": "Instabile erhöhte Liegestütz-Variante an den Schlingengurten für intensive Kräftigung von Brust, Trizeps und Rumpf."
+    },
+    "suspension-half-kneeling-hip-flexor-stretch": {
+      "name": "Hüftbeugerdehnung im Halbkniestand mit Schlingengurten",
+      "description": "Unterstützte Dehnübung im Kniestand mit Schlingengurten für geschmeidige Hüftbeuger und Oberschenkelvorderseite."
+    },
+    "suspension-hamstring-curl": {
+      "name": "Beinbeugen an den Schlingengurten",
+      "description": "Intensive Isolationsübung in Rückenlage mit Fersen in den Schlingengurten für Beinbeuger, Gesäß und Rumpf."
+    },
+    "suspension-hamstring-stretch": {
+      "name": "Beinbeugerdehnung mit Schlingengurten",
+      "description": "Kontrollierte stehende Dehnübung mit Halt an den Schlingengurten für entspannte Beinbeuger und Waden."
+    },
+    "suspension-high-plank": {
+      "name": "Hoher Stütz mit Füßen in den Schlingengurten",
+      "description": "Instabile statische Stützübung in den Schlingengurten zur intensiven Kräftigung von Rumpf und Schulterstabilität."
+    },
+    "suspension-hip-press": {
+      "name": "Hüftheben an den Schlingengurten",
+      "description": "Hüftstreckübung in Rückenlage mit Füßen in den Schlingengurten für Gesäß, Beinbeuger und Rumpfspannung."
+    },
+    "suspension-i-raise": {
+      "name": "I-Raise an den Schlingengurten",
+      "description": "Schulterübung in leichter Rücklage an den Schlingengurten zur Kräftigung von Schultern, Trapezmuskel und Haltung."
+    },
+    "suspension-inverted-biceps-curl": {
+      "name": "Umgekehrte Bizepscurls an den Schlingengurten",
+      "description": "Intensivierte Eigengewichts-Bizepsübung in tiefer Rücklage an den Schlingengurten für Bizeps und Unterarme."
+    },
+    "suspension-inverted-row": {
+      "name": "Umgekehrtes Rudern an den Schlingengurten",
+      "description": "Waagerechte Zugübung unter den Schlingengurten für den oberen Rücken, Trapezmuskel, Bizeps und Rumpfspannung."
+    },
+    "suspension-inverted-shoulder-press": {
+      "name": "Überkopfdrücken in Pike-Position an den Schlingengurten",
+      "description": "Fortgeschrittene Druckübung mit Füßen in den Schlingengurten für kräftige Schultern, Trizeps und Rumpfkontrolle."
+    },
+    "suspension-knee-tuck": {
+      "name": "Knieanziehen an den Schlingengurten (Knee Tuck)",
+      "description": "Anspruchsvolle dynamische Bauchübung im Stütz mit Füßen in den Schlingengurten für Rumpf und Schultern."
+    },
+    "suspension-kneeling-rollout": {
+      "name": "Kniender Rollout an den Schlingengurten",
+      "description": "Intensive Anti-Extensions-Rumpfübung im Kniestand an den Schlingengurten für tiefe Bauchmuskulatur und Schultern."
+    },
+    "suspension-kneeling-triceps-extension": {
+      "name": "Kniendes Trizepsstrecken an den Schlingengurten",
+      "description": "Gezielte Isolationsübung im Kniestand an den Schlingengurten für konstante Spannung in Trizeps und Rumpf."
+    },
+    "suspension-lunge": {
+      "name": "Einbeiniger Ausfallschritt mit Hinterfuß in den Schlingengurten",
+      "description": "Instabile einbeinige Kraftübung an den Schlingengurten für Quadrizeps, Gesäß, Beinbeuger und Balance."
+    },
+    "suspension-mountain-climber": {
+      "name": "Bergsteiger an den Schlingengurten",
+      "description": "Dynamische Rumpfübung im hohen Stütz mit Füßen in den Schlingengurten für Bauch, Schultern und Ausdauer."
+    },
+    "suspension-pike": {
+      "name": "Pike an den Schlingengurten",
+      "description": "Hochanspruchsvolle Bauch- und Stützübung mit Füßen in den Schlingengurten für Rumpf, Schultern und Hüftbeuger."
+    },
+    "suspension-power-pull": {
+      "name": "Power Pull mit Rotation an den Schlingengurten",
+      "description": "Einarmige Zug- und Rotationsübung an den Schlingengurten für Rücken, Trapezmuskel, schräge Bauchmuskeln und Schultern."
+    },
+    "suspension-resisted-rotation": {
+      "name": "Rotationsübung gegen Widerstand an den Schlingengurten",
+      "description": "Kontrollierte Rumpfrotationsübung im Stand an den Schlingengurten für seitliche Bauchmuskeln und Rumpfstabilität."
+    },
+    "suspension-reverse-biceps-curl": {
+      "name": "Reverse Bizepscurls an den Schlingengurten",
+      "description": "Zug- und Isolationsübung im Obergriff an den Schlingengurten für Unterarme, Armbeuger und Bizeps."
+    },
+    "suspension-row": {
+      "name": "Rudern an den Schlingengurten",
+      "description": "Klassische Eigengewichts-Zugübung in Schräglage an den Schlingengurten für Rücken, Bizeps und Rumpfspannung."
+    },
+    "suspension-shoulder-scarecrow": {
+      "name": "Vogelscheuche (Scarecrow) an den Schlingengurten",
+      "description": "Kombinierte Zug- und Außenrotationsübung an den Schlingengurten für hintere Schultern, Trapezmuskel und Rotatoren."
+    },
+    "suspension-side-plank": {
+      "name": "Seitstütz an den Schlingengurten",
+      "description": "Instabile seitliche Rumpf-Halteübung mit Füßen in den Schlingengurten für schräge Bauchmuskeln und Schulterstabilität."
+    },
+    "suspension-single-arm-biceps-curl": {
+      "name": "Einarmige Bizepscurls an den Schlingengurten",
+      "description": "Einseitige Eigengewichts-Isolationsübung an den Schlingengurten für Bizeps, Unterarme und Anti-Rotation."
+    },
+    "suspension-single-arm-chest-press": {
+      "name": "Einarmiges Brustdrücken an den Schlingengurten",
+      "description": "Sehr anspruchsvolle einseitige Druckübung an den Schlingengurten für Brust, Trizeps, Schultern und Rumpfkontrolle."
+    },
+    "suspension-single-arm-row": {
+      "name": "Einarmiges Rudern an den Schlingengurten",
+      "description": "Einseitige Zugübung in Schräglage an den Schlingengurten für Rücken, Bizeps, Griffkraft und Anti-Rotation."
+    },
+    "suspension-single-leg-chest-press": {
+      "name": "Einbeiniges Brustdrücken an den Schlingengurten",
+      "description": "Koordinative Druckübung auf einem Bein an den Schlingengurten für Brust, Trizeps, Schultern und Gleichgewicht."
+    },
+    "suspension-split-fly": {
+      "name": "Diagonaler Split-Fly an den Schlingengurten",
+      "description": "Asymmetrische Zugübung in Rücklage an den Schlingengurten für Schultern, oberen Rücken, Trapezmuskel und Rumpf."
+    },
+    "suspension-sprinter-start": {
+      "name": "Sprinter-Start an den Schlingengurten",
+      "description": "Explosive einbeinige Antrittsübung in Vorlage an den Schlingengurten für Gesäß, Quadrizeps und Waden."
+    },
+    "suspension-squat": {
+      "name": "Kniebeugen an den Schlingengurten",
+      "description": "Einsteigerfreundliche geführte Kniebeuge mit Halt an den Schlingengurten für Quadrizeps, Gesäß und saubere Tiefe."
+    },
+    "suspension-squat-row": {
+      "name": "Kniebeuge mit Rudern an den Schlingengurten",
+      "description": "Fließende Ganzkörper-Kombinationsübung an den Schlingengurten für Beine, Gesäß, Rücken und Bizeps."
+    },
+    "suspension-standing-triceps-extension": {
+      "name": "Stehendes Trizepsstrecken an den Schlingengurten",
+      "description": "Isolationsübung in Vorlage an den Schlingengurten für kräftigen Trizeps und durchgehende Bauchspannung."
+    },
+    "suspension-t-fly": {
+      "name": "T-Flys an den Schlingengurten",
+      "description": "Zugübung mit weit geöffneten Armen an den Schlingengurten für hintere Schultern und mittleren Trapezmuskel."
+    },
+    "suspension-w-fly": {
+      "name": "W-Flys an den Schlingengurten",
+      "description": "Zug- und Haltungsübung in W-Form an den Schlingengurten für hintere Schultern, Trapezmuskel und oberen Rücken."
+    },
+    "suspension-y-raise": {
+      "name": "Y-Raise an den Schlingengurten",
+      "description": "Schulter- und Haltungsübung in Y-Form an den Schlingengurten für Schultern, unteren Trapezmuskel und Rumpf."
+    },
+    "swim-kick-drill": {
+      "name": "Schwimm-Beinschlagübung",
+      "description": "Gezielte Technik- und Ausdauerübung im Wasser zur Kräftigung von Beinen, Gesäß, Waden und Rumpfspannung."
+    },
+    "swim-pull-drill": {
+      "name": "Schwimm-Armzugübung",
+      "description": "Oberkörperbetonte Technik- und Ausdauerübung im Wasser für Latissimus, Brust, Schultern und Trizeps."
+    },
+    "swim-sprint-intervals": {
+      "name": "Schwimm-Sprintintervalle",
+      "description": "Hochintensives Intervallschwimmen für maximale Oberkörper-Ausdauer, Schnelligkeit und Herz-Kreislauf-Leistung."
+    },
+    "tate-press": {
+      "name": "Tate-Press mit Kurzhanteln",
+      "description": "Spezifische Isolationsübung auf der Flachbank mit nach innen gedrehten Kurzhanteln für den seitlichen Trizepskopf."
+    },
+    "tempo-run": {
+      "name": "Tempolauf",
+      "description": "Zügiger Ausdauerlauf auf dem Laufband an der anaeroben Schwelle für Beinkraft, Waden und Laufökonomie."
+    },
+    "thomas-test-hip-extension": {
+      "name": "Hüftstrecktest (Thomas-Test)",
+      "description": "Standardisierte Mobilitätsprüfung auf der Trainingsbank zur Beurteilung der Beweglichkeit von Hüftbeugern und Quadrizeps."
+    },
+    "thoracic-extension-over-foam-roller": {
+      "name": "Brustwirbelsäulen-Streckung über der Faszienrolle",
+      "description": "Gezielte Mobilitätsübung in Rückenlage auf der Faszienrolle zur Aufrichtung und Lockerung der Brustwirbelsäule."
+    },
+    "tibialis-raise": {
+      "name": "Schienbeinheben an der Wand (Tibialis Raise)",
+      "description": "Einfache Eigengewichts-Isolationsübung an der Wand zur Kräftigung des vorderen Schienbeinmuskels und Kniegesundheit."
+    },
+    "timed-side-hop-test": {
+      "name": "Seitlicher Sprungtest auf Zeit (Side-Hop-Test)",
+      "description": "Plyometrischer Schnellkraft- und Belastbarkeitstest über ein Handtuch für Waden, Quadrizeps und Sprunggelenke."
+    },
+    "toes-to-bar": {
+      "name": "Toes-to-Bar (Zehen zur Stange)",
+      "description": "Hochanspruchsvolle Eigengewichtsübung im Hang an der Klimmzugstange für maximale Rumpf-, Hüftbeuger- und Griffkraft."
+    },
+    "towel-doorframe-row": {
+      "name": "Handtuch-Rudern am Türrahmen",
+      "description": "Praktische Heimtrainings-Zugübung mit Handtuch für Rücken, Bizeps, hintere Schultern und Griffkraft."
+    },
+    "towel-hang": {
+      "name": "Handtuch-Aushängen an der Klimmzugstange",
+      "description": "Intensive isometrische Hängeübung an einem Handtuch zur gezielten Entwicklung extremer Griff- und Unterarmkraft."
+    },
+    "towel-isometric-curls": {
+      "name": "Isometrische Handtuch-Bizepscurls",
+      "description": "Gerätearme statische Isolationsübung mit einem Handtuch zur gezielten Anspannung von Bizeps und Unterarmen."
+    },
+    "towel-slide-leg-curl": {
+      "name": "Handtuch-Gleit-Beinbeugen",
+      "description": "Heimtrainings-Isolationsübung in Rückenlage mit gleitendem Handtuch für Beinbeuger, Gesäß und Rumpfstabilität."
+    },
+    "trail-run": {
+      "name": "Laufen",
+      "description": "Natürliches Ausdauertraining im Freien zur Stärkung von Quadrizeps, Gesäß, Waden und Herz-Kreislauf-System."
+    },
+    "trap-bar-carry": {
+      "name": "Trap-Bar-Tragen (Farmer's Walk)",
+      "description": "Schwere Trageübung mit der Trap-Bar für Griffkraft, Unterarme, oberen Trapezmuskel und Ganzkörperstabilität."
+    },
+    "trap-bar-deadlift": {
+      "name": "Trap-Bar-Kreuzheben",
+      "description": "Rückenschonende Grundübung in der Hex-Bar mit neutralem Griff für Beine, Gesäß, Beinbeuger und Rücken."
+    },
+    "trap-bar-shrug": {
+      "name": "Trap-Bar-Schulterheben (Shrugs)",
+      "description": "Schwere Isolationsübung im Neutralgriff mit der Trap-Bar zur gezielten Kräftigung des Trapezmuskels."
+    },
+    "treadmill-run": {
+      "name": "Laufband-Lauf",
+      "description": "Kontrolliertes Ausdauertraining auf dem Laufband für Beinmuskulatur, Waden und kardiovaskuläre Fitness."
+    },
+    "tuck-jump": {
+      "name": "Hocksprünge (Tuck Jumps)",
+      "description": "Explosive plyometrische Sprungübung mit angezogenen Knien für Sprungkraft in Beinen, Gesäß und Rumpf."
+    },
+    "turkish-get-up": {
+      "name": "Turkish Get-Up mit Kettlebell",
+      "description": "Ganzkörper-Aufstehübung mit einer Kettlebell über Kopf für Rumpfstabilität, Schultern, Hüfte und Mobilität."
+    },
+    "two-arm-kettlebell-military-press": {
+      "name": "Beidarmiges Kettlebell-Schulterdrücken",
+      "description": "Stehende vertikale Druckübung mit zwei Kettlebells für kräftige Schultern, Trizeps und stabile Rumpfspannung."
+    },
+    "underhand-barbell-row": {
+      "name": "Vorgebeugtes Langhantelrudern im Untergriff",
+      "description": "Zugübung mit der Langhantel im Untergriff für verstärkte Belastung von Latissimus, Bizeps und oberem Rücken."
+    },
+    "v-up": {
+      "name": "Klappmesser (V-Up)",
+      "description": "Dynamische Eigengewichts-Bauchübung am Boden mit gleichzeitigem Heben von Oberkörper und Beinen für den Rumpf."
+    },
+    "versaclimber": {
+      "name": "VersaClimber (Kletterergometer)",
+      "description": "Hochintensives vertikales Ganzkörper-Ausdauertraining an der Maschine für Beine, Gesäß, Rücken, Arme und Kondition."
+    },
+    "vertical-jump": {
+      "name": "Strecksprung (Vertical Jump)",
+      "description": "Explosive plyometrische Sprungübung aus dem Stand für maximale Sprunghöhe und Schnellkraft in den Beinen."
+    },
+    "walking-knee-hugs": {
+      "name": "Gehendes Knieanziehen",
+      "description": "Dynamische Aufwärm- und Mobilitätsübung im Gehen zur Lockerung von Gesäß, Hüfte und Beinbeugern."
+    },
+    "walking-lunge-with-twist": {
+      "name": "Gehende Ausfallschritte mit Rumpfrotation",
+      "description": "Kombinierte Ausfallschritt- und Rotationsübung ohne Geräte für Beine, Gesäß, Rumpfstabilität und Brustwirbelsäule."
+    },
+    "wall-ball": {
+      "name": "Wall Balls (Medizinball-Kniebeuge mit Wandwurf)",
+      "description": "Dynamische Ganzkörper- und Konditionsübung aus Kniebeuge und hohem Medizinballwurf gegen die Wand."
+    },
+    "wall-sit": {
+      "name": "Wandsitzen (Wall Sit)",
+      "description": "Isometrische Eigengewichtsübung an der Wand zur gezielten Kraftausdauer der Oberschenkelvorderseite."
+    },
+    "weighted-parallel-bar-straight-leg-raise": {
+      "name": "Gestrecktes Beinheben am Dip-Barren mit Zusatzgewicht",
+      "description": "Intensive Rumpfübung im Stütz am Barren mit eingeklemmter Kurzhantel für maximale Bauchspannung."
+    },
+    "weighted-pull-ups": {
+      "name": "Klimmzüge mit Zusatzgewicht",
+      "description": "Fortgeschrittene Zugübung an der Klimmzugstange mit Hantelscheibe für maximale Kraft in Rücken und Bizeps."
+    },
+    "wide-grip-barbell-bench-press": {
+      "name": "Breites Langhantel-Bankdrücken",
+      "description": "Schwere Druckübung auf der Flachbank mit breitem Griff und verstärktem Fokus auf die Brustmuskulatur."
+    },
+    "wide-grip-barbell-curl": {
+      "name": "Breite Langhantel-Bizepscurls",
+      "description": "Isolationsübung mit breit gegriffener Langhantel zur gezielten Betonung des inneren Bizepskopfes."
+    },
+    "wide-grip-lat-pulldown": {
+      "name": "Breiter Latzug am Kabelzug",
+      "description": "Klassische vertikale Zugübung am Kabelzug mit breitem Griff für maximale Rückenbreite und Latissimus."
+    },
+    "wide-grip-pull-up": {
+      "name": "Breite Klimmzüge",
+      "description": "Anspruchsvolle Eigengewichts-Zugübung im weiten Obergriff an der Klimmzugstange für breiten Rücken und Latissimus."
+    },
+    "wide-grip-seated-cable-row": {
+      "name": "Breites sitzendes Rudern am Kabelzug",
+      "description": "Horizontale Zugübung im Sitzen mit breitem Griff für den oberen Rücken, Trapezmuskel und hintere Schultern."
+    },
+    "wide-incline-push-up": {
+      "name": "Breite Schrägliegestütze",
+      "description": "Einsteigerfreundliche erhöhte Druckübung an der Bank mit breiter Handstellung für Brust und Schultern."
+    },
+    "wide-push-up": {
+      "name": "Breiter Liegestütz",
+      "description": "Eigengewichts-Druckübung am Boden mit breiter Handposition zur stärkeren Aktivierung der Brustmuskulatur."
+    },
+    "wide-push-ups": {
+      "name": "Breite Liegestütze",
+      "description": "Klassische Liegestütz-Variante mit weitem Handabstand für verstärkte Belastung von Brust, Schultern und Rumpf."
+    },
+    "worlds-greatest-stretch": {
+      "name": "World's Greatest Stretch",
+      "description": "Umfassende Ganzkörper-Mobilitätsübung im tiefen Ausfallschritt mit Rotation für Hüften, Beinbeuger, Brust und Schultern."
+    },
+    "wrist-roller": {
+      "name": "Unterarmroller (Wrist Roller)",
+      "description": "Intensive Isolationsübung durch Auf- und Abwickeln einer Hantelscheibe für maximale Ausdauer in den Unterarmen."
+    },
+    "yates-row": {
+      "name": "Yates-Rudern mit Langhantel",
+      "description": "Aufrechtes vorgebeugtes Langhantelrudern im Untergriff für kräftigen Latissimus, Trapezmuskel und Bizeps."
+    },
+    "z-press": {
+      "name": "Z-Press mit Kurzhanteln",
+      "description": "Strikte Überkopf-Druckübung im gestreckten Langsitz am Boden für Schultern, Trizeps und enorme Rumpfspannung."
+    },
+    "zercher-squat": {
+      "name": "Zercher-Kniebeuge mit Langhantel",
+      "description": "Intensive Langhantel-Kniebeuge in den Armbeugen für Quadrizeps, Gesäß, oberen Rücken und extreme Rumpfkraft."
+    },
+    "zottman-curl": {
+      "name": "Zottman-Curls mit Kurzhanteln",
+      "description": "Kombinierte Isolationsübung mit Griffwechsel zwischen Unter- und Obergriff für komplettes Bizeps- und Unterarmtraining."
+    }
+  }
+}

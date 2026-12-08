@@ -39,7 +39,11 @@
       ],
       "url": "https://movekit.com/exercises/abdominals-stretch-variation-four",
       "poster": "https://previews.movekit.com/exercises/abdominals-stretch-variation-four/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/abdominals-stretch-variation-four/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/abdominals-stretch-variation-four/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "691",
@@ -75,7 +79,11 @@
       ],
       "url": "https://movekit.com/exercises/stability-ball-feet-elevated-push-up",
       "poster": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "380",
@@ -111,7 +119,11 @@
       ],
       "url": "https://movekit.com/exercises/stability-ball-leg-curl",
       "poster": "https://previews.movekit.com/exercises/stability-ball-leg-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/stability-ball-leg-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/stability-ball-leg-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     }
   ]
 }

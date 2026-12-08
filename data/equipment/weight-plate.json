@@ -45,7 +45,11 @@
       ],
       "url": "https://movekit.com/exercises/deficit-barbell-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "99",
@@ -80,7 +84,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-figure-four-heels-elevated-hip-thrust",
       "poster": "https://previews.movekit.com/exercises/dumbbell-figure-four-heels-elevated-hip-thrust/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-figure-four-heels-elevated-hip-thrust/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-figure-four-heels-elevated-hip-thrust/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "108",
@@ -117,7 +125,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-heels-elevated-hip-thrust",
       "poster": "https://previews.movekit.com/exercises/dumbbell-heels-elevated-hip-thrust/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-heels-elevated-hip-thrust/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-heels-elevated-hip-thrust/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "131",
@@ -151,7 +163,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-single-leg-calf-raise",
       "poster": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-leg-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "484",
@@ -189,7 +205,11 @@
       ],
       "url": "https://movekit.com/exercises/heel-elevated-dumbbell-front-squat",
       "poster": "https://previews.movekit.com/exercises/heel-elevated-dumbbell-front-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/heel-elevated-dumbbell-front-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/heel-elevated-dumbbell-front-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "319",
@@ -221,7 +241,11 @@
       ],
       "url": "https://movekit.com/exercises/neck-curl",
       "poster": "https://previews.movekit.com/exercises/neck-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/neck-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/neck-curl/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "196",
@@ -253,7 +277,11 @@
       ],
       "url": "https://movekit.com/exercises/plate-forward-lunge",
       "poster": "https://previews.movekit.com/exercises/plate-forward-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/plate-forward-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/plate-forward-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "329",
@@ -284,7 +312,11 @@
       ],
       "url": "https://movekit.com/exercises/plate-front-raise",
       "poster": "https://previews.movekit.com/exercises/plate-front-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/plate-front-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/plate-front-raise/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "330",
@@ -313,7 +345,11 @@
       ],
       "url": "https://movekit.com/exercises/plate-pinch",
       "poster": "https://previews.movekit.com/exercises/plate-pinch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/plate-pinch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/plate-pinch/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": true
     },
     {
       "id": "510",
@@ -347,7 +383,11 @@
       ],
       "url": "https://movekit.com/exercises/press-sit-up",
       "poster": "https://previews.movekit.com/exercises/press-sit-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/press-sit-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/press-sit-up/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "402",
@@ -385,7 +425,11 @@
       ],
       "url": "https://movekit.com/exercises/weighted-pull-ups",
       "poster": "https://previews.movekit.com/exercises/weighted-pull-ups/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/weighted-pull-ups/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/weighted-pull-ups/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "408",
@@ -415,7 +459,11 @@
       ],
       "url": "https://movekit.com/exercises/wrist-roller",
       "poster": "https://previews.movekit.com/exercises/wrist-roller/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wrist-roller/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wrist-roller/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     }
   ]
 }

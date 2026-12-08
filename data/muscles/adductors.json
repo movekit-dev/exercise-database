@@ -42,7 +42,11 @@
       ],
       "url": "https://movekit.com/exercises/adductor-groin-stretch",
       "poster": "https://previews.movekit.com/exercises/adductor-groin-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/adductor-groin-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/adductor-groin-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "440",
@@ -80,7 +84,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-squat-to-stand",
       "poster": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "229",
@@ -119,7 +127,11 @@
       ],
       "url": "https://movekit.com/exercises/breaststroke-swim",
       "poster": "https://previews.movekit.com/exercises/breaststroke-swim/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/breaststroke-swim/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/breaststroke-swim/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "451",
@@ -150,7 +162,11 @@
       ],
       "url": "https://movekit.com/exercises/copenhagen-plank",
       "poster": "https://previews.movekit.com/exercises/copenhagen-plank/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/copenhagen-plank/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/copenhagen-plank/video.mp4",
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true
     },
     {
       "id": "248",
@@ -188,7 +204,11 @@
       ],
       "url": "https://movekit.com/exercises/cossack-squat",
       "poster": "https://previews.movekit.com/exercises/cossack-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cossack-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cossack-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "264",
@@ -227,7 +247,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-cossack-squat",
       "poster": "https://previews.movekit.com/exercises/dumbbell-cossack-squat/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-cossack-squat/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-cossack-squat/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "268",
@@ -265,7 +289,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-lateral-lunge",
       "poster": "https://previews.movekit.com/exercises/dumbbell-lateral-lunge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-lateral-lunge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-lateral-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "480",
@@ -299,7 +327,11 @@
       ],
       "url": "https://movekit.com/exercises/frog-rock-backs",
       "poster": "https://previews.movekit.com/exercises/frog-rock-backs/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/frog-rock-backs/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/frog-rock-backs/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "571",
@@ -335,7 +367,11 @@
       ],
       "url": "https://movekit.com/exercises/goblet-squat-prying-hold",
       "poster": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/goblet-squat-prying-hold/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "310",
@@ -365,7 +401,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-hip-adduction",
       "poster": "https://previews.movekit.com/exercises/machine-hip-adduction/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-hip-adduction/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-hip-adduction/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "625",
@@ -395,7 +435,11 @@
       ],
       "url": "https://movekit.com/exercises/slider-adductor-slide",
       "poster": "https://previews.movekit.com/exercises/slider-adductor-slide/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/slider-adductor-slide/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/slider-adductor-slide/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "582",
@@ -431,7 +475,11 @@
       ],
       "url": "https://movekit.com/exercises/sumo-deadlift",
       "poster": "https://previews.movekit.com/exercises/sumo-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/sumo-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/sumo-deadlift/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     }
   ]
 }

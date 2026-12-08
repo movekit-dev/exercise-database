@@ -47,7 +47,11 @@
       ],
       "url": "https://movekit.com/exercises/medicine-ball-throw",
       "poster": "https://previews.movekit.com/exercises/medicine-ball-throw/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/medicine-ball-throw/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/medicine-ball-throw/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "401",
@@ -88,7 +92,11 @@
       ],
       "url": "https://movekit.com/exercises/wall-ball",
       "poster": "https://previews.movekit.com/exercises/wall-ball/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wall-ball/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wall-ball/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     }
   ]
 }

@@ -43,7 +43,11 @@
       ],
       "url": "https://movekit.com/exercises/band-good-morning",
       "poster": "https://previews.movekit.com/exercises/band-good-morning/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/band-good-morning/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/band-good-morning/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "216",
@@ -78,7 +82,11 @@
       ],
       "url": "https://movekit.com/exercises/band-leg-curl",
       "poster": "https://previews.movekit.com/exercises/band-leg-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/band-leg-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/band-leg-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "11",
@@ -113,7 +121,11 @@
       ],
       "url": "https://movekit.com/exercises/band-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/band-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/band-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/band-romanian-deadlift/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "24",
@@ -151,7 +163,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-deadlift",
       "poster": "https://previews.movekit.com/exercises/barbell-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-deadlift/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "223",
@@ -188,7 +204,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/barbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-romanian-deadlift/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "40",
@@ -221,7 +241,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-stiff-leg-deadlifts",
       "poster": "https://previews.movekit.com/exercises/barbell-stiff-leg-deadlifts/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-stiff-leg-deadlifts/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-stiff-leg-deadlifts/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "48",
@@ -256,7 +280,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-deadlift",
       "poster": "https://previews.movekit.com/exercises/bodyweight-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-deadlift/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "440",
@@ -294,7 +322,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-squat-to-stand",
       "poster": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-squat-to-stand/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "238",
@@ -328,7 +360,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-pull-through",
       "poster": "https://previews.movekit.com/exercises/cable-pull-through/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-pull-through/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-pull-through/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "242",
@@ -360,7 +396,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-single-leg-laying-leg-curl",
       "poster": "https://previews.movekit.com/exercises/cable-single-leg-laying-leg-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-single-leg-laying-leg-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-single-leg-laying-leg-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "454",
@@ -397,7 +437,11 @@
       ],
       "url": "https://movekit.com/exercises/deficit-barbell-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/deficit-barbell-romanian-deadlift/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "261",
@@ -434,7 +478,11 @@
       ],
       "url": "https://movekit.com/exercises/deficit-deadlift",
       "poster": "https://previews.movekit.com/exercises/deficit-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/deficit-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/deficit-deadlift/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "262",
@@ -474,7 +522,11 @@
       ],
       "url": "https://movekit.com/exercises/deficit-dumbbell-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/deficit-dumbbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/deficit-dumbbell-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/deficit-dumbbell-romanian-deadlift/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "93",
@@ -510,7 +562,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-cross-body-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/dumbbell-cross-body-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-cross-body-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-cross-body-romanian-deadlift/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "265",
@@ -549,7 +605,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-deadlift",
       "poster": "https://previews.movekit.com/exercises/dumbbell-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-deadlift/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "585",
@@ -585,7 +645,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-good-morning",
       "poster": "https://previews.movekit.com/exercises/dumbbell-good-morning/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-good-morning/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-good-morning/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "116",
@@ -617,7 +681,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-leg-curl",
       "poster": "https://previews.movekit.com/exercises/dumbbell-leg-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-leg-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-leg-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "471",
@@ -655,7 +723,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-stiff-leg-deadlift",
       "poster": "https://previews.movekit.com/exercises/dumbbell-stiff-leg-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-stiff-leg-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-stiff-leg-deadlift/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "605",
@@ -689,7 +761,11 @@
       ],
       "url": "https://movekit.com/exercises/eccentric-nordic-assisted",
       "poster": "https://previews.movekit.com/exercises/eccentric-nordic-assisted/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/eccentric-nordic-assisted/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/eccentric-nordic-assisted/video.mp4",
+      "met": 4,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "148",
@@ -725,7 +801,11 @@
       ],
       "url": "https://movekit.com/exercises/good-mornings",
       "poster": "https://previews.movekit.com/exercises/good-mornings/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/good-mornings/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/good-mornings/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "284",
@@ -757,7 +837,11 @@
       ],
       "url": "https://movekit.com/exercises/hamstring-curl",
       "poster": "https://previews.movekit.com/exercises/hamstring-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hamstring-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hamstring-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "290",
@@ -795,7 +879,11 @@
       ],
       "url": "https://movekit.com/exercises/hip-hinge-speed-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/hip-hinge-speed-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hip-hinge-speed-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hip-hinge-speed-romanian-deadlift/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "166",
@@ -831,7 +919,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/kettlebell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-romanian-deadlift/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "174",
@@ -865,7 +957,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-swing",
       "poster": "https://previews.movekit.com/exercises/kettlebell-swing/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-swing/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-swing/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "300",
@@ -903,7 +999,11 @@
       ],
       "url": "https://movekit.com/exercises/kickstand-dumbbell-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/kickstand-dumbbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kickstand-dumbbell-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kickstand-dumbbell-romanian-deadlift/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "587",
@@ -938,7 +1038,11 @@
       ],
       "url": "https://movekit.com/exercises/leg-swings",
       "poster": "https://previews.movekit.com/exercises/leg-swings/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/leg-swings/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/leg-swings/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "495",
@@ -973,7 +1077,11 @@
       ],
       "url": "https://movekit.com/exercises/leg-swings-front-to-back",
       "poster": "https://previews.movekit.com/exercises/leg-swings-front-to-back/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/leg-swings-front-to-back/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/leg-swings-front-to-back/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "615",
@@ -1007,7 +1115,11 @@
       ],
       "url": "https://movekit.com/exercises/lever-romanian-deadlift-plate-loaded",
       "poster": "https://previews.movekit.com/exercises/lever-romanian-deadlift-plate-loaded/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/lever-romanian-deadlift-plate-loaded/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/lever-romanian-deadlift-plate-loaded/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "306",
@@ -1039,7 +1151,11 @@
       ],
       "url": "https://movekit.com/exercises/lying-leg-curl",
       "poster": "https://previews.movekit.com/exercises/lying-leg-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/lying-leg-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/lying-leg-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "324",
@@ -1075,7 +1191,11 @@
       ],
       "url": "https://movekit.com/exercises/nordic-hamstring-curl",
       "poster": "https://previews.movekit.com/exercises/nordic-hamstring-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/nordic-hamstring-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/nordic-hamstring-curl/video.mp4",
+      "met": 4.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "331",
@@ -1114,7 +1234,11 @@
       ],
       "url": "https://movekit.com/exercises/power-clean",
       "poster": "https://previews.movekit.com/exercises/power-clean/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/power-clean/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/power-clean/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "339",
@@ -1152,7 +1276,11 @@
       ],
       "url": "https://movekit.com/exercises/romanian-deadlift-hamstring-sweeps",
       "poster": "https://previews.movekit.com/exercises/romanian-deadlift-hamstring-sweeps/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/romanian-deadlift-hamstring-sweeps/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/romanian-deadlift-hamstring-sweeps/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "348",
@@ -1183,7 +1311,11 @@
       ],
       "url": "https://movekit.com/exercises/seated-leg-curl",
       "poster": "https://previews.movekit.com/exercises/seated-leg-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/seated-leg-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/seated-leg-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "690",
@@ -1218,7 +1350,11 @@
       ],
       "url": "https://movekit.com/exercises/single-arm-dumbbell-snatch",
       "poster": "https://previews.movekit.com/exercises/single-arm-dumbbell-snatch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-arm-dumbbell-snatch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-arm-dumbbell-snatch/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "356",
@@ -1253,7 +1389,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-back-extension",
       "poster": "https://previews.movekit.com/exercises/single-leg-back-extension/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-back-extension/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-back-extension/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "357",
@@ -1290,7 +1430,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-dumbbell-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/single-leg-dumbbell-romanian-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-dumbbell-romanian-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-dumbbell-romanian-deadlift/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "360",
@@ -1328,7 +1472,11 @@
       ],
       "url": "https://movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit",
       "poster": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "199",
@@ -1363,7 +1511,11 @@
       ],
       "url": "https://movekit.com/exercises/single-legged-romanian-deadlifts",
       "poster": "https://previews.movekit.com/exercises/single-legged-romanian-deadlifts/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-legged-romanian-deadlifts/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-legged-romanian-deadlifts/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "538",
@@ -1396,7 +1548,11 @@
       ],
       "url": "https://movekit.com/exercises/slider-leg-curl",
       "poster": "https://previews.movekit.com/exercises/slider-leg-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/slider-leg-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/slider-leg-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "374",
@@ -1433,7 +1589,11 @@
       ],
       "url": "https://movekit.com/exercises/snatch-grip-deadlift",
       "poster": "https://previews.movekit.com/exercises/snatch-grip-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/snatch-grip-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/snatch-grip-deadlift/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "542",
@@ -1467,7 +1627,11 @@
       ],
       "url": "https://movekit.com/exercises/spiderman-stretch",
       "poster": "https://previews.movekit.com/exercises/spiderman-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/spiderman-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/spiderman-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "380",
@@ -1503,7 +1667,11 @@
       ],
       "url": "https://movekit.com/exercises/stability-ball-leg-curl",
       "poster": "https://previews.movekit.com/exercises/stability-ball-leg-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/stability-ball-leg-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/stability-ball-leg-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "631",
@@ -1535,7 +1703,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-hip-hinge",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-hip-hinge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-hip-hinge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-hip-hinge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "635",
@@ -1567,7 +1739,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-assisted-single-leg-hinge",
       "poster": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-hinge/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-hinge/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-assisted-single-leg-hinge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "648",
@@ -1599,7 +1775,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-hamstring-curl",
       "poster": "https://previews.movekit.com/exercises/suspension-hamstring-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-hamstring-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-hamstring-curl/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "649",
@@ -1631,7 +1811,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-hamstring-stretch",
       "poster": "https://previews.movekit.com/exercises/suspension-hamstring-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-hamstring-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-hamstring-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "671",
@@ -1664,7 +1848,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-hip-press",
       "poster": "https://previews.movekit.com/exercises/suspension-hip-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-hip-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-hip-press/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "386",
@@ -1702,7 +1890,11 @@
       ],
       "url": "https://movekit.com/exercises/swim-kick-drill",
       "poster": "https://previews.movekit.com/exercises/swim-kick-drill/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/swim-kick-drill/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/swim-kick-drill/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "393",
@@ -1737,7 +1929,11 @@
       ],
       "url": "https://movekit.com/exercises/towel-slide-leg-curl",
       "poster": "https://previews.movekit.com/exercises/towel-slide-leg-curl/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/towel-slide-leg-curl/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/towel-slide-leg-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "395",
@@ -1774,7 +1970,11 @@
       ],
       "url": "https://movekit.com/exercises/trap-bar-deadlift",
       "poster": "https://previews.movekit.com/exercises/trap-bar-deadlift/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/trap-bar-deadlift/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/trap-bar-deadlift/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "557",
@@ -1810,7 +2010,11 @@
       ],
       "url": "https://movekit.com/exercises/tuck-jump",
       "poster": "https://previews.movekit.com/exercises/tuck-jump/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/tuck-jump/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/tuck-jump/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "697",
@@ -1845,7 +2049,11 @@
       ],
       "url": "https://movekit.com/exercises/vertical-jump",
       "poster": "https://previews.movekit.com/exercises/vertical-jump/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/vertical-jump/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/vertical-jump/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     }
   ]
 }

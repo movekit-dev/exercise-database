@@ -1,0 +1,15 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "MoveKit Exercise Database",
+  "description": "Open CC BY 4.0 exercise database (697 exercises in JSON and CSV across 11 languages) with muscles, equipment, MET estimates, movement patterns, ExerciseDB and free-exercise-db ID crosswalks, interactive browser, and zero-key migration tooling.",
+  "folders": ["schema"],
+  "excludeFolders": ["data/muscles", "data/equipment", "data/i18n"],
+  "excludeFiles": ["LICENSE", "data/exercises.csv", "data/exercises.json"],
+  "rules": [
+    "Structured exercise metadata in data/ and schema/ is licensed under CC BY 4.0 and requires attribution to MoveKit (https://movekit.com).",
+    "Watermarked preview and poster URLs on previews.movekit.com are strictly for development, staging, and evaluation, never for production apps.",
+    "Use the movekit npm package (createExerciseMediaResolver) or npx movekit import to switch from preview mode to self-hosted local files or optional MoveKit Hosted URLs without changing id or slug join keys.",
+    "For AI coding agents and workout coaches, connect the keyless remote MCP server at https://movekit.com/mcp/catalog or install the skill via npx skills add movekit-dev/agent-skills.",
+    "Always refer to suspension equipment as Suspension Straps and describe paid clips as loopable high-resolution H.264 MP4s."
+  ]
+}

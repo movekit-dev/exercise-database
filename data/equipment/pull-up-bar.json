@@ -46,7 +46,11 @@
       ],
       "url": "https://movekit.com/exercises/band-assisted-pull-up",
       "poster": "https://previews.movekit.com/exercises/band-assisted-pull-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/band-assisted-pull-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/band-assisted-pull-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "85",
@@ -81,7 +85,11 @@
       ],
       "url": "https://movekit.com/exercises/chin-ups",
       "poster": "https://previews.movekit.com/exercises/chin-ups/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/chin-ups/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/chin-ups/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "256",
@@ -118,7 +126,11 @@
       ],
       "url": "https://movekit.com/exercises/dead-hang",
       "poster": "https://previews.movekit.com/exercises/dead-hang/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dead-hang/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dead-hang/video.mp4",
+      "met": 2.3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "150",
@@ -151,7 +163,11 @@
       ],
       "url": "https://movekit.com/exercises/hanging-knee-raises",
       "poster": "https://previews.movekit.com/exercises/hanging-knee-raises/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hanging-knee-raises/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hanging-knee-raises/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "682",
@@ -185,7 +201,11 @@
       ],
       "url": "https://movekit.com/exercises/hanging-leg-raise",
       "poster": "https://previews.movekit.com/exercises/hanging-leg-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hanging-leg-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hanging-leg-raise/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "686",
@@ -224,7 +244,11 @@
       ],
       "url": "https://movekit.com/exercises/l-sit-pull-up",
       "poster": "https://previews.movekit.com/exercises/l-sit-pull-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/l-sit-pull-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/l-sit-pull-up/video.mp4",
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "504",
@@ -265,7 +289,11 @@
       ],
       "url": "https://movekit.com/exercises/muscle-up",
       "poster": "https://previews.movekit.com/exercises/muscle-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/muscle-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/muscle-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "323",
@@ -303,7 +331,11 @@
       ],
       "url": "https://movekit.com/exercises/neutral-grip-pull-up",
       "poster": "https://previews.movekit.com/exercises/neutral-grip-pull-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/neutral-grip-pull-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/neutral-grip-pull-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "197",
@@ -340,7 +372,11 @@
       ],
       "url": "https://movekit.com/exercises/pull-ups",
       "poster": "https://previews.movekit.com/exercises/pull-ups/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/pull-ups/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/pull-ups/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "516",
@@ -377,7 +413,11 @@
       ],
       "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
       "poster": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "518",
@@ -413,7 +453,11 @@
       ],
       "url": "https://movekit.com/exercises/scapular-pull-up",
       "poster": "https://previews.movekit.com/exercises/scapular-pull-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/scapular-pull-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/scapular-pull-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "392",
@@ -451,7 +495,11 @@
       ],
       "url": "https://movekit.com/exercises/toes-to-bar",
       "poster": "https://previews.movekit.com/exercises/toes-to-bar/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/toes-to-bar/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/toes-to-bar/video.mp4",
+      "met": 4,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "696",
@@ -480,7 +528,11 @@
       ],
       "url": "https://movekit.com/exercises/towel-hang",
       "poster": "https://previews.movekit.com/exercises/towel-hang/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/towel-hang/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/towel-hang/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "402",
@@ -518,7 +570,11 @@
       ],
       "url": "https://movekit.com/exercises/weighted-pull-ups",
       "poster": "https://previews.movekit.com/exercises/weighted-pull-ups/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/weighted-pull-ups/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/weighted-pull-ups/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "406",
@@ -557,7 +613,11 @@
       ],
       "url": "https://movekit.com/exercises/wide-grip-pull-up",
       "poster": "https://previews.movekit.com/exercises/wide-grip-pull-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wide-grip-pull-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wide-grip-pull-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     }
   ]
 }

@@ -43,7 +43,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-superman",
       "poster": "https://previews.movekit.com/exercises/dumbbell-superman/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-superman/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-superman/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "684",
@@ -76,7 +80,11 @@
       ],
       "url": "https://movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test",
       "poster": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true
     },
     {
       "id": "587",
@@ -111,7 +119,11 @@
       ],
       "url": "https://movekit.com/exercises/leg-swings",
       "poster": "https://previews.movekit.com/exercises/leg-swings/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/leg-swings/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/leg-swings/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "495",
@@ -146,7 +158,11 @@
       ],
       "url": "https://movekit.com/exercises/leg-swings-front-to-back",
       "poster": "https://previews.movekit.com/exercises/leg-swings-front-to-back/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/leg-swings-front-to-back/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/leg-swings-front-to-back/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "572",
@@ -185,7 +201,11 @@
       ],
       "url": "https://movekit.com/exercises/medicine-ball-throw",
       "poster": "https://previews.movekit.com/exercises/medicine-ball-throw/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/medicine-ball-throw/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/medicine-ball-throw/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "547",
@@ -218,7 +238,11 @@
       ],
       "url": "https://movekit.com/exercises/standing-wall-shoulder-opening-stretch",
       "poster": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "391",
@@ -250,7 +274,11 @@
       ],
       "url": "https://movekit.com/exercises/tibialis-raise",
       "poster": "https://previews.movekit.com/exercises/tibialis-raise/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/tibialis-raise/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/tibialis-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "552",
@@ -286,7 +314,11 @@
       ],
       "url": "https://movekit.com/exercises/towel-doorframe-row",
       "poster": "https://previews.movekit.com/exercises/towel-doorframe-row/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/towel-doorframe-row/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/towel-doorframe-row/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "401",
@@ -327,7 +359,11 @@
       ],
       "url": "https://movekit.com/exercises/wall-ball",
       "poster": "https://previews.movekit.com/exercises/wall-ball/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wall-ball/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wall-ball/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "206",
@@ -359,7 +395,11 @@
       ],
       "url": "https://movekit.com/exercises/wall-sit",
       "poster": "https://previews.movekit.com/exercises/wall-sit/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wall-sit/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wall-sit/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     }
   ]
 }

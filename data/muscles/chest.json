@@ -44,7 +44,11 @@
       ],
       "url": "https://movekit.com/exercises/archer-push-up",
       "poster": "https://previews.movekit.com/exercises/archer-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/archer-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/archer-push-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "19",
@@ -80,7 +84,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-bench-press",
       "poster": "https://previews.movekit.com/exercises/barbell-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-bench-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "220",
@@ -112,7 +120,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-floor-press",
       "poster": "https://previews.movekit.com/exercises/barbell-floor-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-floor-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-floor-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "27",
@@ -145,7 +157,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-high-incline-bench-press",
       "poster": "https://previews.movekit.com/exercises/barbell-high-incline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-high-incline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-high-incline-bench-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "28",
@@ -179,7 +195,11 @@
       ],
       "url": "https://movekit.com/exercises/barbell-incline-bench-press",
       "poster": "https://previews.movekit.com/exercises/barbell-incline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/barbell-incline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/barbell-incline-bench-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "50",
@@ -212,7 +232,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-elevated-push-up",
       "poster": "https://previews.movekit.com/exercises/bodyweight-elevated-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-elevated-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-elevated-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "52",
@@ -246,7 +270,11 @@
       ],
       "url": "https://movekit.com/exercises/bodyweight-knee-push-ups",
       "poster": "https://previews.movekit.com/exercises/bodyweight-knee-push-ups/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/bodyweight-knee-push-ups/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/bodyweight-knee-push-ups/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "229",
@@ -285,7 +313,11 @@
       ],
       "url": "https://movekit.com/exercises/breaststroke-swim",
       "poster": "https://previews.movekit.com/exercises/breaststroke-swim/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/breaststroke-swim/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/breaststroke-swim/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "59",
@@ -319,7 +351,11 @@
       ],
       "url": "https://movekit.com/exercises/burpee",
       "poster": "https://previews.movekit.com/exercises/burpee/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/burpee/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/burpee/video.mp4",
+      "met": 8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "230",
@@ -356,7 +392,11 @@
       ],
       "url": "https://movekit.com/exercises/butterfly-swim",
       "poster": "https://previews.movekit.com/exercises/butterfly-swim/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/butterfly-swim/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/butterfly-swim/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "64",
@@ -386,7 +426,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-bench-chest-fly",
       "poster": "https://previews.movekit.com/exercises/cable-bench-chest-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-bench-chest-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-bench-chest-fly/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "65",
@@ -418,7 +462,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-bench-press",
       "poster": "https://previews.movekit.com/exercises/cable-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-bench-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "67",
@@ -451,7 +499,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-chest-press",
       "poster": "https://previews.movekit.com/exercises/cable-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-chest-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "68",
@@ -483,7 +535,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-decline-bench-press",
       "poster": "https://previews.movekit.com/exercises/cable-decline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-decline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-decline-bench-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "233",
@@ -516,7 +572,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-high-to-low-fly",
       "poster": "https://previews.movekit.com/exercises/cable-high-to-low-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-high-to-low-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-high-to-low-fly/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "69",
@@ -549,7 +609,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-incline-bench-press",
       "poster": "https://previews.movekit.com/exercises/cable-incline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-incline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-incline-bench-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "237",
@@ -581,7 +645,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-low-to-high-fly",
       "poster": "https://previews.movekit.com/exercises/cable-low-to-high-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-low-to-high-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-low-to-high-fly/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "71",
@@ -612,7 +680,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-pec-fly",
       "poster": "https://previews.movekit.com/exercises/cable-pec-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-pec-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-pec-fly/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "82",
@@ -645,7 +717,11 @@
       ],
       "url": "https://movekit.com/exercises/cable-standing-single-arm-chest-press",
       "poster": "https://previews.movekit.com/exercises/cable-standing-single-arm-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/cable-standing-single-arm-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/cable-standing-single-arm-chest-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "449",
@@ -681,7 +757,11 @@
       ],
       "url": "https://movekit.com/exercises/close-grip-incline-push-up",
       "poster": "https://previews.movekit.com/exercises/close-grip-incline-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/close-grip-incline-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/close-grip-incline-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "257",
@@ -714,7 +794,11 @@
       ],
       "url": "https://movekit.com/exercises/decline-barbell-bench-press",
       "poster": "https://previews.movekit.com/exercises/decline-barbell-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/decline-barbell-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/decline-barbell-bench-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "259",
@@ -748,7 +832,11 @@
       ],
       "url": "https://movekit.com/exercises/decline-machine-chest-press",
       "poster": "https://previews.movekit.com/exercises/decline-machine-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/decline-machine-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/decline-machine-chest-press/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "86",
@@ -784,7 +872,11 @@
       ],
       "url": "https://movekit.com/exercises/decline-push-up",
       "poster": "https://previews.movekit.com/exercises/decline-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/decline-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/decline-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "680",
@@ -823,7 +915,11 @@
       ],
       "url": "https://movekit.com/exercises/devil-press",
       "poster": "https://previews.movekit.com/exercises/devil-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/devil-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/devil-press/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "89",
@@ -860,7 +956,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-bench-press",
       "poster": "https://previews.movekit.com/exercises/dumbbell-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-bench-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "91",
@@ -893,7 +993,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-chest-fly",
       "poster": "https://previews.movekit.com/exercises/dumbbell-chest-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-chest-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-chest-fly/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "456",
@@ -928,7 +1032,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-close-grip-push-up",
       "poster": "https://previews.movekit.com/exercises/dumbbell-close-grip-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-close-grip-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-close-grip-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "95",
@@ -965,7 +1073,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-decline-bench-press",
       "poster": "https://previews.movekit.com/exercises/dumbbell-decline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-decline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-decline-bench-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "96",
@@ -999,7 +1111,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-decline-chest-fly",
       "poster": "https://previews.movekit.com/exercises/dumbbell-decline-chest-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-decline-chest-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-decline-chest-fly/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "109",
@@ -1035,7 +1151,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-incline-bench-press",
       "poster": "https://previews.movekit.com/exercises/dumbbell-incline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-bench-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "110",
@@ -1069,7 +1189,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-incline-chest-fly",
       "poster": "https://previews.movekit.com/exercises/dumbbell-incline-chest-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-chest-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-incline-chest-fly/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "462",
@@ -1105,7 +1229,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-neutral-high-incline-bench-press",
       "poster": "https://previews.movekit.com/exercises/dumbbell-neutral-high-incline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-neutral-high-incline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-neutral-high-incline-bench-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "128",
@@ -1142,7 +1270,11 @@
       ],
       "url": "https://movekit.com/exercises/dumbbell-single-arm-chest-press",
       "poster": "https://previews.movekit.com/exercises/dumbbell-single-arm-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/dumbbell-single-arm-chest-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "274",
@@ -1178,7 +1310,11 @@
       ],
       "url": "https://movekit.com/exercises/floor-press",
       "poster": "https://previews.movekit.com/exercises/floor-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/floor-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/floor-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "275",
@@ -1216,7 +1352,11 @@
       ],
       "url": "https://movekit.com/exercises/freestyle-swim",
       "poster": "https://previews.movekit.com/exercises/freestyle-swim/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/freestyle-swim/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/freestyle-swim/video.mp4",
+      "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "481",
@@ -1253,7 +1393,11 @@
       ],
       "url": "https://movekit.com/exercises/front-raise-and-pullover",
       "poster": "https://previews.movekit.com/exercises/front-raise-and-pullover/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/front-raise-and-pullover/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/front-raise-and-pullover/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "607",
@@ -1285,7 +1429,11 @@
       ],
       "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-bench-press",
       "poster": "https://previews.movekit.com/exercises/hammer-strength-iso-lateral-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/hammer-strength-iso-lateral-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/hammer-strength-iso-lateral-bench-press/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "487",
@@ -1322,7 +1470,11 @@
       ],
       "url": "https://movekit.com/exercises/incline-dumbbell-fly-with-twist",
       "poster": "https://previews.movekit.com/exercises/incline-dumbbell-fly-with-twist/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/incline-dumbbell-fly-with-twist/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/incline-dumbbell-fly-with-twist/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "292",
@@ -1356,7 +1508,11 @@
       ],
       "url": "https://movekit.com/exercises/incline-machine-chest-press",
       "poster": "https://previews.movekit.com/exercises/incline-machine-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/incline-machine-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/incline-machine-chest-press/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "151",
@@ -1392,7 +1548,11 @@
       ],
       "url": "https://movekit.com/exercises/incline-push-up",
       "poster": "https://previews.movekit.com/exercises/incline-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/incline-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/incline-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "488",
@@ -1429,7 +1589,11 @@
       ],
       "url": "https://movekit.com/exercises/incline-push-up-depth-jump",
       "poster": "https://previews.movekit.com/exercises/incline-push-up-depth-jump/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/incline-push-up-depth-jump/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/incline-push-up-depth-jump/video.mp4",
+      "met": 8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "156",
@@ -1464,7 +1628,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-bench-press",
       "poster": "https://previews.movekit.com/exercises/kettlebell-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-bench-press/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "683",
@@ -1497,7 +1665,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-floor-press",
       "poster": "https://previews.movekit.com/exercises/kettlebell-floor-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-floor-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-floor-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "164",
@@ -1533,7 +1705,11 @@
       ],
       "url": "https://movekit.com/exercises/kettlebell-incline-bench-press",
       "poster": "https://previews.movekit.com/exercises/kettlebell-incline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/kettlebell-incline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/kettlebell-incline-bench-press/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "613",
@@ -1565,7 +1741,11 @@
       ],
       "url": "https://movekit.com/exercises/lever-incline-single-arm-chest-press",
       "poster": "https://previews.movekit.com/exercises/lever-incline-single-arm-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/lever-incline-single-arm-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/lever-incline-single-arm-chest-press/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "614",
@@ -1597,7 +1777,11 @@
       ],
       "url": "https://movekit.com/exercises/lever-lying-chest-press-plate-loaded",
       "poster": "https://previews.movekit.com/exercises/lever-lying-chest-press-plate-loaded/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/lever-lying-chest-press-plate-loaded/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/lever-lying-chest-press-plate-loaded/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "180",
@@ -1630,7 +1814,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-chest-press",
       "poster": "https://previews.movekit.com/exercises/machine-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-chest-press/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "182",
@@ -1663,7 +1851,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-dips",
       "poster": "https://previews.movekit.com/exercises/machine-dips/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-dips/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-dips/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "186",
@@ -1695,7 +1887,11 @@
       ],
       "url": "https://movekit.com/exercises/machine-pec-fly",
       "poster": "https://previews.movekit.com/exercises/machine-pec-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/machine-pec-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/machine-pec-fly/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "572",
@@ -1734,7 +1930,11 @@
       ],
       "url": "https://movekit.com/exercises/medicine-ball-throw",
       "poster": "https://previews.movekit.com/exercises/medicine-ball-throw/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/medicine-ball-throw/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/medicine-ball-throw/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "504",
@@ -1775,7 +1975,11 @@
       ],
       "url": "https://movekit.com/exercises/muscle-up",
       "poster": "https://previews.movekit.com/exercises/muscle-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/muscle-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/muscle-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "321",
@@ -1811,7 +2015,11 @@
       ],
       "url": "https://movekit.com/exercises/neutral-grip-dumbbell-bench-press",
       "poster": "https://previews.movekit.com/exercises/neutral-grip-dumbbell-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/neutral-grip-dumbbell-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/neutral-grip-dumbbell-bench-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "195",
@@ -1846,7 +2054,11 @@
       ],
       "url": "https://movekit.com/exercises/parralel-bar-dips",
       "poster": "https://previews.movekit.com/exercises/parralel-bar-dips/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/parralel-bar-dips/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/parralel-bar-dips/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "508",
@@ -1883,7 +2095,11 @@
       ],
       "url": "https://movekit.com/exercises/plyometric-kettlebell-push-up",
       "poster": "https://previews.movekit.com/exercises/plyometric-kettlebell-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/plyometric-kettlebell-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/plyometric-kettlebell-push-up/video.mp4",
+      "met": 8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "620",
@@ -1919,7 +2135,11 @@
       ],
       "url": "https://movekit.com/exercises/plyometric-push-up-test",
       "poster": "https://previews.movekit.com/exercises/plyometric-push-up-test/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/plyometric-push-up-test/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/plyometric-push-up-test/video.mp4",
+      "met": 8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "198",
@@ -1954,7 +2174,11 @@
       ],
       "url": "https://movekit.com/exercises/push-up",
       "poster": "https://previews.movekit.com/exercises/push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "622",
@@ -1989,7 +2213,11 @@
       ],
       "url": "https://movekit.com/exercises/push-up-plus",
       "poster": "https://previews.movekit.com/exercises/push-up-plus/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/push-up-plus/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/push-up-plus/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "333",
@@ -2023,7 +2251,11 @@
       ],
       "url": "https://movekit.com/exercises/reverse-grip-barbell-bench-press",
       "poster": "https://previews.movekit.com/exercises/reverse-grip-barbell-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/reverse-grip-barbell-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-barbell-bench-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "516",
@@ -2060,7 +2292,11 @@
       ],
       "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
       "poster": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "350",
@@ -2095,7 +2331,11 @@
       ],
       "url": "https://movekit.com/exercises/single-arm-cable-fly",
       "poster": "https://previews.movekit.com/exercises/single-arm-cable-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-arm-cable-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-arm-cable-fly/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "529",
@@ -2129,7 +2369,11 @@
       ],
       "url": "https://movekit.com/exercises/single-arm-dumbbell-bench-press",
       "poster": "https://previews.movekit.com/exercises/single-arm-dumbbell-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/single-arm-dumbbell-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/single-arm-dumbbell-bench-press/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "368",
@@ -2163,7 +2407,11 @@
       ],
       "url": "https://movekit.com/exercises/smith-machine-bench-press",
       "poster": "https://previews.movekit.com/exercises/smith-machine-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/smith-machine-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/smith-machine-bench-press/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "539",
@@ -2197,7 +2445,11 @@
       ],
       "url": "https://movekit.com/exercises/smith-machine-decline-bench-press",
       "poster": "https://previews.movekit.com/exercises/smith-machine-decline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/smith-machine-decline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/smith-machine-decline-bench-press/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "201",
@@ -2230,7 +2482,11 @@
       ],
       "url": "https://movekit.com/exercises/smith-machine-incline-bench-press",
       "poster": "https://previews.movekit.com/exercises/smith-machine-incline-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/smith-machine-incline-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/smith-machine-incline-bench-press/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "691",
@@ -2266,7 +2522,11 @@
       ],
       "url": "https://movekit.com/exercises/stability-ball-feet-elevated-push-up",
       "poster": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/stability-ball-feet-elevated-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "547",
@@ -2299,7 +2559,11 @@
       ],
       "url": "https://movekit.com/exercises/standing-wall-shoulder-opening-stretch",
       "poster": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/standing-wall-shoulder-opening-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "637",
@@ -2333,7 +2597,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-atomic-push-up",
       "poster": "https://previews.movekit.com/exercises/suspension-atomic-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-atomic-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-atomic-push-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "640",
@@ -2367,7 +2635,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-chest-fly",
       "poster": "https://previews.movekit.com/exercises/suspension-chest-fly/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-chest-fly/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-chest-fly/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "641",
@@ -2400,7 +2672,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-chest-press",
       "poster": "https://previews.movekit.com/exercises/suspension-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-chest-press/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "642",
@@ -2431,7 +2707,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-chest-stretch",
       "poster": "https://previews.movekit.com/exercises/suspension-chest-stretch/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-chest-stretch/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-chest-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "643",
@@ -2464,7 +2744,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-clock-press",
       "poster": "https://previews.movekit.com/exercises/suspension-clock-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-clock-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-clock-press/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "646",
@@ -2497,7 +2781,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-feet-elevated-push-up",
       "poster": "https://previews.movekit.com/exercises/suspension-feet-elevated-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-feet-elevated-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-feet-elevated-push-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "662",
@@ -2530,7 +2818,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-single-arm-chest-press",
       "poster": "https://previews.movekit.com/exercises/suspension-single-arm-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-single-arm-chest-press/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "664",
@@ -2563,7 +2855,11 @@
       ],
       "url": "https://movekit.com/exercises/suspension-single-leg-chest-press",
       "poster": "https://previews.movekit.com/exercises/suspension-single-leg-chest-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/suspension-single-leg-chest-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/suspension-single-leg-chest-press/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "387",
@@ -2603,7 +2899,11 @@
       ],
       "url": "https://movekit.com/exercises/swim-pull-drill",
       "poster": "https://previews.movekit.com/exercises/swim-pull-drill/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/swim-pull-drill/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/swim-pull-drill/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "388",
@@ -2640,7 +2940,11 @@
       ],
       "url": "https://movekit.com/exercises/swim-sprint-intervals",
       "poster": "https://previews.movekit.com/exercises/swim-sprint-intervals/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/swim-sprint-intervals/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/swim-sprint-intervals/video.mp4",
+      "met": 8,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "403",
@@ -2673,7 +2977,11 @@
       ],
       "url": "https://movekit.com/exercises/wide-grip-barbell-bench-press",
       "poster": "https://previews.movekit.com/exercises/wide-grip-barbell-bench-press/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wide-grip-barbell-bench-press/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wide-grip-barbell-bench-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "562",
@@ -2710,7 +3018,11 @@
       ],
       "url": "https://movekit.com/exercises/wide-incline-push-up",
       "poster": "https://previews.movekit.com/exercises/wide-incline-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wide-incline-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wide-incline-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "563",
@@ -2745,7 +3057,11 @@
       ],
       "url": "https://movekit.com/exercises/wide-push-up",
       "poster": "https://previews.movekit.com/exercises/wide-push-up/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wide-push-up/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wide-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "564",
@@ -2781,7 +3097,11 @@
       ],
       "url": "https://movekit.com/exercises/wide-push-ups",
       "poster": "https://previews.movekit.com/exercises/wide-push-ups/poster-thumb.webp",
-      "preview": "https://previews.movekit.com/exercises/wide-push-ups/video.mp4"
+      "preview": "https://previews.movekit.com/exercises/wide-push-ups/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     }
   ]
 }
