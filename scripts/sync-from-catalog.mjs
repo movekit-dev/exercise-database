@@ -3,7 +3,8 @@
  * Sync the metadata-only exercise database from https://movekit.com/catalog.json
  * (or a local --input <path> JSON file for testing) into data/exercises.json,
  * data/exercises.csv, data/taxonomies.json, data/muscles/<slug>.json,
- * data/equipment/<slug>.json, and marked count/table blocks in README.md.
+ * data/equipment/<slug>.json, data/i18n/index.json, and marked count/badge/table
+ * blocks in README.md.
  * Deterministically derives met, mechanic, forceType, and isUnilateral per exercise.
  * Zero external dependencies (Node 20+).
  */
@@ -240,11 +241,101 @@ function replaceInlineMarker(text, key, value) {
 }
 
 function replaceBlockMarker(text, key, body) {
-  const re = new RegExp(`(<!-- movekit:${key}:start -->\\n)[\\s\\S]*?(\\n<!-- movekit:${key}:end -->)`);
+  const re = new RegExp(`(<!-- movekit:${key}:start -->)[\\s\\S]*?(<!-- movekit:${key}:end -->)`);
   if (!re.test(text)) {
     throw new Error(`README.md is missing block sync marker <!-- movekit:${key}:start -->`);
   }
-  return text.replace(re, `$1${body}$2`);
+  const trimmed = body.replace(/^\n+|\n+$/g, "");
+  return text.replace(re, (_m, open, close) => `${open}\n\n${trimmed}\n\n${close}`);
+}
+
+function replaceExercisesBadge(text, count) {
+  const re = /(https:\/\/img\.shields\.io\/badge\/)\d+(-Exercises-[^"]*"\s+alt=")\d+( Exercises")/g;
+  let hits = 0;
+  const updated = text.replace(re, (_m, pre, mid, post) => {
+    hits += 1;
+    return `${pre}${count}${mid}${count}${post}`;
+  });
+  if (hits === 0) {
+    throw new Error("README.md is missing auto-synced Exercises shields.io badge");
+  }
+  return updated;
+}
+
+async function syncI18nManifest({ exercises, muscleEntries, equipmentEntries, patternCounts, difficultyCounts }) {
+  const indexPath = path.join(DATA_DIR, "i18n", "index.json");
+  if (!existsSync(indexPath)) return null;
+
+  const manifest = JSON.parse(await readFile(indexPath, "utf8"));
+  const activeSlugs = new Set(exercises.map((ex) => ex.slug));
+  const activeMuscles = muscleEntries.map((m) => m.name);
+  const activeEquipment = equipmentEntries.map((e) => e.name);
+  const activePatterns = [...patternCounts.keys()];
+  const activeDifficulties = [...difficultyCounts.keys()];
+  const totalExercises = exercises.length;
+
+  for (const locMeta of manifest.locales ?? []) {
+    const locPath = path.join(ROOT, locMeta.path);
+    if (!existsSync(locPath)) continue;
+
+    const locDoc = JSON.parse(await readFile(locPath, "utf8"));
+    const exMap = locDoc.exercises ?? {};
+    let locDirty = false;
+
+    // Preserve all existing active translations; prune only slugs removed from a full catalog
+    if (activeSlugs.size >= 500) {
+      for (const existingSlug of Object.keys(exMap)) {
+        if (!activeSlugs.has(existingSlug)) {
+          delete exMap[existingSlug];
+          locDirty = true;
+        }
+      }
+    }
+
+    let translatedExercises = 0;
+    for (const slug of activeSlugs) {
+      const item = exMap[slug];
+      if (
+        item &&
+        typeof item.name === "string" &&
+        item.name.trim().length > 0 &&
+        typeof item.description === "string" &&
+        item.description.trim().length > 0
+      ) {
+        translatedExercises += 1;
+      }
+    }
+
+    const untranslatedCount = totalExercises - translatedExercises;
+    const coverage = {
+      exercises: translatedExercises,
+      translatedExercises,
+      totalExercises,
+      untranslatedCount,
+      muscles: activeMuscles.filter((m) => Boolean(locDoc.muscles?.[m])).length,
+      equipment: activeEquipment.filter((e) => Boolean(locDoc.equipment?.[e])).length,
+      movementPatterns: activePatterns.filter((p) => Boolean(locDoc.movementPatterns?.[p])).length,
+      difficulties: activeDifficulties.filter((d) => Boolean(locDoc.difficulties?.[d])).length,
+    };
+
+    if (locDirty) {
+      locDoc.coverage = {
+        exercises: translatedExercises,
+        muscles: coverage.muscles,
+        equipment: coverage.equipment,
+        movementPatterns: coverage.movementPatterns,
+        difficulties: coverage.difficulties,
+      };
+      await writeFile(locPath, `${JSON.stringify(locDoc, null, 2)}\n`);
+    }
+
+    locMeta.coverage = coverage;
+  }
+
+  manifest.totalLanguages = (manifest.locales ?? []).length + 1;
+  manifest.totalExercises = totalExercises;
+  await writeFile(indexPath, `${JSON.stringify(manifest, null, 2)}\n`);
+  return manifest;
 }
 
 async function loadCatalog(inputPath) {
@@ -442,9 +533,19 @@ async function main() {
     }
   }
 
-  // Update dynamic counts and taxonomy tables inside README.md without touching prose
+  // Keep data/i18n/index.json coverage counts synced with catalog growth
+  const i18nManifest = await syncI18nManifest({
+    exercises,
+    muscleEntries,
+    equipmentEntries,
+    patternCounts,
+    difficultyCounts,
+  });
+
+  // Update dynamic counts, shields badge, and taxonomy/i18n tables inside README.md without touching prose
   const readmePath = path.join(ROOT, "README.md");
   let readme = await readFile(readmePath, "utf8");
+  readme = replaceExercisesBadge(readme, String(exercises.length));
   readme = replaceInlineMarker(readme, "count", String(exercises.length));
   readme = replaceInlineMarker(readme, "muscles", String(muscleEntries.length));
   readme = replaceInlineMarker(readme, "equipment", String(equipmentEntries.length));
@@ -460,6 +561,21 @@ async function main() {
       ? `${diffParts.slice(0, -1).join(", ")}, or ${diffParts[diffParts.length - 1]}`
       : diffParts.join(", ");
   readme = replaceInlineMarker(readme, "difficulties-inline", diffInline);
+
+  if (i18nManifest && Array.isArray(i18nManifest.locales)) {
+    const i18nRows = [
+      "| Locale | Native Name | Direction | Exercises | Static JSON |",
+      "| --- | --- | --- | ---: | --- |",
+      ...i18nManifest.locales.map((loc) => {
+        const dir = loc.rtl ? "RTL" : "LTR";
+        const cov = loc.coverage ?? {};
+        const translated = cov.translatedExercises ?? cov.exercises ?? 0;
+        const total = cov.totalExercises ?? exercises.length;
+        return `| \`${loc.locale}\` | ${loc.nativeName} | ${dir} | ${translated} / ${total} | [\`${loc.path}\`](./${loc.path}) |`;
+      }),
+    ].join("\n");
+    readme = replaceBlockMarker(readme, "i18n-table", i18nRows);
+  }
 
   const musclesSorted = [...muscleEntries].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
   const muscleRows = [

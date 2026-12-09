@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "MoveKit Exercise Database",
-  "description": "Open CC BY 4.0 exercise database (697 exercises in JSON and CSV across 11 languages) with muscles, equipment, MET estimates, movement patterns, ExerciseDB and free-exercise-db ID crosswalks, interactive browser, and zero-key migration tooling.",
+  "description": "Open CC BY 4.0 exercise database in JSON and CSV across 11 languages with muscles, equipment, MET estimates, movement patterns, ExerciseDB and free-exercise-db ID crosswalks, interactive browser, and zero-key migration tooling.",
   "folders": ["schema"],
   "excludeFolders": ["data/muscles", "data/equipment", "data/i18n"],
   "excludeFiles": ["LICENSE", "data/exercises.csv", "data/exercises.json"],

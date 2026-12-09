@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="color-scheme" content="dark light">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MoveKit Exercise Database | 697 3D Exercises in 11 Languages</title>
-  <meta name="description" content="Interactive browser for the open CC BY 4.0 MoveKit Exercise Database: 697 exercises across 16 muscles, 29 equipment types, 14 movement patterns, and 11 languages with JSON, CSV, and ExerciseDB compatibility." />
-  <meta property="og:title" content="MoveKit Exercise Database (697 3D Exercises, 11 Languages)" />
+  <title>MoveKit Exercise Database | Open 3D Exercises in 11 Languages</title>
+  <meta name="description" content="Interactive browser for the open CC BY 4.0 MoveKit Exercise Database: searchable 3D exercises across all muscles, equipment types, movement patterns, and 11 languages with JSON, CSV, and ExerciseDB compatibility." />
+  <meta property="og:title" content="MoveKit Exercise Database | Open 3D Exercises in 11 Languages" />
   <meta property="og:description" content="Zero-key ExerciseDB alternative in JSON and CSV with muscles, equipment, MET values, crosswalks, and 3D evaluation previews." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://movekit-dev.github.io/exercise-database/" />
@@ -761,16 +761,16 @@
     <section class="hero">
       <div>
         <h1>Open 3D Exercise Database Browser</h1>
-        <p>
-          Search 697 exercises across 16 muscles, 29 equipment types, 14 movement patterns, and 11 languages.
+        <p id="heroSubtitle">
+          Search the full catalog across all muscles, equipment types, movement patterns, and 11 languages.
           Hover or tap any card to preview the 3D loopable clip, or copy clean JSON, ExerciseDB-compatible JSON, and MoveKit SDK snippets in one click.
         </p>
       </div>
       <div class="hero-stats" aria-label="Dataset summary">
-        <div class="stat-pill"><strong id="statTotal">697</strong><span>Exercises</span></div>
-        <div class="stat-pill"><strong id="statMuscles">16</strong><span>Muscles</span></div>
-        <div class="stat-pill"><strong id="statEquipment">29</strong><span>Equipment</span></div>
-        <div class="stat-pill"><strong>11</strong><span>Languages</span></div>
+        <div class="stat-pill"><strong id="statTotal">...</strong><span>Exercises</span></div>
+        <div class="stat-pill"><strong id="statMuscles">...</strong><span>Muscles</span></div>
+        <div class="stat-pill"><strong id="statEquipment">...</strong><span>Equipment</span></div>
+        <div class="stat-pill"><strong id="statLanguages">11</strong><span>Languages</span></div>
       </div>
     </section>
 
@@ -805,7 +805,7 @@
 
       <div class="filter-section">
         <div class="filter-header">
-          <span class="filter-label">Primary Muscles (16)</span>
+          <span id="muscleFilterLabel" class="filter-label">Primary Muscles</span>
         </div>
         <div id="muscleChips" class="chip-row" role="group" aria-label="Filter by primary muscle"></div>
       </div>
@@ -819,11 +819,11 @@
 
       <div id="moreFilters" class="filter-accordion" hidden>
         <div class="filter-section">
-          <span class="filter-label">Equipment (29)</span>
+          <span id="equipmentFilterLabel" class="filter-label">Equipment</span>
           <div id="equipmentChips" class="chip-row" role="group" aria-label="Filter by equipment"></div>
         </div>
         <div class="filter-section">
-          <span class="filter-label">Movement Patterns (14)</span>
+          <span id="patternFilterLabel" class="filter-label">Movement Patterns</span>
           <div id="patternChips" class="chip-row" role="group" aria-label="Filter by movement pattern"></div>
         </div>
       </div>
@@ -934,7 +934,12 @@
         toast: document.getElementById("toast"),
         statTotal: document.getElementById("statTotal"),
         statMuscles: document.getElementById("statMuscles"),
-        statEquipment: document.getElementById("statEquipment")
+        statEquipment: document.getElementById("statEquipment"),
+        statLanguages: document.getElementById("statLanguages"),
+        heroSubtitle: document.getElementById("heroSubtitle"),
+        muscleFilterLabel: document.getElementById("muscleFilterLabel"),
+        equipmentFilterLabel: document.getElementById("equipmentFilterLabel"),
+        patternFilterLabel: document.getElementById("patternFilterLabel")
       };
 
       function showToast(msg) {
@@ -1600,13 +1605,11 @@
           state.exercises = exDoc.exercises || [];
           state.taxonomies = taxDoc;
 
-          el.statTotal.textContent = String(state.exercises.length);
-          el.statMuscles.textContent = String((taxDoc.muscles || []).length);
-          el.statEquipment.textContent = String((taxDoc.equipment || []).length);
-
+          let totalLanguages = 11;
           if (i18nRes && i18nRes.ok) {
             const manifest = await i18nRes.json();
             state.localeManifest = manifest;
+            totalLanguages = manifest.totalLanguages || ((manifest.locales || []).length + 1);
             for (const loc of manifest.locales || []) {
               const opt = document.createElement("option");
               opt.value = loc.locale;
@@ -1614,6 +1617,26 @@
               el.langSelect.appendChild(opt);
             }
           }
+
+          const totalExercises = state.exercises.length;
+          const totalMuscles = (taxDoc.muscles || []).length;
+          const totalEquipment = (taxDoc.equipment || []).length;
+          const totalPatterns = (taxDoc.patterns || []).length;
+
+          el.statTotal.textContent = String(totalExercises);
+          el.statMuscles.textContent = String(totalMuscles);
+          el.statEquipment.textContent = String(totalEquipment);
+          if (el.statLanguages) el.statLanguages.textContent = String(totalLanguages);
+          if (el.muscleFilterLabel) el.muscleFilterLabel.textContent = "Primary Muscles (" + totalMuscles + ")";
+          if (el.equipmentFilterLabel) el.equipmentFilterLabel.textContent = "Equipment (" + totalEquipment + ")";
+          if (el.patternFilterLabel) el.patternFilterLabel.textContent = "Movement Patterns (" + totalPatterns + ")";
+          if (el.heroSubtitle) {
+            el.heroSubtitle.textContent =
+              "Search " + totalExercises + " exercises across " + totalMuscles + " muscles, " + totalEquipment +
+              " equipment types, " + totalPatterns + " movement patterns, and " + totalLanguages +
+              " languages. Hover or tap any card to preview the 3D loopable clip, or copy clean JSON, ExerciseDB-compatible JSON, and MoveKit SDK snippets in one click.";
+          }
+          document.title = "MoveKit Exercise Database | " + totalExercises + " 3D Exercises in " + totalLanguages + " Languages";
 
           applyFilters();
         } catch (err) {

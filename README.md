@@ -8,7 +8,7 @@
   <a href="https://movekit.com/docs/agents/mcp?utm_source=github&utm_medium=readme&utm_campaign=exercise-database"><img src="https://img.shields.io/badge/MCP-Ready-ec4899?style=for-the-badge" alt="MCP Ready" /></a>
 </p>
 
-<!-- movekit:count -->697<!-- /movekit:count --> exercises in JSON and CSV across **11 languages** (English + `pt-BR`, `es`, `de`, `fr`, `tr`, `pl`, `ko`, `ja`, `hi`, `ar`) with canonical names, gym aliases, <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, <!-- movekit:patterns -->14<!-- /movekit:patterns --> movement patterns, MET estimates, mechanic/force tags, legacy ExerciseDB & `free-exercise-db` ID crosswalks, and watermarked 3D MP4 evaluation previews. An open, zero-key ExerciseDB alternative backed by MoveKit's commercial 3D animation library.
+Open JSON and CSV dataset of <!-- movekit:count -->697<!-- /movekit:count --> exercises across **11 languages** (English + `pt-BR`, `es`, `de`, `fr`, `tr`, `pl`, `ko`, `ja`, `hi`, `ar`) with canonical names, gym aliases, <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, <!-- movekit:patterns -->14<!-- /movekit:patterns --> movement patterns, MET estimates, mechanic/force tags, legacy ExerciseDB & `free-exercise-db` ID crosswalks, and watermarked 3D MP4 evaluation previews. An open, zero-key ExerciseDB alternative backed by MoveKit's commercial 3D animation library.
 
 <p align="center">
   <strong>
@@ -214,18 +214,22 @@ sqlite3 exercises.db "SELECT id, name, met, equipment FROM exercises WHERE prima
 
 Unlike legacy datasets that only translate instructions while leaving exercise names and equipment in English, MoveKit ships full localized canonical names, 1-line catalog descriptions, muscles, equipment labels, movement patterns, and difficulty labels in 10 additional languages (plus English):
 
+<!-- movekit:i18n-table:start -->
+
 | Locale | Native Name | Direction | Exercises | Static JSON |
 | --- | --- | --- | ---: | --- |
-| `pt-BR` | Português (Brasil) | LTR | 697 | [`data/i18n/pt-BR.json`](./data/i18n/pt-BR.json) |
-| `es` | Español | LTR | 697 | [`data/i18n/es.json`](./data/i18n/es.json) |
-| `de` | Deutsch | LTR | 697 | [`data/i18n/de.json`](./data/i18n/de.json) |
-| `fr` | Français | LTR | 697 | [`data/i18n/fr.json`](./data/i18n/fr.json) |
-| `tr` | Türkçe | LTR | 697 | [`data/i18n/tr.json`](./data/i18n/tr.json) |
-| `pl` | Polski | LTR | 697 | [`data/i18n/pl.json`](./data/i18n/pl.json) |
-| `ko` | 한국어 | LTR | 697 | [`data/i18n/ko.json`](./data/i18n/ko.json) |
-| `ja` | 日本語 | LTR | 697 | [`data/i18n/ja.json`](./data/i18n/ja.json) |
-| `hi` | हिन्दी | LTR | 697 | [`data/i18n/hi.json`](./data/i18n/hi.json) |
-| `ar` | العربية | RTL | 697 | [`data/i18n/ar.json`](./data/i18n/ar.json) |
+| `pt-BR` | Português (Brasil) | LTR | 697 / 697 | [`data/i18n/pt-BR.json`](./data/i18n/pt-BR.json) |
+| `es` | Español | LTR | 697 / 697 | [`data/i18n/es.json`](./data/i18n/es.json) |
+| `de` | Deutsch | LTR | 697 / 697 | [`data/i18n/de.json`](./data/i18n/de.json) |
+| `fr` | Français | LTR | 697 / 697 | [`data/i18n/fr.json`](./data/i18n/fr.json) |
+| `tr` | Türkçe | LTR | 697 / 697 | [`data/i18n/tr.json`](./data/i18n/tr.json) |
+| `pl` | Polski | LTR | 697 / 697 | [`data/i18n/pl.json`](./data/i18n/pl.json) |
+| `ko` | 한국어 | LTR | 697 / 697 | [`data/i18n/ko.json`](./data/i18n/ko.json) |
+| `ja` | 日本語 | LTR | 697 / 697 | [`data/i18n/ja.json`](./data/i18n/ja.json) |
+| `hi` | हिन्दी | LTR | 697 / 697 | [`data/i18n/hi.json`](./data/i18n/hi.json) |
+| `ar` | العربية | RTL | 697 / 697 | [`data/i18n/ar.json`](./data/i18n/ar.json) |
+
+<!-- movekit:i18n-table:end -->
 
 All 10 locales are listed in [`data/i18n/index.json`](./data/i18n/index.json) and can be previewed live in the [Interactive Browser](https://movekit-dev.github.io/exercise-database/). Paid step-by-step coaching cues remain excluded from the open repo.
 
@@ -310,6 +314,7 @@ Validated by [`schema/exercise.schema.json`](./schema/exercise.schema.json):
 <summary>Primary muscles (<!-- movekit:muscles -->16<!-- /movekit:muscles -->) and top equipment slices (<!-- movekit:equipment -->29<!-- /movekit:equipment --> total)</summary>
 
 <!-- movekit:muscles-table:start -->
+
 | Muscle | Exercises | Static JSON |
 | --- | ---: | --- |
 | Quadriceps | 158 | [`data/muscles/quadriceps.json`](./data/muscles/quadriceps.json) |
@@ -328,11 +333,13 @@ Validated by [`schema/exercise.schema.json`](./schema/exercise.schema.json):
 | Adductors | 12 | [`data/muscles/adductors.json`](./data/muscles/adductors.json) |
 | Tibialis | 5 | [`data/muscles/tibialis.json`](./data/muscles/tibialis.json) |
 | Neck | 4 | [`data/muscles/neck.json`](./data/muscles/neck.json) |
+
 <!-- movekit:muscles-table:end -->
 
 Top equipment slices (all <!-- movekit:equipment -->29<!-- /movekit:equipment --> listed in [`data/taxonomies.json`](./data/taxonomies.json)):
 
 <!-- movekit:equipment-list:start -->
+
 - Bodyweight (169): [`data/equipment/bodyweight.json`](./data/equipment/bodyweight.json)
 - Dumbbell (138): [`data/equipment/dumbbell.json`](./data/equipment/dumbbell.json)
 - Bench (108): [`data/equipment/bench.json`](./data/equipment/bench.json)
@@ -342,6 +349,7 @@ Top equipment slices (all <!-- movekit:equipment -->29<!-- /movekit:equipment --
 - Suspension Straps (50): [`data/equipment/suspension-straps.json`](./data/equipment/suspension-straps.json)
 - Kettlebell (38): [`data/equipment/kettlebell.json`](./data/equipment/kettlebell.json)
 - Box (31): [`data/equipment/box.json`](./data/equipment/box.json)
+
 <!-- movekit:equipment-list:end -->
 
 </details>

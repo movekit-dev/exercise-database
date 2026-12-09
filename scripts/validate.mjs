@@ -204,13 +204,19 @@ for (const cwRel of ["data/crosswalk-free-exercise-db.json", "data/crosswalk-exe
   }
 }
 
-// 7. Validate 10-language i18n pack & index.json
+// 7. Validate 10-language i18n pack & index.json (growth-safe: warn on newly added untranslated slugs)
+const warnings = [];
 const i18nIndexPath = path.join(ROOT, "data/i18n/index.json");
 if (existsSync(i18nIndexPath)) {
   const manifest = JSON.parse(readFileSync(i18nIndexPath, "utf8"));
   if (!Array.isArray(manifest.locales) || manifest.locales.length !== EXPECTED_LOCALES.length) {
     fail(`data/i18n/index.json must list ${EXPECTED_LOCALES.length} locales, found ${manifest.locales?.length ?? 0}`);
   }
+  if (manifest.totalExercises !== undefined && manifest.totalExercises !== db.exercises.length) {
+    fail(`data/i18n/index.json totalExercises (${manifest.totalExercises}) !== exercises.length (${db.exercises.length})`);
+  }
+  const manifestByLocale = new Map((manifest.locales ?? []).map((entry) => [entry.locale, entry]));
+
   for (const locale of EXPECTED_LOCALES) {
     const locFile = path.join(ROOT, "data/i18n", `${locale}.json`);
     if (!existsSync(locFile)) {
@@ -236,17 +242,185 @@ if (existsSync(i18nIndexPath)) {
     }
 
     const exMap = loc.exercises ?? {};
-    let missingCount = 0;
-    for (const slug of seenSlugs) {
-      const item = exMap[slug];
-      if (!item || typeof item.name !== "string" || !item.name.trim() || typeof item.description !== "string" || !item.description.trim()) {
-        missingCount += 1;
+    let invalidEntries = 0;
+    let orphanEntries = 0;
+    for (const [slug, item] of Object.entries(exMap)) {
+      if (
+        !item ||
+        typeof item.name !== "string" ||
+        !item.name.trim() ||
+        typeof item.description !== "string" ||
+        !item.description.trim()
+      ) {
+        invalidEntries += 1;
+      }
+      if (db.exercises.length >= 500 && !seenSlugs.has(slug)) {
+        orphanEntries += 1;
       }
     }
+    if (invalidEntries > 0) {
+      fail(`data/i18n/${locale}.json has ${invalidEntries} translated exercise entry/entries with missing or empty name/description`);
+    }
+    if (orphanEntries > 0) {
+      fail(`data/i18n/${locale}.json has ${orphanEntries} orphaned slug(s) no longer in data/exercises.json (run sync-from-catalog.mjs)`);
+    }
+
+    let translatedCount = 0;
+    for (const slug of seenSlugs) {
+      const item = exMap[slug];
+      if (
+        item &&
+        typeof item.name === "string" &&
+        item.name.trim() &&
+        typeof item.description === "string" &&
+        item.description.trim()
+      ) {
+        translatedCount += 1;
+      }
+    }
+    const missingCount = seenSlugs.size - translatedCount;
+    const coverageRatio = seenSlugs.size > 0 ? translatedCount / seenSlugs.size : 0;
+
+    if (coverageRatio < 0.9 && translatedCount < 500) {
+      fail(
+        `data/i18n/${locale}.json coverage too low: ${translatedCount}/${seenSlugs.size} (${(coverageRatio * 100).toFixed(1)}%, need >= 90% or >= 500 entries)`,
+      );
+    }
     if (missingCount > 0) {
-      fail(`data/i18n/${locale}.json missing or empty name/description for ${missingCount} exercises`);
+      warnings.push(
+        `Warning: data/i18n/${locale}.json has ${missingCount} untranslated catalog slug(s) (${translatedCount}/${seenSlugs.size}, ${(coverageRatio * 100).toFixed(1)}%) awaiting next translation batch`,
+      );
+    }
+
+    const mEntry = manifestByLocale.get(locale);
+    if (!mEntry) {
+      fail(`data/i18n/index.json missing entry for locale "${locale}"`);
+    } else if (mEntry.coverage) {
+      if (mEntry.coverage.translatedExercises !== translatedCount) {
+        fail(
+          `data/i18n/index.json ${locale} translatedExercises (${mEntry.coverage.translatedExercises}) !== actual (${translatedCount})`,
+        );
+      }
+      if (mEntry.coverage.totalExercises !== seenSlugs.size) {
+        fail(
+          `data/i18n/index.json ${locale} totalExercises (${mEntry.coverage.totalExercises}) !== catalog (${seenSlugs.size})`,
+        );
+      }
+      if (mEntry.coverage.untranslatedCount !== missingCount) {
+        fail(
+          `data/i18n/index.json ${locale} untranslatedCount (${mEntry.coverage.untranslatedCount}) !== actual (${missingCount})`,
+        );
+      }
     }
   }
+}
+
+// 8. Permanent regression guards: CommonMark Type-2 HTML blocks + zero unmarked hardcoded counts
+const readmePath = path.join(ROOT, "README.md");
+if (existsSync(readmePath)) {
+  const readmeText = readFileSync(readmePath, "utf8");
+  const lines = readmeText.split("\n");
+  let inFence = false;
+
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i];
+    const trimmed = line.trim();
+    if (/^(?:```|~~~)/.test(trimmed)) {
+      inFence = !inFence;
+      continue;
+    }
+    if (inFence) continue;
+
+    if (trimmed.startsWith("<!--")) {
+      // Guard A: A line starting with <!-- triggers CommonMark Type-2 HTML block and breaks inline Markdown
+      const outsideComments = trimmed.replace(/<!--[\s\S]*?-->/g, "").trim();
+      if (outsideComments.length > 0) {
+        fail(
+          `README.md:${i + 1} starts a Markdown block with <!-- followed by inline text/Markdown (triggers CommonMark Type-2 HTML block)`,
+        );
+      }
+
+      // Guard B: A comment line followed directly (no blank line) by Markdown syntax breaks CommonMark rendering
+      const nextLine = i + 1 < lines.length ? lines[i + 1] : "";
+      const nextTrimmed = nextLine.trim();
+      if (
+        nextTrimmed.length > 0 &&
+        (/\*\*|`/.test(nextTrimmed) || /^(?:\|\s|-\s|\*\s|#|>|\d+\.\s)/.test(nextTrimmed))
+      ) {
+        fail(
+          `README.md:${i + 1} has <!-- comment directly followed by Markdown syntax on line ${i + 2} with no blank line`,
+        );
+      }
+
+      if (/^<!-- movekit:[a-z0-9-]+:start -->$/.test(trimmed) && nextTrimmed.length > 0) {
+        fail(`README.md:${i + 1} block start marker must be followed by a blank line`);
+      }
+      if (/^<!-- movekit:[a-z0-9-]+:end -->$/.test(trimmed) && i > 0 && lines[i - 1].trim().length > 0) {
+        fail(`README.md:${i + 1} block end marker must be preceded by a blank line`);
+      }
+    }
+  }
+
+  // Verify auto-synced markers and shields badge match current db.exercises.length
+  const countStr = String(db.exercises.length);
+  const inlineCountMatches = [...readmeText.matchAll(/<!-- movekit:count -->(\d+)<!-- \/movekit:count -->/g)];
+  if (inlineCountMatches.length === 0) {
+    fail("README.md has no <!-- movekit:count --> inline sync markers");
+  }
+  for (const m of inlineCountMatches) {
+    if (m[1] !== countStr) {
+      fail(`README.md has stale <!-- movekit:count --> value ${m[1]} (expected ${countStr})`);
+    }
+  }
+
+  const badgeMatches = [
+    ...readmeText.matchAll(/https:\/\/img\.shields\.io\/badge\/(\d+)-Exercises-[^"]*"\s+alt="(\d+) Exercises"/g),
+  ];
+  if (badgeMatches.length === 0) {
+    fail("README.md is missing auto-synced Exercises shields.io badge");
+  }
+  for (const m of badgeMatches) {
+    if (m[1] !== countStr || m[2] !== countStr) {
+      fail(`README.md Exercises shields.io badge is stale (${m[1]} / ${m[2]}, expected ${countStr})`);
+    }
+  }
+
+  for (const key of ["i18n-table", "muscles-table", "equipment-list"]) {
+    if (!readmeText.includes(`<!-- movekit:${key}:start -->`) || !readmeText.includes(`<!-- movekit:${key}:end -->`)) {
+      fail(`README.md is missing <!-- movekit:${key}:start/end --> block markers`);
+    }
+  }
+
+  // Guard 2: Zero unmarked occurrences of String(db.exercises.length) in README.md, index.html, setup.html, context7.json
+  const countRe = new RegExp(`(?<!\\d)${countStr}(?!\\d)`);
+  const strippedReadme = readmeText
+    .replace(/<!-- movekit:[a-z0-9-]+:start -->[\s\S]*?<!-- movekit:[a-z0-9-]+:end -->/g, (block) =>
+      block.replace(/[^\n]/g, ""),
+    )
+    .replace(/<!-- movekit:count -->\d+<!-- \/movekit:count -->/g, "")
+    .replace(/https:\/\/img\.shields\.io\/badge\/\d+-Exercises-[^"]*"\s+alt="\d+ Exercises"/g, "");
+
+  const strippedLines = strippedReadme.split("\n");
+  for (let i = 0; i < strippedLines.length; i += 1) {
+    if (countRe.test(strippedLines[i])) {
+      fail(`README.md:${i + 1} contains unmarked exercise count ${countStr} outside sync markers/badge`);
+    }
+  }
+
+  for (const rel of ["index.html", "setup.html", "context7.json"]) {
+    const full = path.join(ROOT, rel);
+    if (!existsSync(full)) continue;
+    const fileLines = readFileSync(full, "utf8").split("\n");
+    for (let i = 0; i < fileLines.length; i += 1) {
+      if (countRe.test(fileLines[i])) {
+        fail(`${rel}:${i + 1} contains hardcoded exercise count ${countStr}`);
+      }
+    }
+  }
+}
+
+for (const w of warnings) {
+  console.warn(w);
 }
 
 if (problems.length > 0) {
@@ -254,5 +428,5 @@ if (problems.length > 0) {
   process.exit(1);
 }
 console.log(
-  `Validated movekit-dev/exercise-database: ${db.exercises.length} exercises, ${tax.muscles.length} muscles, ${tax.equipment.length} equipment slices, 2 crosswalks, ${EXPECTED_LOCALES.length} i18n locales, 0 media binaries, 0 em/en dashes.`,
+  `Validated movekit-dev/exercise-database: ${db.exercises.length} exercises, ${tax.muscles.length} muscles, ${tax.equipment.length} equipment slices, 2 crosswalks, ${EXPECTED_LOCALES.length} i18n locales, 0 media binaries, 0 em/en dashes, 0 CommonMark HTML block bugs, 0 unmarked counts.`,
 );

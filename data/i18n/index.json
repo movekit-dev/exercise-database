@@ -13,6 +13,9 @@
       "path": "data/i18n/pt-BR.json",
       "coverage": {
         "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
         "muscles": 16,
         "equipment": 29,
         "movementPatterns": 14,
@@ -27,6 +30,9 @@
       "path": "data/i18n/es.json",
       "coverage": {
         "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
         "muscles": 16,
         "equipment": 29,
         "movementPatterns": 14,
@@ -41,6 +47,9 @@
       "path": "data/i18n/de.json",
       "coverage": {
         "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
         "muscles": 16,
         "equipment": 29,
         "movementPatterns": 14,
@@ -55,6 +64,9 @@
       "path": "data/i18n/fr.json",
       "coverage": {
         "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
         "muscles": 16,
         "equipment": 29,
         "movementPatterns": 14,
@@ -69,6 +81,9 @@
       "path": "data/i18n/tr.json",
       "coverage": {
         "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
         "muscles": 16,
         "equipment": 29,
         "movementPatterns": 14,
@@ -83,6 +98,9 @@
       "path": "data/i18n/pl.json",
       "coverage": {
         "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
         "muscles": 16,
         "equipment": 29,
         "movementPatterns": 14,
@@ -97,6 +115,9 @@
       "path": "data/i18n/ko.json",
       "coverage": {
         "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
         "muscles": 16,
         "equipment": 29,
         "movementPatterns": 14,
@@ -111,6 +132,9 @@
       "path": "data/i18n/ja.json",
       "coverage": {
         "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
         "muscles": 16,
         "equipment": 29,
         "movementPatterns": 14,
@@ -125,6 +149,9 @@
       "path": "data/i18n/hi.json",
       "coverage": {
         "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
         "muscles": 16,
         "equipment": 29,
         "movementPatterns": 14,
@@ -139,11 +166,15 @@
       "path": "data/i18n/ar.json",
       "coverage": {
         "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
         "muscles": 16,
         "equipment": 29,
         "movementPatterns": 14,
         "difficulties": 3
       }
     }
-  ]
+  ],
+  "totalExercises": 697
 }

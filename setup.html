@@ -367,7 +367,7 @@
         <span id="sqlStatus" class="badge-inline">Loading dataset...</span>
       </div>
       <p class="step-sub">
-        Generates a complete schema plus <code>INSERT</code> statements for all 697 exercises directly from <code>./data/exercises.json</code> in your browser (zero backend calls).
+        Generates a complete schema plus <code>INSERT</code> statements for <span id="sqlExerciseCount">the full catalog of exercises</span> directly from <code>./data/exercises.json</code> in your browser (zero backend calls).
       </p>
 
       <div id="dialectTabs" class="tab-row" role="tablist">
@@ -513,6 +513,7 @@
       const el = {
         themeToggle: document.getElementById("themeToggle"),
         sqlStatus: document.getElementById("sqlStatus"),
+        sqlExerciseCount: document.getElementById("sqlExerciseCount"),
         dialectTabs: document.getElementById("dialectTabs"),
         tableName: document.getElementById("tableName"),
         sqlLocale: document.getElementById("sqlLocale"),
@@ -811,7 +812,7 @@
 
         if (state.fw === "curl") {
           return [
-            "# Fetch all 697 exercises (no API key)",
+            "# Fetch all exercises (no API key)",
             "curl -fsSL " + CDN + "/exercises.json | jq '.count'",
             "",
             "# Fetch Spanish translations",
@@ -1022,6 +1023,9 @@
           const exDoc = await exRes.json();
           state.exercises = exDoc.exercises || [];
           el.sqlStatus.textContent = "Ready: " + state.exercises.length + " exercises";
+          if (el.sqlExerciseCount) {
+            el.sqlExerciseCount.textContent = "all " + state.exercises.length + " exercises";
+          }
 
           if (i18nRes && i18nRes.ok) {
             const manifest = await i18nRes.json();
