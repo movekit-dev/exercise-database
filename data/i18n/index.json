@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "defaultLocale": "en",
-  "totalLanguages": 11,
+  "totalLanguages": 13,
   "license": "CC BY 4.0",
   "attribution": "MoveKit, https://movekit.com",
   "locales": [
@@ -62,6 +62,23 @@
       "englishName": "French",
       "rtl": false,
       "path": "data/i18n/fr.json",
+      "coverage": {
+        "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "it",
+      "nativeName": "Italiano",
+      "englishName": "Italian",
+      "rtl": false,
+      "path": "data/i18n/it.json",
       "coverage": {
         "exercises": 697,
         "translatedExercises": 697,
@@ -161,9 +178,26 @@
     {
       "locale": "ar",
       "nativeName": "العربية",
-      "englishName": "Arabic",
+      "englishName": "Arabic (MSA)",
       "rtl": true,
       "path": "data/i18n/ar.json",
+      "coverage": {
+        "exercises": 697,
+        "translatedExercises": 697,
+        "totalExercises": 697,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "zh-CN",
+      "nativeName": "简体中文",
+      "englishName": "Simplified Chinese",
+      "rtl": false,
+      "path": "data/i18n/zh-CN.json",
       "coverage": {
         "exercises": 697,
         "translatedExercises": 697,

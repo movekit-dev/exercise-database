@@ -2,7 +2,7 @@
 /**
  * Validate the MoveKit metadata-only exercise database repository.
  * Checks JSON structure, derived metadata fields, CSV row parity, muscle/equipment slices,
- * crosswalk JSONs, 10-language i18n pack, HTML apps, zero raw media files,
+ * crosswalk JSONs, 12-language i18n pack, HTML apps, zero raw media files,
  * license/attribution files, and zero em/en dashes across prose, HTML, scripts, and data.
  */
 
@@ -36,7 +36,7 @@ const REQUIRED_FIELDS = [
 const VALID_MECHANICS = new Set(["compound", "isolation", null]);
 const VALID_FORCE_TYPES = new Set(["push", "pull", "static", "hinge", "other"]);
 const VALID_CONFIDENCE = new Set(["exact", "alias", "close"]);
-const EXPECTED_LOCALES = ["pt-BR", "es", "de", "fr", "tr", "pl", "ko", "ja", "hi", "ar"];
+const EXPECTED_LOCALES = ["pt-BR", "es", "de", "fr", "it", "tr", "pl", "ko", "ja", "hi", "ar", "zh-CN"];
 
 const problems = [];
 const fail = (msg) => problems.push(msg);
@@ -204,7 +204,7 @@ for (const cwRel of ["data/crosswalk-free-exercise-db.json", "data/crosswalk-exe
   }
 }
 
-// 7. Validate 10-language i18n pack & index.json (growth-safe: warn on newly added untranslated slugs)
+// 7. Validate 12-language i18n pack & index.json (growth-safe: warn on newly added untranslated slugs)
 const warnings = [];
 const i18nIndexPath = path.join(ROOT, "data/i18n/index.json");
 if (existsSync(i18nIndexPath)) {
