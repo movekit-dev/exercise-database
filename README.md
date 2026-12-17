@@ -210,6 +210,16 @@ sqlite3 exercises.db "SELECT id, name, met, equipment FROM exercises WHERE prima
 
 </details>
 
+## Optional interactive movement examples
+
+Open an exercise and choose **Interactive 3D** to rotate the figure, slow a repetition or inspect a phase. Compare the [dumbbell](https://agrim.github.io/3d-human-exercise-model/embed.html?movekit=106&slug=dumbbell-goblet-squat) and [kettlebell](https://agrim.github.io/3d-human-exercise-model/embed.html?movekit=298&slug=kettlebell-goblet-squat) versions of a goblet squat. Both use the same MoveKit ID and slug as their catalog entry.
+
+- **EML recipe** loads editable [Exercise Markup Language (EML)](https://github.com/agrim/exercise-markup-language) JSON on request.
+- **3D embed** provides HTML for the [Interactive 3D Human Exercise Model](https://github.com/agrim/3d-human-exercise-model). The player starts paused and loads in a sandbox.
+- **Filters** can [export the matching IDs for offline playback](./examples/eml/README.md). **SQL & Setup** links legacy ID matches to the corresponding exercise for visual review.
+
+These independently authored demonstrations can differ from MoveKit previews. The optional tools use GitHub and GitHub Pages on request. The [MoveKit media terms](./NOTICE) still apply.
+
 ## 12-Language i18n Pack (13 Languages Total)
 
 Unlike legacy datasets that only translate instructions while leaving exercise names and equipment in English, MoveKit ships full localized canonical names, localized gym aliases, 1-line catalog descriptions, muscles, equipment labels, movement patterns, and difficulty labels in 12 additional languages (plus English):

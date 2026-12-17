@@ -1567,8 +1567,28 @@
       font-weight: 500;
     }
 
+    .demo-switch { align-self: flex-start; max-width: 100%; }
+    .demo-switch button { height: 34px; padding: 0 10px; }
+    .demo-player { display: block; width: 100%; height: 420px; border: 1px solid var(--border); border-radius: 14px; }
+    .demo-links { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+    .eml-export summary { color: var(--fg); cursor: pointer; font-size: 13px; font-weight: 600; }
+    .eml-export p { margin: 8px 0; }
+    .recipe-tools { padding: 10px 12px; }
+    .recipe-tools > * { margin-inline-end: 10px; }
     .modal-code { grid-column: 1 / -1; }
+    @media (min-width: 480px) {
+      .modal-code .code-head { flex-wrap: nowrap; align-items: flex-start; }
+    }
+    .modal-code .code-pre.wrap { white-space: pre-wrap; overflow-wrap: anywhere; }
     .modal-code .code-pre { max-height: 260px; }
+    .modal-body:has(.demo-player) .preview-note { display: none; }
+    @media (min-width: 768px) {
+      .modal-body:has(.demo-player) .modal-col:first-child { grid-row: 1 / 3; }
+      .modal-body:has(.demo-player) .modal-cta { margin-top: 0; }
+      .modal-body:has(.demo-player) .modal-code { grid-area: 2 / 2; align-self: start; }
+      .modal-body:has(.demo-player) .code-pre { max-height: 196px; }
+      .modal-body:has(.demo-player) .kv-grid { grid-row: 3; }
+    }
 
     /* Localized content */
     :lang(ko) { word-break: keep-all; }
@@ -1771,6 +1791,14 @@
             </button>
           </div>
         </div>
+        <details class="eml-export modal-note">
+          <summary>Export filtered exercises for offline 3D playback</summary>
+          <p>Match all results to Exercise Markup Language (EML) recipes. This loads a mapping file from GitHub.
+            Your search and filters stay in this browser. <a href="./examples/eml/README.md" target="_blank" rel="noopener noreferrer">Build instructions</a></p>
+          <button class="btn btn-sm" type="button" id="prepareMap" disabled>Prepare EML map</button>
+          <span id="mapStatus" role="status"></span>
+          <a id="mapDownload" download="movekit-eml-map.json" hidden>Download map</a>
+        </details>
         <div class="filter-foot">
           <button id="clearFilters" class="btn btn-sm" type="button" disabled>Clear filters</button>
           <button id="showResults" class="btn btn-sm btn-primary" type="button">Show exercises</button>
@@ -2147,6 +2175,7 @@
       function destroyEntry(entry) {
         if (!entry || entry.dead) return;
         entry.dead = true;
+        entry.controller?.abort();
         clearTimeout(entry.fallbackTimer);
         clearTimeout(entry.closeTimer);
         entry.container.classList.remove("is-playing", "is-loading");
@@ -2515,11 +2544,46 @@
         });
       }
 
+      const prepareMap = byId("prepareMap");
+      const mapStatus = byId("mapStatus");
+      const mapDownload = byId("mapDownload");
+
+      function resetMap() {
+        if (mapDownload.href) URL.revokeObjectURL(mapDownload.href);
+        mapDownload.removeAttribute("href");
+        mapDownload.hidden = true;
+        mapStatus.textContent = "";
+        prepareMap.disabled = !state.filtered.length;
+        prepareMap.textContent = "Prepare EML map (" + state.filtered.length + ")";
+      }
+
+      prepareMap.addEventListener("click", async () => {
+        const rows = state.filtered;
+        resetMap();
+        prepareMap.disabled = true;
+        mapStatus.textContent = "Checking matches...";
+        try {
+          const { mapFor } = await import("./examples/eml/browser.js");
+          const map = await mapFor(rows);
+          if (rows !== state.filtered) return;
+          mapStatus.textContent = map.entries.length + " of " + rows.length + " matched.";
+          if (map.entries.length) {
+            mapDownload.href = URL.createObjectURL(new Blob([JSON.stringify(map, null, 2)], { type: "application/json" }));
+            mapDownload.hidden = false;
+          }
+        } catch {
+          if (rows === state.filtered) mapStatus.textContent = "Mapping unavailable. Retry or use the offline example.";
+        } finally {
+          if (rows === state.filtered) prepareMap.disabled = false;
+        }
+      });
+
       function applyFilters() {
         if (!state.loaded) return;
         const terms = norm(state.query).split(/\s+/).filter(Boolean);
         state.filtered = sortExercises(state.exercises.filter((ex) => matchesFilters(ex, terms)));
         state.renderedCount = 0;
+        resetMap();
 
         unmountAllCardVideos();
         cardObserver.disconnect();
@@ -2770,14 +2834,62 @@
       const TAB_LABELS = {
         json: "MoveKit JSON",
         exdb: "ExerciseDB JSON",
-        sdk: "TypeScript SDK snippet"
+        sdk: "TypeScript SDK snippet",
+        eml: "EML recipe",
+        embed: "3D embed HTML"
       };
+
+      // The sandbox has an opaque origin. Only accept two status signals from this frame.
+      function connectPlayer(entry, player, signal) {
+        const preview = byId("previewMode");
+        const model = byId("modelMode");
+        const status = byId("modelStatus");
+        let timeout;
+        function showModel(active, message = "") {
+          clearTimeout(timeout);
+          preview.setAttribute("aria-pressed", String(!active));
+          model.setAttribute("aria-pressed", String(active));
+          status.textContent = message;
+          status.hidden = !message;
+          entry.container.hidden = active;
+          if (!active) {
+            player.remove();
+            return;
+          }
+          entry.video.autoplay = false;
+          entry.video.pause();
+          entry.container.after(player);
+          timeout = setTimeout(unavailable, 20000);
+        }
+        function unavailable() {
+          showModel(false, "3D unavailable. Retry, open the full model or inspect the EML recipe.");
+        }
+        preview.onclick = () => showModel(false);
+        model.onclick = () => {
+          if (!player.isConnected) showModel(true, "Loading the independent 3D model...");
+        };
+        window.addEventListener("message", (event) => {
+          if (!player.isConnected || event.source !== player.contentWindow || event.origin !== "null") return;
+          if (event.data === "3d-hem:unavailable") unavailable();
+          if (event.data === "3d-hem:ready") {
+            clearTimeout(timeout);
+            status.textContent = "";
+            status.hidden = true;
+          }
+        }, { signal });
+        signal.addEventListener("abort", () => { clearTimeout(timeout); player.remove(); });
+      }
 
       function openModal(ex) {
         unmountAllCardVideos();
         destroyEntry(modalEntry);
         modalEntry = null;
 
+        // Both viewers check the ID and slug, including after catalog updates.
+        const emlQuery = /^\d+$/.test(ex.id) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(ex.slug)
+          ? "?" + new URLSearchParams({ movekit: ex.id, slug: ex.slug })
+          : null;
+        const studio = "https://agrim.github.io/3d-human-exercise-model/";
         const loc = getLocalizedExercise(ex);
         const localized = state.locale !== "en" && loc.name !== ex.name;
         el.modalTitle.textContent = loc.name;
@@ -2789,6 +2901,26 @@
           sdk: toSdkSnippet(ex)
         };
 
+        const player = document.createElement("iframe");
+        if (emlQuery) {
+          player.title = "Interactive 3D Human Exercise Model: " + loc.name;
+          player.setAttribute("sandbox", "allow-scripts");
+          player.referrerPolicy = "no-referrer";
+          player.src = studio + "embed.html" + emlQuery;
+          player.width = "100%";
+          player.height = "420";
+          player.loading = "lazy";
+          sources.embed = [
+            player.outerHTML,
+            '<p><a href="https://github.com/agrim/exercise-markup-language">EML</a> ·',
+            '<a href="https://github.com/agrim/3d-human-exercise-model">3D Human Exercise Model</a> ·',
+            'Exercise ID from <a href="https://movekit.com">MoveKit</a>',
+            '(<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) linked to EML.</p>'
+          ].join("\n");
+          player.className = "demo-player";
+          player.loading = "eager";
+        }
+
         const listOf = (arr, translate) => (arr || []).map(translate).join(", ") || "None";
         const kv = [
           ["MoveKit ID", "#" + ex.id, true],
@@ -2798,7 +2930,7 @@
           ["Mechanic", ex.mechanic ? capitalize(ex.mechanic) : "n/a", false],
           ["Force type", capitalize(ex.forceType), false],
           ["Unilateral", ex.isUnilateral ? "Yes" : "No", false],
-          ["Duration", ex.durationSeconds + "s", false],
+          ["Preview duration", ex.durationSeconds + "s", false],
           ["Primary muscles", listOf(ex.primaryMuscles, tMuscle), false],
           ["Secondary muscles", listOf(ex.secondaryMuscles, tMuscle), false],
           ["Equipment", listOf(ex.equipment, tEquip), false],
@@ -2813,13 +2945,24 @@
 
         el.modalBody.innerHTML = [
           '<div class="modal-col">',
+          emlQuery ? '<div class="segmented demo-switch" role="group" aria-label="Demonstration">' +
+            '<button type="button" id="previewMode" aria-pressed="true">MoveKit preview</button>' +
+            '<button type="button" id="modelMode" aria-pressed="false" aria-describedby="demoCredit">Interactive 3D</button></div>' : "",
           '  <div class="modal-media">',
           '    <img class="modal-poster" src="' + escapeHtml(ex.poster) + '" alt="' + escapeHtml(loc.name + " 3D exercise poster") + '" width="640" height="360" />',
           '    <span class="media-tag">3D Loop</span>',
           duration ? '    <span class="media-duration">' + escapeHtml(duration) + "</span>" : "",
           '    <button class="media-toggle" type="button" aria-label="Pause preview">' + ICONS.pause.replace('class="ico', 'class="ico icon-pause') + ICONS.play.replace('class="ico', 'class="ico icon-play') + "</button>",
           "  </div>",
-          '  <p class="modal-note">Watermarked 480p evaluation preview from <code>previews.movekit.com</code>. <a href="' + PACKS_URL + '" target="_blank" rel="noopener">Get clean unwatermarked H.264 MP4s</a>.</p>',
+          '  <p class="modal-note preview-note">Watermarked 480p evaluation preview from <code>previews.movekit.com</code>. <a href="' + PACKS_URL + '" target="_blank" rel="noopener">Get clean unwatermarked H.264 MP4s</a>.</p>',
+          emlQuery ? [
+            '<p class="modal-note" id="modelStatus" role="status" hidden></p>',
+            '<p class="modal-note" id="demoCredit">Interactive 3D loads an independent example from agrim.github.io. Timing and equipment can differ from the MoveKit preview.</p>',
+            '<div class="demo-links modal-note">',
+            '  <a href="https://agrim.github.io/exercise-markup-language/' + escapeHtml(emlQuery) + '" target="_blank" rel="noopener noreferrer">Exercise Markup Language (EML)</a>',
+            '  <a href="' + studio + escapeHtml(emlQuery) + '" target="_blank" rel="noopener noreferrer">Interactive 3D Human Exercise Model</a>',
+            '</div>'
+          ].join("") : "",
           "</div>",
           '<div class="modal-col">',
           '  <p class="modal-desc">' + escapeHtml(loc.description) + "</p>",
@@ -2831,6 +2974,7 @@
           '  <div class="modal-cta">',
           '    <a class="btn btn-primary" href="' + escapeHtml(ex.url + UTM_QUERY) + '" target="_blank" rel="noopener">View on MoveKit</a>',
           '    <a class="btn" href="' + PACKS_URL + '" target="_blank" rel="noopener">Get Clean Packs</a>',
+          emlQuery ? '    <button id="copyExerciseLink" class="btn" type="button"><span data-label>Copy link</span></button>' : "",
           "  </div>",
           "</div>",
           '<dl class="kv-grid">',
@@ -2847,10 +2991,18 @@
           '      <button class="code-tab" type="button" role="tab" data-tab="json" aria-selected="true">MoveKit JSON</button>',
           '      <button class="code-tab" type="button" role="tab" data-tab="exdb" aria-selected="false" tabindex="-1">ExerciseDB JSON</button>',
           '      <button class="code-tab" type="button" role="tab" data-tab="sdk" aria-selected="false" tabindex="-1">TypeScript SDK</button>',
+          emlQuery ? '<button class="code-tab" type="button" role="tab" data-tab="eml" aria-selected="false" tabindex="-1">EML recipe</button>' : "",
+          emlQuery ? '<button class="code-tab" type="button" role="tab" data-tab="embed" aria-selected="false" tabindex="-1">3D embed</button>' : "",
           "    </div>",
           '    <button class="copy-btn" type="button" data-copy>' + ICONS.copy + ICONS.check + "<span data-label>Copy</span></button>",
           "  </div>",
-          '  <pre class="code-pre" tabindex="0" role="tabpanel"><code></code></pre>',
+          '<div id="recipeTools" class="modal-note recipe-tools" hidden>',
+          '  <button id="loadRecipe" class="btn btn-sm" type="button">Load EML from GitHub</button>',
+          '  <span id="recipeStatus" role="status"></span>',
+          '  <a id="saveRecipe" hidden>Download JSON</a>',
+          '  <a id="recipeSource" hidden target="_blank" rel="noopener noreferrer">Pinned source</a>',
+          '</div>',
+          '  <pre class="code-pre" tabindex="0" role="tabpanel" dir="ltr"><code></code></pre>',
           "</div>"
         ].join("\n");
 
@@ -2859,6 +3011,14 @@
         const toggle = frame.querySelector(".media-toggle");
         const entry = createRevealVideo(frame, ex, "modal-video");
         modalEntry = entry;
+        entry.controller = new AbortController();
+        const { signal } = entry.controller;
+        if (emlQuery) {
+          connectPlayer(entry, player, signal);
+          const copyLink = byId("copyExerciseLink");
+          const link = location.origin + location.pathname + "#exercise/" + ex.id + "/" + ex.slug;
+          copyLink.onclick = () => copyText(link, "exercise link", copyLink);
+        }
 
         const syncToggle = () => {
           const paused = entry.video.paused;
@@ -2884,14 +3044,56 @@
         let activeTab = "json";
 
         const showTab = (name) => {
+          if (activeTab !== name && copyBtn.classList.contains("is-copied")) {
+            clearTimeout(copyBtn.copiedTimer);
+            copyBtn.classList.remove("is-copied");
+            copyBtn.querySelector("[data-label]").textContent = copyBtn.dataset.orig;
+          }
           activeTab = name;
-          codeEl.textContent = sources[name];
+          byId("recipeTools").hidden = name !== "eml";
+          copyBtn.hidden = pre.hidden = !sources[name];
+          pre.classList.toggle("wrap", name === "eml" || name === "embed");
+          codeEl.textContent = sources[name] || "";
+          pre.setAttribute("aria-label", TAB_LABELS[name]);
           pre.scrollTop = 0;
           pre.scrollLeft = 0;
           for (const tab of tabs) {
             const on = tab.dataset.tab === name;
             tab.setAttribute("aria-selected", String(on));
             tab.tabIndex = on ? 0 : -1;
+          }
+        };
+
+        const loadRecipe = byId("loadRecipe");
+        const recipeStatus = byId("recipeStatus");
+        loadRecipe.onclick = async () => {
+          loadRecipe.disabled = true;
+          recipeStatus.textContent = "Checking ID and slug...";
+          try {
+            const { recipeFor } = await import("./examples/eml/browser.js");
+            if (signal.aborted) return;
+            const result = await recipeFor(ex, signal);
+            if (signal.aborted) return;
+            if (!result) {
+              loadRecipe.hidden = true;
+              recipeStatus.textContent = "No EML recipe matches this ID and slug.";
+              return;
+            }
+            const { doc, source } = result;
+            sources.eml = JSON.stringify(doc, null, 2);
+            const download = byId("saveRecipe");
+            const url = URL.createObjectURL(new Blob([sources.eml], { type: "application/json" }));
+            signal.addEventListener("abort", () => URL.revokeObjectURL(url));
+            download.download = doc.id + ".json";
+            download.href = url;
+            byId("recipeSource").href = source;
+            byId("recipeSource").hidden = download.hidden = false;
+            loadRecipe.hidden = true;
+            recipeStatus.textContent = "EML " + doc.eml + " · " + doc.phases.length + (doc.phases.length === 1 ? " phase" : " phases");
+            if (activeTab === "eml") showTab("eml");
+          } catch {
+            recipeStatus.textContent = "Recipe unavailable. Retry or open the EML explorer.";
+            loadRecipe.disabled = false;
           }
         };
 
@@ -2919,6 +3121,10 @@
       }
 
       function onModalClosed() {
+        if (el.detailModal.open) return;
+        if (location.hash.startsWith("#exercise/")) {
+          history.replaceState(history.state, "", location.pathname + location.search);
+        }
         destroyEntry(modalEntry);
         modalEntry = null;
         el.modalBody.textContent = "";
@@ -3057,6 +3263,21 @@
         if (el.langSelect.value !== current) el.langSelect.value = "en";
       }
 
+      // A shared link and a legacy lookup open the same record, with the original preview.
+      function reviewFromHash() {
+        if (!state.loaded) return;
+        const match = /^#exercise\/(\d+)\/([a-z0-9-]+)$/.exec(location.hash);
+        const row = match && state.bySlug.get(match[2]);
+        if (row && row.id === match[1]) {
+          openModal(row);
+          return;
+        }
+        if (el.detailModal.open) closeModalCleanly();
+        if (location.hash.startsWith("#exercise/")) showToast("That exercise ID and slug no longer match.", true);
+      }
+
+      window.addEventListener("hashchange", reviewFromHash);
+
       async function boot() {
         applyTheme(root.getAttribute("data-theme"), false);
         try {
@@ -3101,6 +3322,8 @@
           buildSearchIndex();
           buildFilterChips();
           applyFilters();
+
+          reviewFromHash();
         } catch (err) {
           el.loadMoreWrap.hidden = true;
           showEmptyState(

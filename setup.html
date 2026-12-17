@@ -1760,6 +1760,7 @@
         el.crosswalkFileLink.href = "./data/" + filename;
 
         if (!state.crosswalks.has(kind)) {
+          el.lookupResult.textContent = "";
           el.crosswalkSummary.textContent = "Loading ./data/" + filename + "...";
           try {
             const res = await fetch("./data/" + filename);
@@ -1781,6 +1782,17 @@
         runLookup();
       }
 
+      function reviewLink(record) {
+        const { movekitId: id, movekitSlug: slug } = record;
+        if (!/^\d+$/.test(id) || !/^[a-z0-9-]+$/.test(slug)) return;
+        const a = document.createElement("a");
+        a.href = "./#exercise/" + id + "/" + slug;
+        a.textContent = "Review movement";
+        a.target = "_blank";
+        a.rel = "noopener";
+        el.lookupResult.append(" ", a);
+      }
+
       function runLookup() {
         const cw = state.crosswalks.get(state.mig);
         if (!cw) return;
@@ -1792,8 +1804,9 @@
             : "Type a legacy ID or name to inspect mapping.";
           return;
         }
-        if (cw.byLegacyId[raw]) {
+        if (Object.hasOwn(cw.byLegacyId, raw)) {
           el.lookupResult.textContent = raw + " -> " + JSON.stringify(cw.byLegacyId[raw]);
+          reviewLink(cw.byLegacyId[raw]);
           return;
         }
         const q = raw.toLowerCase();
@@ -1807,9 +1820,13 @@
         if (hits.length === 0) {
           el.lookupResult.textContent = "No match found in this crosswalk for \"" + raw + "\".";
         } else {
-          el.lookupResult.textContent = hits
-            .map(([id, v]) => id + " (" + v.legacyName + ") -> " + v.movekitSlug + " [#" + v.movekitId + ", " + v.confidence + "]")
-            .join("\n");
+          el.lookupResult.replaceChildren();
+          for (const [id, v] of hits) {
+            if (el.lookupResult.childNodes.length) el.lookupResult.append("\n");
+            el.lookupResult.append(id + " (" + v.legacyName + ") -> " + v.movekitSlug +
+              " [#" + v.movekitId + ", " + v.confidence + "]");
+            reviewLink(v);
+          }
         }
       }
 
