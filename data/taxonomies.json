@@ -1,5 +1,5 @@
 {
-  "count": 697,
+  "count": 708,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -17,7 +17,7 @@
     {
       "name": "Back",
       "slug": "back",
-      "count": 98,
+      "count": 100,
       "path": "data/muscles/back.json"
     },
     {
@@ -29,7 +29,7 @@
     {
       "name": "Calves",
       "slug": "calves",
-      "count": 28,
+      "count": 30,
       "path": "data/muscles/calves.json"
     },
     {
@@ -41,13 +41,13 @@
     {
       "name": "Core",
       "slug": "core",
-      "count": 77,
+      "count": 79,
       "path": "data/muscles/core.json"
     },
     {
       "name": "Forearms",
       "slug": "forearms",
-      "count": 21,
+      "count": 22,
       "path": "data/muscles/forearms.json"
     },
     {
@@ -83,7 +83,7 @@
     {
       "name": "Shoulders",
       "slug": "shoulders",
-      "count": 114,
+      "count": 119,
       "path": "data/muscles/shoulders.json"
     },
     {
@@ -115,7 +115,7 @@
     {
       "name": "Band",
       "slug": "band",
-      "count": 30,
+      "count": 32,
       "path": "data/equipment/band.json"
     },
     {
@@ -145,7 +145,7 @@
     {
       "name": "Bodyweight",
       "slug": "bodyweight",
-      "count": 169,
+      "count": 171,
       "path": "data/equipment/bodyweight.json"
     },
     {
@@ -157,7 +157,7 @@
     {
       "name": "Cable Machine",
       "slug": "cable-machine",
-      "count": 69,
+      "count": 71,
       "path": "data/equipment/cable-machine.json"
     },
     {
@@ -205,13 +205,13 @@
     {
       "name": "Machine",
       "slug": "machine",
-      "count": 82,
+      "count": 86,
       "path": "data/equipment/machine.json"
     },
     {
       "name": "Medicine Ball",
       "slug": "medicine-ball",
-      "count": 2,
+      "count": 3,
       "path": "data/equipment/medicine-ball.json"
     },
     {
@@ -284,15 +284,15 @@
   "difficulties": [
     {
       "name": "advanced",
-      "count": 49
+      "count": 50
     },
     {
       "name": "beginner",
-      "count": 409
+      "count": 418
     },
     {
       "name": "intermediate",
-      "count": 239
+      "count": 240
     }
   ],
   "patterns": [
@@ -306,7 +306,7 @@
     },
     {
       "name": "Core",
-      "count": 56
+      "count": 57
     },
     {
       "name": "Hinge",
@@ -318,7 +318,7 @@
     },
     {
       "name": "Isolation",
-      "count": 166
+      "count": 173
     },
     {
       "name": "Lunge",
@@ -326,15 +326,15 @@
     },
     {
       "name": "Mobility",
-      "count": 45
+      "count": 46
     },
     {
       "name": "Plyometric",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Pull",
-      "count": 118
+      "count": 121
     },
     {
       "name": "Push",
@@ -342,7 +342,7 @@
     },
     {
       "name": "Rotation",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Squat",

@@ -1,7 +1,7 @@
 {
   "muscle": "Core",
   "slug": "core",
-  "count": 77,
+  "count": 79,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -1856,6 +1856,46 @@
       "isUnilateral": false
     },
     {
+      "id": "703",
+      "slug": "medicine-ball-slam",
+      "name": "Medicine Ball Slam",
+      "aliases": [
+        "Med Ball Slam",
+        "Overhead Medicine Ball Slam",
+        "Ball Slam"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/medicine-ball-slam",
+      "poster": "https://previews.movekit.com/exercises/medicine-ball-slam/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/medicine-ball-slam/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "193",
       "slug": "mountain-climber",
       "name": "Mountain Climber",
@@ -2747,6 +2787,46 @@
       "mechanic": "compound",
       "forceType": "static",
       "isUnilateral": true
+    },
+    {
+      "id": "707",
+      "slug": "teaser",
+      "name": "Teaser",
+      "aliases": [
+        "Pilates Teaser",
+        "Full Pilates Teaser",
+        "V-Sit Pilates Teaser"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Adductors",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/teaser",
+      "poster": "https://previews.movekit.com/exercises/teaser/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/teaser/video.mp4",
+      "met": 4,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "392",

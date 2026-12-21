@@ -1,7 +1,7 @@
 {
   "muscle": "Back",
   "slug": "back",
-  "count": 98,
+  "count": 100,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -2731,6 +2731,44 @@
       "isUnilateral": false
     },
     {
+      "id": "705",
+      "slug": "shoulder-width-neutral-grip-bar-lat-pulldown",
+      "name": "Shoulder-Width Neutral-Grip Bar Lat Pulldown",
+      "aliases": [
+        "Shoulder-Width Parallel-Grip Lat Pulldown",
+        "Medium Neutral-Grip Lat Pulldown",
+        "Palms-Facing Bar Lat Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/shoulder-width-neutral-grip-bar-lat-pulldown",
+      "poster": "https://previews.movekit.com/exercises/shoulder-width-neutral-grip-bar-lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/shoulder-width-neutral-grip-bar-lat-pulldown/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "532",
       "slug": "single-arm-landmine-row",
       "name": "Bent Over One-Arm Long Bar Row",
@@ -3501,6 +3539,45 @@
       "url": "https://movekit.com/exercises/thoracic-extension-over-foam-roller",
       "poster": "https://previews.movekit.com/exercises/thoracic-extension-over-foam-roller/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/thoracic-extension-over-foam-roller/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "708",
+      "slug": "thread-the-needle",
+      "name": "Thread the needle",
+      "aliases": [
+        "Thread the Needle Stretch",
+        "Kneeling Thread the Needle",
+        "All-Fours Thread the Needle"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/thread-the-needle",
+      "poster": "https://previews.movekit.com/exercises/thread-the-needle/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/thread-the-needle/video.mp4",
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",

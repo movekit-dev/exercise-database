@@ -1,7 +1,7 @@
 {
   "muscle": "Shoulders",
   "slug": "shoulders",
-  "count": 114,
+  "count": 119,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -125,6 +125,43 @@
       "preview": "https://previews.movekit.com/exercises/arnold-press/video.mp4",
       "met": 5,
       "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "699",
+      "slug": "band-d2-flexion",
+      "name": "Band D2 Flexion",
+      "aliases": [
+        "PNF D2 Shoulder Flexion",
+        "Resistance Band D2 Flexion",
+        "Banded Diagonal Shoulder Flexion"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-d2-flexion",
+      "poster": "https://previews.movekit.com/exercises/band-d2-flexion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-d2-flexion/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
       "forceType": "push",
       "isUnilateral": false
     },
@@ -2911,6 +2948,41 @@
       "isUnilateral": false
     },
     {
+      "id": "702",
+      "slug": "machine-seated-lateral-raise",
+      "name": "Seated Lateral Raise Machine, pads on the outside of the upper arms",
+      "aliases": [
+        "Machine Seated Lateral Raise",
+        "Seated Lateral Raise Machine",
+        "Upper-Arm Pad Machine Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-seated-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/machine-seated-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-seated-lateral-raise/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "317",
       "slug": "man-maker",
       "name": "Man Maker",
@@ -2953,6 +3025,46 @@
       "met": 6.5,
       "mechanic": "compound",
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "703",
+      "slug": "medicine-ball-slam",
+      "name": "Medicine Ball Slam",
+      "aliases": [
+        "Med Ball Slam",
+        "Overhead Medicine Ball Slam",
+        "Ball Slam"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/medicine-ball-slam",
+      "poster": "https://previews.movekit.com/exercises/medicine-ball-slam/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/medicine-ball-slam/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": false
     },
     {
@@ -3299,6 +3411,41 @@
       "isUnilateral": false
     },
     {
+      "id": "704",
+      "slug": "seated-machine-lateral-raise-elbow-pads",
+      "name": "Seated Machine Lateral Raise with Elbow Pads",
+      "aliases": [
+        "Elbow-Pad Machine Lateral Raise",
+        "Bent-Arm Machine Lateral Raise",
+        "Seated Machine Side Raise with Elbow Pads"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-machine-lateral-raise-elbow-pads",
+      "poster": "https://previews.movekit.com/exercises/seated-machine-lateral-raise-elbow-pads/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-machine-lateral-raise-elbow-pads/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "526",
       "slug": "selectorized-overhead-press-machine",
       "name": "Selectorized Overhead Press Machine",
@@ -3573,6 +3720,43 @@
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "push",
+      "isUnilateral": true
+    },
+    {
+      "id": "706",
+      "slug": "single-arm-reverse-pec-deck",
+      "name": "Single-Arm Reverse Pec Deck",
+      "aliases": [
+        "Unilateral Reverse Pec Deck",
+        "One-Arm Reverse Pec Deck Fly",
+        "Single-Arm Machine Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-reverse-pec-deck",
+      "poster": "https://previews.movekit.com/exercises/single-arm-reverse-pec-deck/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-reverse-pec-deck/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
       "isUnilateral": true
     },
     {

@@ -1,7 +1,7 @@
 {
   "equipment": "Cable Machine",
   "slug": "cable-machine",
-  "count": 69,
+  "count": 71,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -183,8 +183,7 @@
       "slug": "cable-bar-reverse-grip-curl",
       "name": "Cable Bar Reverse Grip Curl",
       "aliases": [
-        "Reverse-Grip Cable Bar Curl",
-        "Cable Straight-Bar Reverse Curl"
+        "Reverse-Grip Cable Bar Curl"
       ],
       "primaryMuscles": [
         "Forearms"
@@ -1578,6 +1577,43 @@
       "isUnilateral": true
     },
     {
+      "id": "700",
+      "slug": "cable-straight-bar-reverse-curl",
+      "name": "Cable Straight-Bar Reverse Curl",
+      "aliases": [
+        "Straight-Bar Cable Reverse Curl",
+        "Cable Overhand Straight-Bar Curl",
+        "Standing Cable Straight-Bar Reverse Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-straight-bar-reverse-curl",
+      "poster": "https://previews.movekit.com/exercises/cable-straight-bar-reverse-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-straight-bar-reverse-curl/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "83",
       "slug": "cable-supinating-row",
       "name": "Cable Supinating Row",
@@ -2151,6 +2187,44 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "705",
+      "slug": "shoulder-width-neutral-grip-bar-lat-pulldown",
+      "name": "Shoulder-Width Neutral-Grip Bar Lat Pulldown",
+      "aliases": [
+        "Shoulder-Width Parallel-Grip Lat Pulldown",
+        "Medium Neutral-Grip Lat Pulldown",
+        "Palms-Facing Bar Lat Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/shoulder-width-neutral-grip-bar-lat-pulldown",
+      "poster": "https://previews.movekit.com/exercises/shoulder-width-neutral-grip-bar-lat-pulldown/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/shoulder-width-neutral-grip-bar-lat-pulldown/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {

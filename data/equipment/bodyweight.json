@@ -1,7 +1,7 @@
 {
   "equipment": "Bodyweight",
   "slug": "bodyweight",
-  "count": 169,
+  "count": 171,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -6002,6 +6002,46 @@
       "isUnilateral": false
     },
     {
+      "id": "707",
+      "slug": "teaser",
+      "name": "Teaser",
+      "aliases": [
+        "Pilates Teaser",
+        "Full Pilates Teaser",
+        "V-Sit Pilates Teaser"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Adductors",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/teaser",
+      "poster": "https://previews.movekit.com/exercises/teaser/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/teaser/video.mp4",
+      "met": 4,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "695",
       "slug": "thomas-test-hip-extension",
       "name": "Hip Extension Test (Thomas Test)",
@@ -6031,6 +6071,45 @@
       "url": "https://movekit.com/exercises/thomas-test-hip-extension",
       "poster": "https://previews.movekit.com/exercises/thomas-test-hip-extension/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/thomas-test-hip-extension/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "708",
+      "slug": "thread-the-needle",
+      "name": "Thread the needle",
+      "aliases": [
+        "Thread the Needle Stretch",
+        "Kneeling Thread the Needle",
+        "All-Fours Thread the Needle"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/thread-the-needle",
+      "poster": "https://previews.movekit.com/exercises/thread-the-needle/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/thread-the-needle/video.mp4",
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
