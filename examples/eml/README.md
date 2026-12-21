@@ -10,7 +10,7 @@ Serve the database root with `python3 -m http.server 8000 --bind 127.0.0.1`.
 
 1. Open [MoveKit #106](http://127.0.0.1:8000/#exercise/106/dumbbell-goblet-squat). Choose **Interactive 3D**, drag to rotate, slow playback or jump to a phase. **MoveKit preview** returns to the original media. **Copy link** shares the MoveKit record with its ID and slug, without your search or filters.
 2. In the developer tabs choose **EML recipe** and **Load EML from GitHub**. Copy or download the editable JSON. **3D embed** provides HTML with attribution for a hosted player.
-3. In [SQL & Setup](http://127.0.0.1:8000/setup.html), try ExerciseDB ID `0025`. **Review movement** opens the matched MoveKit record. Check the confidence and equipment, especially for close matches.
+3. In [Setup → ExerciseDB id map](http://127.0.0.1:8000/setup.html#migrate), try ExerciseDB ID `0025`. **Review movement** opens the matched MoveKit record. Check the confidence and equipment, especially for close matches.
 4. Search or apply filters, then expand **Filters → Export filtered exercises for offline 3D playback**. Prepare and download the map. All results are considered, including cards beyond the visible page. Check the matched count. The map contains only matching string IDs and relative recipe paths.
 
 The original preview remains the default. The optional player loads only after selection in a script-only sandbox on `agrim.github.io`. It needs WebGL 2. The map and recipe controls fetch JSON from a pinned revision on `raw.githubusercontent.com`. No catalog rows, searches or filter settings are uploaded. The hosted player looks up the selected ID and slug against its current crosswalk. Use the offline build below for a fixed snapshot.

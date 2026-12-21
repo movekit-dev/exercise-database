@@ -14,7 +14,7 @@ Open JSON and CSV dataset of <!-- movekit:count -->697<!-- /movekit:count --> ex
   <strong>
     <a href="https://movekit-dev.github.io/exercise-database/">Live Interactive 3D Exercise Browser</a>
     &nbsp;|&nbsp;
-    <a href="https://movekit-dev.github.io/exercise-database/setup.html">SQL Export &amp; Migration Configurator</a>
+    <a href="https://movekit-dev.github.io/exercise-database/setup.html">Setup: starter code, agent prompt, data files, SQL export</a>
     &nbsp;|&nbsp;
     <a href="https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database">Clean Commercial 3D Packs</a>
     &nbsp;|&nbsp;
@@ -65,13 +65,13 @@ Open JSON and CSV dataset of <!-- movekit:count -->697<!-- /movekit:count --> ex
   </tr>
 </table>
 
+If this dataset saves you time, [star it on GitHub](https://github.com/movekit-dev/exercise-database) to help other developers find it.
+
 <p align="center">
   <em>Structured exercise metadata and 12-language i18n packs in <code>data/</code> are free for commercial and indie apps under CC BY 4.0 (see <a href="./ATTRIBUTION.md">ATTRIBUTION.md</a>). Watermarked 3D MP4 <code>preview</code> and WebP <code>poster</code> URLs on <code>previews.movekit.com</code> are for development, staging, and evaluation only; clean unwatermarked high-resolution H.264 MP4s and audited coaching cues ship via MoveKit.</em>
 </p>
 
-[Live Exercise Browser](https://movekit-dev.github.io/exercise-database/) | [SQL & Migration Setup](https://movekit-dev.github.io/exercise-database/setup.html) | [Explore in Datasette Lite](https://lite.datasette.io/?csv=https://raw.githubusercontent.com/movekit-dev/exercise-database/main/data/exercises.csv) | [Live JSON source](https://movekit.com/catalog.json) | [Attribution Guide](./ATTRIBUTION.md)
-
-> If this dataset saves you time, a GitHub star helps other fitness-app builders find it.
+[Live Exercise Browser](https://movekit-dev.github.io/exercise-database/) | [Setup](https://movekit-dev.github.io/exercise-database/setup.html) | [Explore in Datasette Lite](https://lite.datasette.io/?csv=https://raw.githubusercontent.com/movekit-dev/exercise-database/main/data/exercises.csv) | [Live JSON source](https://movekit.com/catalog.json) | [Attribution Guide](./ATTRIBUTION.md)
 
 ## Free vs. Paid
 
@@ -79,7 +79,7 @@ Open JSON and CSV dataset of <!-- movekit:count -->697<!-- /movekit:count --> ex
 | --- | --- | --- |
 | **Exercise metadata** | All <!-- movekit:count -->697<!-- /movekit:count --> exercises + 12-language i18n + crosswalks (CC BY 4.0) | All owned exercises + audited coaching cues (no attribution needed) |
 | **3D MP4 videos & posters** | Watermarked 480p evaluation previews on `previews.movekit.com` (dev/staging only, no SLA) | Clean unwatermarked loopable high-resolution H.264 MP4s + exact first-frame posters (self-host offline or on your own CDN) |
-| **Pricing** | US$0 | One-time purchase: Starter US$199, Home US$269, Gym US$329, Complete US$399 (localized by country; API included) |
+| **Pricing** | US$0 | One-time purchase: Starter US$<!-- movekit:price-starter -->199<!-- /movekit:price-starter -->, Home US$<!-- movekit:price-home -->269<!-- /movekit:price-home -->, Gym US$<!-- movekit:price-gym -->329<!-- /movekit:price-gym -->, Complete US$<!-- movekit:price-complete -->399<!-- /movekit:price-complete --> (localized by country; API included) |
 | **Upgrade path** | Build against canonical `id` and `slug` | Run `npx movekit import` or unzip pack; flip `mode: "local"` |
 
 ---
@@ -100,7 +100,7 @@ Every JSON and CSV file is mirrored on jsDelivr CDN and refreshed automatically 
 | `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/muscles/{slug}.json` | Exercises by primary muscle (`chest.json`, `quadriceps.json`, `back.json`, ...) |
 | `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/equipment/{slug}.json` | Exercises by equipment (`barbell.json`, `dumbbell.json`, `bodyweight.json`, ...) |
 
-Use the [SQL & Migration Setup Configurator](https://movekit-dev.github.io/exercise-database/setup.html) to export PostgreSQL, SQLite, MySQL, or SQL Server `.sql` files in your browser, test legacy ID crosswalk lookups, or copy a pre-wired AI coding agent prompt.
+The [setup page](https://movekit-dev.github.io/exercise-database/setup.html) has starter code for Next.js, React Native, Flutter, SwiftUI and Python, a prompt for coding agents, every data file with its address, a PostgreSQL, SQLite, MySQL or SQL Server `.sql` export built in your browser, and a tester for legacy ID crosswalk lookups.
 
 Pin a release tag like `@v1.0.20261206` in production for an immutable metadata snapshot. Use the `preview` and `poster` URLs in development and staging only, then switch to self-hosted media before launch.
 
@@ -123,7 +123,16 @@ const { videoUrl, posterUrl } = media.resolve("barbell-bench-press");
 console.log(videoUrl, posterUrl);
 ```
 
-**Migrating from ExerciseDB or `free-exercise-db` (zero broken workout logs)**
+**Look up legacy IDs from ExerciseDB or `free-exercise-db`**
+
+The maps cover a subset of each dataset. [Check your IDs and current coverage](https://movekit-dev.github.io/exercise-database/setup.html#migrate) before migrating workout logs.
+
+| ID map | Source IDs matched | Exact | Alias | Close |
+| --- | ---: | ---: | ---: | ---: |
+| [ExerciseDB](./data/crosswalk-exercisedb.json) | 340 (25.7%) | 114 | 64 | 162 |
+| [`free-exercise-db`](./data/crosswalk-free-exercise-db.json) | 281 (31.9%) | 128 | 73 | 80 |
+
+Unmatched IDs return `undefined` in the lookup below. Keep the original ID for those entries and review `close` matches before replacing any IDs.
 
 ```ts
 const crosswalk = await fetch(
@@ -216,7 +225,7 @@ Open an exercise and choose **Interactive 3D** to rotate the figure, slow a repe
 
 - **EML recipe** loads editable [Exercise Markup Language (EML)](https://github.com/agrim/exercise-markup-language) JSON on request.
 - **3D embed** provides HTML for the [Interactive 3D Human Exercise Model](https://github.com/agrim/3d-human-exercise-model). The player starts paused and loads in a sandbox.
-- **Filters** can [export the matching IDs for offline playback](./examples/eml/README.md). **SQL & Setup** links legacy ID matches to the corresponding exercise for visual review.
+- **Filters** can [export the matching IDs for offline playback](./examples/eml/README.md). **Setup → ExerciseDB id map** links legacy ID matches to the corresponding exercise for visual review.
 
 These independently authored demonstrations can differ from MoveKit previews. The optional tools use GitHub and GitHub Pages on request. The [MoveKit media terms](./NOTICE) still apply.
 
@@ -255,7 +264,7 @@ All 12 locales are listed in [`data/i18n/index.json`](./data/i18n/index.json) an
 | **ID crosswalks** | Built-in `crosswalk-exercisedb.json` & `crosswalk-free-exercise-db.json` | None | None | None |
 | **Visuals & codec** | Watermarked 480p 3D MP4 evaluation previews; clean loopable high-resolution H.264 MP4s via MoveKit | Static start/end JPG photos only (no animation) | 180x180 GymVisual GIFs/JPGs | 180p GIFs on free V1; paid GIF/video plans |
 | **Consistent style** | Single faceless 3D anatomical figure with muscle highlights across all clips | Mixed archival gym photos | Mixed GymVisual illustrations | Mixed illustrations/videos by tier |
-| **Commercial rights & legal risk** | **Clear commercial path:** CC BY 4.0 data + direct one-time commercial video license (US$199 to US$399, self-host offline or on your own CDN) | Unlicense (static photos only) | **Media exception warning:** `NOTICE.md` states GymVisual owns media ("cloning this repo is not a license") | Recurring RapidAPI subscription; unofficial GitHub mirrors face DMCA takedowns |
+| **Commercial rights & legal risk** | **Clear commercial path:** CC BY 4.0 data + direct one-time commercial video license (US$<!-- movekit:price-starter -->199<!-- /movekit:price-starter --> to US$<!-- movekit:price-complete -->399<!-- /movekit:price-complete -->, self-host offline or on your own CDN) | Unlicense (static photos only) | **Media exception warning:** `NOTICE.md` states GymVisual owns media ("cloning this repo is not a license") | Recurring RapidAPI subscription; unofficial GitHub mirrors face DMCA takedowns |
 
 *Third-party rows verified Dec 2026 against public GitHub repositories and official documentation.*
 
@@ -379,7 +388,7 @@ npx skills add movekit-dev/agent-skills
 claude mcp add --transport http movekit https://movekit.com/mcp
 ```
 
-Every MoveKit pack or single exercise is a one-time purchase (Starter US$199, Home US$269, Gym US$329, Complete US$399, localized by country; single clips US$4.99) that includes API access for self-hosting with no recurring fee. See [movekit.com/packs](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database) and [movekit.com/docs](https://movekit.com/docs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database).
+Every MoveKit pack or single exercise is a one-time purchase (Starter US$<!-- movekit:price-starter -->199<!-- /movekit:price-starter -->, Home US$<!-- movekit:price-home -->269<!-- /movekit:price-home -->, Gym US$<!-- movekit:price-gym -->329<!-- /movekit:price-gym -->, Complete US$<!-- movekit:price-complete -->399<!-- /movekit:price-complete -->, localized by country; single clips US$<!-- movekit:price-clip -->4.99<!-- /movekit:price-clip -->) that includes API access for self-hosting with no recurring fee. See [movekit.com/packs](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database) and [movekit.com/docs](https://movekit.com/docs?utm_source=github&utm_medium=readme&utm_campaign=exercise-database).
 
 ## Frequently asked questions
 
@@ -389,7 +398,7 @@ Yes. The structured dataset (<!-- movekit:count -->697<!-- /movekit:count --> ex
 
 ### Can I use the JSON metadata and preview videos in a commercial fitness app?
 
-You can use the structured metadata and i18n files in commercial and non-commercial apps under CC BY 4.0 with attribution to MoveKit (see [ATTRIBUTION.md](./ATTRIBUTION.md)). The watermarked previews on `previews.movekit.com` are for development, staging, and evaluation only. Commercial apps license clean, unwatermarked loopable high-resolution H.264 MP4 clips, exact first-frame posters, print-grade stills, and audited coaching cues via a one-time MoveKit pack (Starter US$199, Home US$269, Gym US$329, Complete US$399, localized by country) with no recurring fee to keep your files.
+You can use the structured metadata and i18n files in commercial and non-commercial apps under CC BY 4.0 with attribution to MoveKit (see [ATTRIBUTION.md](./ATTRIBUTION.md)). The watermarked previews on `previews.movekit.com` are for development, staging, and evaluation only. Commercial apps license clean, unwatermarked loopable high-resolution H.264 MP4 clips, exact first-frame posters, print-grade stills, and audited coaching cues via a one-time MoveKit pack (Starter US$<!-- movekit:price-starter -->199<!-- /movekit:price-starter -->, Home US$<!-- movekit:price-home -->269<!-- /movekit:price-home -->, Gym US$<!-- movekit:price-gym -->329<!-- /movekit:price-gym -->, Complete US$<!-- movekit:price-complete -->399<!-- /movekit:price-complete -->, localized by country) with no recurring fee to keep your files.
 
 ### Why use H.264 MP4 loops instead of animated GIFs in React Native, Flutter, or SwiftUI?
 
