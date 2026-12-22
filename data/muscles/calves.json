@@ -1,7 +1,7 @@
 {
   "muscle": "Calves",
   "slug": "calves",
-  "count": 28,
+  "count": 30,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,41 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "698",
+      "slug": "ankle-eversion",
+      "name": "Ankle Eversion",
+      "aliases": [
+        "Banded Ankle Eversion",
+        "Resistance Band Ankle Eversion",
+        "Seated Ankle Eversion"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/ankle-eversion",
+      "poster": "https://previews.movekit.com/exercises/ankle-eversion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ankle-eversion/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
     {
       "id": "437",
       "slug": "bent-knee-soleus-raise",
@@ -306,6 +341,39 @@
       "met": 6.5,
       "mechanic": null,
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "701",
+      "slug": "horizontal-calf-extension-machine",
+      "name": "Horizontal Calf Extension Machine",
+      "aliases": [
+        "Horizontal Machine Calf Press",
+        "Seated Straight-Leg Calf Press Machine",
+        "Horizontal Calf Raise Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/horizontal-calf-extension-machine",
+      "poster": "https://previews.movekit.com/exercises/horizontal-calf-extension-machine/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/horizontal-calf-extension-machine/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
       "isUnilateral": false
     },
     {

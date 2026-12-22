@@ -1,7 +1,7 @@
 {
   "muscle": "Forearms",
   "slug": "forearms",
-  "count": 21,
+  "count": 22,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -49,8 +49,7 @@
       "slug": "cable-bar-reverse-grip-curl",
       "name": "Cable Bar Reverse Grip Curl",
       "aliases": [
-        "Reverse-Grip Cable Bar Curl",
-        "Cable Straight-Bar Reverse Curl"
+        "Reverse-Grip Cable Bar Curl"
       ],
       "primaryMuscles": [
         "Forearms"
@@ -75,6 +74,43 @@
       "url": "https://movekit.com/exercises/cable-bar-reverse-grip-curl",
       "poster": "https://previews.movekit.com/exercises/cable-bar-reverse-grip-curl/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/cable-bar-reverse-grip-curl/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "700",
+      "slug": "cable-straight-bar-reverse-curl",
+      "name": "Cable Straight-Bar Reverse Curl",
+      "aliases": [
+        "Straight-Bar Cable Reverse Curl",
+        "Cable Overhand Straight-Bar Curl",
+        "Standing Cable Straight-Bar Reverse Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-straight-bar-reverse-curl",
+      "poster": "https://previews.movekit.com/exercises/cable-straight-bar-reverse-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-straight-bar-reverse-curl/video.mp4",
       "met": 2.6,
       "mechanic": "isolation",
       "forceType": "pull",

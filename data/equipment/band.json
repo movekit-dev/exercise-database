@@ -1,7 +1,7 @@
 {
   "equipment": "Band",
   "slug": "band",
-  "count": 30,
+  "count": 32,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,41 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "698",
+      "slug": "ankle-eversion",
+      "name": "Ankle Eversion",
+      "aliases": [
+        "Banded Ankle Eversion",
+        "Resistance Band Ankle Eversion",
+        "Seated Ankle Eversion"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/ankle-eversion",
+      "poster": "https://previews.movekit.com/exercises/ankle-eversion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/ankle-eversion/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
     {
       "id": "213",
       "slug": "band-assisted-pull-up",
@@ -86,6 +121,43 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "699",
+      "slug": "band-d2-flexion",
+      "name": "Band D2 Flexion",
+      "aliases": [
+        "PNF D2 Shoulder Flexion",
+        "Resistance Band D2 Flexion",
+        "Banded Diagonal Shoulder Flexion"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-d2-flexion",
+      "poster": "https://previews.movekit.com/exercises/band-d2-flexion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-d2-flexion/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
       "isUnilateral": false
     },
     {

@@ -1,7 +1,7 @@
 {
   "equipment": "Machine",
   "slug": "machine",
-  "count": 82,
+  "count": 86,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -529,6 +529,39 @@
       "mechanic": "compound",
       "forceType": "pull",
       "isUnilateral": true
+    },
+    {
+      "id": "701",
+      "slug": "horizontal-calf-extension-machine",
+      "name": "Horizontal Calf Extension Machine",
+      "aliases": [
+        "Horizontal Machine Calf Press",
+        "Seated Straight-Leg Calf Press Machine",
+        "Horizontal Calf Raise Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/horizontal-calf-extension-machine",
+      "poster": "https://previews.movekit.com/exercises/horizontal-calf-extension-machine/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/horizontal-calf-extension-machine/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "291",
@@ -1767,6 +1800,41 @@
       "isUnilateral": false
     },
     {
+      "id": "702",
+      "slug": "machine-seated-lateral-raise",
+      "name": "Seated Lateral Raise Machine, pads on the outside of the upper arms",
+      "aliases": [
+        "Machine Seated Lateral Raise",
+        "Seated Lateral Raise Machine",
+        "Upper-Arm Pad Machine Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/machine-seated-lateral-raise",
+      "poster": "https://previews.movekit.com/exercises/machine-seated-lateral-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/machine-seated-lateral-raise/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "316",
       "slug": "machine-tricep-extension",
       "name": "Machine Tricep Extension",
@@ -2107,6 +2175,41 @@
       "isUnilateral": false
     },
     {
+      "id": "704",
+      "slug": "seated-machine-lateral-raise-elbow-pads",
+      "name": "Seated Machine Lateral Raise with Elbow Pads",
+      "aliases": [
+        "Elbow-Pad Machine Lateral Raise",
+        "Bent-Arm Machine Lateral Raise",
+        "Seated Machine Side Raise with Elbow Pads"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-machine-lateral-raise-elbow-pads",
+      "poster": "https://previews.movekit.com/exercises/seated-machine-lateral-raise-elbow-pads/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-machine-lateral-raise-elbow-pads/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "526",
       "slug": "selectorized-overhead-press-machine",
       "name": "Selectorized Overhead Press Machine",
@@ -2175,6 +2278,43 @@
       "mechanic": "isolation",
       "forceType": "other",
       "isUnilateral": false
+    },
+    {
+      "id": "706",
+      "slug": "single-arm-reverse-pec-deck",
+      "name": "Single-Arm Reverse Pec Deck",
+      "aliases": [
+        "Unilateral Reverse Pec Deck",
+        "One-Arm Reverse Pec Deck Fly",
+        "Single-Arm Machine Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-reverse-pec-deck",
+      "poster": "https://previews.movekit.com/exercises/single-arm-reverse-pec-deck/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-reverse-pec-deck/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
     },
     {
       "id": "361",

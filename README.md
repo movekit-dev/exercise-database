@@ -1,14 +1,14 @@
 # MoveKit Exercise Database
 
 <p align="center">
-  <a href="https://movekit-dev.github.io/exercise-database/"><img src="https://img.shields.io/badge/697-Exercises-0ea5e9?style=for-the-badge" alt="697 Exercises" /></a>
+  <a href="https://movekit-dev.github.io/exercise-database/"><img src="https://img.shields.io/badge/708-Exercises-0ea5e9?style=for-the-badge" alt="708 Exercises" /></a>
   <a href="./data/i18n/index.json"><img src="https://img.shields.io/badge/13-Languages-10b981?style=for-the-badge" alt="13 Languages" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-CC_BY_4.0-6366f1?style=for-the-badge" alt="CC BY 4.0 License" /></a>
   <a href="https://movekit-dev.github.io/exercise-database/setup.html"><img src="https://img.shields.io/badge/Zero_API_Key-Static_CDN-f59e0b?style=for-the-badge" alt="Zero API Key" /></a>
   <a href="https://movekit.com/docs/agents/mcp?utm_source=github&utm_medium=readme&utm_campaign=exercise-database"><img src="https://img.shields.io/badge/MCP-Ready-ec4899?style=for-the-badge" alt="MCP Ready" /></a>
 </p>
 
-Open JSON and CSV dataset of <!-- movekit:count -->697<!-- /movekit:count --> exercises across **13 languages** (English + `pt-BR`, `es`, `de`, `fr`, `it`, `tr`, `pl`, `ko`, `ja`, `hi`, `ar`, `zh-CN`) with canonical names, gym aliases, <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, <!-- movekit:patterns -->14<!-- /movekit:patterns --> movement patterns, MET estimates, mechanic/force tags, legacy ExerciseDB & `free-exercise-db` ID crosswalks, and watermarked 3D MP4 evaluation previews. An open, zero-key ExerciseDB alternative backed by MoveKit's commercial 3D animation library.
+Open JSON and CSV dataset of <!-- movekit:count -->708<!-- /movekit:count --> exercises across **13 languages** (English + `pt-BR`, `es`, `de`, `fr`, `it`, `tr`, `pl`, `ko`, `ja`, `hi`, `ar`, `zh-CN`) with canonical names, gym aliases, <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, <!-- movekit:patterns -->14<!-- /movekit:patterns --> movement patterns, MET estimates, mechanic/force tags, legacy ExerciseDB & `free-exercise-db` ID crosswalks, and watermarked 3D MP4 evaluation previews. An open, zero-key ExerciseDB alternative backed by MoveKit's commercial 3D animation library.
 
 <p align="center">
   <strong>
@@ -77,7 +77,7 @@ If this dataset saves you time, [star it on GitHub](https://github.com/movekit-d
 
 | | Free (`exercise-database`) | Paid Packs (one-time) |
 | --- | --- | --- |
-| **Exercise metadata** | All <!-- movekit:count -->697<!-- /movekit:count --> exercises + 12-language i18n + crosswalks (CC BY 4.0) | All owned exercises + audited coaching cues (no attribution needed) |
+| **Exercise metadata** | All <!-- movekit:count -->708<!-- /movekit:count --> exercises + 12-language i18n + crosswalks (CC BY 4.0) | All owned exercises + audited coaching cues (no attribution needed) |
 | **3D MP4 videos & posters** | Watermarked 480p evaluation previews on `previews.movekit.com` (dev/staging only, no SLA) | Clean unwatermarked loopable high-resolution H.264 MP4s + exact first-frame posters (self-host offline or on your own CDN) |
 | **Pricing** | US$0 | One-time purchase: Starter US$<!-- movekit:price-starter -->199<!-- /movekit:price-starter -->, Home US$<!-- movekit:price-home -->269<!-- /movekit:price-home -->, Gym US$<!-- movekit:price-gym -->329<!-- /movekit:price-gym -->, Complete US$<!-- movekit:price-complete -->399<!-- /movekit:price-complete --> (localized by country; API included) |
 | **Upgrade path** | Build against canonical `id` and `slug` | Run `npx movekit import` or unzip pack; flip `mode: "local"` |
@@ -90,8 +90,8 @@ Every JSON and CSV file is mirrored on jsDelivr CDN and refreshed automatically 
 
 | Endpoint | Contents |
 | --- | --- |
-| `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.json` | All <!-- movekit:count -->697<!-- /movekit:count --> exercises with MET, mechanic, forceType, and isUnilateral (JSON) |
-| `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.csv` | All <!-- movekit:count -->697<!-- /movekit:count --> exercises (CSV) |
+| `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.json` | All <!-- movekit:count -->708<!-- /movekit:count --> exercises with MET, mechanic, forceType, and isUnilateral (JSON) |
+| `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.csv` | All <!-- movekit:count -->708<!-- /movekit:count --> exercises (CSV) |
 | `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/taxonomies.json` | All <!-- movekit:muscles -->16<!-- /movekit:muscles --> muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types, <!-- movekit:difficulties -->3<!-- /movekit:difficulties --> difficulties, and <!-- movekit:patterns -->14<!-- /movekit:patterns --> patterns |
 | `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/i18n/index.json` | Manifest of all 12 localized packs (`pt-BR, es, de, fr, it, tr, pl, ko, ja, hi, ar, zh-CN`) |
 | `https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/i18n/{locale}.json` | Translated exercise names, localized aliases, 1-line summaries, muscles, equipment, patterns, and difficulties |
@@ -237,18 +237,18 @@ Unlike legacy datasets that only translate instructions while leaving exercise n
 
 | Locale | Native Name | Direction | Exercises | Static JSON |
 | --- | --- | --- | ---: | --- |
-| `pt-BR` | Português (Brasil) | LTR | 697 / 697 | [`data/i18n/pt-BR.json`](./data/i18n/pt-BR.json) |
-| `es` | Español | LTR | 697 / 697 | [`data/i18n/es.json`](./data/i18n/es.json) |
-| `de` | Deutsch | LTR | 697 / 697 | [`data/i18n/de.json`](./data/i18n/de.json) |
-| `fr` | Français | LTR | 697 / 697 | [`data/i18n/fr.json`](./data/i18n/fr.json) |
-| `it` | Italiano | LTR | 697 / 697 | [`data/i18n/it.json`](./data/i18n/it.json) |
-| `tr` | Türkçe | LTR | 697 / 697 | [`data/i18n/tr.json`](./data/i18n/tr.json) |
-| `pl` | Polski | LTR | 697 / 697 | [`data/i18n/pl.json`](./data/i18n/pl.json) |
-| `ko` | 한국어 | LTR | 697 / 697 | [`data/i18n/ko.json`](./data/i18n/ko.json) |
-| `ja` | 日本語 | LTR | 697 / 697 | [`data/i18n/ja.json`](./data/i18n/ja.json) |
-| `hi` | हिन्दी | LTR | 697 / 697 | [`data/i18n/hi.json`](./data/i18n/hi.json) |
-| `ar` | العربية | RTL | 697 / 697 | [`data/i18n/ar.json`](./data/i18n/ar.json) |
-| `zh-CN` | 简体中文 | LTR | 697 / 697 | [`data/i18n/zh-CN.json`](./data/i18n/zh-CN.json) |
+| `pt-BR` | Português (Brasil) | LTR | 697 / 708 | [`data/i18n/pt-BR.json`](./data/i18n/pt-BR.json) |
+| `es` | Español | LTR | 697 / 708 | [`data/i18n/es.json`](./data/i18n/es.json) |
+| `de` | Deutsch | LTR | 697 / 708 | [`data/i18n/de.json`](./data/i18n/de.json) |
+| `fr` | Français | LTR | 697 / 708 | [`data/i18n/fr.json`](./data/i18n/fr.json) |
+| `it` | Italiano | LTR | 697 / 708 | [`data/i18n/it.json`](./data/i18n/it.json) |
+| `tr` | Türkçe | LTR | 697 / 708 | [`data/i18n/tr.json`](./data/i18n/tr.json) |
+| `pl` | Polski | LTR | 697 / 708 | [`data/i18n/pl.json`](./data/i18n/pl.json) |
+| `ko` | 한국어 | LTR | 697 / 708 | [`data/i18n/ko.json`](./data/i18n/ko.json) |
+| `ja` | 日本語 | LTR | 697 / 708 | [`data/i18n/ja.json`](./data/i18n/ja.json) |
+| `hi` | हिन्दी | LTR | 697 / 708 | [`data/i18n/hi.json`](./data/i18n/hi.json) |
+| `ar` | العربية | RTL | 697 / 708 | [`data/i18n/ar.json`](./data/i18n/ar.json) |
+| `zh-CN` | 简体中文 | LTR | 697 / 708 | [`data/i18n/zh-CN.json`](./data/i18n/zh-CN.json) |
 
 <!-- movekit:i18n-table:end -->
 
@@ -258,7 +258,7 @@ All 12 locales are listed in [`data/i18n/index.json`](./data/i18n/index.json) an
 
 | | MoveKit `exercise-database` | `yuhonas/free-exercise-db` | `hasaneyldrm/exercises-dataset` | ExerciseDB (AscendAPI) |
 | --- | --- | --- | --- | --- |
-| **Exercises** | <!-- movekit:count -->697<!-- /movekit:count --> (modern gym, home, mobility & Suspension Straps) | 880 (2012-era static archive) | 1,324 (static mirror) | 1,500 free V1 / paid tiers |
+| **Exercises** | <!-- movekit:count -->708<!-- /movekit:count --> (modern gym, home, mobility & Suspension Straps) | 880 (2012-era static archive) | 1,324 (static mirror) | 1,500 free V1 / paid tiers |
 | **Languages** | **13** (EN + 12 full localized names, aliases, muscles, equipment & summaries) | English only | English names (10 instruction languages) | English |
 | **Derived metadata** | `aliases`, `met`, `mechanic`, `forceType`, `isUnilateral`, multi-equipment arrays | `force`, `mechanic`, single equipment | Single equipment, body part, target | Single equipment, body part, target |
 | **ID crosswalks** | Built-in `crosswalk-exercisedb.json` & `crosswalk-free-exercise-db.json` | None | None | None |
@@ -316,7 +316,7 @@ Validated by [`schema/exercise.schema.json`](./schema/exercise.schema.json):
 | `equipment` | `string[]` | Required equipment (<!-- movekit:equipment -->29<!-- /movekit:equipment --> canonical types) |
 | `implementsNeeded` | `1 \| 2 \| null` | `2` for a matched pair of dumbbells/kettlebells, `1` for one, `null` otherwise |
 | `movementPattern` | `string[]` | Movement pattern (`Push`, `Pull`, `Squat`, `Hinge`, `Lunge`, `Core`, ...) |
-| `difficulty` | `string` | <!-- movekit:difficulties-inline -->beginner (409), intermediate (239), or advanced (49)<!-- /movekit:difficulties-inline --> |
+| `difficulty` | `string` | <!-- movekit:difficulties-inline -->beginner (418), intermediate (240), or advanced (50)<!-- /movekit:difficulties-inline --> |
 | `durationSeconds` | `number` | Length of the corresponding 3D animation clip in seconds |
 | `met` | `number` | Estimated metabolic equivalent (MET) for calorie burn calculations |
 | `mechanic` | `"compound" \| "isolation" \| null` | Movement mechanic classification (`null` for pure stretches, mobility drills, and cyclical cardio) |
@@ -340,16 +340,16 @@ Validated by [`schema/exercise.schema.json`](./schema/exercise.schema.json):
 | --- | ---: | --- |
 | Quadriceps | 158 | [`data/muscles/quadriceps.json`](./data/muscles/quadriceps.json) |
 | Glutes | 153 | [`data/muscles/glutes.json`](./data/muscles/glutes.json) |
-| Shoulders | 114 | [`data/muscles/shoulders.json`](./data/muscles/shoulders.json) |
-| Back | 98 | [`data/muscles/back.json`](./data/muscles/back.json) |
+| Shoulders | 119 | [`data/muscles/shoulders.json`](./data/muscles/shoulders.json) |
+| Back | 100 | [`data/muscles/back.json`](./data/muscles/back.json) |
 | Chest | 80 | [`data/muscles/chest.json`](./data/muscles/chest.json) |
-| Core | 77 | [`data/muscles/core.json`](./data/muscles/core.json) |
+| Core | 79 | [`data/muscles/core.json`](./data/muscles/core.json) |
 | Hamstrings | 52 | [`data/muscles/hamstrings.json`](./data/muscles/hamstrings.json) |
 | Trapezius | 42 | [`data/muscles/trapezius.json`](./data/muscles/trapezius.json) |
 | Triceps | 37 | [`data/muscles/triceps.json`](./data/muscles/triceps.json) |
 | Biceps | 35 | [`data/muscles/biceps.json`](./data/muscles/biceps.json) |
-| Calves | 28 | [`data/muscles/calves.json`](./data/muscles/calves.json) |
-| Forearms | 21 | [`data/muscles/forearms.json`](./data/muscles/forearms.json) |
+| Calves | 30 | [`data/muscles/calves.json`](./data/muscles/calves.json) |
+| Forearms | 22 | [`data/muscles/forearms.json`](./data/muscles/forearms.json) |
 | Lower Back | 15 | [`data/muscles/lower-back.json`](./data/muscles/lower-back.json) |
 | Adductors | 12 | [`data/muscles/adductors.json`](./data/muscles/adductors.json) |
 | Tibialis | 5 | [`data/muscles/tibialis.json`](./data/muscles/tibialis.json) |
@@ -361,15 +361,15 @@ Top equipment slices (all <!-- movekit:equipment -->29<!-- /movekit:equipment --
 
 <!-- movekit:equipment-list:start -->
 
-- Bodyweight (169): [`data/equipment/bodyweight.json`](./data/equipment/bodyweight.json)
+- Bodyweight (171): [`data/equipment/bodyweight.json`](./data/equipment/bodyweight.json)
 - Dumbbell (138): [`data/equipment/dumbbell.json`](./data/equipment/dumbbell.json)
 - Bench (108): [`data/equipment/bench.json`](./data/equipment/bench.json)
 - Barbell (91): [`data/equipment/barbell.json`](./data/equipment/barbell.json)
-- Machine (82): [`data/equipment/machine.json`](./data/equipment/machine.json)
-- Cable Machine (69): [`data/equipment/cable-machine.json`](./data/equipment/cable-machine.json)
+- Machine (86): [`data/equipment/machine.json`](./data/equipment/machine.json)
+- Cable Machine (71): [`data/equipment/cable-machine.json`](./data/equipment/cable-machine.json)
 - Suspension Straps (50): [`data/equipment/suspension-straps.json`](./data/equipment/suspension-straps.json)
 - Kettlebell (38): [`data/equipment/kettlebell.json`](./data/equipment/kettlebell.json)
-- Box (31): [`data/equipment/box.json`](./data/equipment/box.json)
+- Band (32): [`data/equipment/band.json`](./data/equipment/band.json)
 
 <!-- movekit:equipment-list:end -->
 
@@ -394,7 +394,7 @@ Every MoveKit pack or single exercise is a one-time purchase (Starter US$<!-- mo
 
 ### Is this a free ExerciseDB alternative without RapidAPI or rate limits?
 
-Yes. The structured dataset (<!-- movekit:count -->697<!-- /movekit:count --> exercises in JSON and CSV across 13 languages with muscles, equipment, aliases, MET estimates, movement patterns, difficulty, and legacy ID crosswalks) is licensed under CC BY 4.0 and served statically over GitHub, jsDelivr CDN, [GitHub Pages](https://movekit-dev.github.io/exercise-database/), and [GitHub Releases](https://github.com/movekit-dev/exercise-database/releases) with no API key, no signup, and no rate limits. You can also import 12 unwatermarked sample clips keyless with `npx movekit import`.
+Yes. The structured dataset (<!-- movekit:count -->708<!-- /movekit:count --> exercises in JSON and CSV across 13 languages with muscles, equipment, aliases, MET estimates, movement patterns, difficulty, and legacy ID crosswalks) is licensed under CC BY 4.0 and served statically over GitHub, jsDelivr CDN, [GitHub Pages](https://movekit-dev.github.io/exercise-database/), and [GitHub Releases](https://github.com/movekit-dev/exercise-database/releases) with no API key, no signup, and no rate limits. You can also import 12 unwatermarked sample clips keyless with `npx movekit import`.
 
 ### Can I use the JSON metadata and preview videos in a commercial fitness app?
 

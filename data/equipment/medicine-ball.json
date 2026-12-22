@@ -1,7 +1,7 @@
 {
   "equipment": "Medicine Ball",
   "slug": "medicine-ball",
-  "count": 2,
+  "count": 3,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,46 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "703",
+      "slug": "medicine-ball-slam",
+      "name": "Medicine Ball Slam",
+      "aliases": [
+        "Med Ball Slam",
+        "Overhead Medicine Ball Slam",
+        "Ball Slam"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/medicine-ball-slam",
+      "poster": "https://previews.movekit.com/exercises/medicine-ball-slam/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/medicine-ball-slam/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
     {
       "id": "572",
       "slug": "medicine-ball-throw",
