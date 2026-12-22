@@ -1,7 +1,7 @@
 {
   "muscle": "Chest",
   "slug": "chest",
-  "count": 80,
+  "count": 81,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -49,6 +49,44 @@
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": true
+    },
+    {
+      "id": "709",
+      "slug": "assisted-dip-machine",
+      "name": "Assisted Dip Machine",
+      "aliases": [
+        "Machine Assisted Dip",
+        "Kneeling Assisted Dip",
+        "Assisted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/assisted-dip-machine",
+      "poster": "https://previews.movekit.com/exercises/assisted-dip-machine/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/assisted-dip-machine/video.mp4",
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "19",

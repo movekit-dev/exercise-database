@@ -1,7 +1,7 @@
 {
   "muscle": "Glutes",
   "slug": "glutes",
-  "count": 153,
+  "count": 154,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -4769,6 +4769,46 @@
       "poster": "https://previews.movekit.com/exercises/smith-machine-bulgarian-split-squat/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/smith-machine-bulgarian-split-squat/video.mp4",
       "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
+    },
+    {
+      "id": "711",
+      "slug": "smith-machine-lunge",
+      "name": "Smith Machine Lunge",
+      "aliases": [
+        "Smith Machine Lunges",
+        "Smith Machine Static Lunge",
+        "Smith Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Adductors",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-lunge",
+      "poster": "https://previews.movekit.com/exercises/smith-machine-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-lunge/video.mp4",
+      "met": 4.7,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": true

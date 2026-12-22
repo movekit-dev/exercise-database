@@ -1,5 +1,5 @@
 {
-  "count": 708,
+  "count": 711,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -35,7 +35,7 @@
     {
       "name": "Chest",
       "slug": "chest",
-      "count": 80,
+      "count": 81,
       "path": "data/muscles/chest.json"
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Glutes",
       "slug": "glutes",
-      "count": 153,
+      "count": 154,
       "path": "data/muscles/glutes.json"
     },
     {
@@ -77,13 +77,13 @@
     {
       "name": "Quadriceps",
       "slug": "quadriceps",
-      "count": 158,
+      "count": 159,
       "path": "data/muscles/quadriceps.json"
     },
     {
       "name": "Shoulders",
       "slug": "shoulders",
-      "count": 119,
+      "count": 121,
       "path": "data/muscles/shoulders.json"
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Triceps",
       "slug": "triceps",
-      "count": 37,
+      "count": 38,
       "path": "data/muscles/triceps.json"
     }
   ],
@@ -157,7 +157,7 @@
     {
       "name": "Cable Machine",
       "slug": "cable-machine",
-      "count": 71,
+      "count": 72,
       "path": "data/equipment/cable-machine.json"
     },
     {
@@ -205,7 +205,7 @@
     {
       "name": "Machine",
       "slug": "machine",
-      "count": 86,
+      "count": 88,
       "path": "data/equipment/machine.json"
     },
     {
@@ -288,11 +288,11 @@
     },
     {
       "name": "beginner",
-      "count": 418
+      "count": 420
     },
     {
       "name": "intermediate",
-      "count": 240
+      "count": 241
     }
   ],
   "patterns": [
@@ -318,11 +318,11 @@
     },
     {
       "name": "Isolation",
-      "count": 173
+      "count": 174
     },
     {
       "name": "Lunge",
-      "count": 44
+      "count": 45
     },
     {
       "name": "Mobility",
@@ -338,7 +338,7 @@
     },
     {
       "name": "Push",
-      "count": 121
+      "count": 122
     },
     {
       "name": "Rotation",

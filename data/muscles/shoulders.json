@@ -1,7 +1,7 @@
 {
   "muscle": "Shoulders",
   "slug": "shoulders",
-  "count": 119,
+  "count": 121,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -124,6 +124,44 @@
       "poster": "https://previews.movekit.com/exercises/arnold-press/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/arnold-press/video.mp4",
       "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "709",
+      "slug": "assisted-dip-machine",
+      "name": "Assisted Dip Machine",
+      "aliases": [
+        "Machine Assisted Dip",
+        "Kneeling Assisted Dip",
+        "Assisted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/assisted-dip-machine",
+      "poster": "https://previews.movekit.com/exercises/assisted-dip-machine/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/assisted-dip-machine/video.mp4",
+      "met": 3.9,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false
@@ -1349,6 +1387,42 @@
       "mechanic": "compound",
       "forceType": "pull",
       "isUnilateral": true
+    },
+    {
+      "id": "710",
+      "slug": "cable-standing-rear-delt-fly",
+      "name": "Standing Cable Rear-Delt Fly",
+      "aliases": [
+        "Cable Rear Delt Fly",
+        "Standing Cable Reverse Fly",
+        "Cable Cross Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.93,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-standing-rear-delt-fly",
+      "poster": "https://previews.movekit.com/exercises/cable-standing-rear-delt-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-standing-rear-delt-fly/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
     },
     {
       "id": "603",
