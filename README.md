@@ -375,6 +375,8 @@ Top equipment slices (all <!-- movekit:equipment -->29<!-- /movekit:equipment --
 
 </details>
 
+Review [proposed exercises](./proposals/) with their nearest catalog matches, editable EML recipes and interactive 3D demonstrations. Proposals stay separate from the synced catalog.
+
 ## Upgrade to clean 3D videos and coaching cues
 
 Every MoveKit surface shares the same `id` and `slug` join keys. Prototype with the watermarked previews above, then upgrade without changing your data model or player code:
