@@ -39,7 +39,7 @@ Of 19 unlinked recipes in the [reviewed snapshot](https://github.com/agrim/exerc
 
 Run `node proposals/check.mjs` offline. It normalizes names, slugs and aliases, checks translations and legacy mappings, and rejects reused recipes and mismatched links. A matching `close` name requires an explicit comparison. The script cannot decide whether two similar techniques warrant separate entries.
 
-To compile the proposed movements locally, use a fresh output directory and Python with the [EML prerequisites](https://github.com/agrim/exercise-markup-language/tree/ac5110f51af963dca3824702d80838e3c824646b). This produces a web bundle of recipes and poses. Its local keys begin with `proposal:`.
+To compile the proposed movements locally, use a fresh output directory and Python with the [EML prerequisites](https://github.com/agrim/exercise-markup-language/tree/ac5110f51af963dca3824702d80838e3c824646b). This produces a web bundle of recipes and poses. Its local keys begin with `proposal:`. If you already have the pinned checkout from the [catalog player example](../examples/eml/README.md#build-an-offline-player), skip the clone and checkout steps.
 
 ```sh
 git clone https://github.com/agrim/exercise-markup-language.git ../eml

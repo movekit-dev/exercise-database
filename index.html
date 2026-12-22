@@ -3024,8 +3024,9 @@
         destroyEntry(modalEntry);
         modalEntry = null;
 
-        // Both viewers check the ID and slug, including after catalog updates.
-        const emlQuery = /^\d+$/.test(ex.id) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(ex.slug)
+        // The pinned crosswalk covers consecutive IDs 1 through 697. Both viewers also check the slug.
+        const shareable = /^[1-9]\d*$/.test(ex.id) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(ex.slug);
+        const emlQuery = shareable && Number(ex.id) <= 697
           ? "?" + new URLSearchParams({ movekit: ex.id, slug: ex.slug })
           : null;
         const studio = "https://agrim.github.io/3d-human-exercise-model/";
@@ -3113,7 +3114,7 @@
           '  <div class="modal-cta">',
           '    <a class="btn btn-primary" href="' + escapeHtml(ex.url + UTM_QUERY) + '" target="_blank" rel="noopener">View on MoveKit</a>',
           '    <a class="btn" href="' + PACKS_URL + '" target="_blank" rel="noopener">Get Clean Packs</a>',
-          emlQuery ? '    <button id="copyExerciseLink" class="btn" type="button"><span data-label>Copy link</span></button>' : "",
+          shareable ? '    <button id="copyExerciseLink" class="btn" type="button"><span data-label>Copy link</span></button>' : "",
           "  </div>",
           "</div>",
           '<dl class="kv-grid">',
@@ -3152,8 +3153,8 @@
         modalEntry = entry;
         entry.controller = new AbortController();
         const { signal } = entry.controller;
-        if (emlQuery) {
-          connectPlayer(entry, player, signal);
+        if (emlQuery) connectPlayer(entry, player, signal);
+        if (shareable) {
           const copyLink = byId("copyExerciseLink");
           const link = location.origin + location.pathname + "#exercise/" + ex.id + "/" + ex.slug;
           copyLink.onclick = () => copyText(link, "exercise link", copyLink);
