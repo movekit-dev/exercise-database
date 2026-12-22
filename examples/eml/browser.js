@@ -2,7 +2,7 @@
 // Only loaded on a recipe or map request. The catalog and the user's filters stay local.
 import { checkRecipe, matchExercises } from "./bridge.js";
 
-const revision = "ac5110f51af963dca3824702d80838e3c824646b";
+const revision = "c1d5cc9c12bbcca7f88f99c8282d1316148eac05";
 const project = "agrim/exercise-markup-language";
 let pending;
 

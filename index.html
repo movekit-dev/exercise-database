@@ -3024,9 +3024,9 @@
         destroyEntry(modalEntry);
         modalEntry = null;
 
-        // The pinned crosswalk covers consecutive IDs 1 through 697. Both viewers also check the slug.
+        // The pinned crosswalk covers consecutive IDs 1 through 708. Both viewers also check the slug.
         const shareable = /^[1-9]\d*$/.test(ex.id) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(ex.slug);
-        const emlQuery = shareable && Number(ex.id) <= 697
+        const emlQuery = shareable && Number(ex.id) <= 708
           ? "?" + new URLSearchParams({ movekit: ex.id, slug: ex.slug })
           : null;
         const studio = "https://agrim.github.io/3d-human-exercise-model/";
