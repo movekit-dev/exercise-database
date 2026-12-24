@@ -2121,7 +2121,7 @@
       function lookup(cw, raw) {
         const q = String(raw || "").trim();
         if (!q) return [];
-        const direct = cw.byLegacyId[q];
+        const direct = Object.hasOwn(cw.byLegacyId, q) && cw.byLegacyId[q];
         const rows = direct
           ? [[q, direct]]
           : Object.entries(cw.byLegacyId).filter(([id, v]) => {
@@ -2131,16 +2131,28 @@
         return rows.map(([id, v]) => ({ legacyId: id, legacyName: v.legacyName, slug: v.movekitSlug, id: v.movekitId, name: v.movekitName, confidence: v.confidence }));
       }
 
-      function lookupText(cw, raw) {
+      function renderLookup(el, cw, raw) {
         const q = String(raw || "").trim();
         const src = byId(SOURCES, state.source);
         const fmt = (r) => r.legacyId + " (" + r.legacyName + ") -> " + r.slug + " [id " + r.id + ", " + r.confidence + "]";
         if (!q) {
           const sample = lookup(cw, src.sample)[0];
-          return sample ? "Example: " + fmt(sample) : "Type an old id or name.";
+          el.textContent = sample ? "Example: " + fmt(sample) : "Type an old id or name.";
+          return;
         }
         const hits = lookup(cw, q);
-        return hits.length ? hits.map(fmt).join("\n") : 'No match in this id map for "' + q + '".';
+        el.textContent = hits.length ? "" : 'No match in this id map for "' + q + '".';
+        for (const hit of hits) {
+          if (el.hasChildNodes()) el.append("\n");
+          el.append(fmt(hit));
+          if (!/^\d+$/.test(hit.id) || !/^[a-z0-9-]+$/.test(hit.slug)) continue;
+          const link = document.createElement("a");
+          link.href = "./#exercise/" + hit.id + "/" + hit.slug;
+          link.textContent = "Review movement";
+          link.target = "_blank";
+          link.rel = "noopener";
+          el.append(" ", link);
+        }
       }
 
       /* ---------- AI assistants ---------- */
@@ -2511,13 +2523,18 @@
         const wanted = $$("[data-crosswalk-summary], [data-lookup-result]").some((el) => el.dataset.wanted === "1");
         if (!wanted) return;
         const asked = state.source;
+        const results = $$("[data-lookup-result]");
+        if (!data.crosswalks.has(asked)) {
+          for (const el of results) el.replaceChildren();
+        }
         try {
           const cw = await loadCrosswalk(asked);
           if (state.source !== asked) return;
           for (const el of $$("[data-crosswalk-summary]")) el.textContent = crosswalkSummary(cw);
           const q = ($$("[data-lookup-input]")[0] || {}).value || "";
-          for (const el of $$("[data-lookup-result]")) el.textContent = lookupText(cw, q);
+          for (const el of results) renderLookup(el, cw, q);
         } catch (err) {
+          if (state.source !== asked) return;
           for (const el of $$("[data-crosswalk-summary]")) el.textContent = "Could not load the id map (" + err.message + ").";
         }
       }

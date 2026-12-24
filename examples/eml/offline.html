@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MoveKit IDs with offline EML playback</title>
+  <link rel="stylesheet" href="./preview/preview.css">
+  <style>
+    body { max-width: 42rem; margin: 3rem auto; padding: 0 1rem; color: #18212d; font: 1rem/1.5 system-ui }
+    a { color: #075e57 }
+    #search, #exercise { display: block; box-sizing: border-box; width: 100%; min-height: 44px; margin: .25rem 0 1rem;
+      border: 1px solid #9aa5b1; border-radius: .5rem; padding: .65rem; background: white; color: inherit; font: inherit }
+    #count { float: right; color: #475569 }
+    footer { margin-top: 2rem; border-top: 1px solid #ccd1d8; font-size: .9rem }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Offline movements</h1>
+    <label for="search">Find a movement</label>
+    <input id="search" type="search" placeholder="Recipe name or MoveKit ID" disabled>
+    <label for="exercise">MoveKit ID and EML recipe</label>
+    <output id="count" for="search"></output>
+    <select id="exercise" disabled></select>
+    <p role="status" id="message">Loading local files. Serve the prepared folder over localhost.</p>
+    <div id="viewer"></div>
+  </main>
+  <footer>
+    <p>Independent demonstrations with <a href="https://github.com/agrim/exercise-markup-language">Exercise Markup Language (EML)</a>
+      and the <a href="https://github.com/agrim/3d-human-exercise-model">Interactive 3D Human Exercise Model</a>.</p>
+    <p>Exercise data by <a href="https://movekit.com">MoveKit</a>,
+      licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+      IDs linked to EML recipes. <a href="./assets/anatomy/ATTRIBUTION.md">Model credits</a>.</p>
+  </footer>
+  <script type="module">
+    import { mountEMLPreview } from "./preview/preview.js";
+
+    const search = document.getElementById("search");
+    const select = document.getElementById("exercise");
+    const message = document.getElementById("message");
+    const host = document.getElementById("viewer");
+    const baseURL = new URL("./assets/", document.baseURI);
+    let preview, request;
+    try {
+      const manifest = await fetch(new URL("manifest.json", baseURL)).then(r => r.json());
+      const entries = new Map(manifest.entries.map(row => [row.exercise_id, row]));
+      if (!entries.size || entries.size !== manifest.entries.length) throw new Error();
+      search.disabled = false;
+      search.oninput = () => {
+        const current = select.value;
+        const query = search.value.toLowerCase().trim();
+        const exact = /^#?(\d+)$/.exec(query);
+        const words = query.split(/[\s-]+/);
+        select.replaceChildren();
+        for (const [id, row] of entries) {
+          const name = row.eml_id.replace(/^(mk|studio)-/, "").replaceAll("-", " ");
+          if (exact ? id === exact[1] : words.every(word => name.includes(word))) {
+            select.add(new Option("#" + id + " · " + name, id));
+          }
+        }
+        document.getElementById("count").value = select.length + " of " + entries.size;
+        select.disabled = !select.length;
+        select.value = current;
+        if (select.selectedIndex < 0) {
+          select.selectedIndex = 0;
+          select.onchange();
+        }
+      };
+      select.onchange = async () => {
+        preview?.dispose();
+        preview = null;
+        request?.abort();
+        const row = entries.get(select.value);
+        if (!row) {
+          message.textContent = "No matches. Try a different name or ID.";
+          return;
+        }
+        request = new AbortController();
+        const { signal } = request;
+        message.textContent = "Reading recipe...";
+        try {
+          if (!/^recipes\/\d+\.json$/.test(row.recipe)) throw new Error();
+          const response = await fetch(new URL(row.recipe, baseURL), { signal });
+          const doc = await response.json();
+          if (signal.aborted) return;
+          if (doc.id !== row.eml_id || doc.eml !== row.eml_version) throw new Error();
+          message.textContent = doc.title;
+          preview = mountEMLPreview(host, {
+            manifest, baseURL, exerciseID: row.exercise_id, title: doc.title, description: doc.instructions
+          });
+        } catch {
+          if (!signal.aborted) message.textContent = "Could not load this recipe.";
+        }
+      };
+      search.oninput();
+    } catch {
+      message.textContent = "Missing local bundle. Follow the offline build instructions.";
+    }
+  </script>
+</body>
+</html>
