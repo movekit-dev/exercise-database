@@ -1,7 +1,7 @@
 {
   "muscle": "Biceps",
   "slug": "biceps",
-  "count": 39,
+  "count": 41,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -855,6 +855,41 @@
       "isUnilateral": true
     },
     {
+      "id": "819",
+      "slug": "elbow-flexion-extension-range-of-motion",
+      "name": "Elbow Flexion / Extension Range of Motion",
+      "aliases": [
+        "Active Elbow ROM",
+        "Elbow Bending and Straightening ROM",
+        "Elbow Flexion and Extension Mobility"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/elbow-flexion-extension-range-of-motion",
+      "poster": "https://previews.movekit.com/exercises/elbow-flexion-extension-range-of-motion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/elbow-flexion-extension-range-of-motion/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "145",
       "slug": "ez-bar-preacher-curl",
       "name": "EZ Bar Preacher Curl",
@@ -921,6 +956,48 @@
       "met": 2.9,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "820",
+      "slug": "flexed-arm-hang",
+      "name": "Flexed-Arm Hang (chin above the bar)",
+      "aliases": [
+        "Bent-Arm Hang",
+        "Chin-Over-Bar Hang",
+        "Isometric Pull-Up Top Hold"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/flexed-arm-hang",
+      "poster": "https://previews.movekit.com/exercises/flexed-arm-hang/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/flexed-arm-hang/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
       "isUnilateral": false
     },
     {

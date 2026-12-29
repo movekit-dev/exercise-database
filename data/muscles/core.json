@@ -1,7 +1,7 @@
 {
   "muscle": "Core",
   "slug": "core",
-  "count": 101,
+  "count": 106,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -2826,6 +2826,49 @@
       "isUnilateral": true
     },
     {
+      "id": "827",
+      "slug": "rotational-medicine-ball-throw",
+      "name": "Rotational Medicine Ball Throw",
+      "aliases": [
+        "Med Ball Rotational Wall Throw",
+        "Side Med Ball Scoop Toss",
+        "Rotational Med Ball Pass"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Adductors",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/rotational-medicine-ball-throw",
+      "poster": "https://previews.movekit.com/exercises/rotational-medicine-ball-throw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/rotational-medicine-ball-throw/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "522",
       "slug": "seated-pelvic-tilt-anterior-posterior",
       "name": "Seated Pelvic Tilt (Anterior / Posterior)",
@@ -2859,6 +2902,46 @@
       "url": "https://movekit.com/exercises/seated-pelvic-tilt-anterior-posterior",
       "poster": "https://previews.movekit.com/exercises/seated-pelvic-tilt-anterior-posterior/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/seated-pelvic-tilt-anterior-posterior/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "829",
+      "slug": "seated-thoracic-rotation-test",
+      "name": "Seated Trunk Rotation (thoracic rotation range)",
+      "aliases": [
+        "Seated T-Spine Rotation Test",
+        "Chair Thoracic Rotation Mobility",
+        "Seated Upper-Back Rotation Test"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.75,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-thoracic-rotation-test",
+      "poster": "https://previews.movekit.com/exercises/seated-thoracic-rotation-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-thoracic-rotation-test/video.mp4",
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
@@ -2933,6 +3016,42 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "837",
+      "slug": "sit-up-hold",
+      "name": "Sit-Up Hold (abdominal endurance)",
+      "aliases": [
+        "Isometric Sit-Up Hold",
+        "Half Sit-Up Hold",
+        "Static Crunch Endurance Hold"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/sit-up-hold",
+      "poster": "https://previews.movekit.com/exercises/sit-up-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sit-up-hold/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -3236,6 +3355,47 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "838",
+      "slug": "star-side-plank",
+      "name": "Gluteus Medius Plank (Star Plank)",
+      "aliases": [
+        "Star Side Plank",
+        "Side Plank Leg Lift Hold",
+        "Side Plank Star Hold"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Hip Abduction"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/star-side-plank",
+      "poster": "https://previews.movekit.com/exercises/star-side-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/star-side-plank/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -3723,6 +3883,45 @@
       "mechanic": "compound",
       "forceType": "other",
       "isUnilateral": true
+    },
+    {
+      "id": "844",
+      "slug": "upper-quarter-y-balance-test",
+      "name": "Upper Quarter Y-Balance Test",
+      "aliases": [
+        "UQYBT",
+        "Y-Balance Upper Quarter Test",
+        "Push-Up Plank Y-Reach Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.42,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/upper-quarter-y-balance-test",
+      "poster": "https://previews.movekit.com/exercises/upper-quarter-y-balance-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/upper-quarter-y-balance-test/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "399",

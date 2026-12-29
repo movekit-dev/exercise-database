@@ -1,7 +1,7 @@
 {
   "muscle": "Triceps",
   "slug": "triceps",
-  "count": 45,
+  "count": 47,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -991,7 +991,6 @@
       "name": "MB Throw",
       "aliases": [
         "Medicine Ball Throw",
-        "Overhead Medicine Ball Throw",
         "Med Ball Throw",
         "Overhead MB Throw"
       ],
@@ -1186,6 +1185,47 @@
       "preview": "https://previews.movekit.com/exercises/reverse-grip-tricep-pushdown/video.mp4",
       "met": 3,
       "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "828",
+      "slug": "seated-medicine-ball-chest-throw",
+      "name": "Seated Medicine Ball Throw",
+      "aliases": [
+        "Seated Med Ball Chest Pass",
+        "Seated Medicine Ball Put",
+        "Seated Chest Throw Test"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-medicine-ball-chest-throw",
+      "poster": "https://previews.movekit.com/exercises/seated-medicine-ball-chest-throw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-medicine-ball-chest-throw/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false
     },
@@ -1653,6 +1693,47 @@
       "poster": "https://previews.movekit.com/exercises/wall-handstand-push-up/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/wall-handstand-push-up/video.mp4",
       "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "848",
+      "slug": "wall-push-up-plus",
+      "name": "Wall Push-Up Plus (scapular stability)",
+      "aliases": [
+        "Wall Push-Up with Scapular Protraction",
+        "Wall Serratus Punch Push-Up",
+        "Scapular Wall Push-Up Plus"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.3,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-push-up-plus",
+      "poster": "https://previews.movekit.com/exercises/wall-push-up-plus/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-push-up-plus/video.mp4",
+      "met": 4.2,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false

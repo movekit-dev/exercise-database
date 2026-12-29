@@ -1,7 +1,7 @@
 {
   "equipment": "Band",
   "slug": "band",
-  "count": 35,
+  "count": 36,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -975,6 +975,45 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "815",
+      "slug": "band-two-handed-rein-hold",
+      "name": "Two-Handed Resistance Band Hold (rein simulation)",
+      "aliases": [
+        "Banded Rein Hold",
+        "Two-Handed Band Isometric Row Hold",
+        "Seated Band Rein Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-two-handed-rein-hold",
+      "poster": "https://previews.movekit.com/exercises/band-two-handed-rein-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-two-handed-rein-hold/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
       "isUnilateral": false
     },
     {

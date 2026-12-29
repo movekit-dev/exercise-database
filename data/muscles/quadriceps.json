@@ -1,7 +1,7 @@
 {
   "muscle": "Quadriceps",
   "slug": "quadriceps",
-  "count": 181,
+  "count": 186,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -5070,6 +5070,45 @@
       "isUnilateral": true
     },
     {
+      "id": "832",
+      "slug": "single-leg-crossover-hop-for-distance",
+      "name": "Crossover Hop Test",
+      "aliases": [
+        "Single-Leg Crossover Hop",
+        "Zig-Zag Single-Leg Hop Test",
+        "Crossover Triple Hop Test"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-crossover-hop-for-distance",
+      "poster": "https://previews.movekit.com/exercises/single-leg-crossover-hop-for-distance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-crossover-hop-for-distance/video.mp4",
+      "met": 7.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
+    },
+    {
       "id": "536",
       "slug": "single-leg-hop",
       "name": "Single-Leg Hop",
@@ -5103,6 +5142,45 @@
       "url": "https://movekit.com/exercises/single-leg-hop",
       "poster": "https://previews.movekit.com/exercises/single-leg-hop/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/single-leg-hop/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
+    },
+    {
+      "id": "833",
+      "slug": "single-leg-hop-for-distance",
+      "name": "Single-Leg Hop for Distance",
+      "aliases": [
+        "Single-Leg Broad Jump Test",
+        "One-Legged Hop for Distance",
+        "Single Hop Test"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.42,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-hop-for-distance",
+      "poster": "https://previews.movekit.com/exercises/single-leg-hop-for-distance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-hop-for-distance/video.mp4",
       "met": 7.5,
       "mechanic": "compound",
       "forceType": "push",
@@ -5185,6 +5263,45 @@
       "poster": "https://previews.movekit.com/exercises/single-leg-step-down/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/single-leg-step-down/video.mp4",
       "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
+    },
+    {
+      "id": "835",
+      "slug": "single-leg-triple-hop-for-distance",
+      "name": "Triple Hop for Distance",
+      "aliases": [
+        "Single-Leg Triple Hop",
+        "Three-Hop Single-Leg Test",
+        "Triple Broad Hop Test"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-triple-hop-for-distance",
+      "poster": "https://previews.movekit.com/exercises/single-leg-triple-hop-for-distance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-triple-hop-for-distance/video.mp4",
+      "met": 7.5,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": true
@@ -6174,6 +6291,43 @@
       "isUnilateral": false
     },
     {
+      "id": "839",
+      "slug": "supine-hip-flexion-range-of-motion",
+      "name": "Supine Hip Flexion Range of Motion",
+      "aliases": [
+        "Active Supine Hip Flexion",
+        "Lying Single-Leg Hip Flexion ROM",
+        "Supine Knee-to-Chest ROM"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/supine-hip-flexion-range-of-motion",
+      "poster": "https://previews.movekit.com/exercises/supine-hip-flexion-range-of-motion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/supine-hip-flexion-range-of-motion/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true
+    },
+    {
       "id": "632",
       "slug": "suspension-assisted-jump-squat",
       "name": "Suspension Assisted Jump Squat",
@@ -6702,6 +6856,46 @@
       "poster": "https://previews.movekit.com/exercises/thomas-test-hip-extension/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/thomas-test-hip-extension/video.mp4",
       "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "842",
+      "slug": "three-minute-step-test",
+      "name": "3-Minute Step Test",
+      "aliases": [
+        "YMCA 3-Minute Step Test",
+        "Three-Minute Cardio Step Test",
+        "Step Test Endurance"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.9,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/three-minute-step-test",
+      "poster": "https://previews.movekit.com/exercises/three-minute-step-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/three-minute-step-test/video.mp4",
+      "met": 6.5,
       "mechanic": null,
       "forceType": "other",
       "isUnilateral": false

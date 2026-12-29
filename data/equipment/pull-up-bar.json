@@ -1,7 +1,7 @@
 {
   "equipment": "Pull-up Bar",
   "slug": "pull-up-bar",
-  "count": 23,
+  "count": 24,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -211,6 +211,48 @@
       "preview": "https://previews.movekit.com/exercises/dead-hang/video.mp4",
       "met": 2.3,
       "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "820",
+      "slug": "flexed-arm-hang",
+      "name": "Flexed-Arm Hang (chin above the bar)",
+      "aliases": [
+        "Bent-Arm Hang",
+        "Chin-Over-Bar Hang",
+        "Isometric Pull-Up Top Hold"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/flexed-arm-hang",
+      "poster": "https://previews.movekit.com/exercises/flexed-arm-hang/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/flexed-arm-hang/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
       "forceType": "static",
       "isUnilateral": false
     },

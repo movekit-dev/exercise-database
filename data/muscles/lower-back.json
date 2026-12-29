@@ -1,7 +1,7 @@
 {
   "muscle": "Lower Back",
   "slug": "lower-back",
-  "count": 17,
+  "count": 18,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -617,6 +617,45 @@
       "mechanic": "isolation",
       "forceType": "hinge",
       "isUnilateral": true
+    },
+    {
+      "id": "836",
+      "slug": "sit-and-reach-test",
+      "name": "Sit-and-Reach Test",
+      "aliases": [
+        "Seated Hamstring Reach Test",
+        "Floor Sit and Reach",
+        "Sit and Reach Flexibility Test"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/sit-and-reach-test",
+      "poster": "https://previews.movekit.com/exercises/sit-and-reach-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sit-and-reach-test/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "204",

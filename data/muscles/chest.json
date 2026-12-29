@@ -1,7 +1,7 @@
 {
   "muscle": "Chest",
   "slug": "chest",
-  "count": 88,
+  "count": 93,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -760,6 +760,44 @@
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": true
+    },
+    {
+      "id": "817",
+      "slug": "clasped-hands-shoulder-extension",
+      "name": "Shoulder Extension, Hands Clasped Behind the Back",
+      "aliases": [
+        "Behind-the-Back Shoulder Extension",
+        "Clasped-Hands Chest Opener",
+        "Standing Shoulder Extension Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/clasped-hands-shoulder-extension",
+      "poster": "https://previews.movekit.com/exercises/clasped-hands-shoulder-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/clasped-hands-shoulder-extension/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "449",
@@ -1975,7 +2013,6 @@
       "name": "MB Throw",
       "aliases": [
         "Medicine Ball Throw",
-        "Overhead Medicine Ball Throw",
         "Med Ball Throw",
         "Overhead MB Throw"
       ],
@@ -2416,6 +2453,46 @@
       "isUnilateral": false
     },
     {
+      "id": "825",
+      "slug": "push-up-position-hand-taps",
+      "name": "Hand Taps in Push-Up Position (adapted CKCUEST)",
+      "aliases": [
+        "CKCUEST Hand Taps",
+        "Closed Kinetic Chain Upper Extremity Stability Test",
+        "Push-Up Plank Hand Taps"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.83,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/push-up-position-hand-taps",
+      "poster": "https://previews.movekit.com/exercises/push-up-position-hand-taps/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/push-up-position-hand-taps/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "333",
       "slug": "reverse-grip-barbell-bench-press",
       "name": "Reverse-Grip Barbell Bench Press",
@@ -2490,6 +2567,47 @@
       "poster": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/reverse-grip-incline-push-up/video.mp4",
       "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "828",
+      "slug": "seated-medicine-ball-chest-throw",
+      "name": "Seated Medicine Ball Throw",
+      "aliases": [
+        "Seated Med Ball Chest Pass",
+        "Seated Medicine Ball Put",
+        "Seated Chest Throw Test"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-medicine-ball-chest-throw",
+      "poster": "https://previews.movekit.com/exercises/seated-medicine-ball-chest-throw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-medicine-ball-chest-throw/video.mp4",
+      "met": 6.8,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false
@@ -2800,6 +2918,44 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "841",
+      "slug": "supine-t-chest-opener",
+      "name": "Supine Chest Opening in a \"T\" Position",
+      "aliases": [
+        "Supine T Stretch",
+        "Floor T Chest Stretch",
+        "Lying T Pec Opener"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/supine-t-chest-opener",
+      "poster": "https://previews.movekit.com/exercises/supine-t-chest-opener/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/supine-t-chest-opener/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -3219,6 +3375,47 @@
       "url": "https://movekit.com/exercises/wall-push-up",
       "poster": "https://previews.movekit.com/exercises/wall-push-up/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/wall-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "848",
+      "slug": "wall-push-up-plus",
+      "name": "Wall Push-Up Plus (scapular stability)",
+      "aliases": [
+        "Wall Push-Up with Scapular Protraction",
+        "Wall Serratus Punch Push-Up",
+        "Scapular Wall Push-Up Plus"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.3,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-push-up-plus",
+      "poster": "https://previews.movekit.com/exercises/wall-push-up-plus/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-push-up-plus/video.mp4",
       "met": 4.2,
       "mechanic": "compound",
       "forceType": "push",

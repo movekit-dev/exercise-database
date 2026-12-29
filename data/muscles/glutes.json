@@ -1,7 +1,7 @@
 {
   "muscle": "Glutes",
   "slug": "glutes",
-  "count": 189,
+  "count": 194,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -4935,6 +4935,47 @@
       "isUnilateral": false
     },
     {
+      "id": "822",
+      "slug": "overhead-medicine-ball-throw-test",
+      "name": "Overhead Medicine Ball Throw",
+      "aliases": [
+        "Overhead Med Ball Wall Throw",
+        "Standing Overhead Med Ball Pass",
+        "Two-Hand Overhead Medicine Ball Throw"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/overhead-medicine-ball-throw-test",
+      "poster": "https://previews.movekit.com/exercises/overhead-medicine-ball-throw-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/overhead-medicine-ball-throw-test/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "573",
       "slug": "pistol-squat",
       "name": "Pistol Squat",
@@ -5496,6 +5537,45 @@
       "isUnilateral": true
     },
     {
+      "id": "832",
+      "slug": "single-leg-crossover-hop-for-distance",
+      "name": "Crossover Hop Test",
+      "aliases": [
+        "Single-Leg Crossover Hop",
+        "Zig-Zag Single-Leg Hop Test",
+        "Crossover Triple Hop Test"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-crossover-hop-for-distance",
+      "poster": "https://previews.movekit.com/exercises/single-leg-crossover-hop-for-distance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-crossover-hop-for-distance/video.mp4",
+      "met": 7.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
+    },
+    {
       "id": "357",
       "slug": "single-leg-dumbbell-romanian-deadlift",
       "name": "Single-Leg Dumbbell Romanian Deadlift",
@@ -5613,6 +5693,45 @@
       "met": 5.8,
       "mechanic": "compound",
       "forceType": "hinge",
+      "isUnilateral": true
+    },
+    {
+      "id": "833",
+      "slug": "single-leg-hop-for-distance",
+      "name": "Single-Leg Hop for Distance",
+      "aliases": [
+        "Single-Leg Broad Jump Test",
+        "One-Legged Hop for Distance",
+        "Single Hop Test"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.42,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-hop-for-distance",
+      "poster": "https://previews.movekit.com/exercises/single-leg-hop-for-distance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-hop-for-distance/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": true
     },
     {
@@ -6118,6 +6237,47 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "838",
+      "slug": "star-side-plank",
+      "name": "Gluteus Medius Plank (Star Plank)",
+      "aliases": [
+        "Star Side Plank",
+        "Side Plank Leg Lift Hold",
+        "Side Plank Star Hold"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Hip Abduction"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/star-side-plank",
+      "poster": "https://previews.movekit.com/exercises/star-side-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/star-side-plank/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -6964,6 +7124,46 @@
       "poster": "https://previews.movekit.com/exercises/tempo-run/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/tempo-run/video.mp4",
       "met": 7,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "842",
+      "slug": "three-minute-step-test",
+      "name": "3-Minute Step Test",
+      "aliases": [
+        "YMCA 3-Minute Step Test",
+        "Three-Minute Cardio Step Test",
+        "Step Test Endurance"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.9,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/three-minute-step-test",
+      "poster": "https://previews.movekit.com/exercises/three-minute-step-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/three-minute-step-test/video.mp4",
+      "met": 6.5,
       "mechanic": null,
       "forceType": "other",
       "isUnilateral": false

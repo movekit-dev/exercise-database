@@ -1,7 +1,7 @@
 {
   "equipment": "Dumbbell",
   "slug": "dumbbell",
-  "count": 144,
+  "count": 146,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -4616,6 +4616,43 @@
       "isUnilateral": true
     },
     {
+      "id": "821",
+      "slug": "light-load-horizontal-arm-hold",
+      "name": "Light-Load Horizontal Arm Hold",
+      "aliases": [
+        "Dumbbell Horizontal Arm Hold",
+        "Isometric Lateral Arm Hold",
+        "Weighted T-Hold"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/light-load-horizontal-arm-hold",
+      "poster": "https://previews.movekit.com/exercises/light-load-horizontal-arm-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/light-load-horizontal-arm-hold/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "497",
       "slug": "loaded-wrist-extensor-eccentric",
       "name": "Loaded Wrist-Extensor Eccentric",
@@ -5040,6 +5077,44 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "830",
+      "slug": "side-lying-external-rotation-endurance",
+      "name": "Side-Lying External Rotation Endurance (bottle or light dumbbell)",
+      "aliases": [
+        "Side-Lying DB External Rotation",
+        "Side-Lying Rotator Cuff Endurance",
+        "Weighted Side-Lying External Rotation"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation",
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/side-lying-external-rotation-endurance",
+      "poster": "https://previews.movekit.com/exercises/side-lying-external-rotation-endurance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/side-lying-external-rotation-endurance/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {

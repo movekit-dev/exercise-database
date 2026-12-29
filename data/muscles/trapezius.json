@@ -1,7 +1,7 @@
 {
   "muscle": "Trapezius",
   "slug": "trapezius",
-  "count": 48,
+  "count": 50,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -1127,6 +1127,45 @@
       "isUnilateral": false
     },
     {
+      "id": "824",
+      "slug": "prone-w-hold",
+      "name": "Prone W Hold (retraction + external rotation)",
+      "aliases": [
+        "Prone Scapular W Hold",
+        "Face-Down W Raise Hold",
+        "Prone External Rotation W Hold"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-w-hold",
+      "poster": "https://previews.movekit.com/exercises/prone-w-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-w-hold/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "804",
       "slug": "prone-w-raises",
       "name": "Prone W Raises",
@@ -1806,6 +1845,46 @@
       "met": 3.3,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "845",
+      "slug": "wall-angel-test",
+      "name": "Wall Angel Test",
+      "aliases": [
+        "Standing Wall Angels",
+        "Wall Angel Shoulder Mobility",
+        "Back-to-Wall Arm Slides"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-angel-test",
+      "poster": "https://previews.movekit.com/exercises/wall-angel-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-angel-test/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "static",
       "isUnilateral": false
     },
     {

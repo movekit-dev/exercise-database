@@ -1,7 +1,7 @@
 {
   "equipment": "Bench",
   "slug": "bench",
-  "count": 116,
+  "count": 117,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -3709,6 +3709,44 @@
       "preview": "https://previews.movekit.com/exercises/seated-dumbbell-upright-row-to-press/video.mp4",
       "met": 5,
       "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "831",
+      "slug": "side-lying-lateral-neck-lift",
+      "name": "Side-Lying Neck Endurance (lateral head lift)",
+      "aliases": [
+        "Side-Lying Lateral Neck Flexion",
+        "Lateral Neck Endurance Hold",
+        "Side-Lying Neck Lift"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.77,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/side-lying-lateral-neck-lift",
+      "poster": "https://previews.movekit.com/exercises/side-lying-lateral-neck-lift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/side-lying-lateral-neck-lift/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
       "forceType": "other",
       "isUnilateral": false
     },

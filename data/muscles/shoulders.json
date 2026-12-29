@@ -1,7 +1,7 @@
 {
   "muscle": "Shoulders",
   "slug": "shoulders",
-  "count": 134,
+  "count": 147,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -49,6 +49,43 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "814",
+      "slug": "apley-scratch-test",
+      "name": "Apley Scratch Test (hand-behind-back reach)",
+      "aliases": [
+        "Apley's Scratch Test",
+        "Back Scratch Shoulder Mobility Test",
+        "Hand-Behind-Back Shoulder Reach"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.17,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/apley-scratch-test",
+      "poster": "https://previews.movekit.com/exercises/apley-scratch-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/apley-scratch-test/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
       "isUnilateral": false
     },
     {
@@ -1535,6 +1572,44 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "817",
+      "slug": "clasped-hands-shoulder-extension",
+      "name": "Shoulder Extension, Hands Clasped Behind the Back",
+      "aliases": [
+        "Behind-the-Back Shoulder Extension",
+        "Clasped-Hands Chest Opener",
+        "Standing Shoulder Extension Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/clasped-hands-shoulder-extension",
+      "poster": "https://previews.movekit.com/exercises/clasped-hands-shoulder-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/clasped-hands-shoulder-extension/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -3121,6 +3196,43 @@
       "isUnilateral": true
     },
     {
+      "id": "821",
+      "slug": "light-load-horizontal-arm-hold",
+      "name": "Light-Load Horizontal Arm Hold",
+      "aliases": [
+        "Dumbbell Horizontal Arm Hold",
+        "Isometric Lateral Arm Hold",
+        "Weighted T-Hold"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/light-load-horizontal-arm-hold",
+      "poster": "https://previews.movekit.com/exercises/light-load-horizontal-arm-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/light-load-horizontal-arm-hold/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "501",
       "slug": "lying-single-arm-lateral-raise",
       "name": "Lying One-Arm Lateral Raise",
@@ -3426,6 +3538,47 @@
       "isUnilateral": false
     },
     {
+      "id": "822",
+      "slug": "overhead-medicine-ball-throw-test",
+      "name": "Overhead Medicine Ball Throw",
+      "aliases": [
+        "Overhead Med Ball Wall Throw",
+        "Standing Overhead Med Ball Pass",
+        "Two-Hand Overhead Medicine Ball Throw"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/overhead-medicine-ball-throw-test",
+      "poster": "https://previews.movekit.com/exercises/overhead-medicine-ball-throw-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/overhead-medicine-ball-throw-test/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "507",
       "slug": "pike-push-up",
       "name": "Pike Push-Up",
@@ -3534,6 +3687,45 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "824",
+      "slug": "prone-w-hold",
+      "name": "Prone W Hold (retraction + external rotation)",
+      "aliases": [
+        "Prone Scapular W Hold",
+        "Face-Down W Raise Hold",
+        "Prone External Rotation W Hold"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-w-hold",
+      "poster": "https://previews.movekit.com/exercises/prone-w-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-w-hold/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -3733,6 +3925,46 @@
       "isUnilateral": false
     },
     {
+      "id": "825",
+      "slug": "push-up-position-hand-taps",
+      "name": "Hand Taps in Push-Up Position (adapted CKCUEST)",
+      "aliases": [
+        "CKCUEST Hand Taps",
+        "Closed Kinetic Chain Upper Extremity Stability Test",
+        "Push-Up Plank Hand Taps"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.83,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/push-up-position-hand-taps",
+      "poster": "https://previews.movekit.com/exercises/push-up-position-hand-taps/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/push-up-position-hand-taps/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "338",
       "slug": "reverse-pec-deck",
       "name": "Reverse Pec Deck",
@@ -3769,6 +4001,49 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "827",
+      "slug": "rotational-medicine-ball-throw",
+      "name": "Rotational Medicine Ball Throw",
+      "aliases": [
+        "Med Ball Rotational Wall Throw",
+        "Side Med Ball Scoop Toss",
+        "Rotational Med Ball Pass"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Adductors",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/rotational-medicine-ball-throw",
+      "poster": "https://previews.movekit.com/exercises/rotational-medicine-ball-throw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/rotational-medicine-ball-throw/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": false
     },
     {
@@ -3961,6 +4236,44 @@
       "met": 6.5,
       "mechanic": null,
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "830",
+      "slug": "side-lying-external-rotation-endurance",
+      "name": "Side-Lying External Rotation Endurance (bottle or light dumbbell)",
+      "aliases": [
+        "Side-Lying DB External Rotation",
+        "Side-Lying Rotator Cuff Endurance",
+        "Weighted Side-Lying External Rotation"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation",
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/side-lying-external-rotation-endurance",
+      "poster": "https://previews.movekit.com/exercises/side-lying-external-rotation-endurance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/side-lying-external-rotation-endurance/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {
@@ -4871,6 +5184,42 @@
       "isUnilateral": false
     },
     {
+      "id": "843",
+      "slug": "total-shoulder-rotation-arc-test",
+      "name": "Total Shoulder Rotation Arc (external + internal rotation, smartphone-measured)",
+      "aliases": [
+        "Supine Shoulder Rotation Arc",
+        "90/90 Shoulder Internal External Rotation ROM",
+        "Shoulder Total Arc of Motion Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility",
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/total-shoulder-rotation-arc-test",
+      "poster": "https://previews.movekit.com/exercises/total-shoulder-rotation-arc-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/total-shoulder-rotation-arc-test/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "577",
       "slug": "turkish-get-up",
       "name": "Turkish Get-Up",
@@ -4947,6 +5296,45 @@
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "844",
+      "slug": "upper-quarter-y-balance-test",
+      "name": "Upper Quarter Y-Balance Test",
+      "aliases": [
+        "UQYBT",
+        "Y-Balance Upper Quarter Test",
+        "Push-Up Plank Y-Reach Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.42,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/upper-quarter-y-balance-test",
+      "poster": "https://previews.movekit.com/exercises/upper-quarter-y-balance-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/upper-quarter-y-balance-test/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
       "isUnilateral": false
     },
     {
@@ -5037,6 +5425,46 @@
       "isUnilateral": false
     },
     {
+      "id": "846",
+      "slug": "wall-handstand-hold-test",
+      "name": "Wall Handstand Hold",
+      "aliases": [
+        "Chest-to-Wall Handstand Hold",
+        "Wall Handstand Endurance Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.42,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-handstand-hold-test",
+      "poster": "https://previews.movekit.com/exercises/wall-handstand-hold-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-handstand-hold-test/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "784",
       "slug": "wall-handstand-push-up",
       "name": "Wall Handstand Push-Up",
@@ -5074,6 +5502,84 @@
       "poster": "https://previews.movekit.com/exercises/wall-handstand-push-up/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/wall-handstand-push-up/video.mp4",
       "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "847",
+      "slug": "wall-horizontal-adduction-shoulder-stretch",
+      "name": "Posterior Shoulder Flexibility (horizontal adduction against a wall)",
+      "aliases": [
+        "Wall Cross-Body Shoulder Stretch",
+        "Wall Posterior Capsule Stretch",
+        "Standing Wall Horizontal Adduction"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-horizontal-adduction-shoulder-stretch",
+      "poster": "https://previews.movekit.com/exercises/wall-horizontal-adduction-shoulder-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-horizontal-adduction-shoulder-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "848",
+      "slug": "wall-push-up-plus",
+      "name": "Wall Push-Up Plus (scapular stability)",
+      "aliases": [
+        "Wall Push-Up with Scapular Protraction",
+        "Wall Serratus Punch Push-Up",
+        "Scapular Wall Push-Up Plus"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.3,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-push-up-plus",
+      "poster": "https://previews.movekit.com/exercises/wall-push-up-plus/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-push-up-plus/video.mp4",
+      "met": 4.2,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false

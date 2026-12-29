@@ -1,7 +1,7 @@
 {
   "muscle": "Hamstrings",
   "slug": "hamstrings",
-  "count": 70,
+  "count": 72,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -2079,6 +2079,45 @@
       "isUnilateral": true
     },
     {
+      "id": "836",
+      "slug": "sit-and-reach-test",
+      "name": "Sit-and-Reach Test",
+      "aliases": [
+        "Seated Hamstring Reach Test",
+        "Floor Sit and Reach",
+        "Sit and Reach Flexibility Test"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/sit-and-reach-test",
+      "poster": "https://previews.movekit.com/exercises/sit-and-reach-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sit-and-reach-test/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "538",
       "slug": "slider-leg-curl",
       "name": "Slider Leg Curl",
@@ -2347,6 +2386,44 @@
       "met": 3,
       "mechanic": "compound",
       "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "840",
+      "slug": "supine-straight-leg-raise-test",
+      "name": "Straight Leg Raise (SLR)",
+      "aliases": [
+        "Active Straight Leg Raise Test",
+        "ASLR Test",
+        "Supine Hamstring Raise Test"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/supine-straight-leg-raise-test",
+      "poster": "https://previews.movekit.com/exercises/supine-straight-leg-raise-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/supine-straight-leg-raise-test/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
       "isUnilateral": false
     },
     {

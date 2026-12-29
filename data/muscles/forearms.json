@@ -1,7 +1,7 @@
 {
   "muscle": "Forearms",
   "slug": "forearms",
-  "count": 22,
+  "count": 26,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,82 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "815",
+      "slug": "band-two-handed-rein-hold",
+      "name": "Two-Handed Resistance Band Hold (rein simulation)",
+      "aliases": [
+        "Banded Rein Hold",
+        "Two-Handed Band Isometric Row Hold",
+        "Seated Band Rein Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-two-handed-rein-hold",
+      "poster": "https://previews.movekit.com/exercises/band-two-handed-rein-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-two-handed-rein-hold/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "816",
+      "slug": "barbell-front-rack-position-hold",
+      "name": "Front Rack Position (bar in front of the shoulders)",
+      "aliases": [
+        "Barbell Front Rack Hold",
+        "Front Rack Mobility Hold",
+        "Clean Rack Position Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-front-rack-position-hold",
+      "poster": "https://previews.movekit.com/exercises/barbell-front-rack-position-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-front-rack-position-hold/video.mp4",
+      "met": 6,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
+    },
     {
       "id": "43",
       "slug": "barbell-wrist-curl",
@@ -552,6 +628,78 @@
       "mechanic": "isolation",
       "forceType": "static",
       "isUnilateral": true
+    },
+    {
+      "id": "823",
+      "slug": "prayer-position-wrist-mobility",
+      "name": "Wrist Flexion / Extension Mobility (prayer position)",
+      "aliases": [
+        "Prayer Wrist Stretch",
+        "Reverse Prayer Wrist Mobility",
+        "Seated Prayer Wrist Flexion Extension"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility",
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/prayer-position-wrist-mobility",
+      "poster": "https://previews.movekit.com/exercises/prayer-position-wrist-mobility/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prayer-position-wrist-mobility/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "826",
+      "slug": "quadruped-wrist-extension-mobility",
+      "name": "Weight-Bearing Wrist Extension Mobility (all fours)",
+      "aliases": [
+        "All-Fours Wrist Extension Stretch",
+        "Tabletop Wrist Rocking",
+        "Quadruped Wrist Mobility"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/quadruped-wrist-extension-mobility",
+      "poster": "https://previews.movekit.com/exercises/quadruped-wrist-extension-mobility/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/quadruped-wrist-extension-mobility/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "334",

@@ -1,7 +1,7 @@
 {
   "equipment": "Barbell",
   "slug": "barbell",
-  "count": 96,
+  "count": 97,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -576,6 +576,43 @@
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": true
+    },
+    {
+      "id": "816",
+      "slug": "barbell-front-rack-position-hold",
+      "name": "Front Rack Position (bar in front of the shoulders)",
+      "aliases": [
+        "Barbell Front Rack Hold",
+        "Front Rack Mobility Hold",
+        "Clean Rack Position Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-front-rack-position-hold",
+      "poster": "https://previews.movekit.com/exercises/barbell-front-rack-position-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-front-rack-position-hold/video.mp4",
+      "met": 6,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "26",

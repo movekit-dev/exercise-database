@@ -1,7 +1,7 @@
 {
   "muscle": "Back",
   "slug": "back",
-  "count": 110,
+  "count": 113,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -1370,6 +1370,48 @@
       "mechanic": "compound",
       "forceType": "pull",
       "isUnilateral": true
+    },
+    {
+      "id": "820",
+      "slug": "flexed-arm-hang",
+      "name": "Flexed-Arm Hang (chin above the bar)",
+      "aliases": [
+        "Bent-Arm Hang",
+        "Chin-Over-Bar Hang",
+        "Isometric Pull-Up Top Hold"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/flexed-arm-hang",
+      "poster": "https://previews.movekit.com/exercises/flexed-arm-hang/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/flexed-arm-hang/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "681",
@@ -4104,6 +4146,85 @@
       "poster": "https://previews.movekit.com/exercises/versaclimber/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/versaclimber/video.mp4",
       "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "845",
+      "slug": "wall-angel-test",
+      "name": "Wall Angel Test",
+      "aliases": [
+        "Standing Wall Angels",
+        "Wall Angel Shoulder Mobility",
+        "Back-to-Wall Arm Slides"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-angel-test",
+      "poster": "https://previews.movekit.com/exercises/wall-angel-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-angel-test/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "849",
+      "slug": "wall-streamline-position-test",
+      "name": "Wall Streamline Position Test",
+      "aliases": [
+        "Wall Overhead Streamline Hold",
+        "Standing Streamline Shoulder Mobility Test",
+        "Back-to-Wall Overhead Reach Test"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.92,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-streamline-position-test",
+      "poster": "https://previews.movekit.com/exercises/wall-streamline-position-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-streamline-position-test/video.mp4",
+      "met": 2.5,
       "mechanic": null,
       "forceType": "other",
       "isUnilateral": false

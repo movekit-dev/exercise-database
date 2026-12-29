@@ -1,5 +1,5 @@
 {
-  "count": 811,
+  "count": 849,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -302,6 +302,80 @@
       "isUnilateral": false
     },
     {
+      "id": "812",
+      "slug": "adductor-squeeze-test-knees-bent",
+      "name": "Adductor Squeeze Test, Knees Flexed",
+      "aliases": [
+        "Bent-Knee Adductor Squeeze",
+        "45-Degree Adductor Squeeze Test",
+        "Hook-Lying Groin Squeeze Test"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/adductor-squeeze-test-knees-bent",
+      "poster": "https://previews.movekit.com/exercises/adductor-squeeze-test-knees-bent/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/adductor-squeeze-test-knees-bent/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "813",
+      "slug": "adductor-squeeze-test-knees-straight",
+      "name": "Adductor Squeeze Test, Knees Extended",
+      "aliases": [
+        "Straight-Leg Adductor Squeeze",
+        "0-Degree Adductor Squeeze Test",
+        "Extended-Knee Groin Squeeze Test"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/adductor-squeeze-test-knees-straight",
+      "poster": "https://previews.movekit.com/exercises/adductor-squeeze-test-knees-straight/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/adductor-squeeze-test-knees-straight/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "713",
       "slug": "alternating-dumbbell-clean",
       "name": "Alternating Dumbbell Clean",
@@ -493,6 +567,43 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "814",
+      "slug": "apley-scratch-test",
+      "name": "Apley Scratch Test (hand-behind-back reach)",
+      "aliases": [
+        "Apley's Scratch Test",
+        "Back Scratch Shoulder Mobility Test",
+        "Hand-Behind-Back Shoulder Reach"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.17,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/apley-scratch-test",
+      "poster": "https://previews.movekit.com/exercises/apley-scratch-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/apley-scratch-test/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
       "isUnilateral": false
     },
     {
@@ -1979,6 +2090,45 @@
       "isUnilateral": false
     },
     {
+      "id": "815",
+      "slug": "band-two-handed-rein-hold",
+      "name": "Two-Handed Resistance Band Hold (rein simulation)",
+      "aliases": [
+        "Banded Rein Hold",
+        "Two-Handed Band Isometric Row Hold",
+        "Seated Band Rein Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-two-handed-rein-hold",
+      "poster": "https://previews.movekit.com/exercises/band-two-handed-rein-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-two-handed-rein-hold/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "16",
       "slug": "band-wood-chopper",
       "name": "Band Wood Chopper",
@@ -2770,6 +2920,43 @@
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": true
+    },
+    {
+      "id": "816",
+      "slug": "barbell-front-rack-position-hold",
+      "name": "Front Rack Position (bar in front of the shoulders)",
+      "aliases": [
+        "Barbell Front Rack Hold",
+        "Front Rack Mobility Hold",
+        "Clean Rack Position Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-front-rack-position-hold",
+      "poster": "https://previews.movekit.com/exercises/barbell-front-rack-position-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-front-rack-position-hold/video.mp4",
+      "met": 6,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
     },
     {
       "id": "26",
@@ -7724,6 +7911,44 @@
       "isUnilateral": false
     },
     {
+      "id": "817",
+      "slug": "clasped-hands-shoulder-extension",
+      "name": "Shoulder Extension, Hands Clasped Behind the Back",
+      "aliases": [
+        "Behind-the-Back Shoulder Extension",
+        "Clasped-Hands Chest Opener",
+        "Standing Shoulder Extension Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/clasped-hands-shoulder-extension",
+      "poster": "https://previews.movekit.com/exercises/clasped-hands-shoulder-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/clasped-hands-shoulder-extension/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "247",
       "slug": "close-grip-barbell-curl",
       "name": "Close-Grip Barbell Curl",
@@ -8557,6 +8782,41 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "818",
+      "slug": "deep-neck-flexor-endurance-test",
+      "name": "Deep Neck Flexor Endurance Test",
+      "aliases": [
+        "Neck Flexor Endurance Test",
+        "Cranio-Cervical Flexion Hold",
+        "Supine Chin Tuck Endurance Test"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.25,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/deep-neck-flexor-endurance-test",
+      "poster": "https://previews.movekit.com/exercises/deep-neck-flexor-endurance-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/deep-neck-flexor-endurance-test/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "other",
       "isUnilateral": false
     },
     {
@@ -12761,6 +13021,41 @@
       "isUnilateral": false
     },
     {
+      "id": "819",
+      "slug": "elbow-flexion-extension-range-of-motion",
+      "name": "Elbow Flexion / Extension Range of Motion",
+      "aliases": [
+        "Active Elbow ROM",
+        "Elbow Bending and Straightening ROM",
+        "Elbow Flexion and Extension Mobility"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/elbow-flexion-extension-range-of-motion",
+      "poster": "https://previews.movekit.com/exercises/elbow-flexion-extension-range-of-motion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/elbow-flexion-extension-range-of-motion/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "144",
       "slug": "elbow-side-plank",
       "name": "Elbow Side Plank",
@@ -13051,6 +13346,48 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "820",
+      "slug": "flexed-arm-hang",
+      "name": "Flexed-Arm Hang (chin above the bar)",
+      "aliases": [
+        "Bent-Arm Hang",
+        "Chin-Over-Bar Hang",
+        "Isometric Pull-Up Top Hold"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/flexed-arm-hang",
+      "poster": "https://previews.movekit.com/exercises/flexed-arm-hang/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/flexed-arm-hang/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -17557,6 +17894,43 @@
       "isUnilateral": false
     },
     {
+      "id": "821",
+      "slug": "light-load-horizontal-arm-hold",
+      "name": "Light-Load Horizontal Arm Hold",
+      "aliases": [
+        "Dumbbell Horizontal Arm Hold",
+        "Isometric Lateral Arm Hold",
+        "Weighted T-Hold"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/light-load-horizontal-arm-hold",
+      "poster": "https://previews.movekit.com/exercises/light-load-horizontal-arm-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/light-load-horizontal-arm-hold/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "497",
       "slug": "loaded-wrist-extensor-eccentric",
       "name": "Loaded Wrist-Extensor Eccentric",
@@ -19299,7 +19673,6 @@
       "name": "MB Throw",
       "aliases": [
         "Medicine Ball Throw",
-        "Overhead Medicine Ball Throw",
         "Med Ball Throw",
         "Overhead MB Throw"
       ],
@@ -20076,6 +20449,47 @@
       "isUnilateral": false
     },
     {
+      "id": "822",
+      "slug": "overhead-medicine-ball-throw-test",
+      "name": "Overhead Medicine Ball Throw",
+      "aliases": [
+        "Overhead Med Ball Wall Throw",
+        "Standing Overhead Med Ball Pass",
+        "Two-Hand Overhead Medicine Ball Throw"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/overhead-medicine-ball-throw-test",
+      "poster": "https://previews.movekit.com/exercises/overhead-medicine-ball-throw-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/overhead-medicine-ball-throw-test/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "325",
       "slug": "pallof-press",
       "name": "Pallof Press",
@@ -20774,6 +21188,43 @@
       "isUnilateral": false
     },
     {
+      "id": "823",
+      "slug": "prayer-position-wrist-mobility",
+      "name": "Wrist Flexion / Extension Mobility (prayer position)",
+      "aliases": [
+        "Prayer Wrist Stretch",
+        "Reverse Prayer Wrist Mobility",
+        "Seated Prayer Wrist Flexion Extension"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility",
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/prayer-position-wrist-mobility",
+      "poster": "https://previews.movekit.com/exercises/prayer-position-wrist-mobility/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prayer-position-wrist-mobility/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "510",
       "slug": "press-sit-up",
       "name": "Press Sit-Up",
@@ -21002,6 +21453,45 @@
       "met": 4.2,
       "mechanic": "compound",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "824",
+      "slug": "prone-w-hold",
+      "name": "Prone W Hold (retraction + external rotation)",
+      "aliases": [
+        "Prone Scapular W Hold",
+        "Face-Down W Raise Hold",
+        "Prone External Rotation W Hold"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-w-hold",
+      "poster": "https://previews.movekit.com/exercises/prone-w-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-w-hold/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -21319,6 +21809,46 @@
       "isUnilateral": false
     },
     {
+      "id": "825",
+      "slug": "push-up-position-hand-taps",
+      "name": "Hand Taps in Push-Up Position (adapted CKCUEST)",
+      "aliases": [
+        "CKCUEST Hand Taps",
+        "Closed Kinetic Chain Upper Extremity Stability Test",
+        "Push-Up Plank Hand Taps"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.83,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/push-up-position-hand-taps",
+      "poster": "https://previews.movekit.com/exercises/push-up-position-hand-taps/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/push-up-position-hand-taps/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "623",
       "slug": "quadruped-bent-knee-hip-extension",
       "name": "Quadruped Bent-Knee Hip Extension",
@@ -21390,6 +21920,41 @@
       "url": "https://movekit.com/exercises/quadruped-thoracic-rotation",
       "poster": "https://previews.movekit.com/exercises/quadruped-thoracic-rotation/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/quadruped-thoracic-rotation/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "826",
+      "slug": "quadruped-wrist-extension-mobility",
+      "name": "Weight-Bearing Wrist Extension Mobility (all fours)",
+      "aliases": [
+        "All-Fours Wrist Extension Stretch",
+        "Tabletop Wrist Rocking",
+        "Quadruped Wrist Mobility"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/quadruped-wrist-extension-mobility",
+      "poster": "https://previews.movekit.com/exercises/quadruped-wrist-extension-mobility/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/quadruped-wrist-extension-mobility/video.mp4",
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
@@ -21857,6 +22422,49 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
+      "id": "827",
+      "slug": "rotational-medicine-ball-throw",
+      "name": "Rotational Medicine Ball Throw",
+      "aliases": [
+        "Med Ball Rotational Wall Throw",
+        "Side Med Ball Scoop Toss",
+        "Rotational Med Ball Pass"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Adductors",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/rotational-medicine-ball-throw",
+      "poster": "https://previews.movekit.com/exercises/rotational-medicine-ball-throw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/rotational-medicine-ball-throw/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": false
     },
     {
@@ -22549,6 +23157,47 @@
       "isUnilateral": false
     },
     {
+      "id": "828",
+      "slug": "seated-medicine-ball-chest-throw",
+      "name": "Seated Medicine Ball Throw",
+      "aliases": [
+        "Seated Med Ball Chest Pass",
+        "Seated Medicine Ball Put",
+        "Seated Chest Throw Test"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-medicine-ball-chest-throw",
+      "poster": "https://previews.movekit.com/exercises/seated-medicine-ball-chest-throw/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-medicine-ball-chest-throw/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "522",
       "slug": "seated-pelvic-tilt-anterior-posterior",
       "name": "Seated Pelvic Tilt (Anterior / Posterior)",
@@ -22657,6 +23306,46 @@
       "url": "https://movekit.com/exercises/seated-thoracic-extension-chest-opener",
       "poster": "https://previews.movekit.com/exercises/seated-thoracic-extension-chest-opener/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/seated-thoracic-extension-chest-opener/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "829",
+      "slug": "seated-thoracic-rotation-test",
+      "name": "Seated Trunk Rotation (thoracic rotation range)",
+      "aliases": [
+        "Seated T-Spine Rotation Test",
+        "Chair Thoracic Rotation Mobility",
+        "Seated Upper-Back Rotation Test"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.75,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-thoracic-rotation-test",
+      "poster": "https://previews.movekit.com/exercises/seated-thoracic-rotation-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-thoracic-rotation-test/video.mp4",
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
@@ -22924,6 +23613,82 @@
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": true
+    },
+    {
+      "id": "830",
+      "slug": "side-lying-external-rotation-endurance",
+      "name": "Side-Lying External Rotation Endurance (bottle or light dumbbell)",
+      "aliases": [
+        "Side-Lying DB External Rotation",
+        "Side-Lying Rotator Cuff Endurance",
+        "Weighted Side-Lying External Rotation"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation",
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/side-lying-external-rotation-endurance",
+      "poster": "https://previews.movekit.com/exercises/side-lying-external-rotation-endurance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/side-lying-external-rotation-endurance/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "831",
+      "slug": "side-lying-lateral-neck-lift",
+      "name": "Side-Lying Neck Endurance (lateral head lift)",
+      "aliases": [
+        "Side-Lying Lateral Neck Flexion",
+        "Lateral Neck Endurance Hold",
+        "Side-Lying Neck Lift"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.77,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/side-lying-lateral-neck-lift",
+      "poster": "https://previews.movekit.com/exercises/side-lying-lateral-neck-lift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/side-lying-lateral-neck-lift/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "528",
@@ -23782,6 +24547,45 @@
       "isUnilateral": true
     },
     {
+      "id": "832",
+      "slug": "single-leg-crossover-hop-for-distance",
+      "name": "Crossover Hop Test",
+      "aliases": [
+        "Single-Leg Crossover Hop",
+        "Zig-Zag Single-Leg Hop Test",
+        "Crossover Triple Hop Test"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-crossover-hop-for-distance",
+      "poster": "https://previews.movekit.com/exercises/single-leg-crossover-hop-for-distance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-crossover-hop-for-distance/video.mp4",
+      "met": 7.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true
+    },
+    {
       "id": "357",
       "slug": "single-leg-dumbbell-romanian-deadlift",
       "name": "Single-Leg Dumbbell Romanian Deadlift",
@@ -23941,6 +24745,45 @@
       "isUnilateral": true
     },
     {
+      "id": "833",
+      "slug": "single-leg-hop-for-distance",
+      "name": "Single-Leg Hop for Distance",
+      "aliases": [
+        "Single-Leg Broad Jump Test",
+        "One-Legged Hop for Distance",
+        "Single Hop Test"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.42,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-hop-for-distance",
+      "poster": "https://previews.movekit.com/exercises/single-leg-hop-for-distance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-hop-for-distance/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
+    },
+    {
       "id": "360",
       "slug": "single-leg-kettlebell-romanian-deadlift-deficit",
       "name": "Single-Leg Kettlebell Romanian Deadlift (Deficit)",
@@ -24019,6 +24862,45 @@
       "met": 6.5,
       "mechanic": "compound",
       "forceType": "hinge",
+      "isUnilateral": true
+    },
+    {
+      "id": "834",
+      "slug": "single-leg-pogo-hops",
+      "name": "Pogo Hops (vertical ankle hops), double-leg / single-leg",
+      "aliases": [
+        "Ankle Pogo Hops",
+        "Single-Leg Ankle Bounces",
+        "Vertical Pogo Jumps"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-pogo-hops",
+      "poster": "https://previews.movekit.com/exercises/single-leg-pogo-hops/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-pogo-hops/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": true
     },
     {
@@ -24138,6 +25020,45 @@
       "isUnilateral": true
     },
     {
+      "id": "835",
+      "slug": "single-leg-triple-hop-for-distance",
+      "name": "Triple Hop for Distance",
+      "aliases": [
+        "Single-Leg Triple Hop",
+        "Three-Hop Single-Leg Test",
+        "Triple Broad Hop Test"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-triple-hop-for-distance",
+      "poster": "https://previews.movekit.com/exercises/single-leg-triple-hop-for-distance/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-triple-hop-for-distance/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
+    },
+    {
       "id": "199",
       "slug": "single-legged-romanian-deadlifts",
       "name": "Single Legged Romanian Deadlifts",
@@ -24213,6 +25134,45 @@
       "isUnilateral": false
     },
     {
+      "id": "836",
+      "slug": "sit-and-reach-test",
+      "name": "Sit-and-Reach Test",
+      "aliases": [
+        "Seated Hamstring Reach Test",
+        "Floor Sit and Reach",
+        "Sit and Reach Flexibility Test"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/sit-and-reach-test",
+      "poster": "https://previews.movekit.com/exercises/sit-and-reach-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sit-and-reach-test/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "576",
       "slug": "sit-up",
       "name": "Sit-Up",
@@ -24247,6 +25207,42 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "837",
+      "slug": "sit-up-hold",
+      "name": "Sit-Up Hold (abdominal endurance)",
+      "aliases": [
+        "Isometric Sit-Up Hold",
+        "Half Sit-Up Hold",
+        "Static Crunch Endurance Hold"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/sit-up-hold",
+      "poster": "https://previews.movekit.com/exercises/sit-up-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sit-up-hold/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -26263,6 +27259,47 @@
       "isUnilateral": false
     },
     {
+      "id": "838",
+      "slug": "star-side-plank",
+      "name": "Gluteus Medius Plank (Star Plank)",
+      "aliases": [
+        "Star Side Plank",
+        "Side Plank Leg Lift Hold",
+        "Side Plank Star Hold"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Hip Abduction"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/star-side-plank",
+      "poster": "https://previews.movekit.com/exercises/star-side-plank/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/star-side-plank/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "808",
       "slug": "static-lunge",
       "name": "Static Lunge",
@@ -26849,6 +27886,43 @@
       "isUnilateral": false
     },
     {
+      "id": "839",
+      "slug": "supine-hip-flexion-range-of-motion",
+      "name": "Supine Hip Flexion Range of Motion",
+      "aliases": [
+        "Active Supine Hip Flexion",
+        "Lying Single-Leg Hip Flexion ROM",
+        "Supine Knee-to-Chest ROM"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/supine-hip-flexion-range-of-motion",
+      "poster": "https://previews.movekit.com/exercises/supine-hip-flexion-range-of-motion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/supine-hip-flexion-range-of-motion/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true
+    },
+    {
       "id": "694",
       "slug": "supine-overhead-shoulder-flexion-test",
       "name": "Supine Shoulder Flexion (arms overhead to the floor)",
@@ -26883,6 +27957,82 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "840",
+      "slug": "supine-straight-leg-raise-test",
+      "name": "Straight Leg Raise (SLR)",
+      "aliases": [
+        "Active Straight Leg Raise Test",
+        "ASLR Test",
+        "Supine Hamstring Raise Test"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/supine-straight-leg-raise-test",
+      "poster": "https://previews.movekit.com/exercises/supine-straight-leg-raise-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/supine-straight-leg-raise-test/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "841",
+      "slug": "supine-t-chest-opener",
+      "name": "Supine Chest Opening in a \"T\" Position",
+      "aliases": [
+        "Supine T Stretch",
+        "Floor T Chest Stretch",
+        "Lying T Pec Opener"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/supine-t-chest-opener",
+      "poster": "https://previews.movekit.com/exercises/supine-t-chest-opener/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/supine-t-chest-opener/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -29172,6 +30322,46 @@
       "isUnilateral": false
     },
     {
+      "id": "842",
+      "slug": "three-minute-step-test",
+      "name": "3-Minute Step Test",
+      "aliases": [
+        "YMCA 3-Minute Step Test",
+        "Three-Minute Cardio Step Test",
+        "Step Test Endurance"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.9,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/three-minute-step-test",
+      "poster": "https://previews.movekit.com/exercises/three-minute-step-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/three-minute-step-test/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "391",
       "slug": "tibialis-raise",
       "name": "Tibialis Raise",
@@ -29280,6 +30470,42 @@
       "preview": "https://previews.movekit.com/exercises/toes-to-bar/video.mp4",
       "met": 4,
       "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "843",
+      "slug": "total-shoulder-rotation-arc-test",
+      "name": "Total Shoulder Rotation Arc (external + internal rotation, smartphone-measured)",
+      "aliases": [
+        "Supine Shoulder Rotation Arc",
+        "90/90 Shoulder Internal External Rotation ROM",
+        "Shoulder Total Arc of Motion Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility",
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/total-shoulder-rotation-arc-test",
+      "poster": "https://previews.movekit.com/exercises/total-shoulder-rotation-arc-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/total-shoulder-rotation-arc-test/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
       "forceType": "other",
       "isUnilateral": false
     },
@@ -29821,6 +31047,45 @@
       "isUnilateral": false
     },
     {
+      "id": "844",
+      "slug": "upper-quarter-y-balance-test",
+      "name": "Upper Quarter Y-Balance Test",
+      "aliases": [
+        "UQYBT",
+        "Y-Balance Upper Quarter Test",
+        "Push-Up Plank Y-Reach Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.42,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/upper-quarter-y-balance-test",
+      "poster": "https://previews.movekit.com/exercises/upper-quarter-y-balance-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/upper-quarter-y-balance-test/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "399",
       "slug": "v-up",
       "name": "V-Up",
@@ -30018,6 +31283,46 @@
       "isUnilateral": true
     },
     {
+      "id": "845",
+      "slug": "wall-angel-test",
+      "name": "Wall Angel Test",
+      "aliases": [
+        "Standing Wall Angels",
+        "Wall Angel Shoulder Mobility",
+        "Back-to-Wall Arm Slides"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-angel-test",
+      "poster": "https://previews.movekit.com/exercises/wall-angel-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-angel-test/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "401",
       "slug": "wall-ball",
       "name": "Wall Ball",
@@ -30105,6 +31410,46 @@
       "isUnilateral": false
     },
     {
+      "id": "846",
+      "slug": "wall-handstand-hold-test",
+      "name": "Wall Handstand Hold",
+      "aliases": [
+        "Chest-to-Wall Handstand Hold",
+        "Wall Handstand Endurance Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.42,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-handstand-hold-test",
+      "poster": "https://previews.movekit.com/exercises/wall-handstand-hold-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-handstand-hold-test/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "784",
       "slug": "wall-handstand-push-up",
       "name": "Wall Handstand Push-Up",
@@ -30147,6 +31492,43 @@
       "isUnilateral": false
     },
     {
+      "id": "847",
+      "slug": "wall-horizontal-adduction-shoulder-stretch",
+      "name": "Posterior Shoulder Flexibility (horizontal adduction against a wall)",
+      "aliases": [
+        "Wall Cross-Body Shoulder Stretch",
+        "Wall Posterior Capsule Stretch",
+        "Standing Wall Horizontal Adduction"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-horizontal-adduction-shoulder-stretch",
+      "poster": "https://previews.movekit.com/exercises/wall-horizontal-adduction-shoulder-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-horizontal-adduction-shoulder-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "811",
       "slug": "wall-push-up",
       "name": "Wall Push-Up",
@@ -30182,6 +31564,47 @@
       "url": "https://movekit.com/exercises/wall-push-up",
       "poster": "https://previews.movekit.com/exercises/wall-push-up/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/wall-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "848",
+      "slug": "wall-push-up-plus",
+      "name": "Wall Push-Up Plus (scapular stability)",
+      "aliases": [
+        "Wall Push-Up with Scapular Protraction",
+        "Wall Serratus Punch Push-Up",
+        "Scapular Wall Push-Up Plus"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.3,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-push-up-plus",
+      "poster": "https://previews.movekit.com/exercises/wall-push-up-plus/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-push-up-plus/video.mp4",
       "met": 4.2,
       "mechanic": "compound",
       "forceType": "push",
@@ -30261,6 +31684,45 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "849",
+      "slug": "wall-streamline-position-test",
+      "name": "Wall Streamline Position Test",
+      "aliases": [
+        "Wall Overhead Streamline Hold",
+        "Standing Streamline Shoulder Mobility Test",
+        "Back-to-Wall Overhead Reach Test"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.92,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-streamline-position-test",
+      "poster": "https://previews.movekit.com/exercises/wall-streamline-position-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-streamline-position-test/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
       "isUnilateral": false
     },
     {

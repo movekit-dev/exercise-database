@@ -1,7 +1,7 @@
 {
   "muscle": "Adductors",
   "slug": "adductors",
-  "count": 14,
+  "count": 16,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -46,6 +46,80 @@
       "met": 2.3,
       "mechanic": null,
       "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "812",
+      "slug": "adductor-squeeze-test-knees-bent",
+      "name": "Adductor Squeeze Test, Knees Flexed",
+      "aliases": [
+        "Bent-Knee Adductor Squeeze",
+        "45-Degree Adductor Squeeze Test",
+        "Hook-Lying Groin Squeeze Test"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/adductor-squeeze-test-knees-bent",
+      "poster": "https://previews.movekit.com/exercises/adductor-squeeze-test-knees-bent/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/adductor-squeeze-test-knees-bent/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "813",
+      "slug": "adductor-squeeze-test-knees-straight",
+      "name": "Adductor Squeeze Test, Knees Extended",
+      "aliases": [
+        "Straight-Leg Adductor Squeeze",
+        "0-Degree Adductor Squeeze Test",
+        "Extended-Knee Groin Squeeze Test"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/adductor-squeeze-test-knees-straight",
+      "poster": "https://previews.movekit.com/exercises/adductor-squeeze-test-knees-straight/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/adductor-squeeze-test-knees-straight/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
       "isUnilateral": false
     },
     {

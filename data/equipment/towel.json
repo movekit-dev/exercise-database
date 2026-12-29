@@ -1,7 +1,7 @@
 {
   "equipment": "Towel",
   "slug": "towel",
-  "count": 7,
+  "count": 8,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,41 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "819",
+      "slug": "elbow-flexion-extension-range-of-motion",
+      "name": "Elbow Flexion / Extension Range of Motion",
+      "aliases": [
+        "Active Elbow ROM",
+        "Elbow Bending and Straightening ROM",
+        "Elbow Flexion and Extension Mobility"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/elbow-flexion-extension-range-of-motion",
+      "poster": "https://previews.movekit.com/exercises/elbow-flexion-extension-range-of-motion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/elbow-flexion-extension-range-of-motion/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
     {
       "id": "505",
       "slug": "open-book-rotation",

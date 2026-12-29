@@ -1,7 +1,7 @@
 {
   "muscle": "Calves",
   "slug": "calves",
-  "count": 32,
+  "count": 33,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -856,6 +856,45 @@
       "mechanic": "isolation",
       "forceType": "push",
       "isUnilateral": false
+    },
+    {
+      "id": "834",
+      "slug": "single-leg-pogo-hops",
+      "name": "Pogo Hops (vertical ankle hops), double-leg / single-leg",
+      "aliases": [
+        "Ankle Pogo Hops",
+        "Single-Leg Ankle Bounces",
+        "Vertical Pogo Jumps"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-pogo-hops",
+      "poster": "https://previews.movekit.com/exercises/single-leg-pogo-hops/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-pogo-hops/video.mp4",
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "362",

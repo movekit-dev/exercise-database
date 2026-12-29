@@ -1,7 +1,7 @@
 {
   "muscle": "Neck",
   "slug": "neck",
-  "count": 5,
+  "count": 7,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,41 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "818",
+      "slug": "deep-neck-flexor-endurance-test",
+      "name": "Deep Neck Flexor Endurance Test",
+      "aliases": [
+        "Neck Flexor Endurance Test",
+        "Cranio-Cervical Flexion Hold",
+        "Supine Chin Tuck Endurance Test"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.25,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/deep-neck-flexor-endurance-test",
+      "poster": "https://previews.movekit.com/exercises/deep-neck-flexor-endurance-test/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/deep-neck-flexor-endurance-test/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
     {
       "id": "319",
       "slug": "neck-curl",
@@ -194,6 +229,44 @@
       "met": 2.3,
       "mechanic": null,
       "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "831",
+      "slug": "side-lying-lateral-neck-lift",
+      "name": "Side-Lying Neck Endurance (lateral head lift)",
+      "aliases": [
+        "Side-Lying Lateral Neck Flexion",
+        "Lateral Neck Endurance Hold",
+        "Side-Lying Neck Lift"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.77,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/side-lying-lateral-neck-lift",
+      "poster": "https://previews.movekit.com/exercises/side-lying-lateral-neck-lift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/side-lying-lateral-neck-lift/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "other",
       "isUnilateral": false
     }
   ]
