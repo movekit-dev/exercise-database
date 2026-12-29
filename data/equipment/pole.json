@@ -1,7 +1,7 @@
 {
   "equipment": "Pole",
   "slug": "pole",
-  "count": 4,
+  "count": 6,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -171,6 +171,86 @@
       "met": 3.5,
       "mechanic": "isolation",
       "forceType": "push",
+      "isUnilateral": true
+    },
+    {
+      "id": "773",
+      "slug": "squatted-calf-raise",
+      "name": "Squatted Calf Raise",
+      "aliases": [
+        "Deep-Squat Calf Raise",
+        "Supported Squatted Calf Raise",
+        "Bodyweight Squatted Soleus Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pole"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/squatted-calf-raise",
+      "poster": "https://previews.movekit.com/exercises/squatted-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/squatted-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "780",
+      "slug": "supported-single-leg-hip-airplane",
+      "name": "Supported Single-Leg Hip Airplane",
+      "aliases": [
+        "Assisted Hip Airplane",
+        "Post-Supported Hip Airplane",
+        "Supported Single-Leg Hip Rotation"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pole"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/supported-single-leg-hip-airplane",
+      "poster": "https://previews.movekit.com/exercises/supported-single-leg-hip-airplane/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/supported-single-leg-hip-airplane/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
       "isUnilateral": true
     }
   ]

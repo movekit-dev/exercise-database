@@ -1,7 +1,7 @@
 {
   "muscle": "Tibialis",
   "slug": "tibialis",
-  "count": 5,
+  "count": 6,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,43 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "716",
+      "slug": "banded-ankle-inversion",
+      "name": "Banded Ankle Inversion / Posterior Tibialis Pull",
+      "aliases": [
+        "Banded Ankle Inversion",
+        "Resistance Band Ankle Inversion",
+        "Posterior Tibialis Band Pull"
+      ],
+      "primaryMuscles": [
+        "Tibialis"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/banded-ankle-inversion",
+      "poster": "https://previews.movekit.com/exercises/banded-ankle-inversion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-ankle-inversion/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
     {
       "id": "428",
       "slug": "banded-eccentric-tibialis-raise",

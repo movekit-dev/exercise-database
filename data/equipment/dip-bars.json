@@ -1,7 +1,7 @@
 {
   "equipment": "Dip Bars",
   "slug": "dip-bars",
-  "count": 6,
+  "count": 8,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -127,6 +127,46 @@
       "isUnilateral": false
     },
     {
+      "id": "755",
+      "slug": "negative-dip",
+      "name": "Negative Dip",
+      "aliases": [
+        "Eccentric Parallel-Bar Dip",
+        "Eccentric Dip",
+        "Slow-Lowering Dip"
+      ],
+      "primaryMuscles": [
+        "Triceps",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/negative-dip",
+      "poster": "https://previews.movekit.com/exercises/negative-dip/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/negative-dip/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "619",
       "slug": "parallel-bar-support-hold",
       "name": "Parallel Support Hold (chairs or parallel bars)",
@@ -201,6 +241,43 @@
       "poster": "https://previews.movekit.com/exercises/parralel-bar-dips/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/parralel-bar-dips/video.mp4",
       "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "787",
+      "slug": "weighted-dip",
+      "name": "Weighted Dip",
+      "aliases": [
+        "Weighted Parallel-Bar Dip",
+        "Belt-Weighted Dip",
+        "Weighted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dip Bars",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.75,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/weighted-dip",
+      "poster": "https://previews.movekit.com/exercises/weighted-dip/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/weighted-dip/video.mp4",
+      "met": 5.8,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false

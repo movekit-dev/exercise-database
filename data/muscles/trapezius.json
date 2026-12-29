@@ -1,7 +1,7 @@
 {
   "muscle": "Trapezius",
   "slug": "trapezius",
-  "count": 42,
+  "count": 44,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -380,6 +380,46 @@
       "met": 6,
       "mechanic": "compound",
       "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "729",
+      "slug": "dumbbell-high-pull",
+      "name": "Dumbbell High Pull",
+      "aliases": [
+        "DB High Pull",
+        "Strict Dumbbell High Pull",
+        "Two-Dumbbell High Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 3.92,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-high-pull",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-high-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-high-pull/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {
@@ -1154,6 +1194,44 @@
       "url": "https://movekit.com/exercises/smith-machine-bent-over-row",
       "poster": "https://previews.movekit.com/exercises/smith-machine-bent-over-row/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/smith-machine-bent-over-row/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "771",
+      "slug": "smith-machine-haney-row",
+      "name": "Smith Machine Haney Row",
+      "aliases": [
+        "Smith Haney Row",
+        "Behind-the-Back Smith Machine Row",
+        "Smith Machine Rear-Delt Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back",
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-haney-row",
+      "poster": "https://previews.movekit.com/exercises/smith-machine-haney-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-haney-row/video.mp4",
       "met": 4.7,
       "mechanic": "compound",
       "forceType": "pull",

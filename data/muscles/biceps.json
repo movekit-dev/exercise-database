@@ -1,7 +1,7 @@
 {
   "muscle": "Biceps",
   "slug": "biceps",
-  "count": 35,
+  "count": 39,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -45,6 +45,47 @@
       "preview": "https://previews.movekit.com/exercises/alternating-hammer-curl/video.mp4",
       "met": 3,
       "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true
+    },
+    {
+      "id": "714",
+      "slug": "archer-pull-up",
+      "name": "Archer Pull-Up",
+      "aliases": [
+        "Archer Pull-Ups",
+        "Wide-Grip Archer Pull-Up",
+        "Side-to-Side Archer Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.17,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/archer-pull-up",
+      "poster": "https://previews.movekit.com/exercises/archer-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/archer-pull-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
       "forceType": "pull",
       "isUnilateral": true
     },
@@ -225,6 +266,43 @@
       "isUnilateral": false
     },
     {
+      "id": "719",
+      "slug": "bodyweight-curl",
+      "name": "Bodyweight Curl",
+      "aliases": [
+        "Bodyweight Biceps Curl",
+        "Inverted Bar Biceps Curl",
+        "Bodyweight Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-curl",
+      "poster": "https://previews.movekit.com/exercises/bodyweight-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-curl/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "61",
       "slug": "cable-bar-curl",
       "name": "Cable Bar Curl",
@@ -324,6 +402,47 @@
       "preview": "https://previews.movekit.com/exercises/close-grip-barbell-curl/video.mp4",
       "met": 3.3,
       "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "727",
+      "slug": "commando-pull-up",
+      "name": "Commando Pull-Up",
+      "aliases": [
+        "Commando Pull-Ups",
+        "Staggered-Grip Pull-Up",
+        "Side-to-Side Commando Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/commando-pull-up",
+      "poster": "https://previews.movekit.com/exercises/commando-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/commando-pull-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
       "forceType": "pull",
       "isUnilateral": false
     },
@@ -907,6 +1026,41 @@
       "url": "https://movekit.com/exercises/machine-preacher-curl",
       "poster": "https://previews.movekit.com/exercises/machine-preacher-curl/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/machine-preacher-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "757",
+      "slug": "overhead-cable-curl",
+      "name": "Overhead Cable Curl",
+      "aliases": [
+        "High-Pulley Cable Biceps Curl",
+        "Crucifix Cable Curl",
+        "Dual High-Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/overhead-cable-curl",
+      "poster": "https://previews.movekit.com/exercises/overhead-cable-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/overhead-cable-curl/video.mp4",
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",

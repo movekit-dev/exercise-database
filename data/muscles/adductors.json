@@ -1,7 +1,7 @@
 {
   "muscle": "Adductors",
   "slug": "adductors",
-  "count": 12,
+  "count": 13,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -405,6 +405,44 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "762",
+      "slug": "side-to-side-leg-swings",
+      "name": "Side-to-Side Dynamic Leg Swings",
+      "aliases": [
+        "Lateral Leg Swings",
+        "Wall-Supported Lateral Leg Swings",
+        "Frontal-Plane Leg Swings"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.63,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/side-to-side-leg-swings",
+      "poster": "https://previews.movekit.com/exercises/side-to-side-leg-swings/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/side-to-side-leg-swings/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
       "isUnilateral": false
     },
     {

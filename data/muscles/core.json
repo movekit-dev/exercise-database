@@ -1,7 +1,7 @@
 {
   "muscle": "Core",
   "slug": "core",
-  "count": 79,
+  "count": 95,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -301,6 +301,41 @@
       "preview": "https://previews.movekit.com/exercises/bench-dragon-flag/video.mp4",
       "met": 5.8,
       "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "718",
+      "slug": "bent-over-broomstick-twist",
+      "name": "Bent Over Broomstick Twist",
+      "aliases": [
+        "Bent-Over Stick Twist",
+        "Bent-Over Dowel Twist",
+        "Hinged Broomstick Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dowel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.5,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bent-over-broomstick-twist",
+      "poster": "https://previews.movekit.com/exercises/bent-over-broomstick-twist/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bent-over-broomstick-twist/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
       "forceType": "other",
       "isUnilateral": false
     },
@@ -997,6 +1032,49 @@
       "isUnilateral": false
     },
     {
+      "id": "731",
+      "slug": "dumbbell-renegade-row",
+      "name": "Dumbbell Renegade Row",
+      "aliases": [
+        "Renegade Row",
+        "Plank Dumbbell Row",
+        "DB Renegade Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-renegade-row",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-renegade-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-renegade-row/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "121",
       "slug": "dumbbell-russian-twist",
       "name": "Dumbbell Russian Twist",
@@ -1310,6 +1388,46 @@
       "isUnilateral": true
     },
     {
+      "id": "734",
+      "slug": "floor-l-sit",
+      "name": "Floor L-Sit",
+      "aliases": [
+        "Floor L-Sit Hold",
+        "Ground L-Sit",
+        "Bodyweight Floor L-Sit"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/floor-l-sit",
+      "poster": "https://previews.movekit.com/exercises/floor-l-sit/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/floor-l-sit/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "278",
       "slug": "front-plank",
       "name": "Front Plank on Elbows",
@@ -1465,6 +1583,126 @@
       "isUnilateral": false
     },
     {
+      "id": "737",
+      "slug": "hanging-oblique-side-crunch",
+      "name": "Hanging Oblique Side Crunch",
+      "aliases": [
+        "Hanging Side Knee Raise",
+        "Hanging Oblique Knee Crunch",
+        "Hanging Side Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 10,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/hanging-oblique-side-crunch",
+      "poster": "https://previews.movekit.com/exercises/hanging-oblique-side-crunch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hanging-oblique-side-crunch/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "738",
+      "slug": "hanging-straight-leg-raise",
+      "name": "Hanging Straight-Leg Raise",
+      "aliases": [
+        "Hanging Straight-Leg Raises",
+        "Strict Hanging Leg Raise",
+        "Hanging Toes-to-Front Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/hanging-straight-leg-raise",
+      "poster": "https://previews.movekit.com/exercises/hanging-straight-leg-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hanging-straight-leg-raise/video.mp4",
+      "met": 4,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "739",
+      "slug": "hanging-windshield-wipers",
+      "name": "Hanging Windshield Wipers",
+      "aliases": [
+        "Hanging Windshield Wiper",
+        "Bar Windshield Wipers",
+        "Hanging Bar Wipers"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Rotation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.63,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/hanging-windshield-wipers",
+      "poster": "https://previews.movekit.com/exercises/hanging-windshield-wipers/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hanging-windshield-wipers/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "485",
       "slug": "hip-circles",
       "name": "Hip Circles",
@@ -1540,6 +1778,125 @@
       "mechanic": "isolation",
       "forceType": "static",
       "isUnilateral": false
+    },
+    {
+      "id": "740",
+      "slug": "hollow-rocks",
+      "name": "Hollow Rocks",
+      "aliases": [
+        "Hollow Body Rock",
+        "Hollow Body Rocks",
+        "Gymnastics Hollow Rock"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Adductors"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/hollow-rocks",
+      "poster": "https://previews.movekit.com/exercises/hollow-rocks/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hollow-rocks/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "741",
+      "slug": "hyperextension-bench-sit-up",
+      "name": "Hyperextension Bench Sit Up",
+      "aliases": [
+        "Roman Chair Sit-Up",
+        "Hyperextension Sit-Up",
+        "45-Degree Back Extension Bench Sit-Up"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/hyperextension-bench-sit-up",
+      "poster": "https://previews.movekit.com/exercises/hyperextension-bench-sit-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hyperextension-bench-sit-up/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "745",
+      "slug": "kettlebell-racked-carry",
+      "name": "Kettlebell Racked Carry",
+      "aliases": [
+        "Single-Arm Kettlebell Rack Carry",
+        "KB Front-Rack Carry",
+        "Kettlebell Rack Walk"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Shoulders",
+        "Trapezius",
+        "Glutes"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-racked-carry",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-racked-carry/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-racked-carry/video.mp4",
+      "met": 6,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true
     },
     {
       "id": "491",
@@ -1894,6 +2251,46 @@
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false
+    },
+    {
+      "id": "753",
+      "slug": "modified-side-plank-top-leg-lift",
+      "name": "Modified Side Plank With Top-Leg Lift",
+      "aliases": [
+        "Kneeling Side Plank Leg Lift",
+        "Modified Side Plank Hip Abduction",
+        "Knee Side Plank Top-Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Hip Abduction"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/modified-side-plank-top-leg-lift",
+      "poster": "https://previews.movekit.com/exercises/modified-side-plank-top-leg-lift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/modified-side-plank-top-leg-lift/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": true
     },
     {
       "id": "193",
@@ -2426,6 +2823,153 @@
       "isUnilateral": false
     },
     {
+      "id": "767",
+      "slug": "slider-mountain-climber",
+      "name": "Slider Mountain Climber",
+      "aliases": [
+        "Slider Mountain Climbers",
+        "Glider Mountain Climber",
+        "Sliding Mountain Climber"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 3.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/slider-mountain-climber",
+      "poster": "https://previews.movekit.com/exercises/slider-mountain-climber/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/slider-mountain-climber/video.mp4",
+      "met": 8,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "768",
+      "slug": "slider-pike",
+      "name": "Slider Pike",
+      "aliases": [
+        "Glider Pike",
+        "Sliding Plank Pike",
+        "Slider Ab Pike"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/slider-pike",
+      "poster": "https://previews.movekit.com/exercises/slider-pike/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/slider-pike/video.mp4",
+      "met": 4,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "774",
+      "slug": "stability-ball-rollout",
+      "name": "Stability-Ball Rollout",
+      "aliases": [
+        "Swiss Ball Rollout",
+        "Exercise Ball Ab Rollout",
+        "Stability Ball Forearm Rollout"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/stability-ball-rollout",
+      "poster": "https://previews.movekit.com/exercises/stability-ball-rollout/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/stability-ball-rollout/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "775",
+      "slug": "standing-broomstick-twist",
+      "name": "Standing Broomstick Twist",
+      "aliases": [
+        "Standing Stick Twist",
+        "Standing Dowel Torso Twist",
+        "Broomstick Oblique Twist"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dowel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.08,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-broomstick-twist",
+      "poster": "https://previews.movekit.com/exercises/standing-broomstick-twist/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-broomstick-twist/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "692",
       "slug": "standing-cable-chop",
       "name": "Standing Cable Chop",
@@ -2459,6 +3003,44 @@
       "preview": "https://previews.movekit.com/exercises/standing-cable-chop/video.mp4",
       "met": 5,
       "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "777",
+      "slug": "stir-the-pot",
+      "name": "Stir the Pot",
+      "aliases": [
+        "Stability Ball Stir the Pot",
+        "Swiss Ball Stir the Pot",
+        "Ball Plank Circles"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/stir-the-pot",
+      "poster": "https://previews.movekit.com/exercises/stir-the-pot/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/stir-the-pot/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
       "forceType": "other",
       "isUnilateral": false
     },
@@ -2946,6 +3528,48 @@
       "met": 3.5,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "783",
+      "slug": "wall-handstand-hold",
+      "name": "Wall Handstand Hold",
+      "aliases": [
+        "Back-to-Wall Handstand Hold",
+        "Wall-Supported Handstand Hold",
+        "Wall Handstand"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-handstand-hold",
+      "poster": "https://previews.movekit.com/exercises/wall-handstand-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-handstand-hold/video.mp4",
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
       "isUnilateral": false
     },
     {

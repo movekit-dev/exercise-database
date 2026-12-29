@@ -1,7 +1,7 @@
 {
   "equipment": "Kettlebell",
   "slug": "kettlebell",
-  "count": 38,
+  "count": 48,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,44 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "722",
+      "slug": "bottoms-up-kettlebell-press",
+      "name": "Bottoms-Up Kettlebell Press",
+      "aliases": [
+        "Bottoms-Up KB Press",
+        "Single-Arm Bottoms-Up Kettlebell Press",
+        "Upside-Down Kettlebell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.57,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/bottoms-up-kettlebell-press",
+      "poster": "https://previews.movekit.com/exercises/bottoms-up-kettlebell-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bottoms-up-kettlebell-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
+    },
     {
       "id": "455",
       "slug": "double-kettlebell-clean-and-press",
@@ -90,6 +128,46 @@
       "met": 3,
       "mechanic": "compound",
       "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "736",
+      "slug": "hand-to-hand-kettlebell-swing",
+      "name": "Hand-to-Hand Kettlebell Swing",
+      "aliases": [
+        "Hand-to-Hand KB Swing",
+        "Alternating Hand-to-Hand Kettlebell Swing",
+        "Kettlebell Swing Hand Switch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Forearms",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/hand-to-hand-kettlebell-swing",
+      "poster": "https://previews.movekit.com/exercises/hand-to-hand-kettlebell-swing/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hand-to-hand-kettlebell-swing/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
       "isUnilateral": false
     },
     {
@@ -279,6 +357,46 @@
       "isUnilateral": false
     },
     {
+      "id": "742",
+      "slug": "kettlebell-deadlift",
+      "name": "Kettlebell Deadlift",
+      "aliases": [
+        "KB Deadlift",
+        "Two-Hand Kettlebell Deadlift",
+        "Single-Kettlebell Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Back",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.79,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-deadlift",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-deadlift/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
       "id": "159",
       "slug": "kettlebell-farmers-carry",
       "name": "Kettlebell Farmers Carry",
@@ -346,6 +464,46 @@
       "poster": "https://previews.movekit.com/exercises/kettlebell-floor-press/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/kettlebell-floor-press/video.mp4",
       "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "743",
+      "slug": "kettlebell-front-racked-squat",
+      "name": "Kettlebell Front (Racked) Squat",
+      "aliases": [
+        "Double Kettlebell Front Squat",
+        "Kettlebell Front Rack Squat",
+        "Dual KB Front Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-front-racked-squat",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-front-racked-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-front-racked-squat/video.mp4",
+      "met": 6.3,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false
@@ -541,6 +699,48 @@
       "isUnilateral": false
     },
     {
+      "id": "744",
+      "slug": "kettlebell-high-pull",
+      "name": "Kettlebell High Pull",
+      "aliases": [
+        "Single-Arm Kettlebell High Pull",
+        "One-Arm KB High Pull",
+        "KB High Pull"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-high-pull",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-high-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-high-pull/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
+    },
+    {
       "id": "163",
       "slug": "kettlebell-hip-thrust",
       "name": "Kettlebell Hip Thrust",
@@ -654,6 +854,86 @@
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false
+    },
+    {
+      "id": "745",
+      "slug": "kettlebell-racked-carry",
+      "name": "Kettlebell Racked Carry",
+      "aliases": [
+        "Single-Arm Kettlebell Rack Carry",
+        "KB Front-Rack Carry",
+        "Kettlebell Rack Walk"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Shoulders",
+        "Trapezius",
+        "Glutes"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.13,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-racked-carry",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-racked-carry/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-racked-carry/video.mp4",
+      "met": 6,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true
+    },
+    {
+      "id": "746",
+      "slug": "kettlebell-racked-reverse-lunge",
+      "name": "Kettlebell Racked Reverse Lunge",
+      "aliases": [
+        "Single-Arm Kettlebell Rack Reverse Lunge",
+        "KB Front-Rack Reverse Lunge",
+        "Kettlebell Rack Reverse Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.57,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-racked-reverse-lunge",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-racked-reverse-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-racked-reverse-lunge/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "490",
@@ -927,6 +1207,50 @@
       "met": 4.7,
       "mechanic": "compound",
       "forceType": "pull",
+      "isUnilateral": true
+    },
+    {
+      "id": "747",
+      "slug": "kettlebell-snatch",
+      "name": "Kettlebell Snatch",
+      "aliases": [
+        "Single-Arm Kettlebell Snatch",
+        "One-Arm KB Snatch",
+        "KB Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Trapezius",
+        "Forearms",
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.92,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-snatch",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-snatch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-snatch/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
       "isUnilateral": true
     },
     {
@@ -1322,6 +1646,47 @@
       "isUnilateral": false
     },
     {
+      "id": "763",
+      "slug": "single-arm-kettlebell-clean",
+      "name": "Single-Arm Kettlebell Clean",
+      "aliases": [
+        "One-Arm Kettlebell Clean",
+        "Single-Arm KB Clean",
+        "One-Hand Kettlebell Clean"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Forearms",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.71,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-kettlebell-clean",
+      "poster": "https://previews.movekit.com/exercises/single-arm-kettlebell-clean/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-kettlebell-clean/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
+    },
+    {
       "id": "531",
       "slug": "single-arm-kettlebell-military-press-to-side",
       "name": "One-Arm Kettlebell Military Press To Side",
@@ -1359,6 +1724,47 @@
       "met": 4.7,
       "mechanic": "compound",
       "forceType": "push",
+      "isUnilateral": true
+    },
+    {
+      "id": "764",
+      "slug": "single-arm-kettlebell-swing",
+      "name": "Single-Arm Kettlebell Swing",
+      "aliases": [
+        "One-Arm Kettlebell Swing",
+        "Single-Arm KB Swing",
+        "One-Hand Kettlebell Swing"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Lower Back",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.9,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-kettlebell-swing",
+      "poster": "https://previews.movekit.com/exercises/single-arm-kettlebell-swing/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-kettlebell-swing/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
       "isUnilateral": true
     },
     {

@@ -1,7 +1,7 @@
 {
   "muscle": "Neck",
   "slug": "neck",
-  "count": 4,
+  "count": 5,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -82,6 +82,43 @@
       "met": 2.6,
       "mechanic": "isolation",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "754",
+      "slug": "neck-head-turns",
+      "name": "Neck Head Turns",
+      "aliases": [
+        "Supine Neck Rotation",
+        "Bench-Supported Neck Turns",
+        "Lying Cervical Rotation"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.83,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/neck-head-turns",
+      "poster": "https://previews.movekit.com/exercises/neck-head-turns/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neck-head-turns/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
       "isUnilateral": false
     },
     {

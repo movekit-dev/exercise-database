@@ -1,7 +1,7 @@
 {
   "muscle": "Back",
   "slug": "back",
-  "count": 100,
+  "count": 106,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,47 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "714",
+      "slug": "archer-pull-up",
+      "name": "Archer Pull-Up",
+      "aliases": [
+        "Archer Pull-Ups",
+        "Wide-Grip Archer Pull-Up",
+        "Side-to-Side Archer Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.17,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/archer-pull-up",
+      "poster": "https://previews.movekit.com/exercises/archer-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/archer-pull-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true
+    },
     {
       "id": "420",
       "slug": "backpack-row",
@@ -589,6 +630,43 @@
       "isUnilateral": false
     },
     {
+      "id": "724",
+      "slug": "cable-lat-pulldown-twist-to-reverse-grip",
+      "name": "Cable Lat Pulldown with Twist to Reverse Grip",
+      "aliases": [
+        "Rotating-Grip Cable Lat Pulldown",
+        "Dual-Handle Supinating Lat Pulldown",
+        "Twist-to-Reverse-Grip Lat Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-lat-pulldown-twist-to-reverse-grip",
+      "poster": "https://previews.movekit.com/exercises/cable-lat-pulldown-twist-to-reverse-grip/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-lat-pulldown-twist-to-reverse-grip/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "241",
       "slug": "cable-rope-pullover",
       "name": "Cable Rope Pullover",
@@ -968,6 +1046,47 @@
       "isUnilateral": false
     },
     {
+      "id": "727",
+      "slug": "commando-pull-up",
+      "name": "Commando Pull-Up",
+      "aliases": [
+        "Commando Pull-Ups",
+        "Staggered-Grip Pull-Up",
+        "Side-to-Side Commando Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/commando-pull-up",
+      "poster": "https://previews.movekit.com/exercises/commando-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/commando-pull-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "459",
       "slug": "dumbbell-incline-row",
       "name": "Dumbbell Incline Row",
@@ -1085,6 +1204,49 @@
       "preview": "https://previews.movekit.com/exercises/dumbbell-pullover/video.mp4",
       "met": 3.5,
       "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "731",
+      "slug": "dumbbell-renegade-row",
+      "name": "Dumbbell Renegade Row",
+      "aliases": [
+        "Renegade Row",
+        "Plank Dumbbell Row",
+        "DB Renegade Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-renegade-row",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-renegade-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-renegade-row/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
       "forceType": "pull",
       "isUnilateral": false
     },
@@ -2289,6 +2451,48 @@
       "poster": "https://previews.movekit.com/exercises/narrow-pulldown/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/narrow-pulldown/video.mp4",
       "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "756",
+      "slug": "negative-pull-up",
+      "name": "Negative Pull-Up",
+      "aliases": [
+        "Eccentric Pull-Up",
+        "Negative Pull-Ups",
+        "Slow-Lowering Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/negative-pull-up",
+      "poster": "https://previews.movekit.com/exercises/negative-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/negative-pull-up/video.mp4",
+      "met": 5,
       "mechanic": "compound",
       "forceType": "pull",
       "isUnilateral": false
@@ -3619,6 +3823,48 @@
       "poster": "https://previews.movekit.com/exercises/towel-doorframe-row/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/towel-doorframe-row/video.mp4",
       "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "782",
+      "slug": "typewriter-pull-up",
+      "name": "Typewriter Pull-Up",
+      "aliases": [
+        "Typewriter Pull-Ups",
+        "Wide-Grip Typewriter Pull-Up",
+        "Bar Typewriter Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.63,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/typewriter-pull-up",
+      "poster": "https://previews.movekit.com/exercises/typewriter-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/typewriter-pull-up/video.mp4",
+      "met": 5,
       "mechanic": "compound",
       "forceType": "pull",
       "isUnilateral": false

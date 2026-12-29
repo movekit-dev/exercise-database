@@ -1,7 +1,7 @@
 {
   "muscle": "Calves",
   "slug": "calves",
-  "count": 30,
+  "count": 31,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -922,6 +922,45 @@
       "preview": "https://previews.movekit.com/exercises/squat-to-calf-raise/video.mp4",
       "met": 5,
       "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "773",
+      "slug": "squatted-calf-raise",
+      "name": "Squatted Calf Raise",
+      "aliases": [
+        "Deep-Squat Calf Raise",
+        "Supported Squatted Calf Raise",
+        "Bodyweight Squatted Soleus Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pole"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/squatted-calf-raise",
+      "poster": "https://previews.movekit.com/exercises/squatted-calf-raise/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/squatted-calf-raise/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
       "forceType": "push",
       "isUnilateral": false
     },

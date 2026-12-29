@@ -1,7 +1,7 @@
 {
   "muscle": "Chest",
   "slug": "chest",
-  "count": 81,
+  "count": 86,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -957,6 +957,44 @@
       "met": 6.5,
       "mechanic": "compound",
       "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
+      "id": "728",
+      "slug": "doorway-chest-stretch",
+      "name": "Doorway Stretch",
+      "aliases": [
+        "Doorway Chest Stretch",
+        "Doorframe Pectoral Stretch",
+        "Doorway Pec Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/doorway-chest-stretch",
+      "poster": "https://previews.movekit.com/exercises/doorway-chest-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/doorway-chest-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -2020,6 +2058,46 @@
       "isUnilateral": false
     },
     {
+      "id": "755",
+      "slug": "negative-dip",
+      "name": "Negative Dip",
+      "aliases": [
+        "Eccentric Parallel-Bar Dip",
+        "Eccentric Dip",
+        "Slow-Lowering Dip"
+      ],
+      "primaryMuscles": [
+        "Triceps",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/negative-dip",
+      "poster": "https://previews.movekit.com/exercises/negative-dip/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/negative-dip/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "321",
       "slug": "neutral-grip-dumbbell-bench-press",
       "name": "Neutral-Grip Dumbbell Bench Press",
@@ -2175,6 +2253,46 @@
       "poster": "https://previews.movekit.com/exercises/plyometric-push-up-test/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/plyometric-push-up-test/video.mp4",
       "met": 8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "758",
+      "slug": "pseudo-planche-push-up",
+      "name": "Pseudo Planche Push-Up",
+      "aliases": [
+        "Pseudo-Planche Push-Ups",
+        "Planche Lean Push-Up",
+        "PPPU"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/pseudo-planche-push-up",
+      "poster": "https://previews.movekit.com/exercises/pseudo-planche-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pseudo-planche-push-up/video.mp4",
+      "met": 5,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false
@@ -2604,6 +2722,47 @@
       "isUnilateral": false
     },
     {
+      "id": "778",
+      "slug": "straight-bar-dip",
+      "name": "Straight-Bar Dip",
+      "aliases": [
+        "Straight-Bar Dips",
+        "Single-Bar Dip",
+        "Horizontal Bar Dip"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/straight-bar-dip",
+      "poster": "https://previews.movekit.com/exercises/straight-bar-dip/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/straight-bar-dip/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "637",
       "slug": "suspension-atomic-push-up",
       "name": "Suspension Atomic Push-Up",
@@ -2982,6 +3141,43 @@
       "met": 8,
       "mechanic": null,
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "787",
+      "slug": "weighted-dip",
+      "name": "Weighted Dip",
+      "aliases": [
+        "Weighted Parallel-Bar Dip",
+        "Belt-Weighted Dip",
+        "Weighted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dip Bars",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.75,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/weighted-dip",
+      "poster": "https://previews.movekit.com/exercises/weighted-dip/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/weighted-dip/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": false
     },
     {

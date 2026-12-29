@@ -1,7 +1,7 @@
 {
   "equipment": "Squat Rack",
   "slug": "squat-rack",
-  "count": 8,
+  "count": 10,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -160,6 +160,82 @@
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
+      "id": "719",
+      "slug": "bodyweight-curl",
+      "name": "Bodyweight Curl",
+      "aliases": [
+        "Bodyweight Biceps Curl",
+        "Inverted Bar Biceps Curl",
+        "Bodyweight Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-curl",
+      "poster": "https://previews.movekit.com/exercises/bodyweight-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-curl/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "720",
+      "slug": "bodyweight-skull-crusher",
+      "name": "Bodyweight Skull Crusher",
+      "aliases": [
+        "Barbell-Rack Bodyweight Skull Crusher",
+        "Inclined Bodyweight Skull Crusher",
+        "Fixed-Bar Bodyweight Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-skull-crusher",
+      "poster": "https://previews.movekit.com/exercises/bodyweight-skull-crusher/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-skull-crusher/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "push",
       "isUnilateral": false
     },
     {

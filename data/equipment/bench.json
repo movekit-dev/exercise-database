@@ -1,7 +1,7 @@
 {
   "equipment": "Bench",
   "slug": "bench",
-  "count": 108,
+  "count": 116,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -209,6 +209,42 @@
       "url": "https://movekit.com/exercises/band-leg-curl",
       "poster": "https://previews.movekit.com/exercises/band-leg-curl/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/band-leg-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "715",
+      "slug": "band-seated-hip-abduction",
+      "name": "Seated Band Hip Abduction, on a bench, loop band just above the knees",
+      "aliases": [
+        "Band Seated Hip Abduction",
+        "Seated Banded Hip Abduction",
+        "Seated Mini-Band Hip Abduction"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.58,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-seated-hip-abduction",
+      "poster": "https://previews.movekit.com/exercises/band-seated-hip-abduction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-seated-hip-abduction/video.mp4",
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
@@ -880,6 +916,45 @@
       "mechanic": "compound",
       "forceType": "pull",
       "isUnilateral": true
+    },
+    {
+      "id": "726",
+      "slug": "chest-supported-cable-rear-delt-fly",
+      "name": "Chest Supported Cable Rear Delt Fly",
+      "aliases": [
+        "Chest-Supported Cable Reverse Fly",
+        "Seated Chest-Supported Cable Rear Delt Fly",
+        "Incline-Bench Cable Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.77,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/chest-supported-cable-rear-delt-fly",
+      "poster": "https://previews.movekit.com/exercises/chest-supported-cable-rear-delt-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/chest-supported-cable-rear-delt-fly/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "245",
@@ -1879,6 +1954,44 @@
       "isUnilateral": false
     },
     {
+      "id": "730",
+      "slug": "dumbbell-leg-extension",
+      "name": "Dumbbell Leg Extension",
+      "aliases": [
+        "Seated Dumbbell Leg Extension",
+        "DB Leg Extension",
+        "Seated Dumbbell Quad Extension"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-leg-extension",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-leg-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-leg-extension/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "460",
       "slug": "dumbbell-lying-single-arm-rear-lateral-raise",
       "name": "Dumbbell Lying One-Arm Rear Lateral Raise",
@@ -2674,6 +2787,45 @@
       "isUnilateral": false
     },
     {
+      "id": "741",
+      "slug": "hyperextension-bench-sit-up",
+      "name": "Hyperextension Bench Sit Up",
+      "aliases": [
+        "Roman Chair Sit-Up",
+        "Hyperextension Sit-Up",
+        "45-Degree Back Extension Bench Sit-Up"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/hyperextension-bench-sit-up",
+      "poster": "https://previews.movekit.com/exercises/hyperextension-bench-sit-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hyperextension-bench-sit-up/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "487",
       "slug": "incline-dumbbell-fly-with-twist",
       "name": "Incline Dumbbell Flyes With A Twist",
@@ -3138,6 +3290,43 @@
       "isUnilateral": false
     },
     {
+      "id": "754",
+      "slug": "neck-head-turns",
+      "name": "Neck Head Turns",
+      "aliases": [
+        "Supine Neck Rotation",
+        "Bench-Supported Neck Turns",
+        "Lying Cervical Rotation"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.83,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/neck-head-turns",
+      "poster": "https://previews.movekit.com/exercises/neck-head-turns/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/neck-head-turns/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "321",
       "slug": "neutral-grip-dumbbell-bench-press",
       "name": "Neutral-Grip Dumbbell Bench Press",
@@ -3369,6 +3558,43 @@
       "isUnilateral": false
     },
     {
+      "id": "759",
+      "slug": "seated-barbell-good-morning",
+      "name": "Seated Barbell Good Morning",
+      "aliases": [
+        "Seated Good Morning",
+        "Bench Barbell Good Morning",
+        "Seated BB Good Morning"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.03,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-barbell-good-morning",
+      "poster": "https://previews.movekit.com/exercises/seated-barbell-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-barbell-good-morning/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
       "id": "519",
       "slug": "seated-barbell-military-press",
       "name": "Seated Barbell Military Press",
@@ -3443,6 +3669,47 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "760",
+      "slug": "seated-dumbbell-upright-row-to-press",
+      "name": "Seated Dumbbell Upright Row into Press",
+      "aliases": [
+        "Seated DB Upright Row to Press",
+        "Seated Cuban Press with Dumbbells",
+        "Seated Dumbbell High Pull to Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-dumbbell-upright-row-to-press",
+      "poster": "https://previews.movekit.com/exercises/seated-dumbbell-upright-row-to-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-dumbbell-upright-row-to-press/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "other",
       "isUnilateral": false
     },
     {
@@ -3971,6 +4238,46 @@
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "779",
+      "slug": "straight-leg-hip-thrust-hold",
+      "name": "Straight Leg Hip Thrust Hold",
+      "aliases": [
+        "Bench-Heel Straight-Leg Bridge Hold",
+        "Elevated Straight-Leg Glute Bridge Hold",
+        "Straight-Leg Hip Bridge Hold"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/straight-leg-hip-thrust-hold",
+      "poster": "https://previews.movekit.com/exercises/straight-leg-hip-thrust-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/straight-leg-hip-thrust-hold/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
       "isUnilateral": false
     },
     {

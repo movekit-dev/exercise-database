@@ -1,7 +1,7 @@
 {
   "equipment": "Box",
   "slug": "box",
-  "count": 31,
+  "count": 37,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -432,6 +432,48 @@
       "isUnilateral": false
     },
     {
+      "id": "723",
+      "slug": "box-step-over",
+      "name": "Box Step-Over",
+      "aliases": [
+        "Lateral Box Step-Over",
+        "Sideways Box Step-Over",
+        "Box Step-Overs"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/box-step-over",
+      "poster": "https://previews.movekit.com/exercises/box-step-over/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/box-step-over/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "86",
       "slug": "decline-push-up",
       "name": "Decline Push Up",
@@ -793,6 +835,48 @@
       "isUnilateral": false
     },
     {
+      "id": "733",
+      "slug": "elevated-pike-push-up",
+      "name": "Elevated Pike Push-Up",
+      "aliases": [
+        "Feet-Elevated Pike Push-Up",
+        "Box Pike Push-Up",
+        "Decline Pike Push-Up"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.57,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/elevated-pike-push-up",
+      "poster": "https://previews.movekit.com/exercises/elevated-pike-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/elevated-pike-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "277",
       "slug": "front-foot-elevated-split-squat",
       "name": "Front-Foot-Elevated Split Squat",
@@ -913,6 +997,129 @@
       "met": 8,
       "mechanic": "compound",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "748",
+      "slug": "lateral-step-up",
+      "name": "Lateral Step-Up",
+      "aliases": [
+        "Side Step-Up",
+        "Bodyweight Lateral Step-Up",
+        "Lateral Box Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.23,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/lateral-step-up",
+      "poster": "https://previews.movekit.com/exercises/lateral-step-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/lateral-step-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
+    },
+    {
+      "id": "751",
+      "slug": "low-step-drop-landing-single-leg-stick",
+      "name": "Low Step Drop-Landing to Single-Leg Stick",
+      "aliases": [
+        "Single-Leg Drop Landing Stick",
+        "Low-Box Single-Leg Stick Landing",
+        "Single-Leg Drop and Stick"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.56,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/low-step-drop-landing-single-leg-stick",
+      "poster": "https://previews.movekit.com/exercises/low-step-drop-landing-single-leg-stick/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/low-step-drop-landing-single-leg-stick/video.mp4",
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
+    },
+    {
+      "id": "756",
+      "slug": "negative-pull-up",
+      "name": "Negative Pull-Up",
+      "aliases": [
+        "Eccentric Pull-Up",
+        "Negative Pull-Ups",
+        "Slow-Lowering Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/negative-pull-up",
+      "poster": "https://previews.movekit.com/exercises/negative-pull-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/negative-pull-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {
@@ -1186,6 +1393,44 @@
       "met": 5.8,
       "mechanic": "compound",
       "forceType": "push",
+      "isUnilateral": true
+    },
+    {
+      "id": "776",
+      "slug": "step-edge-pelvic-drop-hip-hike",
+      "name": "Step-Edge Pelvic Drop & Hip Hike",
+      "aliases": [
+        "Standing Hip Hike",
+        "Step-Edge Hip Drop",
+        "Single-Leg Pelvic Drop and Hike"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.63,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/step-edge-pelvic-drop-hip-hike",
+      "poster": "https://previews.movekit.com/exercises/step-edge-pelvic-drop-hip-hike/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/step-edge-pelvic-drop-hip-hike/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
       "isUnilateral": true
     },
     {

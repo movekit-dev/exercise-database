@@ -1,7 +1,7 @@
 {
   "muscle": "Shoulders",
   "slug": "shoulders",
-  "count": 121,
+  "count": 133,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -960,6 +960,44 @@
       "isUnilateral": false
     },
     {
+      "id": "722",
+      "slug": "bottoms-up-kettlebell-press",
+      "name": "Bottoms-Up Kettlebell Press",
+      "aliases": [
+        "Bottoms-Up KB Press",
+        "Single-Arm Bottoms-Up Kettlebell Press",
+        "Upside-Down Kettlebell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.57,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/bottoms-up-kettlebell-press",
+      "poster": "https://previews.movekit.com/exercises/bottoms-up-kettlebell-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bottoms-up-kettlebell-press/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
+    },
+    {
       "id": "442",
       "slug": "bradford-press",
       "name": "Bradford/Rocky Presses",
@@ -1461,6 +1499,45 @@
       "isUnilateral": false
     },
     {
+      "id": "726",
+      "slug": "chest-supported-cable-rear-delt-fly",
+      "name": "Chest Supported Cable Rear Delt Fly",
+      "aliases": [
+        "Chest-Supported Cable Reverse Fly",
+        "Seated Chest-Supported Cable Rear Delt Fly",
+        "Incline-Bench Cable Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.77,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/chest-supported-cable-rear-delt-fly",
+      "poster": "https://previews.movekit.com/exercises/chest-supported-cable-rear-delt-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/chest-supported-cable-rear-delt-fly/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "250",
       "slug": "cuban-press",
       "name": "Cuban Press",
@@ -1658,6 +1735,46 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "729",
+      "slug": "dumbbell-high-pull",
+      "name": "Dumbbell High Pull",
+      "aliases": [
+        "DB High Pull",
+        "Strict Dumbbell High Pull",
+        "Two-Dumbbell High Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 3.92,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-high-pull",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-high-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-high-pull/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {
@@ -2331,6 +2448,48 @@
       "isUnilateral": true
     },
     {
+      "id": "733",
+      "slug": "elevated-pike-push-up",
+      "name": "Elevated Pike Push-Up",
+      "aliases": [
+        "Feet-Elevated Pike Push-Up",
+        "Box Pike Push-Up",
+        "Decline Pike Push-Up"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.57,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/elevated-pike-push-up",
+      "poster": "https://previews.movekit.com/exercises/elevated-pike-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/elevated-pike-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "606",
       "slug": "ez-bar-upright-row",
       "name": "EZ-Bar Upright Row",
@@ -2561,6 +2720,48 @@
       "isUnilateral": false
     },
     {
+      "id": "744",
+      "slug": "kettlebell-high-pull",
+      "name": "Kettlebell High Pull",
+      "aliases": [
+        "Single-Arm Kettlebell High Pull",
+        "One-Arm KB High Pull",
+        "KB High Pull"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-high-pull",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-high-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-high-pull/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
+    },
+    {
       "id": "165",
       "slug": "kettlebell-push-press",
       "name": "Kettlebell Push Press",
@@ -2638,6 +2839,50 @@
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false
+    },
+    {
+      "id": "747",
+      "slug": "kettlebell-snatch",
+      "name": "Kettlebell Snatch",
+      "aliases": [
+        "Single-Arm Kettlebell Snatch",
+        "One-Arm KB Snatch",
+        "KB Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Trapezius",
+        "Forearms",
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.92,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-snatch",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-snatch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-snatch/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "175",
@@ -3330,6 +3575,46 @@
       "isUnilateral": false
     },
     {
+      "id": "758",
+      "slug": "pseudo-planche-push-up",
+      "name": "Pseudo Planche Push-Up",
+      "aliases": [
+        "Pseudo-Planche Push-Ups",
+        "Planche Lean Push-Up",
+        "PPPU"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/pseudo-planche-push-up",
+      "poster": "https://previews.movekit.com/exercises/pseudo-planche-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/pseudo-planche-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "332",
       "slug": "push-jerk",
       "name": "Push Jerk",
@@ -3482,6 +3767,47 @@
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "760",
+      "slug": "seated-dumbbell-upright-row-to-press",
+      "name": "Seated Dumbbell Upright Row into Press",
+      "aliases": [
+        "Seated DB Upright Row to Press",
+        "Seated Cuban Press with Dumbbells",
+        "Seated Dumbbell High Pull to Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-dumbbell-upright-row-to-press",
+      "poster": "https://previews.movekit.com/exercises/seated-dumbbell-upright-row-to-press/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-dumbbell-upright-row-to-press/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "other",
       "isUnilateral": false
     },
     {
@@ -3794,6 +4120,41 @@
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "push",
+      "isUnilateral": true
+    },
+    {
+      "id": "765",
+      "slug": "single-arm-rear-delt-stretch",
+      "name": "Single Arm Rear Delt Stretch",
+      "aliases": [
+        "Cross-Body Shoulder Stretch",
+        "Standing Posterior Deltoid Stretch",
+        "Standing Cross-Body Rear Delt Stretch"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.04,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-rear-delt-stretch",
+      "poster": "https://previews.movekit.com/exercises/single-arm-rear-delt-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-rear-delt-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
       "isUnilateral": true
     },
     {
@@ -4589,6 +4950,133 @@
       "poster": "https://previews.movekit.com/exercises/wall-ball/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/wall-ball/video.mp4",
       "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "783",
+      "slug": "wall-handstand-hold",
+      "name": "Wall Handstand Hold",
+      "aliases": [
+        "Back-to-Wall Handstand Hold",
+        "Wall-Supported Handstand Hold",
+        "Wall Handstand"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-handstand-hold",
+      "poster": "https://previews.movekit.com/exercises/wall-handstand-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-handstand-hold/video.mp4",
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "784",
+      "slug": "wall-handstand-push-up",
+      "name": "Wall Handstand Push-Up",
+      "aliases": [
+        "Wall-Supported Handstand Push-Up",
+        "Wall HSPU",
+        "Back-to-Wall Handstand Push-Up"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Chest"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.77,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-handstand-push-up",
+      "poster": "https://previews.movekit.com/exercises/wall-handstand-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-handstand-push-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "786",
+      "slug": "wall-walk",
+      "name": "Wall Walk",
+      "aliases": [
+        "Wall Walks",
+        "Handstand Wall Walk",
+        "Wall Climb"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Chest",
+        "Core",
+        "Glutes",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.29,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-walk",
+      "poster": "https://previews.movekit.com/exercises/wall-walk/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-walk/video.mp4",
+      "met": 5,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false

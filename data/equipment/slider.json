@@ -1,7 +1,7 @@
 {
   "equipment": "Slider",
   "slug": "slider",
-  "count": 3,
+  "count": 6,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -113,6 +113,116 @@
       "met": 3.5,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": true
+    },
+    {
+      "id": "767",
+      "slug": "slider-mountain-climber",
+      "name": "Slider Mountain Climber",
+      "aliases": [
+        "Slider Mountain Climbers",
+        "Glider Mountain Climber",
+        "Sliding Mountain Climber"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 3.4,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/slider-mountain-climber",
+      "poster": "https://previews.movekit.com/exercises/slider-mountain-climber/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/slider-mountain-climber/video.mp4",
+      "met": 8,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "768",
+      "slug": "slider-pike",
+      "name": "Slider Pike",
+      "aliases": [
+        "Glider Pike",
+        "Sliding Plank Pike",
+        "Slider Ab Pike"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/slider-pike",
+      "poster": "https://previews.movekit.com/exercises/slider-pike/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/slider-pike/video.mp4",
+      "met": 4,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "769",
+      "slug": "slider-reverse-lunge",
+      "name": "Slider Reverse Lunge",
+      "aliases": [
+        "Glider Reverse Lunge",
+        "Sliding Reverse Lunge",
+        "Slider Back Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.43,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/slider-reverse-lunge",
+      "poster": "https://previews.movekit.com/exercises/slider-reverse-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/slider-reverse-lunge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": true
     }
   ]

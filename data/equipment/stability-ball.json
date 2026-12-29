@@ -1,7 +1,7 @@
 {
   "equipment": "Stability Ball",
   "slug": "stability-ball",
-  "count": 3,
+  "count": 6,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -123,6 +123,122 @@
       "met": 3.5,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "774",
+      "slug": "stability-ball-rollout",
+      "name": "Stability-Ball Rollout",
+      "aliases": [
+        "Swiss Ball Rollout",
+        "Exercise Ball Ab Rollout",
+        "Stability Ball Forearm Rollout"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/stability-ball-rollout",
+      "poster": "https://previews.movekit.com/exercises/stability-ball-rollout/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/stability-ball-rollout/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "777",
+      "slug": "stir-the-pot",
+      "name": "Stir the Pot",
+      "aliases": [
+        "Stability Ball Stir the Pot",
+        "Swiss Ball Stir the Pot",
+        "Ball Plank Circles"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/stir-the-pot",
+      "poster": "https://previews.movekit.com/exercises/stir-the-pot/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/stir-the-pot/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "785",
+      "slug": "wall-squat-with-ball",
+      "name": "Wall Squat with Ball",
+      "aliases": [
+        "Swiss Ball Wall Squat",
+        "Stability Ball Wall Squat",
+        "Exercise Ball Wall Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Stability Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-squat-with-ball",
+      "poster": "https://previews.movekit.com/exercises/wall-squat-with-ball/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-squat-with-ball/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": false
     }
   ]

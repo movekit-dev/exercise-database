@@ -1,7 +1,7 @@
 {
   "equipment": "Dowel",
   "slug": "dowel",
-  "count": 1,
+  "count": 3,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,41 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "718",
+      "slug": "bent-over-broomstick-twist",
+      "name": "Bent Over Broomstick Twist",
+      "aliases": [
+        "Bent-Over Stick Twist",
+        "Bent-Over Dowel Twist",
+        "Hinged Broomstick Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dowel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.5,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bent-over-broomstick-twist",
+      "poster": "https://previews.movekit.com/exercises/bent-over-broomstick-twist/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bent-over-broomstick-twist/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
     {
       "id": "443",
       "slug": "broomstick-pass-throughs",
@@ -42,6 +77,42 @@
       "preview": "https://previews.movekit.com/exercises/broomstick-pass-throughs/video.mp4",
       "met": 2.5,
       "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "775",
+      "slug": "standing-broomstick-twist",
+      "name": "Standing Broomstick Twist",
+      "aliases": [
+        "Standing Stick Twist",
+        "Standing Dowel Torso Twist",
+        "Broomstick Oblique Twist"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dowel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.08,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-broomstick-twist",
+      "poster": "https://previews.movekit.com/exercises/standing-broomstick-twist/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-broomstick-twist/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
       "forceType": "other",
       "isUnilateral": false
     }

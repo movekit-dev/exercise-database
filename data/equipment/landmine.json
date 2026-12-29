@@ -1,7 +1,7 @@
 {
   "equipment": "Landmine",
   "slug": "landmine",
-  "count": 5,
+  "count": 6,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -204,6 +204,44 @@
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": true
+    },
+    {
+      "id": "781",
+      "slug": "t-bar-stiff-leg-deadlift",
+      "name": "T Bar Stiff Leg Deadlift",
+      "aliases": [
+        "Landmine Stiff-Leg Deadlift",
+        "T-Bar Stiff-Legged Deadlift",
+        "Landmine SLDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/t-bar-stiff-leg-deadlift",
+      "poster": "https://previews.movekit.com/exercises/t-bar-stiff-leg-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/t-bar-stiff-leg-deadlift/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     }
   ]
 }

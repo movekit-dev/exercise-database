@@ -1,7 +1,7 @@
 {
   "muscle": "Hamstrings",
   "slug": "hamstrings",
-  "count": 52,
+  "count": 69,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,50 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "713",
+      "slug": "alternating-dumbbell-clean",
+      "name": "Alternating Dumbbell Clean",
+      "aliases": [
+        "Alternating DB Clean",
+        "Alternating Single-Arm Dumbbell Clean",
+        "Alternating Floor Dumbbell Clean"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Trapezius",
+        "Forearms",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.75,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/alternating-dumbbell-clean",
+      "poster": "https://previews.movekit.com/exercises/alternating-dumbbell-clean/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/alternating-dumbbell-clean/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
+    },
     {
       "id": "421",
       "slug": "band-good-morning",
@@ -164,6 +208,42 @@
       "url": "https://movekit.com/exercises/barbell-deadlift",
       "poster": "https://previews.movekit.com/exercises/barbell-deadlift/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/barbell-deadlift/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
+      "id": "717",
+      "slug": "barbell-good-morning",
+      "name": "Barbell Good Morning, bar on the upper back",
+      "aliases": [
+        "Barbell Good Morning",
+        "Back-Loaded Barbell Good Morning",
+        "Standing Barbell Good Morning"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-good-morning",
+      "poster": "https://previews.movekit.com/exercises/barbell-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-good-morning/video.mp4",
       "met": 6.3,
       "mechanic": "compound",
       "forceType": "hinge",
@@ -401,6 +481,43 @@
       "mechanic": "isolation",
       "forceType": "pull",
       "isUnilateral": true
+    },
+    {
+      "id": "725",
+      "slug": "cable-stiff-leg-deadlift",
+      "name": "Cable Stiff Leg Deadlift",
+      "aliases": [
+        "Cable Stiff-Legged Deadlift",
+        "Low-Pulley Cable Stiff-Leg Deadlift",
+        "Straight-Bar Cable SLDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-stiff-leg-deadlift",
+      "poster": "https://previews.movekit.com/exercises/cable-stiff-leg-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-stiff-leg-deadlift/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "454",
@@ -730,6 +847,48 @@
       "isUnilateral": false
     },
     {
+      "id": "732",
+      "slug": "dumbbell-swing",
+      "name": "Dumbbell Swing",
+      "aliases": [
+        "Two-Hand Dumbbell Swing",
+        "DB Swing",
+        "Single-Dumbbell Hip-Hinge Swing"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Forearms",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.7,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-swing",
+      "poster": "https://previews.movekit.com/exercises/dumbbell-swing/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/dumbbell-swing/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
       "id": "605",
       "slug": "eccentric-nordic-assisted",
       "name": "Eccentric Nordic (Assisted)",
@@ -808,6 +967,42 @@
       "isUnilateral": false
     },
     {
+      "id": "735",
+      "slug": "hack-squat-machine-good-morning",
+      "name": "Hack Squat Machine Good Morning",
+      "aliases": [
+        "Hack Squat Good Morning",
+        "Reverse Hack Squat Good Morning",
+        "Hack Machine Good Morning"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.5,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/hack-squat-machine-good-morning",
+      "poster": "https://previews.movekit.com/exercises/hack-squat-machine-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hack-squat-machine-good-morning/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
       "id": "284",
       "slug": "hamstring-curl",
       "name": "Hamstring Curl",
@@ -841,6 +1036,46 @@
       "met": 3.5,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "736",
+      "slug": "hand-to-hand-kettlebell-swing",
+      "name": "Hand-to-Hand Kettlebell Swing",
+      "aliases": [
+        "Hand-to-Hand KB Swing",
+        "Alternating Hand-to-Hand Kettlebell Swing",
+        "Kettlebell Swing Hand Switch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Forearms",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.53,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/hand-to-hand-kettlebell-swing",
+      "poster": "https://previews.movekit.com/exercises/hand-to-hand-kettlebell-swing/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hand-to-hand-kettlebell-swing/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
       "isUnilateral": false
     },
     {
@@ -886,6 +1121,88 @@
       "isUnilateral": false
     },
     {
+      "id": "742",
+      "slug": "kettlebell-deadlift",
+      "name": "Kettlebell Deadlift",
+      "aliases": [
+        "KB Deadlift",
+        "Two-Hand Kettlebell Deadlift",
+        "Single-Kettlebell Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Back",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.79,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-deadlift",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-deadlift/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
+      "id": "744",
+      "slug": "kettlebell-high-pull",
+      "name": "Kettlebell High Pull",
+      "aliases": [
+        "Single-Arm Kettlebell High Pull",
+        "One-Arm KB High Pull",
+        "KB High Pull"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-high-pull",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-high-pull/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-high-pull/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
+    },
+    {
       "id": "166",
       "slug": "kettlebell-romanian-deadlift",
       "name": "Kettlebell Romanian Deadlift",
@@ -924,6 +1241,50 @@
       "mechanic": "compound",
       "forceType": "hinge",
       "isUnilateral": false
+    },
+    {
+      "id": "747",
+      "slug": "kettlebell-snatch",
+      "name": "Kettlebell Snatch",
+      "aliases": [
+        "Single-Arm Kettlebell Snatch",
+        "One-Arm KB Snatch",
+        "KB Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Trapezius",
+        "Forearms",
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.92,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-snatch",
+      "poster": "https://previews.movekit.com/exercises/kettlebell-snatch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/kettlebell-snatch/video.mp4",
+      "met": 7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "174",
@@ -1120,6 +1481,46 @@
       "mechanic": "compound",
       "forceType": "hinge",
       "isUnilateral": false
+    },
+    {
+      "id": "750",
+      "slug": "long-lever-bridge-alternating-heel-march",
+      "name": "Long-Lever Bridge With Alternating Heel March",
+      "aliases": [
+        "Long-Lever Glute Bridge March",
+        "Long-Lever Hamstring Bridge March",
+        "Extended-Foot Bridge Heel March"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/long-lever-bridge-alternating-heel-march",
+      "poster": "https://previews.movekit.com/exercises/long-lever-bridge-alternating-heel-march/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/long-lever-bridge-alternating-heel-march/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
     },
     {
       "id": "306",
@@ -1357,6 +1758,88 @@
       "isUnilateral": true
     },
     {
+      "id": "763",
+      "slug": "single-arm-kettlebell-clean",
+      "name": "Single-Arm Kettlebell Clean",
+      "aliases": [
+        "One-Arm Kettlebell Clean",
+        "Single-Arm KB Clean",
+        "One-Hand Kettlebell Clean"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Forearms",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.71,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-kettlebell-clean",
+      "poster": "https://previews.movekit.com/exercises/single-arm-kettlebell-clean/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-kettlebell-clean/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
+    },
+    {
+      "id": "764",
+      "slug": "single-arm-kettlebell-swing",
+      "name": "Single-Arm Kettlebell Swing",
+      "aliases": [
+        "One-Arm Kettlebell Swing",
+        "Single-Arm KB Swing",
+        "One-Hand Kettlebell Swing"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Lower Back",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.9,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-kettlebell-swing",
+      "poster": "https://previews.movekit.com/exercises/single-arm-kettlebell-swing/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-arm-kettlebell-swing/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
+    },
+    {
       "id": "356",
       "slug": "single-leg-back-extension",
       "name": "Single-Leg Back Extension",
@@ -1479,6 +1962,45 @@
       "isUnilateral": true
     },
     {
+      "id": "766",
+      "slug": "single-leg-long-lever-hamstring-bridge",
+      "name": "Single-Leg Long-Lever Hamstring Bridge",
+      "aliases": [
+        "Cook-Style Single-Leg Long-Lever Bridge",
+        "Single-Leg Extended-Foot Hamstring Bridge",
+        "Unilateral Long-Lever Hamstring Bridge"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.83,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/single-leg-long-lever-hamstring-bridge",
+      "poster": "https://previews.movekit.com/exercises/single-leg-long-lever-hamstring-bridge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/single-leg-long-lever-hamstring-bridge/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
+    },
+    {
       "id": "199",
       "slug": "single-legged-romanian-deadlifts",
       "name": "Single Legged Romanian Deadlifts",
@@ -1553,6 +2075,44 @@
       "mechanic": "isolation",
       "forceType": "pull",
       "isUnilateral": true
+    },
+    {
+      "id": "770",
+      "slug": "smith-machine-good-morning",
+      "name": "Smith Machine Good Morning",
+      "aliases": [
+        "Smith Good Morning",
+        "Guided-Bar Good Morning",
+        "Smith Machine Hip Hinge"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-good-morning",
+      "poster": "https://previews.movekit.com/exercises/smith-machine-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-good-morning/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
     },
     {
       "id": "374",
@@ -1634,6 +2194,43 @@
       "isUnilateral": false
     },
     {
+      "id": "772",
+      "slug": "squat-machine-good-morning",
+      "name": "Squat Machine Good Morning",
+      "aliases": [
+        "Plate-Loaded Squat Machine Good Morning",
+        "V-Squat Machine Good Morning",
+        "Machine Squat Good Morning"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.46,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/squat-machine-good-morning",
+      "poster": "https://previews.movekit.com/exercises/squat-machine-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/squat-machine-good-morning/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
       "id": "380",
       "slug": "stability-ball-leg-curl",
       "name": "Stability Ball Leg Curl",
@@ -1671,6 +2268,46 @@
       "met": 3.5,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "779",
+      "slug": "straight-leg-hip-thrust-hold",
+      "name": "Straight Leg Hip Thrust Hold",
+      "aliases": [
+        "Bench-Heel Straight-Leg Bridge Hold",
+        "Elevated Straight-Leg Glute Bridge Hold",
+        "Straight-Leg Hip Bridge Hold"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/straight-leg-hip-thrust-hold",
+      "poster": "https://previews.movekit.com/exercises/straight-leg-hip-thrust-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/straight-leg-hip-thrust-hold/video.mp4",
+      "met": 3,
+      "mechanic": "compound",
+      "forceType": "static",
       "isUnilateral": false
     },
     {
@@ -1894,6 +2531,44 @@
       "met": 7,
       "mechanic": null,
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "781",
+      "slug": "t-bar-stiff-leg-deadlift",
+      "name": "T Bar Stiff Leg Deadlift",
+      "aliases": [
+        "Landmine Stiff-Leg Deadlift",
+        "T-Bar Stiff-Legged Deadlift",
+        "Landmine SLDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/t-bar-stiff-leg-deadlift",
+      "poster": "https://previews.movekit.com/exercises/t-bar-stiff-leg-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/t-bar-stiff-leg-deadlift/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
       "isUnilateral": false
     },
     {

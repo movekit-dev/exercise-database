@@ -1,7 +1,7 @@
 {
   "equipment": "Band",
   "slug": "band",
-  "count": 32,
+  "count": 35,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -687,6 +687,42 @@
       "isUnilateral": false
     },
     {
+      "id": "715",
+      "slug": "band-seated-hip-abduction",
+      "name": "Seated Band Hip Abduction, on a bench, loop band just above the knees",
+      "aliases": [
+        "Band Seated Hip Abduction",
+        "Seated Banded Hip Abduction",
+        "Seated Mini-Band Hip Abduction"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.58,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/band-seated-hip-abduction",
+      "poster": "https://previews.movekit.com/exercises/band-seated-hip-abduction/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/band-seated-hip-abduction/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "13",
       "slug": "band-seated-pulldown",
       "name": "Band Seated Pulldown",
@@ -1018,6 +1054,43 @@
       "isUnilateral": false
     },
     {
+      "id": "716",
+      "slug": "banded-ankle-inversion",
+      "name": "Banded Ankle Inversion / Posterior Tibialis Pull",
+      "aliases": [
+        "Banded Ankle Inversion",
+        "Resistance Band Ankle Inversion",
+        "Posterior Tibialis Band Pull"
+      ],
+      "primaryMuscles": [
+        "Tibialis"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/banded-ankle-inversion",
+      "poster": "https://previews.movekit.com/exercises/banded-ankle-inversion/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/banded-ankle-inversion/video.mp4",
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "427",
       "slug": "banded-clamshell",
       "name": "Banded Clamshell",
@@ -1164,6 +1237,43 @@
       "preview": "https://previews.movekit.com/exercises/barbell-banded-back-squat/video.mp4",
       "met": 6.3,
       "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "752",
+      "slug": "mini-band-standing-hip-flexor-march",
+      "name": "Mini-Band Standing Hip Flexor March",
+      "aliases": [
+        "Banded Standing Hip Flexor March",
+        "Mini-Band Psoas March",
+        "Standing Foot-Band March"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/mini-band-standing-hip-flexor-march",
+      "poster": "https://previews.movekit.com/exercises/mini-band-standing-hip-flexor-march/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/mini-band-standing-hip-flexor-march/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
       "forceType": "push",
       "isUnilateral": false
     },

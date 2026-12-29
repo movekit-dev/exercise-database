@@ -1,7 +1,7 @@
 {
   "equipment": "Cable Machine",
   "slug": "cable-machine",
-  "count": 72,
+  "count": 76,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -675,6 +675,43 @@
       "mechanic": "isolation",
       "forceType": "push",
       "isUnilateral": true
+    },
+    {
+      "id": "724",
+      "slug": "cable-lat-pulldown-twist-to-reverse-grip",
+      "name": "Cable Lat Pulldown with Twist to Reverse Grip",
+      "aliases": [
+        "Rotating-Grip Cable Lat Pulldown",
+        "Dual-Handle Supinating Lat Pulldown",
+        "Twist-to-Reverse-Grip Lat Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.73,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-lat-pulldown-twist-to-reverse-grip",
+      "poster": "https://previews.movekit.com/exercises/cable-lat-pulldown-twist-to-reverse-grip/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-lat-pulldown-twist-to-reverse-grip/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "236",
@@ -1613,6 +1650,43 @@
       "isUnilateral": true
     },
     {
+      "id": "725",
+      "slug": "cable-stiff-leg-deadlift",
+      "name": "Cable Stiff Leg Deadlift",
+      "aliases": [
+        "Cable Stiff-Legged Deadlift",
+        "Low-Pulley Cable Stiff-Leg Deadlift",
+        "Straight-Bar Cable SLDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.07,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/cable-stiff-leg-deadlift",
+      "poster": "https://previews.movekit.com/exercises/cable-stiff-leg-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cable-stiff-leg-deadlift/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
       "id": "700",
       "slug": "cable-straight-bar-reverse-curl",
       "name": "Cable Straight-Bar Reverse Curl",
@@ -1817,6 +1891,45 @@
       "poster": "https://previews.movekit.com/exercises/cable-wrist-curl/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/cable-wrist-curl/video.mp4",
       "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "726",
+      "slug": "chest-supported-cable-rear-delt-fly",
+      "name": "Chest Supported Cable Rear Delt Fly",
+      "aliases": [
+        "Chest-Supported Cable Reverse Fly",
+        "Seated Chest-Supported Cable Rear Delt Fly",
+        "Incline-Bench Cable Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.77,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/chest-supported-cable-rear-delt-fly",
+      "poster": "https://previews.movekit.com/exercises/chest-supported-cable-rear-delt-fly/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/chest-supported-cable-rear-delt-fly/video.mp4",
+      "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
       "isUnilateral": false
@@ -2186,6 +2299,41 @@
       "preview": "https://previews.movekit.com/exercises/neutral-grip-lat-pulldown/video.mp4",
       "met": 4.2,
       "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "757",
+      "slug": "overhead-cable-curl",
+      "name": "Overhead Cable Curl",
+      "aliases": [
+        "High-Pulley Cable Biceps Curl",
+        "Crucifix Cable Curl",
+        "Dual High-Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/overhead-cable-curl",
+      "poster": "https://previews.movekit.com/exercises/overhead-cable-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/overhead-cable-curl/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
       "forceType": "pull",
       "isUnilateral": false
     },

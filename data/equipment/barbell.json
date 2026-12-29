@@ -1,7 +1,7 @@
 {
   "equipment": "Barbell",
   "slug": "barbell",
-  "count": 91,
+  "count": 96,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -679,6 +679,42 @@
       "url": "https://movekit.com/exercises/barbell-glute-bridge",
       "poster": "https://previews.movekit.com/exercises/barbell-glute-bridge/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/barbell-glute-bridge/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
+      "id": "717",
+      "slug": "barbell-good-morning",
+      "name": "Barbell Good Morning, bar on the upper back",
+      "aliases": [
+        "Barbell Good Morning",
+        "Back-Loaded Barbell Good Morning",
+        "Standing Barbell Good Morning"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/barbell-good-morning",
+      "poster": "https://previews.movekit.com/exercises/barbell-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/barbell-good-morning/video.mp4",
       "met": 6.3,
       "mechanic": "compound",
       "forceType": "hinge",
@@ -1693,6 +1729,82 @@
       "preview": "https://previews.movekit.com/exercises/behind-the-neck-press/video.mp4",
       "met": 6.3,
       "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "719",
+      "slug": "bodyweight-curl",
+      "name": "Bodyweight Curl",
+      "aliases": [
+        "Bodyweight Biceps Curl",
+        "Inverted Bar Biceps Curl",
+        "Bodyweight Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-curl",
+      "poster": "https://previews.movekit.com/exercises/bodyweight-curl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-curl/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "720",
+      "slug": "bodyweight-skull-crusher",
+      "name": "Bodyweight Skull Crusher",
+      "aliases": [
+        "Barbell-Rack Bodyweight Skull Crusher",
+        "Inclined Bodyweight Skull Crusher",
+        "Fixed-Bar Bodyweight Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-skull-crusher",
+      "poster": "https://previews.movekit.com/exercises/bodyweight-skull-crusher/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-skull-crusher/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
       "forceType": "push",
       "isUnilateral": false
     },
@@ -2772,6 +2884,43 @@
       "isUnilateral": false
     },
     {
+      "id": "759",
+      "slug": "seated-barbell-good-morning",
+      "name": "Seated Barbell Good Morning",
+      "aliases": [
+        "Seated Good Morning",
+        "Bench Barbell Good Morning",
+        "Seated BB Good Morning"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.03,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/seated-barbell-good-morning",
+      "poster": "https://previews.movekit.com/exercises/seated-barbell-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/seated-barbell-good-morning/video.mp4",
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
       "id": "519",
       "slug": "seated-barbell-military-press",
       "name": "Seated Barbell Military Press",
@@ -3156,6 +3305,44 @@
       "poster": "https://previews.movekit.com/exercises/sumo-deadlift/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/sumo-deadlift/video.mp4",
       "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
+      "id": "781",
+      "slug": "t-bar-stiff-leg-deadlift",
+      "name": "T Bar Stiff Leg Deadlift",
+      "aliases": [
+        "Landmine Stiff-Leg Deadlift",
+        "T-Bar Stiff-Legged Deadlift",
+        "Landmine SLDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.8,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/t-bar-stiff-leg-deadlift",
+      "poster": "https://previews.movekit.com/exercises/t-bar-stiff-leg-deadlift/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/t-bar-stiff-leg-deadlift/video.mp4",
+      "met": 6.3,
       "mechanic": "compound",
       "forceType": "hinge",
       "isUnilateral": false

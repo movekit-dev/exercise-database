@@ -1,7 +1,7 @@
 {
   "equipment": "Wall",
   "slug": "wall",
-  "count": 10,
+  "count": 16,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -10,6 +10,44 @@
     "note": "Data only. This licence grants no rights to MoveKit media or posters. Watermarked previews on previews.movekit.com are for local development, staging and evaluation only."
   },
   "exercises": [
+    {
+      "id": "728",
+      "slug": "doorway-chest-stretch",
+      "name": "Doorway Stretch",
+      "aliases": [
+        "Doorway Chest Stretch",
+        "Doorframe Pectoral Stretch",
+        "Doorway Pec Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/doorway-chest-stretch",
+      "poster": "https://previews.movekit.com/exercises/doorway-chest-stretch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/doorway-chest-stretch/video.mp4",
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false
+    },
     {
       "id": "138",
       "slug": "dumbbell-superman",
@@ -208,6 +246,44 @@
       "isUnilateral": false
     },
     {
+      "id": "762",
+      "slug": "side-to-side-leg-swings",
+      "name": "Side-to-Side Dynamic Leg Swings",
+      "aliases": [
+        "Lateral Leg Swings",
+        "Wall-Supported Lateral Leg Swings",
+        "Frontal-Plane Leg Swings"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.63,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/side-to-side-leg-swings",
+      "poster": "https://previews.movekit.com/exercises/side-to-side-leg-swings/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/side-to-side-leg-swings/video.mp4",
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "547",
       "slug": "standing-wall-shoulder-opening-stretch",
       "name": "Standing Wall Shoulder Opening Stretch",
@@ -366,6 +442,90 @@
       "isUnilateral": false
     },
     {
+      "id": "783",
+      "slug": "wall-handstand-hold",
+      "name": "Wall Handstand Hold",
+      "aliases": [
+        "Back-to-Wall Handstand Hold",
+        "Wall-Supported Handstand Hold",
+        "Wall Handstand"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-handstand-hold",
+      "poster": "https://previews.movekit.com/exercises/wall-handstand-hold/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-handstand-hold/video.mp4",
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "784",
+      "slug": "wall-handstand-push-up",
+      "name": "Wall Handstand Push-Up",
+      "aliases": [
+        "Wall-Supported Handstand Push-Up",
+        "Wall HSPU",
+        "Back-to-Wall Handstand Push-Up"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Chest"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.77,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-handstand-push-up",
+      "poster": "https://previews.movekit.com/exercises/wall-handstand-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-handstand-push-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "206",
       "slug": "wall-sit",
       "name": "Wall Sit",
@@ -399,6 +559,89 @@
       "met": 3,
       "mechanic": "compound",
       "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "785",
+      "slug": "wall-squat-with-ball",
+      "name": "Wall Squat with Ball",
+      "aliases": [
+        "Swiss Ball Wall Squat",
+        "Stability Ball Wall Squat",
+        "Exercise Ball Wall Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Stability Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-squat-with-ball",
+      "poster": "https://previews.movekit.com/exercises/wall-squat-with-ball/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-squat-with-ball/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "786",
+      "slug": "wall-walk",
+      "name": "Wall Walk",
+      "aliases": [
+        "Wall Walks",
+        "Handstand Wall Walk",
+        "Wall Climb"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Chest",
+        "Core",
+        "Glutes",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.29,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-walk",
+      "poster": "https://previews.movekit.com/exercises/wall-walk/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-walk/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": false
     }
   ]

@@ -1,7 +1,7 @@
 {
   "equipment": "Machine",
   "slug": "machine",
-  "count": 88,
+  "count": 93,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -383,6 +383,42 @@
       "isUnilateral": true
     },
     {
+      "id": "735",
+      "slug": "hack-squat-machine-good-morning",
+      "name": "Hack Squat Machine Good Morning",
+      "aliases": [
+        "Hack Squat Good Morning",
+        "Reverse Hack Squat Good Morning",
+        "Hack Machine Good Morning"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.5,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/hack-squat-machine-good-morning",
+      "poster": "https://previews.movekit.com/exercises/hack-squat-machine-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/hack-squat-machine-good-morning/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
       "id": "282",
       "slug": "hammer-strength-high-row",
       "name": "Hammer Strength High Row",
@@ -748,6 +784,42 @@
       "met": 7,
       "mechanic": null,
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "749",
+      "slug": "leg-curl-machine-hip-thrust",
+      "name": "Leg Curl Machine Hip Thrust",
+      "aliases": [
+        "Hamstring Curl Machine Hip Thrust",
+        "Leg Curl Pad Hip Thrust",
+        "Machine Leg Curl Hip Thrust"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/leg-curl-machine-hip-thrust",
+      "poster": "https://previews.movekit.com/exercises/leg-curl-machine-hip-thrust/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/leg-curl-machine-hip-thrust/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "hinge",
       "isUnilateral": false
     },
     {
@@ -2738,6 +2810,82 @@
       "isUnilateral": false
     },
     {
+      "id": "770",
+      "slug": "smith-machine-good-morning",
+      "name": "Smith Machine Good Morning",
+      "aliases": [
+        "Smith Good Morning",
+        "Guided-Bar Good Morning",
+        "Smith Machine Hip Hinge"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-good-morning",
+      "poster": "https://previews.movekit.com/exercises/smith-machine-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-good-morning/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
+      "id": "771",
+      "slug": "smith-machine-haney-row",
+      "name": "Smith Machine Haney Row",
+      "aliases": [
+        "Smith Haney Row",
+        "Behind-the-Back Smith Machine Row",
+        "Smith Machine Rear-Delt Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back",
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.2,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-haney-row",
+      "poster": "https://previews.movekit.com/exercises/smith-machine-haney-row/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/smith-machine-haney-row/video.mp4",
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "201",
       "slug": "smith-machine-incline-bench-press",
       "name": "Smith Machine Incline Bench Press",
@@ -3023,6 +3171,43 @@
       "url": "https://movekit.com/exercises/smith-machine-sumo-romanian-deadlift",
       "poster": "https://previews.movekit.com/exercises/smith-machine-sumo-romanian-deadlift/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/smith-machine-sumo-romanian-deadlift/video.mp4",
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
+      "id": "772",
+      "slug": "squat-machine-good-morning",
+      "name": "Squat Machine Good Morning",
+      "aliases": [
+        "Plate-Loaded Squat Machine Good Morning",
+        "V-Squat Machine Good Morning",
+        "Machine Squat Good Morning"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.46,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/squat-machine-good-morning",
+      "poster": "https://previews.movekit.com/exercises/squat-machine-good-morning/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/squat-machine-good-morning/video.mp4",
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "hinge",

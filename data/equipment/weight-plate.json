@@ -1,7 +1,7 @@
 {
   "equipment": "Weight Plate",
   "slug": "weight-plate",
-  "count": 12,
+  "count": 13,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -385,6 +385,43 @@
       "poster": "https://previews.movekit.com/exercises/press-sit-up/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/press-sit-up/video.mp4",
       "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "787",
+      "slug": "weighted-dip",
+      "name": "Weighted Dip",
+      "aliases": [
+        "Weighted Parallel-Bar Dip",
+        "Belt-Weighted Dip",
+        "Weighted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dip Bars",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.75,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/weighted-dip",
+      "poster": "https://previews.movekit.com/exercises/weighted-dip/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/weighted-dip/video.mp4",
+      "met": 5.8,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false

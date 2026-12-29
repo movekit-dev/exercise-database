@@ -1,7 +1,7 @@
 {
   "muscle": "Triceps",
   "slug": "triceps",
-  "count": 38,
+  "count": 45,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -189,6 +189,84 @@
       "preview": "https://previews.movekit.com/exercises/bench-dips/video.mp4",
       "met": 4.2,
       "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "720",
+      "slug": "bodyweight-skull-crusher",
+      "name": "Bodyweight Skull Crusher",
+      "aliases": [
+        "Barbell-Rack Bodyweight Skull Crusher",
+        "Inclined Bodyweight Skull Crusher",
+        "Fixed-Bar Bodyweight Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-skull-crusher",
+      "poster": "https://previews.movekit.com/exercises/bodyweight-skull-crusher/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-skull-crusher/video.mp4",
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "721",
+      "slug": "bodyweight-triceps-extension",
+      "name": "Bodyweight Triceps Extension",
+      "aliases": [
+        "Floor Bodyweight Triceps Extension",
+        "Plank Triceps Extension",
+        "Sphinx Push-Up"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.1,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-triceps-extension",
+      "poster": "https://previews.movekit.com/exercises/bodyweight-triceps-extension/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-triceps-extension/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
       "forceType": "push",
       "isUnilateral": false
     },
@@ -686,6 +764,48 @@
       "isUnilateral": true
     },
     {
+      "id": "733",
+      "slug": "elevated-pike-push-up",
+      "name": "Elevated Pike Push-Up",
+      "aliases": [
+        "Feet-Elevated Pike Push-Up",
+        "Box Pike Push-Up",
+        "Decline Pike Push-Up"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.57,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/elevated-pike-push-up",
+      "poster": "https://previews.movekit.com/exercises/elevated-pike-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/elevated-pike-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "478",
       "slug": "ez-bar-skullcrusher",
       "name": "EZ Bar Skullcrusher",
@@ -951,6 +1071,46 @@
       "met": 5.8,
       "mechanic": "compound",
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "755",
+      "slug": "negative-dip",
+      "name": "Negative Dip",
+      "aliases": [
+        "Eccentric Parallel-Bar Dip",
+        "Eccentric Dip",
+        "Slow-Lowering Dip"
+      ],
+      "primaryMuscles": [
+        "Triceps",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/negative-dip",
+      "poster": "https://previews.movekit.com/exercises/negative-dip/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/negative-dip/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": false
     },
     {
@@ -1223,6 +1383,47 @@
       "isUnilateral": false
     },
     {
+      "id": "778",
+      "slug": "straight-bar-dip",
+      "name": "Straight-Bar Dip",
+      "aliases": [
+        "Straight-Bar Dips",
+        "Single-Bar Dip",
+        "Horizontal Bar Dip"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/straight-bar-dip",
+      "poster": "https://previews.movekit.com/exercises/straight-bar-dip/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/straight-bar-dip/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "646",
       "slug": "suspension-feet-elevated-push-up",
       "name": "Suspension Feet-Elevated Push-Up",
@@ -1411,6 +1612,85 @@
       "preview": "https://previews.movekit.com/exercises/tate-press/video.mp4",
       "met": 3,
       "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "784",
+      "slug": "wall-handstand-push-up",
+      "name": "Wall Handstand Push-Up",
+      "aliases": [
+        "Wall-Supported Handstand Push-Up",
+        "Wall HSPU",
+        "Back-to-Wall Handstand Push-Up"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Chest"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.77,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-handstand-push-up",
+      "poster": "https://previews.movekit.com/exercises/wall-handstand-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-handstand-push-up/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "787",
+      "slug": "weighted-dip",
+      "name": "Weighted Dip",
+      "aliases": [
+        "Weighted Parallel-Bar Dip",
+        "Belt-Weighted Dip",
+        "Weighted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dip Bars",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.75,
+      "packs": [
+        "Complete Pack"
+      ],
+      "url": "https://movekit.com/exercises/weighted-dip",
+      "poster": "https://previews.movekit.com/exercises/weighted-dip/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/weighted-dip/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false
     }
