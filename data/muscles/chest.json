@@ -1,7 +1,7 @@
 {
   "muscle": "Chest",
   "slug": "chest",
-  "count": 86,
+  "count": 88,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -2098,6 +2098,46 @@
       "isUnilateral": false
     },
     {
+      "id": "798",
+      "slug": "negative-push-up",
+      "name": "Negative Push-Up",
+      "aliases": [
+        "Eccentric Push-Up",
+        "Slow-Lowering Push-Up",
+        "Push-Up Negatives"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/negative-push-up",
+      "poster": "https://previews.movekit.com/exercises/negative-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/negative-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "321",
       "slug": "neutral-grip-dumbbell-bench-press",
       "name": "Neutral-Grip Dumbbell Bench Press",
@@ -3141,6 +3181,47 @@
       "met": 8,
       "mechanic": null,
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "811",
+      "slug": "wall-push-up",
+      "name": "Wall Push-Up",
+      "aliases": [
+        "Incline Wall Push-Up",
+        "Standing Wall Push-Up",
+        "Wall Press-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-push-up",
+      "poster": "https://previews.movekit.com/exercises/wall-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-push-up/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": false
     },
     {

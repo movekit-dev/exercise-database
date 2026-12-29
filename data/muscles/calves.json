@@ -1,7 +1,7 @@
 {
   "muscle": "Calves",
   "slug": "calves",
-  "count": 31,
+  "count": 32,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -116,6 +116,46 @@
       "met": 2.6,
       "mechanic": "isolation",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "791",
+      "slug": "boxer-shuffle",
+      "name": "Boxer Shuffle",
+      "aliases": [
+        "Boxing Shuffle",
+        "Boxer Bounce",
+        "Light-Foot Shuffle"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/boxer-shuffle",
+      "poster": "https://previews.movekit.com/exercises/boxer-shuffle/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/boxer-shuffle/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
       "isUnilateral": false
     },
     {

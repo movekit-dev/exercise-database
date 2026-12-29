@@ -1,7 +1,7 @@
 {
   "muscle": "Back",
   "slug": "back",
-  "count": 106,
+  "count": 110,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -2656,6 +2656,125 @@
       "isUnilateral": false
     },
     {
+      "id": "802",
+      "slug": "prone-i-raises",
+      "name": "Prone I Raises",
+      "aliases": [
+        "Prone I Raise",
+        "Floor Prone I Lift",
+        "Lying Prone I Raise"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-i-raises",
+      "poster": "https://previews.movekit.com/exercises/prone-i-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-i-raises/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "803",
+      "slug": "prone-swimmers",
+      "name": "Prone Swimmers",
+      "aliases": [
+        "Prone Swimmer",
+        "Floor Swimmer",
+        "Prone Arm Swimmers"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-swimmers",
+      "poster": "https://previews.movekit.com/exercises/prone-swimmers/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-swimmers/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "804",
+      "slug": "prone-w-raises",
+      "name": "Prone W Raises",
+      "aliases": [
+        "Prone W Raise",
+        "Floor Prone W Lift",
+        "Lying Prone W Raise"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-w-raises",
+      "poster": "https://previews.movekit.com/exercises/prone-w-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-w-raises/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "197",
       "slug": "pull-ups",
       "name": "Pull Ups",
@@ -2692,6 +2811,48 @@
       "poster": "https://previews.movekit.com/exercises/pull-ups/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/pull-ups/video.mp4",
       "met": 5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "805",
+      "slug": "reverse-snow-angel",
+      "name": "Reverse Snow Angel",
+      "aliases": [
+        "Prone Snow Angel",
+        "Lying Reverse Snow Angel",
+        "Floor Reverse Snow Angel"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-snow-angel",
+      "poster": "https://previews.movekit.com/exercises/reverse-snow-angel/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-snow-angel/video.mp4",
+      "met": 4.2,
       "mechanic": "compound",
       "forceType": "pull",
       "isUnilateral": false

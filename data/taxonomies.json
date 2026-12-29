@@ -1,5 +1,5 @@
 {
-  "count": 787,
+  "count": 811,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -11,13 +11,13 @@
     {
       "name": "Adductors",
       "slug": "adductors",
-      "count": 13,
+      "count": 14,
       "path": "data/muscles/adductors.json"
     },
     {
       "name": "Back",
       "slug": "back",
-      "count": 106,
+      "count": 110,
       "path": "data/muscles/back.json"
     },
     {
@@ -29,19 +29,19 @@
     {
       "name": "Calves",
       "slug": "calves",
-      "count": 31,
+      "count": 32,
       "path": "data/muscles/calves.json"
     },
     {
       "name": "Chest",
       "slug": "chest",
-      "count": 86,
+      "count": 88,
       "path": "data/muscles/chest.json"
     },
     {
       "name": "Core",
       "slug": "core",
-      "count": 95,
+      "count": 101,
       "path": "data/muscles/core.json"
     },
     {
@@ -53,19 +53,19 @@
     {
       "name": "Glutes",
       "slug": "glutes",
-      "count": 181,
+      "count": 189,
       "path": "data/muscles/glutes.json"
     },
     {
       "name": "Hamstrings",
       "slug": "hamstrings",
-      "count": 69,
+      "count": 70,
       "path": "data/muscles/hamstrings.json"
     },
     {
       "name": "Lower Back",
       "slug": "lower-back",
-      "count": 16,
+      "count": 17,
       "path": "data/muscles/lower-back.json"
     },
     {
@@ -77,13 +77,13 @@
     {
       "name": "Quadriceps",
       "slug": "quadriceps",
-      "count": 171,
+      "count": 181,
       "path": "data/muscles/quadriceps.json"
     },
     {
       "name": "Shoulders",
       "slug": "shoulders",
-      "count": 133,
+      "count": 134,
       "path": "data/muscles/shoulders.json"
     },
     {
@@ -95,7 +95,7 @@
     {
       "name": "Trapezius",
       "slug": "trapezius",
-      "count": 44,
+      "count": 48,
       "path": "data/muscles/trapezius.json"
     },
     {
@@ -145,7 +145,7 @@
     {
       "name": "Bodyweight",
       "slug": "bodyweight",
-      "count": 205,
+      "count": 229,
       "path": "data/equipment/bodyweight.json"
     },
     {
@@ -265,7 +265,7 @@
     {
       "name": "Wall",
       "slug": "wall",
-      "count": 16,
+      "count": 17,
       "path": "data/equipment/wall.json"
     },
     {
@@ -288,17 +288,17 @@
     },
     {
       "name": "beginner",
-      "count": 442
+      "count": 459
     },
     {
       "name": "intermediate",
-      "count": 285
+      "count": 292
     }
   ],
   "patterns": [
     {
       "name": "Cardio",
-      "count": 44
+      "count": 49
     },
     {
       "name": "Carry",
@@ -306,11 +306,11 @@
     },
     {
       "name": "Core",
-      "count": 72
+      "count": 79
     },
     {
       "name": "Hinge",
-      "count": 86
+      "count": 88
     },
     {
       "name": "Hip Abduction",
@@ -322,11 +322,11 @@
     },
     {
       "name": "Lunge",
-      "count": 47
+      "count": 49
     },
     {
       "name": "Mobility",
-      "count": 48
+      "count": 49
     },
     {
       "name": "Plyometric",
@@ -334,11 +334,11 @@
     },
     {
       "name": "Pull",
-      "count": 135
+      "count": 139
     },
     {
       "name": "Push",
-      "count": 134
+      "count": 136
     },
     {
       "name": "Rotation",
@@ -346,7 +346,7 @@
     },
     {
       "name": "Squat",
-      "count": 53
+      "count": 56
     },
     {
       "name": "Stretch",

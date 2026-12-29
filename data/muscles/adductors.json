@@ -1,7 +1,7 @@
 {
   "muscle": "Adductors",
   "slug": "adductors",
-  "count": 13,
+  "count": 14,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -517,6 +517,48 @@
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
+      "id": "810",
+      "slug": "sumo-squat",
+      "name": "Sumo / Wide Squat",
+      "aliases": [
+        "Wide-Stance Bodyweight Squat",
+        "Wide Bodyweight Squat",
+        "Plie Bodyweight Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/sumo-squat",
+      "poster": "https://previews.movekit.com/exercises/sumo-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sumo-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": false
     }
   ]

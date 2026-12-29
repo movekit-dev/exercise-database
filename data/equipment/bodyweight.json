@@ -1,7 +1,7 @@
 {
   "equipment": "Bodyweight",
   "slug": "bodyweight",
-  "count": 205,
+  "count": 229,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -268,6 +268,42 @@
       "isUnilateral": false
     },
     {
+      "id": "788",
+      "slug": "alternating-heel-touch",
+      "name": "Alternating Heel Touch",
+      "aliases": [
+        "Heel Touches",
+        "Side Heel Taps",
+        "Penguin Crunches"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/alternating-heel-touch",
+      "poster": "https://previews.movekit.com/exercises/alternating-heel-touch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/alternating-heel-touch/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true
+    },
+    {
       "id": "714",
       "slug": "archer-pull-up",
       "name": "Archer Pull-Up",
@@ -461,6 +497,45 @@
       "url": "https://movekit.com/exercises/b-stance-hip-thrust",
       "poster": "https://previews.movekit.com/exercises/b-stance-hip-thrust/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/b-stance-hip-thrust/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
+    },
+    {
+      "id": "789",
+      "slug": "b-stance-rdl",
+      "name": "B-Stance RDL",
+      "aliases": [
+        "Staggered-Stance Romanian Deadlift",
+        "Kickstand Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/b-stance-rdl",
+      "poster": "https://previews.movekit.com/exercises/b-stance-rdl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/b-stance-rdl/video.mp4",
       "met": 5.8,
       "mechanic": "compound",
       "forceType": "hinge",
@@ -775,6 +850,48 @@
       "met": 4.2,
       "mechanic": "compound",
       "forceType": "other",
+      "isUnilateral": true
+    },
+    {
+      "id": "790",
+      "slug": "bodyweight-alternating-curtsy-lunge",
+      "name": "Bodyweight Alternating Curtsy Lunge",
+      "aliases": [
+        "Alternating Curtsy Lunge",
+        "Bodyweight Curtsy Lunge",
+        "Curtsy Lunges"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Adductors",
+        "Calves",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.37,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-alternating-curtsy-lunge",
+      "poster": "https://previews.movekit.com/exercises/bodyweight-alternating-curtsy-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/bodyweight-alternating-curtsy-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": true
     },
     {
@@ -1507,6 +1624,46 @@
       "isUnilateral": false
     },
     {
+      "id": "791",
+      "slug": "boxer-shuffle",
+      "name": "Boxer Shuffle",
+      "aliases": [
+        "Boxing Shuffle",
+        "Boxer Bounce",
+        "Light-Foot Shuffle"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/boxer-shuffle",
+      "poster": "https://previews.movekit.com/exercises/boxer-shuffle/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/boxer-shuffle/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "229",
       "slug": "breaststroke-swim",
       "name": "Breaststroke Swim",
@@ -1743,6 +1900,45 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "792",
+      "slug": "cardio-step-out-jacks",
+      "name": "Cardio Step Out Jacks",
+      "aliases": [
+        "Low-Impact Jumping Jacks",
+        "Step-Out Jumping Jacks",
+        "No-Jump Jacks"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.03,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/cardio-step-out-jacks",
+      "poster": "https://previews.movekit.com/exercises/cardio-step-out-jacks/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cardio-step-out-jacks/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
       "isUnilateral": false
     },
     {
@@ -2366,6 +2562,48 @@
       "isUnilateral": false
     },
     {
+      "id": "793",
+      "slug": "eccentric-squat",
+      "name": "Eccentric Squat",
+      "aliases": [
+        "Slow-Lowering Squat",
+        "Tempo Bodyweight Squat",
+        "Negative Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Adductors",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/eccentric-squat",
+      "poster": "https://previews.movekit.com/exercises/eccentric-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/eccentric-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
       "id": "144",
       "slug": "elbow-side-plank",
       "name": "Elbow Side Plank",
@@ -2518,6 +2756,44 @@
       "met": 3.8,
       "mechanic": "isolation",
       "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "794",
+      "slug": "flutter-kick",
+      "name": "Flutter Kicks",
+      "aliases": [
+        "Supine Flutter Kicks",
+        "Lying Flutter Kicks",
+        "Alternating Leg Flutter"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.7,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/flutter-kick",
+      "poster": "https://previews.movekit.com/exercises/flutter-kick/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/flutter-kick/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
       "isUnilateral": false
     },
     {
@@ -3103,6 +3379,45 @@
       "poster": "https://previews.movekit.com/exercises/heel-and-toe-walks/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/heel-and-toe-walks/video.mp4",
       "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "795",
+      "slug": "heel-digs",
+      "name": "Heel Digs",
+      "aliases": [
+        "Standing Heel Digs",
+        "Low-Impact Heel Taps",
+        "Forward Heel Taps"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Tibialis",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/heel-digs",
+      "poster": "https://previews.movekit.com/exercises/heel-digs/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/heel-digs/video.mp4",
+      "met": 6.5,
       "mechanic": null,
       "forceType": "other",
       "isUnilateral": false
@@ -4134,6 +4449,85 @@
       "isUnilateral": false
     },
     {
+      "id": "796",
+      "slug": "march-in-place",
+      "name": "March in Place",
+      "aliases": [
+        "Standing March",
+        "Stationary Marching",
+        "Marching in Place"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/march-in-place",
+      "poster": "https://previews.movekit.com/exercises/march-in-place/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/march-in-place/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "797",
+      "slug": "marching-glute-bridge",
+      "name": "Marching Glute Bridge",
+      "aliases": [
+        "Glute Bridge March",
+        "Alternating Glute Bridge March",
+        "Bridge March"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.93,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/marching-glute-bridge",
+      "poster": "https://previews.movekit.com/exercises/marching-glute-bridge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/marching-glute-bridge/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
       "id": "753",
       "slug": "modified-side-plank-top-leg-lift",
       "name": "Modified Side Plank With Top-Leg Lift",
@@ -4409,6 +4803,46 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "798",
+      "slug": "negative-push-up",
+      "name": "Negative Push-Up",
+      "aliases": [
+        "Eccentric Push-Up",
+        "Slow-Lowering Push-Up",
+        "Push-Up Negatives"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/negative-push-up",
+      "poster": "https://previews.movekit.com/exercises/negative-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/negative-push-up/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": false
     },
     {
@@ -4733,6 +5167,86 @@
       "isUnilateral": true
     },
     {
+      "id": "799",
+      "slug": "plank-reach",
+      "name": "Plank Reach-Out",
+      "aliases": [
+        "Plank Forward Reach",
+        "Alternating Plank Reach",
+        "High Plank Reach-Out"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/plank-reach",
+      "poster": "https://previews.movekit.com/exercises/plank-reach/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/plank-reach/video.mp4",
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "800",
+      "slug": "plank-shoulder-tap",
+      "name": "Plank Shoulder Tap",
+      "aliases": [
+        "High Plank Shoulder Taps",
+        "Alternating Plank Shoulder Taps",
+        "Plank Taps"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 3.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/plank-shoulder-tap",
+      "poster": "https://previews.movekit.com/exercises/plank-shoulder-tap/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/plank-shoulder-tap/video.mp4",
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "620",
       "slug": "plyometric-push-up-test",
       "name": "Plyometric Push-Up Test (hands off the floor)",
@@ -4810,6 +5324,86 @@
       "isUnilateral": false
     },
     {
+      "id": "801",
+      "slug": "prisoner-squat",
+      "name": "Prisoner Squat",
+      "aliases": [
+        "Hands-Behind-Head Squat",
+        "Bodyweight Prisoner Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Adductors",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prisoner-squat",
+      "poster": "https://previews.movekit.com/exercises/prisoner-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prisoner-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "802",
+      "slug": "prone-i-raises",
+      "name": "Prone I Raises",
+      "aliases": [
+        "Prone I Raise",
+        "Floor Prone I Lift",
+        "Lying Prone I Raise"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-i-raises",
+      "poster": "https://previews.movekit.com/exercises/prone-i-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-i-raises/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "621",
       "slug": "prone-press-up-spinal-extension",
       "name": "Spinal Extension Mobility (prone press-up)",
@@ -4843,6 +5437,86 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "803",
+      "slug": "prone-swimmers",
+      "name": "Prone Swimmers",
+      "aliases": [
+        "Prone Swimmer",
+        "Floor Swimmer",
+        "Prone Arm Swimmers"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-swimmers",
+      "poster": "https://previews.movekit.com/exercises/prone-swimmers/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-swimmers/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
+      "id": "804",
+      "slug": "prone-w-raises",
+      "name": "Prone W Raises",
+      "aliases": [
+        "Prone W Raise",
+        "Floor Prone W Lift",
+        "Lying Prone W Raise"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-w-raises",
+      "poster": "https://previews.movekit.com/exercises/prone-w-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-w-raises/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {
@@ -5234,6 +5908,48 @@
       "met": 5.8,
       "mechanic": "compound",
       "forceType": "hinge",
+      "isUnilateral": false
+    },
+    {
+      "id": "805",
+      "slug": "reverse-snow-angel",
+      "name": "Reverse Snow Angel",
+      "aliases": [
+        "Prone Snow Angel",
+        "Lying Reverse Snow Angel",
+        "Floor Reverse Snow Angel"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.5,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/reverse-snow-angel",
+      "poster": "https://previews.movekit.com/exercises/reverse-snow-angel/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/reverse-snow-angel/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {
@@ -6716,6 +7432,84 @@
       "isUnilateral": false
     },
     {
+      "id": "806",
+      "slug": "standing-knee-raises",
+      "name": "Standing Knee Raises",
+      "aliases": [
+        "Standing Knee Drives",
+        "Standing High-Knee March",
+        "Alternating Standing Knee Lift"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-knee-raises",
+      "poster": "https://previews.movekit.com/exercises/standing-knee-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-knee-raises/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "807",
+      "slug": "standing-oblique-crunch",
+      "name": "Standing Oblique Crunch",
+      "aliases": [
+        "Standing Side Crunch",
+        "Standing Elbow-to-Knee Side Crunch",
+        "Standing Lateral Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-oblique-crunch",
+      "poster": "https://previews.movekit.com/exercises/standing-oblique-crunch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-oblique-crunch/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false
+    },
+    {
       "id": "547",
       "slug": "standing-wall-shoulder-opening-stretch",
       "name": "Standing Wall Shoulder Opening Stretch",
@@ -6751,6 +7545,46 @@
       "mechanic": null,
       "forceType": "static",
       "isUnilateral": false
+    },
+    {
+      "id": "808",
+      "slug": "static-lunge",
+      "name": "Static Lunge",
+      "aliases": [
+        "Stationary Lunge",
+        "In-Place Lunge",
+        "Bodyweight Static Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.47,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/static-lunge",
+      "poster": "https://previews.movekit.com/exercises/static-lunge/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/static-lunge/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true
     },
     {
       "id": "548",
@@ -6828,6 +7662,44 @@
       "mechanic": "isolation",
       "forceType": "other",
       "isUnilateral": true
+    },
+    {
+      "id": "809",
+      "slug": "step-touch",
+      "name": "Step Touch",
+      "aliases": [
+        "Side Step Touch",
+        "Lateral Step Touch",
+        "Step-Together Step"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack"
+      ],
+      "url": "https://movekit.com/exercises/step-touch",
+      "poster": "https://previews.movekit.com/exercises/step-touch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/step-touch/video.mp4",
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false
     },
     {
       "id": "693",
@@ -6948,6 +7820,48 @@
       "met": 3,
       "mechanic": "compound",
       "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "810",
+      "slug": "sumo-squat",
+      "name": "Sumo / Wide Squat",
+      "aliases": [
+        "Wide-Stance Bodyweight Squat",
+        "Wide Bodyweight Squat",
+        "Plie Bodyweight Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/sumo-squat",
+      "poster": "https://previews.movekit.com/exercises/sumo-squat/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/sumo-squat/video.mp4",
+      "met": 5,
+      "mechanic": "compound",
+      "forceType": "push",
       "isUnilateral": false
     },
     {
@@ -7744,6 +8658,47 @@
       "poster": "https://previews.movekit.com/exercises/wall-handstand-push-up/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/wall-handstand-push-up/video.mp4",
       "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "811",
+      "slug": "wall-push-up",
+      "name": "Wall Push-Up",
+      "aliases": [
+        "Incline Wall Push-Up",
+        "Standing Wall Push-Up",
+        "Wall Press-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-push-up",
+      "poster": "https://previews.movekit.com/exercises/wall-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-push-up/video.mp4",
+      "met": 4.2,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false

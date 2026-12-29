@@ -1,7 +1,7 @@
 {
   "equipment": "Wall",
   "slug": "wall",
-  "count": 16,
+  "count": 17,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -521,6 +521,47 @@
       "poster": "https://previews.movekit.com/exercises/wall-handstand-push-up/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/wall-handstand-push-up/video.mp4",
       "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "811",
+      "slug": "wall-push-up",
+      "name": "Wall Push-Up",
+      "aliases": [
+        "Incline Wall Push-Up",
+        "Standing Wall Push-Up",
+        "Wall Press-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/wall-push-up",
+      "poster": "https://previews.movekit.com/exercises/wall-push-up/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/wall-push-up/video.mp4",
+      "met": 4.2,
       "mechanic": "compound",
       "forceType": "push",
       "isUnilateral": false

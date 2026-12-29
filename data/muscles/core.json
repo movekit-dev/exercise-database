@@ -1,7 +1,7 @@
 {
   "muscle": "Core",
   "slug": "core",
-  "count": 95,
+  "count": 101,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -147,6 +147,42 @@
       "mechanic": null,
       "forceType": "static",
       "isUnilateral": false
+    },
+    {
+      "id": "788",
+      "slug": "alternating-heel-touch",
+      "name": "Alternating Heel Touch",
+      "aliases": [
+        "Heel Touches",
+        "Side Heel Taps",
+        "Penguin Crunches"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.6,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/alternating-heel-touch",
+      "poster": "https://previews.movekit.com/exercises/alternating-heel-touch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/alternating-heel-touch/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true
     },
     {
       "id": "16",
@@ -1428,6 +1464,44 @@
       "isUnilateral": false
     },
     {
+      "id": "794",
+      "slug": "flutter-kick",
+      "name": "Flutter Kicks",
+      "aliases": [
+        "Supine Flutter Kicks",
+        "Lying Flutter Kicks",
+        "Alternating Leg Flutter"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.7,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/flutter-kick",
+      "poster": "https://previews.movekit.com/exercises/flutter-kick/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/flutter-kick/video.mp4",
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
       "id": "278",
       "slug": "front-plank",
       "name": "Front Plank on Elbows",
@@ -2482,6 +2556,86 @@
       "isUnilateral": false
     },
     {
+      "id": "799",
+      "slug": "plank-reach",
+      "name": "Plank Reach-Out",
+      "aliases": [
+        "Plank Forward Reach",
+        "Alternating Plank Reach",
+        "High Plank Reach-Out"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/plank-reach",
+      "poster": "https://previews.movekit.com/exercises/plank-reach/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/plank-reach/video.mp4",
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
+      "id": "800",
+      "slug": "plank-shoulder-tap",
+      "name": "Plank Shoulder Tap",
+      "aliases": [
+        "High Plank Shoulder Taps",
+        "Alternating Plank Shoulder Taps",
+        "Plank Taps"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 3.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/plank-shoulder-tap",
+      "poster": "https://previews.movekit.com/exercises/plank-shoulder-tap/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/plank-shoulder-tap/video.mp4",
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false
+    },
+    {
       "id": "510",
       "slug": "press-sit-up",
       "name": "Press Sit-Up",
@@ -3004,6 +3158,84 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "806",
+      "slug": "standing-knee-raises",
+      "name": "Standing Knee Raises",
+      "aliases": [
+        "Standing Knee Drives",
+        "Standing High-Knee March",
+        "Alternating Standing Knee Lift"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.2,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-knee-raises",
+      "poster": "https://previews.movekit.com/exercises/standing-knee-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-knee-raises/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "807",
+      "slug": "standing-oblique-crunch",
+      "name": "Standing Oblique Crunch",
+      "aliases": [
+        "Standing Side Crunch",
+        "Standing Elbow-to-Knee Side Crunch",
+        "Standing Lateral Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.07,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/standing-oblique-crunch",
+      "poster": "https://previews.movekit.com/exercises/standing-oblique-crunch/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/standing-oblique-crunch/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {

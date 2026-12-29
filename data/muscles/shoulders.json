@@ -1,7 +1,7 @@
 {
   "muscle": "Shoulders",
   "slug": "shoulders",
-  "count": 133,
+  "count": 134,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -3534,6 +3534,46 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "push",
+      "isUnilateral": false
+    },
+    {
+      "id": "804",
+      "slug": "prone-w-raises",
+      "name": "Prone W Raises",
+      "aliases": [
+        "Prone W Raise",
+        "Floor Prone W Lift",
+        "Lying Prone W Raise"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-w-raises",
+      "poster": "https://previews.movekit.com/exercises/prone-w-raises/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-w-raises/video.mp4",
+      "met": 3,
+      "mechanic": "isolation",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {

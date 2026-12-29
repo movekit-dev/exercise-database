@@ -1,7 +1,7 @@
 {
   "muscle": "Hamstrings",
   "slug": "hamstrings",
-  "count": 69,
+  "count": 70,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -49,6 +49,45 @@
       "url": "https://movekit.com/exercises/alternating-dumbbell-clean",
       "poster": "https://previews.movekit.com/exercises/alternating-dumbbell-clean/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/alternating-dumbbell-clean/video.mp4",
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true
+    },
+    {
+      "id": "789",
+      "slug": "b-stance-rdl",
+      "name": "B-Stance RDL",
+      "aliases": [
+        "Staggered-Stance Romanian Deadlift",
+        "Kickstand Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/b-stance-rdl",
+      "poster": "https://previews.movekit.com/exercises/b-stance-rdl/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/b-stance-rdl/video.mp4",
       "met": 5.8,
       "mechanic": "compound",
       "forceType": "hinge",

@@ -1,7 +1,7 @@
 {
   "muscle": "Lower Back",
   "slug": "lower-back",
-  "count": 16,
+  "count": 17,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -500,6 +500,46 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
+      "isUnilateral": false
+    },
+    {
+      "id": "803",
+      "slug": "prone-swimmers",
+      "name": "Prone Swimmers",
+      "aliases": [
+        "Prone Swimmer",
+        "Floor Swimmer",
+        "Prone Arm Swimmers"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.33,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/prone-swimmers",
+      "poster": "https://previews.movekit.com/exercises/prone-swimmers/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/prone-swimmers/video.mp4",
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {
