@@ -1115,7 +1115,7 @@
       "met": 7,
       "mechanic": "compound",
       "forceType": "hinge",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "290",
@@ -1442,7 +1442,7 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "495",
@@ -1481,7 +1481,7 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "615",

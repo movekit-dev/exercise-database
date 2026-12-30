@@ -259,7 +259,7 @@
       "met": 2.6,
       "mechanic": "isolation",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "256",
@@ -557,7 +557,7 @@
       "met": 2.6,
       "mechanic": "isolation",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "498",
@@ -594,7 +594,7 @@
       "met": 2.6,
       "mechanic": "isolation",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "330",

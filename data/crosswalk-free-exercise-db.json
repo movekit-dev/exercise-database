@@ -4,14 +4,15 @@
   "sourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json",
   "license": "CC BY 4.0",
   "attribution": "MoveKit, https://movekit.com",
-  "sourceCount": 880,
-  "movekitCount": 697,
-  "matchedLegacyIds": 281,
-  "uniqueMovekitMatched": 238,
+  "sourceCount": 897,
+  "movekitCount": 849,
+  "matchedLegacyIds": 243,
+  "coveragePercent": 27.1,
+  "uniqueMovekitMatched": 228,
   "confidenceCounts": {
-    "exact": 128,
-    "alias": 73,
-    "close": 80
+    "exact": 133,
+    "alias": 77,
+    "close": 33
   },
   "taxonomyMaps": {
     "primaryMuscles": {
@@ -69,22 +70,6 @@
       "legacyName": "Alternate Hammer Curl",
       "confidence": "exact",
       "matchReason": "canonical-name"
-    },
-    "Alternate_Incline_Dumbbell_Curl": {
-      "movekitId": "111",
-      "movekitSlug": "dumbbell-incline-curl",
-      "movekitName": "Dumbbell Incline Curl",
-      "legacyName": "Alternate Incline Dumbbell Curl",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
-    "Alternating_Cable_Shoulder_Press": {
-      "movekitId": "70",
-      "movekitSlug": "cable-overhead-press",
-      "movekitName": "Cable Overhead Press",
-      "legacyName": "Alternating Cable Shoulder Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Ankle_Circles": {
       "movekitId": "574",
@@ -182,14 +167,6 @@
       "confidence": "exact",
       "matchReason": "canonical-name"
     },
-    "Barbell_Shoulder_Press": {
-      "movekitId": "519",
-      "movekitSlug": "seated-barbell-military-press",
-      "movekitName": "Seated Barbell Military Press",
-      "legacyName": "Barbell Shoulder Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Barbell_Shrug": {
       "movekitId": "34",
       "movekitSlug": "barbell-shrug",
@@ -205,14 +182,6 @@
       "legacyName": "Barbell Shrug Behind The Back",
       "confidence": "alias",
       "matchReason": "alias-token-set"
-    },
-    "Barbell_Side_Split_Squat": {
-      "movekitId": "37",
-      "movekitSlug": "barbell-split-squat",
-      "movekitName": "Barbell Split Squat",
-      "legacyName": "Barbell Side Split Squat",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Barbell_Squat": {
       "movekitId": "38",
@@ -350,13 +319,13 @@
       "confidence": "close",
       "matchReason": "token-jaccard"
     },
-    "Cable_One_Arm_Tricep_Extension": {
-      "movekitId": "354",
-      "movekitSlug": "single-arm-overhead-cable-extension",
-      "movekitName": "Single-Arm Overhead Cable Extension",
-      "legacyName": "Cable One Arm Tricep Extension",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
+    "Cable_Rear_Delt_Fly": {
+      "movekitId": "710",
+      "movekitSlug": "cable-standing-rear-delt-fly",
+      "movekitName": "Standing Cable Rear-Delt Fly",
+      "legacyName": "Cable Rear Delt Fly",
+      "confidence": "alias",
+      "matchReason": "alias-name"
     },
     "Cable_Rope_Overhead_Triceps_Extension": {
       "movekitId": "240",
@@ -365,22 +334,6 @@
       "legacyName": "Cable Rope Overhead Triceps Extension",
       "confidence": "exact",
       "matchReason": "canonical-name"
-    },
-    "Cable_Rope_Rear-Delt_Rows": {
-      "movekitId": "447",
-      "movekitSlug": "cable-single-arm-rear-delt-row",
-      "movekitName": "Cable Single Arm Rear Delt Row",
-      "legacyName": "Cable Rope Rear-Delt Rows",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
-    "Cable_Seated_Lateral_Raise": {
-      "movekitId": "236",
-      "movekitSlug": "cable-low-single-arm-lateral-raise",
-      "movekitName": "Cable Low Single Arm Lateral Raise",
-      "legacyName": "Cable Seated Lateral Raise",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Cable_Shoulder_Press": {
       "movekitId": "70",
@@ -413,14 +366,6 @@
       "legacyName": "Calf Press",
       "confidence": "exact",
       "matchReason": "canonical-name"
-    },
-    "Calf_Raise_On_A_Dumbbell": {
-      "movekitId": "131",
-      "movekitSlug": "dumbbell-single-leg-calf-raise",
-      "movekitName": "Dumbbell Single Leg Calf Raise",
-      "legacyName": "Calf Raise On A Dumbbell",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Calf-Machine_Shoulder_Shrug": {
       "movekitId": "629",
@@ -590,14 +535,6 @@
       "confidence": "alias",
       "matchReason": "alias-name"
     },
-    "Double_Kettlebell_Push_Press": {
-      "movekitId": "165",
-      "movekitSlug": "kettlebell-push-press",
-      "movekitName": "Kettlebell Push Press",
-      "legacyName": "Double Kettlebell Push Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Drag_Curl": {
       "movekitId": "25",
       "movekitSlug": "barbell-drag-curl",
@@ -605,14 +542,6 @@
       "legacyName": "Drag Curl",
       "confidence": "alias",
       "matchReason": "alias-name"
-    },
-    "Dumbbell_Alternate_Bicep_Curl": {
-      "movekitId": "94",
-      "movekitSlug": "dumbbell-curl",
-      "movekitName": "Dumbbell Curl",
-      "legacyName": "Dumbbell Alternate Bicep Curl",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Dumbbell_Bench_Press": {
       "movekitId": "89",
@@ -662,14 +591,6 @@
       "confidence": "exact",
       "matchReason": "canonical-name"
     },
-    "Dumbbell_Lying_Rear_Lateral_Raise": {
-      "movekitId": "460",
-      "movekitSlug": "dumbbell-lying-single-arm-rear-lateral-raise",
-      "movekitName": "Dumbbell Lying One-Arm Rear Lateral Raise",
-      "legacyName": "Dumbbell Lying Rear Lateral Raise",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Dumbbell_One-Arm_Shoulder_Press": {
       "movekitId": "351",
       "movekitSlug": "single-arm-dumbbell-overhead-press",
@@ -694,14 +615,6 @@
       "confidence": "exact",
       "matchReason": "canonical-name"
     },
-    "Dumbbell_Prone_Incline_Curl": {
-      "movekitId": "111",
-      "movekitSlug": "dumbbell-incline-curl",
-      "movekitName": "Dumbbell Incline Curl",
-      "legacyName": "Dumbbell Prone Incline Curl",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Dumbbell_Rear_Lunge": {
       "movekitId": "570",
       "movekitSlug": "dumbbell-reverse-lunge",
@@ -709,22 +622,6 @@
       "legacyName": "Dumbbell Rear Lunge",
       "confidence": "exact",
       "matchReason": "canonical-name"
-    },
-    "Dumbbell_Seated_One-Leg_Calf_Raise": {
-      "movekitId": "131",
-      "movekitSlug": "dumbbell-single-leg-calf-raise",
-      "movekitName": "Dumbbell Single Leg Calf Raise",
-      "legacyName": "Dumbbell Seated One-Leg Calf Raise",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
-    "Dumbbell_Shoulder_Press": {
-      "movekitId": "122",
-      "movekitSlug": "dumbbell-seated-overhead-press",
-      "movekitName": "Dumbbell Seated Overhead Press",
-      "legacyName": "Dumbbell Shoulder Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Dumbbell_Shrug": {
       "movekitId": "126",
@@ -804,7 +701,7 @@
       "movekitName": "Dumbbell Farmer Carry",
       "legacyName": "Farmer's Walk",
       "confidence": "close",
-      "matchReason": "token-jaccard"
+      "matchReason": "core-name-equip-match"
     },
     "Flat_Bench_Cable_Flyes": {
       "movekitId": "64",
@@ -814,14 +711,6 @@
       "confidence": "alias",
       "matchReason": "alias-name"
     },
-    "Flexor_Incline_Dumbbell_Curls": {
-      "movekitId": "111",
-      "movekitSlug": "dumbbell-incline-curl",
-      "movekitName": "Dumbbell Incline Curl",
-      "legacyName": "Flexor Incline Dumbbell Curls",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Floor_Press": {
       "movekitId": "220",
       "movekitSlug": "barbell-floor-press",
@@ -830,6 +719,14 @@
       "confidence": "close",
       "matchReason": "core-name-equip-match"
     },
+    "Flutter_Kicks": {
+      "movekitId": "794",
+      "movekitSlug": "flutter-kick",
+      "movekitName": "Flutter Kicks",
+      "legacyName": "Flutter Kicks",
+      "confidence": "exact",
+      "matchReason": "canonical-name"
+    },
     "Front_Barbell_Squat": {
       "movekitId": "279",
       "movekitSlug": "front-squat",
@@ -837,14 +734,6 @@
       "legacyName": "Front Barbell Squat",
       "confidence": "alias",
       "matchReason": "alias-token-set"
-    },
-    "Front_Barbell_Squat_To_A_Bench": {
-      "movekitId": "279",
-      "movekitSlug": "front-squat",
-      "movekitName": "Front Squat",
-      "legacyName": "Front Barbell Squat To A Bench",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Front_Cable_Raise": {
       "movekitId": "232",
@@ -878,19 +767,19 @@
       "confidence": "exact",
       "matchReason": "canonical-token-set"
     },
-    "Front_Two-Dumbbell_Raise": {
-      "movekitId": "100",
-      "movekitSlug": "dumbbell-front-raise",
-      "movekitName": "Dumbbell Front Raise",
-      "legacyName": "Front Two-Dumbbell Raise",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Goblet_Squat": {
       "movekitId": "298",
       "movekitSlug": "kettlebell-goblet-squat",
       "movekitName": "Kettlebell Goblet Squat",
       "legacyName": "Goblet Squat",
+      "confidence": "close",
+      "matchReason": "core-name-equip-match"
+    },
+    "Good_Morning": {
+      "movekitId": "717",
+      "movekitSlug": "barbell-good-morning",
+      "movekitName": "Barbell Good Morning, bar on the upper back",
+      "legacyName": "Good Morning",
       "confidence": "close",
       "matchReason": "core-name-equip-match"
     },
@@ -909,14 +798,6 @@
       "legacyName": "Hammer Curls",
       "confidence": "close",
       "matchReason": "core-name-equip-match"
-    },
-    "Hammer_Grip_Incline_DB_Bench_Press": {
-      "movekitId": "321",
-      "movekitSlug": "neutral-grip-dumbbell-bench-press",
-      "movekitName": "Neutral-Grip Dumbbell Bench Press",
-      "legacyName": "Hammer Grip Incline DB Bench Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Hamstring_Stretch": {
       "movekitId": "649",
@@ -950,13 +831,13 @@
       "confidence": "exact",
       "matchReason": "canonical-name"
     },
-    "Incline_Cable_Chest_Press": {
-      "movekitId": "67",
-      "movekitSlug": "cable-chest-press",
-      "movekitName": "Cable Chest Press",
-      "legacyName": "Incline Cable Chest Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
+    "Hiking": {
+      "movekitId": "288",
+      "movekitSlug": "hiking",
+      "movekitName": "Hiking",
+      "legacyName": "Hiking",
+      "confidence": "exact",
+      "matchReason": "canonical-name"
     },
     "Incline_Dumbbell_Curl": {
       "movekitId": "111",
@@ -1014,14 +895,6 @@
       "confidence": "exact",
       "matchReason": "canonical-name"
     },
-    "Incline_Push-Up_Depth_Jump": {
-      "movekitId": "488",
-      "movekitSlug": "incline-push-up-depth-jump",
-      "movekitName": "Decline Push-Up Depth Jump",
-      "legacyName": "Incline Push-Up Depth Jump",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Incline_Push-Up_Reverse_Grip": {
       "movekitId": "516",
       "movekitSlug": "reverse-grip-incline-push-up",
@@ -1037,14 +910,6 @@
       "legacyName": "Incline Push-Up Wide",
       "confidence": "exact",
       "matchReason": "canonical-name"
-    },
-    "Internal_Rotation_with_Band": {
-      "movekitId": "590",
-      "movekitSlug": "band-internal-rotation-endurance-test",
-      "movekitName": "Rotator Cuff Endurance Test (internal rotation, resistance band)",
-      "legacyName": "Internal Rotation with Band",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Inverted_Row": {
       "movekitId": "152",
@@ -1117,14 +982,6 @@
       "legacyName": "Knee Tuck Jump",
       "confidence": "alias",
       "matchReason": "alias-name"
-    },
-    "Kneeling_Hip_Flexor": {
-      "movekitId": "482",
-      "movekitSlug": "half-kneeling-hip-flexor-rock",
-      "movekitName": "Half-Kneeling Hip Flexor Rock",
-      "legacyName": "Kneeling Hip Flexor",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Lateral_Bound": {
       "movekitId": "537",
@@ -1204,7 +1061,7 @@
       "movekitName": "Barbell Skullcrusher",
       "legacyName": "Lying Triceps Press",
       "confidence": "close",
-      "matchReason": "token-jaccard"
+      "matchReason": "core-name-equip-match"
     },
     "Machine_Preacher_Curls": {
       "movekitId": "315",
@@ -1227,14 +1084,6 @@
       "movekitSlug": "banded-monster-walk",
       "movekitName": "Banded Monster Walk",
       "legacyName": "Monster Walk",
-      "confidence": "alias",
-      "matchReason": "alias-name"
-    },
-    "Mountain_Climbers": {
-      "movekitId": "193",
-      "movekitSlug": "mountain-climber",
-      "movekitName": "Mountain Climber",
-      "legacyName": "Mountain Climbers",
       "confidence": "alias",
       "matchReason": "alias-name"
     },
@@ -1261,14 +1110,6 @@
       "legacyName": "One Arm Dumbbell Bench Press",
       "confidence": "exact",
       "matchReason": "canonical-name"
-    },
-    "One_Arm_Dumbbell_Preacher_Curl": {
-      "movekitId": "117",
-      "movekitSlug": "dumbbell-preacher-curl",
-      "movekitName": "Dumbbell Preacher Curl",
-      "legacyName": "One Arm Dumbbell Preacher Curl",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "One_Arm_Lat_Pulldown": {
       "movekitId": "353",
@@ -1318,13 +1159,13 @@
       "confidence": "exact",
       "matchReason": "canonical-name"
     },
-    "One-Arm_Kettlebell_Floor_Press": {
-      "movekitId": "531",
-      "movekitSlug": "single-arm-kettlebell-military-press-to-side",
-      "movekitName": "One-Arm Kettlebell Military Press To Side",
-      "legacyName": "One-Arm Kettlebell Floor Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
+    "One-Arm_Kettlebell_Clean": {
+      "movekitId": "763",
+      "movekitSlug": "single-arm-kettlebell-clean",
+      "movekitName": "Single-Arm Kettlebell Clean",
+      "legacyName": "One-Arm Kettlebell Clean",
+      "confidence": "exact",
+      "matchReason": "canonical-name"
     },
     "One-Arm_Kettlebell_Military_Press_To_The_Side": {
       "movekitId": "531",
@@ -1334,22 +1175,6 @@
       "confidence": "exact",
       "matchReason": "canonical-token-set"
     },
-    "One-Arm_Kettlebell_Para_Press": {
-      "movekitId": "531",
-      "movekitSlug": "single-arm-kettlebell-military-press-to-side",
-      "movekitName": "One-Arm Kettlebell Military Press To Side",
-      "legacyName": "One-Arm Kettlebell Para Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
-    "One-Arm_Kettlebell_Push_Press": {
-      "movekitId": "165",
-      "movekitSlug": "kettlebell-push-press",
-      "movekitName": "Kettlebell Push Press",
-      "legacyName": "One-Arm Kettlebell Push Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "One-Arm_Kettlebell_Row": {
       "movekitId": "171",
       "movekitSlug": "kettlebell-single-arm-row",
@@ -1358,6 +1183,22 @@
       "confidence": "exact",
       "matchReason": "canonical-token-set"
     },
+    "One-Arm_Kettlebell_Snatch": {
+      "movekitId": "747",
+      "movekitSlug": "kettlebell-snatch",
+      "movekitName": "Kettlebell Snatch",
+      "legacyName": "One-Arm Kettlebell Snatch",
+      "confidence": "alias",
+      "matchReason": "alias-name"
+    },
+    "One-Arm_Kettlebell_Swings": {
+      "movekitId": "764",
+      "movekitSlug": "single-arm-kettlebell-swing",
+      "movekitName": "Single-Arm Kettlebell Swing",
+      "legacyName": "One-Arm Kettlebell Swings",
+      "confidence": "exact",
+      "matchReason": "canonical-name"
+    },
     "One-Arm_Long_Bar_Row": {
       "movekitId": "532",
       "movekitSlug": "single-arm-landmine-row",
@@ -1365,6 +1206,14 @@
       "legacyName": "One-Arm Long Bar Row",
       "confidence": "alias",
       "matchReason": "alias-name"
+    },
+    "Overhead_Cable_Curl": {
+      "movekitId": "757",
+      "movekitSlug": "overhead-cable-curl",
+      "movekitName": "Overhead Cable Curl",
+      "legacyName": "Overhead Cable Curl",
+      "confidence": "exact",
+      "matchReason": "canonical-name"
     },
     "Pallof_Press": {
       "movekitId": "446",
@@ -1462,14 +1311,6 @@
       "confidence": "exact",
       "matchReason": "canonical-name"
     },
-    "Push_Press_-_Behind_the_Neck": {
-      "movekitId": "226",
-      "movekitSlug": "behind-the-neck-press",
-      "movekitName": "Behind-the-Neck Press",
-      "legacyName": "Push Press - Behind the Neck",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Push-Up_Wide": {
       "movekitId": "563",
       "movekitSlug": "wide-push-up",
@@ -1501,14 +1342,6 @@
       "legacyName": "Pushups",
       "confidence": "exact",
       "matchReason": "canonical-name"
-    },
-    "Rack_Pull_with_Bands": {
-      "movekitId": "33",
-      "movekitSlug": "barbell-rack-pull",
-      "movekitName": "Barbell Rack Pull",
-      "legacyName": "Rack Pull with Bands",
-      "confidence": "close",
-      "matchReason": "core-name-equip-match"
     },
     "Rack_Pulls": {
       "movekitId": "33",
@@ -1550,14 +1383,6 @@
       "confidence": "alias",
       "matchReason": "alias-token-set"
     },
-    "Reverse_Plate_Curls": {
-      "movekitId": "334",
-      "movekitSlug": "reverse-grip-barbell-curl",
-      "movekitName": "Reverse Grip Barbell Curl",
-      "legacyName": "Reverse Plate Curls",
-      "confidence": "close",
-      "matchReason": "core-name-equip-match"
-    },
     "Romanian_Deadlift": {
       "movekitId": "223",
       "movekitSlug": "barbell-romanian-deadlift",
@@ -1596,7 +1421,7 @@
       "movekitName": "Straight-Arm Lat Pulldown",
       "legacyName": "Rope Straight-Arm Pulldown",
       "confidence": "close",
-      "matchReason": "token-jaccard"
+      "matchReason": "core-name-equip-match"
     },
     "Running_Treadmill": {
       "movekitId": "397",
@@ -1628,7 +1453,7 @@
       "movekitName": "Seated Leg Curl",
       "legacyName": "Seated Band Hamstring Curl",
       "confidence": "close",
-      "matchReason": "token-jaccard"
+      "matchReason": "core-name-equip-match"
     },
     "Seated_Barbell_Military_Press": {
       "movekitId": "519",
@@ -1644,15 +1469,7 @@
       "movekitName": "Machine Seated Cable Row",
       "legacyName": "Seated Cable Rows",
       "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
-    "Seated_Cable_Shoulder_Press": {
-      "movekitId": "65",
-      "movekitSlug": "cable-bench-press",
-      "movekitName": "Cable Bench Press",
-      "legacyName": "Seated Cable Shoulder Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
+      "matchReason": "core-name-equip-match"
     },
     "Seated_Calf_Raise": {
       "movekitId": "679",
@@ -1660,7 +1477,7 @@
       "movekitName": "Machine Seated Calf Raise",
       "legacyName": "Seated Calf Raise",
       "confidence": "close",
-      "matchReason": "token-jaccard"
+      "matchReason": "core-name-equip-match"
     },
     "Seated_Dumbbell_Curl": {
       "movekitId": "347",
@@ -1669,38 +1486,6 @@
       "legacyName": "Seated Dumbbell Curl",
       "confidence": "exact",
       "matchReason": "canonical-name"
-    },
-    "Seated_Dumbbell_Inner_Biceps_Curl": {
-      "movekitId": "347",
-      "movekitSlug": "seated-dumbbell-curl",
-      "movekitName": "Seated Dumbbell Curl",
-      "legacyName": "Seated Dumbbell Inner Biceps Curl",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
-    "Seated_Dumbbell_Palms-Down_Wrist_Curl": {
-      "movekitId": "143",
-      "movekitSlug": "dumbbell-wrist-extension",
-      "movekitName": "Dumbbell Wrist Extension",
-      "legacyName": "Seated Dumbbell Palms-Down Wrist Curl",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
-    "Seated_Dumbbell_Palms-Up_Wrist_Curl": {
-      "movekitId": "142",
-      "movekitSlug": "dumbbell-wrist-curl",
-      "movekitName": "Dumbbell Wrist Curl",
-      "legacyName": "Seated Dumbbell Palms-Up Wrist Curl",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
-    "Seated_Dumbbell_Press": {
-      "movekitId": "122",
-      "movekitSlug": "dumbbell-seated-overhead-press",
-      "movekitName": "Dumbbell Seated Overhead Press",
-      "legacyName": "Seated Dumbbell Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Seated_Leg_Curl": {
       "movekitId": "348",
@@ -1750,14 +1535,6 @@
       "confidence": "alias",
       "matchReason": "alias-name"
     },
-    "Side_Lateral_Raise": {
-      "movekitId": "464",
-      "movekitSlug": "dumbbell-seated-full-lateral-raise",
-      "movekitName": "Dumbbell Seated Full Lateral Raise",
-      "legacyName": "Side Lateral Raise",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Side_Laterals_to_Front_Raise": {
       "movekitId": "493",
       "movekitSlug": "lateral-raise-to-front-raise",
@@ -1773,22 +1550,6 @@
       "legacyName": "Side Leg Raises",
       "confidence": "alias",
       "matchReason": "alias-name"
-    },
-    "Side_Neck_Stretch": {
-      "movekitId": "521",
-      "movekitSlug": "seated-lateral-neck-flexion-hold",
-      "movekitName": "Seated Lateral Neck Flexion (Hold)",
-      "legacyName": "Side Neck Stretch",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
-    "Side_Standing_Long_Jump": {
-      "movekitId": "566",
-      "movekitSlug": "broad-jump",
-      "movekitName": "Broad Jump",
-      "legacyName": "Side Standing Long Jump",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Single_Leg_Glute_Bridge": {
       "movekitId": "358",
@@ -1862,22 +1623,6 @@
       "confidence": "exact",
       "matchReason": "canonical-name"
     },
-    "Smith_Machine_Overhead_Shoulder_Press": {
-      "movekitId": "540",
-      "movekitSlug": "smith-machine-overhead-press",
-      "movekitName": "Smith Machine Overhead Press",
-      "legacyName": "Smith Machine Overhead Shoulder Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
-    "Smith_Machine_Reverse_Calf_Raises": {
-      "movekitId": "370",
-      "movekitSlug": "smith-machine-calf-raise",
-      "movekitName": "Smith Machine Calf Raise",
-      "legacyName": "Smith Machine Reverse Calf Raises",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Smith_Machine_Squat": {
       "movekitId": "373",
       "movekitSlug": "smith-machine-squat",
@@ -1917,14 +1662,6 @@
       "legacyName": "Split Jerk",
       "confidence": "exact",
       "matchReason": "canonical-name"
-    },
-    "Split_Squats": {
-      "movekitId": "37",
-      "movekitSlug": "barbell-split-squat",
-      "movekitName": "Barbell Split Squat",
-      "legacyName": "Split Squats",
-      "confidence": "close",
-      "matchReason": "core-name-equip-match"
     },
     "Squats_-_With_Bands": {
       "movekitId": "218",
@@ -1974,21 +1711,13 @@
       "confidence": "alias",
       "matchReason": "alias-name"
     },
-    "Standing_Cable_Wood_Chop": {
-      "movekitId": "692",
-      "movekitSlug": "standing-cable-chop",
-      "movekitName": "Standing Cable Chop",
-      "legacyName": "Standing Cable Wood Chop",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Standing_Calf_Raises": {
       "movekitId": "383",
       "movekitSlug": "standing-calf-raise-machine",
       "movekitName": "Standing Calf Raise (Machine)",
       "legacyName": "Standing Calf Raises",
       "confidence": "close",
-      "matchReason": "token-jaccard"
+      "matchReason": "core-name-equip-match"
     },
     "Standing_Dumbbell_Press": {
       "movekitId": "545",
@@ -1997,14 +1726,6 @@
       "legacyName": "Standing Dumbbell Press",
       "confidence": "exact",
       "matchReason": "canonical-name"
-    },
-    "Standing_Dumbbell_Reverse_Curl": {
-      "movekitId": "94",
-      "movekitSlug": "dumbbell-curl",
-      "movekitName": "Dumbbell Curl",
-      "legacyName": "Standing Dumbbell Reverse Curl",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Standing_Dumbbell_Upright_Row": {
       "movekitId": "141",
@@ -2021,14 +1742,6 @@
       "legacyName": "Standing Hip Circles",
       "confidence": "alias",
       "matchReason": "alias-name"
-    },
-    "Standing_Lateral_Stretch": {
-      "movekitId": "3",
-      "movekitSlug": "abdominals-stretch-variation-three",
-      "movekitName": "Abdominals Stretch Variation Three",
-      "legacyName": "Standing Lateral Stretch",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Standing_Long_Jump": {
       "movekitId": "566",
@@ -2134,6 +1847,30 @@
       "confidence": "alias",
       "matchReason": "alias-name"
     },
+    "Swimming_Backstroke": {
+      "movekitId": "212",
+      "movekitSlug": "backstroke-swim",
+      "movekitName": "Backstroke Swim",
+      "legacyName": "Swimming, Backstroke",
+      "confidence": "alias",
+      "matchReason": "alias-name"
+    },
+    "Swimming_Breaststroke": {
+      "movekitId": "229",
+      "movekitSlug": "breaststroke-swim",
+      "movekitName": "Breaststroke Swim",
+      "legacyName": "Swimming, Breaststroke",
+      "confidence": "alias",
+      "matchReason": "alias-name"
+    },
+    "Swimming_Butterfly": {
+      "movekitId": "230",
+      "movekitSlug": "butterfly-swim",
+      "movekitName": "Butterfly Swim",
+      "legacyName": "Swimming, Butterfly",
+      "confidence": "alias",
+      "matchReason": "alias-name"
+    },
     "Tate_Press": {
       "movekitId": "389",
       "movekitSlug": "tate-press",
@@ -2182,14 +1919,6 @@
       "confidence": "close",
       "matchReason": "core-name-equip-match"
     },
-    "Triceps_Pushdown_-_Rope_Attachment": {
-      "movekitId": "74",
-      "movekitSlug": "cable-rope-pushdown",
-      "movekitName": "Cable Rope Pushdown",
-      "legacyName": "Triceps Pushdown - Rope Attachment",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Two-Arm_Kettlebell_Military_Press": {
       "movekitId": "558",
       "movekitSlug": "two-arm-kettlebell-military-press",
@@ -2214,22 +1943,6 @@
       "confidence": "exact",
       "matchReason": "canonical-token-set"
     },
-    "V-Bar_Pulldown": {
-      "movekitId": "322",
-      "movekitSlug": "neutral-grip-lat-pulldown",
-      "movekitName": "Neutral-Grip Lat Pulldown",
-      "legacyName": "V-Bar Pulldown",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
-    "Weighted_Bench_Dip": {
-      "movekitId": "44",
-      "movekitSlug": "bench-dips",
-      "movekitName": "Bench Dips",
-      "legacyName": "Weighted Bench Dip",
-      "confidence": "close",
-      "matchReason": "core-name-equip-match"
-    },
     "Weighted_Pull_Ups": {
       "movekitId": "402",
       "movekitSlug": "weighted-pull-ups",
@@ -2246,14 +1959,6 @@
       "confidence": "exact",
       "matchReason": "canonical-name"
     },
-    "Wide-Grip_Decline_Barbell_Bench_Press": {
-      "movekitId": "403",
-      "movekitSlug": "wide-grip-barbell-bench-press",
-      "movekitName": "Wide-Grip Barbell Bench Press",
-      "legacyName": "Wide-Grip Decline Barbell Bench Press",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
-    },
     "Wide-Grip_Lat_Pulldown": {
       "movekitId": "405",
       "movekitSlug": "wide-grip-lat-pulldown",
@@ -2261,14 +1966,6 @@
       "legacyName": "Wide-Grip Lat Pulldown",
       "confidence": "exact",
       "matchReason": "canonical-name"
-    },
-    "Wide-Grip_Rear_Pull-Up": {
-      "movekitId": "406",
-      "movekitSlug": "wide-grip-pull-up",
-      "movekitName": "Wide-Grip Pull-Up",
-      "legacyName": "Wide-Grip Rear Pull-Up",
-      "confidence": "close",
-      "matchReason": "token-jaccard"
     },
     "Wide-Grip_Standing_Barbell_Curl": {
       "movekitId": "404",
@@ -2304,13 +2001,6 @@
     }
   },
   "byMovekitSlug": {
-    "abdominals-stretch-variation-three": [
-      {
-        "legacyId": "Standing_Lateral_Stretch",
-        "legacyName": "Standing Lateral Stretch",
-        "confidence": "close"
-      }
-    ],
     "alternating-hammer-curl": [
       {
         "legacyId": "Alternate_Hammer_Curl",
@@ -2339,6 +2029,13 @@
         "confidence": "alias"
       }
     ],
+    "backstroke-swim": [
+      {
+        "legacyId": "Swimming_Backstroke",
+        "legacyName": "Swimming, Backstroke",
+        "confidence": "alias"
+      }
+    ],
     "band-assisted-pull-up": [
       {
         "legacyId": "Band_Assisted_Pull-Up",
@@ -2358,13 +2055,6 @@
         "legacyId": "Band_Good_Morning",
         "legacyName": "Band Good Morning",
         "confidence": "exact"
-      }
-    ],
-    "band-internal-rotation-endurance-test": [
-      {
-        "legacyId": "Internal_Rotation_with_Band",
-        "legacyName": "Internal Rotation with Band",
-        "confidence": "close"
       }
     ],
     "band-lateral-raise": [
@@ -2484,6 +2174,13 @@
         "confidence": "exact"
       }
     ],
+    "barbell-good-morning": [
+      {
+        "legacyId": "Good_Morning",
+        "legacyName": "Good Morning",
+        "confidence": "close"
+      }
+    ],
     "barbell-hack-squat": [
       {
         "legacyId": "Barbell_Hack_Squat",
@@ -2513,11 +2210,6 @@
       }
     ],
     "barbell-rack-pull": [
-      {
-        "legacyId": "Rack_Pull_with_Bands",
-        "legacyName": "Rack Pull with Bands",
-        "confidence": "close"
-      },
       {
         "legacyId": "Rack_Pulls",
         "legacyName": "Rack Pulls",
@@ -2559,18 +2251,6 @@
         "confidence": "alias"
       }
     ],
-    "barbell-split-squat": [
-      {
-        "legacyId": "Barbell_Side_Split_Squat",
-        "legacyName": "Barbell Side Split Squat",
-        "confidence": "close"
-      },
-      {
-        "legacyId": "Split_Squats",
-        "legacyName": "Split Squats",
-        "confidence": "close"
-      }
-    ],
     "barbell-squat": [
       {
         "legacyId": "Barbell_Squat",
@@ -2608,11 +2288,6 @@
     ],
     "behind-the-neck-press": [
       {
-        "legacyId": "Push_Press_-_Behind_the_Neck",
-        "legacyName": "Push Press - Behind the Neck",
-        "confidence": "close"
-      },
-      {
         "legacyId": "Standing_Barbell_Press_Behind_Neck",
         "legacyName": "Standing Barbell Press Behind Neck",
         "confidence": "close"
@@ -2623,11 +2298,6 @@
         "legacyId": "Bench_Dips",
         "legacyName": "Bench Dips",
         "confidence": "exact"
-      },
-      {
-        "legacyId": "Weighted_Bench_Dip",
-        "legacyName": "Weighted Bench Dip",
-        "confidence": "close"
       }
     ],
     "bodyweight-donkey-calf-raise": [
@@ -2670,12 +2340,14 @@
         "confidence": "alias"
       }
     ],
-    "broad-jump": [
+    "breaststroke-swim": [
       {
-        "legacyId": "Side_Standing_Long_Jump",
-        "legacyName": "Side Standing Long Jump",
-        "confidence": "close"
-      },
+        "legacyId": "Swimming_Breaststroke",
+        "legacyName": "Swimming, Breaststroke",
+        "confidence": "alias"
+      }
+    ],
+    "broad-jump": [
       {
         "legacyId": "Standing_Long_Jump",
         "legacyName": "Standing Long Jump",
@@ -2686,6 +2358,13 @@
       {
         "legacyId": "Burpees",
         "legacyName": "Burpees",
+        "confidence": "alias"
+      }
+    ],
+    "butterfly-swim": [
+      {
+        "legacyId": "Swimming_Butterfly",
+        "legacyName": "Swimming, Butterfly",
         "confidence": "alias"
       }
     ],
@@ -2703,23 +2382,11 @@
         "confidence": "alias"
       }
     ],
-    "cable-bench-press": [
-      {
-        "legacyId": "Seated_Cable_Shoulder_Press",
-        "legacyName": "Seated Cable Shoulder Press",
-        "confidence": "close"
-      }
-    ],
     "cable-chest-press": [
       {
         "legacyId": "Cable_Chest_Press",
         "legacyName": "Cable Chest Press",
         "confidence": "exact"
-      },
-      {
-        "legacyId": "Incline_Cable_Chest_Press",
-        "legacyName": "Incline Cable Chest Press",
-        "confidence": "close"
       },
       {
         "legacyId": "Standing_Cable_Chest_Press",
@@ -2741,19 +2408,7 @@
         "confidence": "exact"
       }
     ],
-    "cable-low-single-arm-lateral-raise": [
-      {
-        "legacyId": "Cable_Seated_Lateral_Raise",
-        "legacyName": "Cable Seated Lateral Raise",
-        "confidence": "close"
-      }
-    ],
     "cable-overhead-press": [
-      {
-        "legacyId": "Alternating_Cable_Shoulder_Press",
-        "legacyName": "Alternating Cable Shoulder Press",
-        "confidence": "close"
-      },
       {
         "legacyId": "Cable_Shoulder_Press",
         "legacyName": "Cable Shoulder Press",
@@ -2798,11 +2453,6 @@
         "legacyId": "Triceps_Pushdown",
         "legacyName": "Triceps Pushdown",
         "confidence": "close"
-      },
-      {
-        "legacyId": "Triceps_Pushdown_-_Rope_Attachment",
-        "legacyName": "Triceps Pushdown - Rope Attachment",
-        "confidence": "close"
       }
     ],
     "cable-seated-single-arm-row": [
@@ -2812,11 +2462,11 @@
         "confidence": "close"
       }
     ],
-    "cable-single-arm-rear-delt-row": [
+    "cable-standing-rear-delt-fly": [
       {
-        "legacyId": "Cable_Rope_Rear-Delt_Rows",
-        "legacyName": "Cable Rope Rear-Delt Rows",
-        "confidence": "close"
+        "legacyId": "Cable_Rear_Delt_Fly",
+        "legacyName": "Cable Rear Delt Fly",
+        "confidence": "alias"
       }
     ],
     "cable-upright-row": [
@@ -2952,19 +2602,9 @@
     ],
     "dumbbell-curl": [
       {
-        "legacyId": "Dumbbell_Alternate_Bicep_Curl",
-        "legacyName": "Dumbbell Alternate Bicep Curl",
-        "confidence": "close"
-      },
-      {
         "legacyId": "Dumbbell_Bicep_Curl",
         "legacyName": "Dumbbell Bicep Curl",
         "confidence": "alias"
-      },
-      {
-        "legacyId": "Standing_Dumbbell_Reverse_Curl",
-        "legacyName": "Standing Dumbbell Reverse Curl",
-        "confidence": "close"
       }
     ],
     "dumbbell-decline-bench-press": [
@@ -3000,11 +2640,6 @@
         "legacyId": "Front_Dumbbell_Raise",
         "legacyName": "Front Dumbbell Raise",
         "confidence": "exact"
-      },
-      {
-        "legacyId": "Front_Two-Dumbbell_Raise",
-        "legacyName": "Front Two-Dumbbell Raise",
-        "confidence": "close"
       }
     ],
     "dumbbell-hammer-curl": [
@@ -3037,21 +2672,6 @@
     ],
     "dumbbell-incline-curl": [
       {
-        "legacyId": "Alternate_Incline_Dumbbell_Curl",
-        "legacyName": "Alternate Incline Dumbbell Curl",
-        "confidence": "close"
-      },
-      {
-        "legacyId": "Dumbbell_Prone_Incline_Curl",
-        "legacyName": "Dumbbell Prone Incline Curl",
-        "confidence": "close"
-      },
-      {
-        "legacyId": "Flexor_Incline_Dumbbell_Curls",
-        "legacyName": "Flexor Incline Dumbbell Curls",
-        "confidence": "close"
-      },
-      {
         "legacyId": "Incline_Dumbbell_Curl",
         "legacyName": "Incline Dumbbell Curl",
         "confidence": "exact"
@@ -3083,11 +2703,6 @@
         "legacyId": "Dumbbell_Lying_One-Arm_Rear_Lateral_Raise",
         "legacyName": "Dumbbell Lying One-Arm Rear Lateral Raise",
         "confidence": "exact"
-      },
-      {
-        "legacyId": "Dumbbell_Lying_Rear_Lateral_Raise",
-        "legacyName": "Dumbbell Lying Rear Lateral Raise",
-        "confidence": "close"
       }
     ],
     "dumbbell-neutral-grip-bent-over-row": [
@@ -3102,13 +2717,6 @@
         "confidence": "exact"
       }
     ],
-    "dumbbell-preacher-curl": [
-      {
-        "legacyId": "One_Arm_Dumbbell_Preacher_Curl",
-        "legacyName": "One Arm Dumbbell Preacher Curl",
-        "confidence": "close"
-      }
-    ],
     "dumbbell-reverse-lunge": [
       {
         "legacyId": "Dumbbell_Rear_Lunge",
@@ -3121,23 +2729,6 @@
         "legacyId": "Seated_Side_Lateral_Raise",
         "legacyName": "Seated Side Lateral Raise",
         "confidence": "alias"
-      },
-      {
-        "legacyId": "Side_Lateral_Raise",
-        "legacyName": "Side Lateral Raise",
-        "confidence": "close"
-      }
-    ],
-    "dumbbell-seated-overhead-press": [
-      {
-        "legacyId": "Dumbbell_Shoulder_Press",
-        "legacyName": "Dumbbell Shoulder Press",
-        "confidence": "close"
-      },
-      {
-        "legacyId": "Seated_Dumbbell_Press",
-        "legacyName": "Seated Dumbbell Press",
-        "confidence": "close"
       }
     ],
     "dumbbell-shrug": [
@@ -3173,18 +2764,6 @@
         "legacyId": "Dumbbell_One-Arm_Upright_Row",
         "legacyName": "Dumbbell One-Arm Upright Row",
         "confidence": "exact"
-      }
-    ],
-    "dumbbell-single-leg-calf-raise": [
-      {
-        "legacyId": "Calf_Raise_On_A_Dumbbell",
-        "legacyName": "Calf Raise On A Dumbbell",
-        "confidence": "close"
-      },
-      {
-        "legacyId": "Dumbbell_Seated_One-Leg_Calf_Raise",
-        "legacyName": "Dumbbell Seated One-Leg Calf Raise",
-        "confidence": "close"
       }
     ],
     "dumbbell-skullcrusher": [
@@ -3236,20 +2815,6 @@
         "confidence": "alias"
       }
     ],
-    "dumbbell-wrist-curl": [
-      {
-        "legacyId": "Seated_Dumbbell_Palms-Up_Wrist_Curl",
-        "legacyName": "Seated Dumbbell Palms-Up Wrist Curl",
-        "confidence": "close"
-      }
-    ],
-    "dumbbell-wrist-extension": [
-      {
-        "legacyId": "Seated_Dumbbell_Palms-Down_Wrist_Curl",
-        "legacyName": "Seated Dumbbell Palms-Down Wrist Curl",
-        "confidence": "close"
-      }
-    ],
     "elbow-side-plank": [
       {
         "legacyId": "Side_Bridge",
@@ -3278,6 +2843,13 @@
         "confidence": "alias"
       }
     ],
+    "flutter-kick": [
+      {
+        "legacyId": "Flutter_Kicks",
+        "legacyName": "Flutter Kicks",
+        "confidence": "exact"
+      }
+    ],
     "front-plank": [
       {
         "legacyId": "Plank",
@@ -3290,18 +2862,6 @@
         "legacyId": "Front_Barbell_Squat",
         "legacyName": "Front Barbell Squat",
         "confidence": "alias"
-      },
-      {
-        "legacyId": "Front_Barbell_Squat_To_A_Bench",
-        "legacyName": "Front Barbell Squat To A Bench",
-        "confidence": "close"
-      }
-    ],
-    "half-kneeling-hip-flexor-rock": [
-      {
-        "legacyId": "Kneeling_Hip_Flexor",
-        "legacyName": "Kneeling Hip Flexor",
-        "confidence": "close"
       }
     ],
     "hang-clean": [
@@ -3322,6 +2882,13 @@
       {
         "legacyId": "Hanging_Leg_Raise",
         "legacyName": "Hanging Leg Raise",
+        "confidence": "exact"
+      }
+    ],
+    "hiking": [
+      {
+        "legacyId": "Hiking",
+        "legacyName": "Hiking",
         "confidence": "exact"
       }
     ],
@@ -3351,13 +2918,6 @@
         "legacyId": "Incline_Push-Up",
         "legacyName": "Incline Push-Up",
         "confidence": "exact"
-      }
-    ],
-    "incline-push-up-depth-jump": [
-      {
-        "legacyId": "Incline_Push-Up_Depth_Jump",
-        "legacyName": "Incline Push-Up Depth Jump",
-        "confidence": "close"
       }
     ],
     "inverted-row": [
@@ -3402,18 +2962,6 @@
         "confidence": "exact"
       }
     ],
-    "kettlebell-push-press": [
-      {
-        "legacyId": "Double_Kettlebell_Push_Press",
-        "legacyName": "Double Kettlebell Push Press",
-        "confidence": "close"
-      },
-      {
-        "legacyId": "One-Arm_Kettlebell_Push_Press",
-        "legacyName": "One-Arm Kettlebell Push Press",
-        "confidence": "close"
-      }
-    ],
     "kettlebell-seated-overhead-press": [
       {
         "legacyId": "Kettlebell_Seated_Press",
@@ -3426,6 +2974,13 @@
         "legacyId": "One-Arm_Kettlebell_Row",
         "legacyName": "One-Arm Kettlebell Row",
         "confidence": "exact"
+      }
+    ],
+    "kettlebell-snatch": [
+      {
+        "legacyId": "One-Arm_Kettlebell_Snatch",
+        "legacyName": "One-Arm Kettlebell Snatch",
+        "confidence": "alias"
       }
     ],
     "kettlebell-thruster": [
@@ -3545,13 +3100,6 @@
         "confidence": "exact"
       }
     ],
-    "mountain-climber": [
-      {
-        "legacyId": "Mountain_Climbers",
-        "legacyName": "Mountain Climbers",
-        "confidence": "alias"
-      }
-    ],
     "muscle-up": [
       {
         "legacyId": "Muscle_Up",
@@ -3564,18 +3112,13 @@
         "legacyId": "Dumbbell_Bench_Press_with_Neutral_Grip",
         "legacyName": "Dumbbell Bench Press with Neutral Grip",
         "confidence": "exact"
-      },
-      {
-        "legacyId": "Hammer_Grip_Incline_DB_Bench_Press",
-        "legacyName": "Hammer Grip Incline DB Bench Press",
-        "confidence": "close"
       }
     ],
-    "neutral-grip-lat-pulldown": [
+    "overhead-cable-curl": [
       {
-        "legacyId": "V-Bar_Pulldown",
-        "legacyName": "V-Bar Pulldown",
-        "confidence": "close"
+        "legacyId": "Overhead_Cable_Curl",
+        "legacyName": "Overhead Cable Curl",
+        "confidence": "exact"
       }
     ],
     "parralel-bar-dips": [
@@ -3646,11 +3189,6 @@
         "legacyId": "Reverse_Barbell_Curl",
         "legacyName": "Reverse Barbell Curl",
         "confidence": "close"
-      },
-      {
-        "legacyId": "Reverse_Plate_Curls",
-        "legacyName": "Reverse Plate Curls",
-        "confidence": "close"
       }
     ],
     "reverse-grip-incline-push-up": [
@@ -3690,11 +3228,6 @@
     ],
     "seated-barbell-military-press": [
       {
-        "legacyId": "Barbell_Shoulder_Press",
-        "legacyName": "Barbell Shoulder Press",
-        "confidence": "close"
-      },
-      {
         "legacyId": "Seated_Barbell_Military_Press",
         "legacyName": "Seated Barbell Military Press",
         "confidence": "exact"
@@ -3705,18 +3238,6 @@
         "legacyId": "Seated_Dumbbell_Curl",
         "legacyName": "Seated Dumbbell Curl",
         "confidence": "exact"
-      },
-      {
-        "legacyId": "Seated_Dumbbell_Inner_Biceps_Curl",
-        "legacyName": "Seated Dumbbell Inner Biceps Curl",
-        "confidence": "close"
-      }
-    ],
-    "seated-lateral-neck-flexion-hold": [
-      {
-        "legacyId": "Side_Neck_Stretch",
-        "legacyName": "Side Neck Stretch",
-        "confidence": "close"
       }
     ],
     "seated-leg-curl": [
@@ -3766,21 +3287,25 @@
         "confidence": "exact"
       }
     ],
-    "single-arm-kettlebell-military-press-to-side": [
+    "single-arm-kettlebell-clean": [
       {
-        "legacyId": "One-Arm_Kettlebell_Floor_Press",
-        "legacyName": "One-Arm Kettlebell Floor Press",
-        "confidence": "close"
-      },
+        "legacyId": "One-Arm_Kettlebell_Clean",
+        "legacyName": "One-Arm Kettlebell Clean",
+        "confidence": "exact"
+      }
+    ],
+    "single-arm-kettlebell-military-press-to-side": [
       {
         "legacyId": "One-Arm_Kettlebell_Military_Press_To_The_Side",
         "legacyName": "One-Arm Kettlebell Military Press To The Side",
         "confidence": "exact"
-      },
+      }
+    ],
+    "single-arm-kettlebell-swing": [
       {
-        "legacyId": "One-Arm_Kettlebell_Para_Press",
-        "legacyName": "One-Arm Kettlebell Para Press",
-        "confidence": "close"
+        "legacyId": "One-Arm_Kettlebell_Swings",
+        "legacyName": "One-Arm Kettlebell Swings",
+        "confidence": "exact"
       }
     ],
     "single-arm-landmine-row": [
@@ -3800,13 +3325,6 @@
         "legacyId": "One_Arm_Lat_Pulldown",
         "legacyName": "One Arm Lat Pulldown",
         "confidence": "exact"
-      }
-    ],
-    "single-arm-overhead-cable-extension": [
-      {
-        "legacyId": "Cable_One_Arm_Tricep_Extension",
-        "legacyName": "Cable One Arm Tricep Extension",
-        "confidence": "close"
       }
     ],
     "single-arm-tricep-extension": [
@@ -3885,11 +3403,6 @@
         "legacyId": "Smith_Machine_Calf_Raise",
         "legacyName": "Smith Machine Calf Raise",
         "confidence": "exact"
-      },
-      {
-        "legacyId": "Smith_Machine_Reverse_Calf_Raises",
-        "legacyName": "Smith Machine Reverse Calf Raises",
-        "confidence": "close"
       }
     ],
     "smith-machine-close-grip-bench-press": [
@@ -3916,13 +3429,6 @@
         "legacyId": "Smith_Machine_Incline_Bench_Press",
         "legacyName": "Smith Machine Incline Bench Press",
         "confidence": "exact"
-      }
-    ],
-    "smith-machine-overhead-press": [
-      {
-        "legacyId": "Smith_Machine_Overhead_Shoulder_Press",
-        "legacyName": "Smith Machine Overhead Shoulder Press",
-        "confidence": "close"
       }
     ],
     "smith-machine-squat": [
@@ -3972,13 +3478,6 @@
         "legacyId": "Standing_Alternating_Dumbbell_Press",
         "legacyName": "Standing Alternating Dumbbell Press",
         "confidence": "exact"
-      }
-    ],
-    "standing-cable-chop": [
-      {
-        "legacyId": "Standing_Cable_Wood_Chop",
-        "legacyName": "Standing Cable Wood Chop",
-        "confidence": "close"
       }
     ],
     "standing-calf-raise-machine": [
@@ -4122,11 +3621,6 @@
         "legacyId": "Wide-Grip_Barbell_Bench_Press",
         "legacyName": "Wide-Grip Barbell Bench Press",
         "confidence": "exact"
-      },
-      {
-        "legacyId": "Wide-Grip_Decline_Barbell_Bench_Press",
-        "legacyName": "Wide-Grip Decline Barbell Bench Press",
-        "confidence": "close"
       }
     ],
     "wide-grip-barbell-curl": [
@@ -4141,13 +3635,6 @@
         "legacyId": "Wide-Grip_Lat_Pulldown",
         "legacyName": "Wide-Grip Lat Pulldown",
         "confidence": "exact"
-      }
-    ],
-    "wide-grip-pull-up": [
-      {
-        "legacyId": "Wide-Grip_Rear_Pull-Up",
-        "legacyName": "Wide-Grip Rear Pull-Up",
-        "confidence": "close"
       }
     ],
     "wide-incline-push-up": [

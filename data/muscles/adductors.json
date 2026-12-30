@@ -517,7 +517,7 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "625",
@@ -551,7 +551,7 @@
       "met": 3.5,
       "mechanic": "isolation",
       "forceType": "push",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "582",

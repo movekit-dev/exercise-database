@@ -19,7 +19,10 @@ export const YUHONAS_URL =
 
 export const EXERCISEDB_URL =
   process.env.MOVEKIT_EXERCISEDB_URL ??
-  "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/data/exercises.json";
+  "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/legacy/exercises.json";
+
+export const EXERCISEDB_FALLBACK_URL =
+  "https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/7455efae41b330c265e7cd4b78dfa848e7ce5ebd/data/exercises.json";
 
 const STOP_WORDS = new Set([
   "the",
@@ -94,7 +97,85 @@ const SPECIALTY_VARIANTS = new Set([
   "nordic",
   "copenhagen",
   "turkish",
+  "floor",
+  "stabilityball",
+  "bosu",
+  "kneeling",
+  "halfkneeling",
+  "incline",
+  "decline",
+  "onearm",
+  "oneleg",
+  "alternating",
+  "reverse",
+  "twisting",
+  "inner",
+  "wide",
+  "close",
+  "narrow",
+  "behind",
+  "overhead",
+  "military",
+  "seated",
+  "prone",
+  "weighted",
+  "leaning",
 ]);
+
+const POSTURE_OPPOSITIONS = [
+  ["seated", "standing"],
+  ["seated", "lying"],
+  ["standing", "lying"],
+  ["prone", "standing"],
+  ["prone", "seated"],
+];
+
+// Manually audited ExerciseDB exclusions (posture, grip, implement count, attachment, or machine mismatches)
+const EXERCISEDB_EXCLUSIONS = new Set([
+  "0068", "0151", "0178", "0224", "0323", "0355", "0397", "0400", "0407",
+  "0545", "0550", "0660", "0762", "0830", "0846", "0851", "1368", "1459",
+  "1623", "1646", "1648", "1671", "1674", "1723", "2144", "3147", "3286",
+  "3312", "3313", "3563", "3643", "3670",
+]);
+
+// Manually audited ExerciseDB overrides verified against English instructions
+const EXERCISEDB_OVERRIDES = {
+  "0009": ["assisted-dip-machine", "close"],
+  "0017": ["machine-assisted-pull-up", "alias"],
+  "0019": ["assisted-dip-machine", "close"],
+  "0043": ["barbell-squat", "exact"],
+  "0052": ["jm-press", "alias"],
+  "0118": ["underhand-barbell-row", "alias"],
+  "0198": ["lat-pulldown", "alias"],
+  "0200": ["cable-rope-pushdown", "exact"],
+  "0201": ["cable-bar-pushdown", "alias"],
+  "0241": ["machine-cable-v-bar-push-downs", "alias"],
+  "0248": ["lying-cambered-barbell-row", "exact"],
+  "0308": ["dumbbell-chest-fly", "alias"],
+  "0315": ["dumbbell-incline-curl", "exact"],
+  "0378": ["dumbbell-rear-delt-fly", "alias"],
+  "0401": ["dumbbell-wrist-curl", "alias"],
+  "0416": ["dumbbell-curl", "exact"],
+  "0474": ["hanging-straight-leg-raise", "alias"],
+  "0576": ["machine-chest-press", "alias"],
+  "0577": ["machine-chest-press", "alias"],
+  "0585": ["machine-leg-extension", "exact"],
+  "0592": ["machine-preacher-curl", "exact"],
+  "0594": ["machine-seated-calf-raises", "exact"],
+  "0597": ["machine-hip-abduction", "exact"],
+  "0598": ["machine-hip-adduction", "exact"],
+  "0739": ["machine-leg-press", "alias"],
+  "0788": ["behind-the-neck-press", "exact"],
+  "0860": ["cable-tricep-kickback", "exact"],
+  "1261": ["cable-decline-bench-press", "alias"],
+  "1299": ["incline-machine-chest-press", "alias"],
+  "1300": ["decline-machine-chest-press", "alias"],
+  "1391": ["leg-press-calf-raise", "alias"],
+  "1412": ["barbell-wrist-curl", "alias"],
+  "1425": ["machine-45-degree-single-leg-press", "exact"],
+  "1438": ["kettlebell-seated-overhead-press", "alias"],
+  "2462": ["straight-bar-dip", "alias"],
+};
 
 const CONFLICT_PAIRS = [
   ["incline", "decline"],
@@ -115,7 +196,13 @@ const CONFLICT_PAIRS = [
   ["seated", "standing"],
   ["seated", "lying"],
   ["standing", "lying"],
+  ["prone", "standing"],
+  ["prone", "seated"],
   ["overhead", "lying"],
+  ["floor", "military"],
+  ["floor", "overhead"],
+  ["floor", "bench"],
+  ["bench", "stabilityball"],
   ["bulgarian", "reverse"],
   ["forward", "reverse"],
   ["curl", "extension"],
@@ -409,6 +496,20 @@ function mapMuscleFamily(list) {
   return out;
 }
 
+function hasPostureConflict(toksA, toksB) {
+  const setA = new Set(toksA);
+  const setB = new Set(toksB);
+  for (const [x, y] of POSTURE_OPPOSITIONS) {
+    if (
+      (setA.has(x) && setB.has(y) && !setA.has(y) && !setB.has(x)) ||
+      (setA.has(y) && setB.has(x) && !setA.has(x) && !setB.has(y))
+    ) {
+      return true;
+    }
+  }
+  return false;
+}
+
 function hasCloseConflict(toksA, toksB) {
   const setA = new Set(toksA);
   const setB = new Set(toksB);
@@ -449,7 +550,9 @@ function jaccard(a, b) {
 }
 
 function matchDataset(movekitExercises, legacyList, extractFields, meta) {
+  const mkBySlug = new Map();
   const mkIndex = movekitExercises.map((ex) => {
+    mkBySlug.set(ex.slug, ex);
     const canonNorm = normalizeText(ex.name);
     const canonToks = tokenize(ex.name);
     const canonSetKey = [...new Set(canonToks)].sort().join(" ");
@@ -458,6 +561,8 @@ function matchDataset(movekitExercises, legacyList, extractFields, meta) {
       const toks = tokenize(al);
       return { norm, toks, setKey: [...new Set(toks)].sort().join(" ") };
     });
+    const muscles = mapMuscleFamily([...(ex.primaryMuscles ?? []), ...(ex.secondaryMuscles ?? [])]);
+    if ((ex.movementPattern ?? []).includes("Cardio")) muscles.add("cardio");
     return {
       ex,
       canonNorm,
@@ -465,7 +570,7 @@ function matchDataset(movekitExercises, legacyList, extractFields, meta) {
       canonSetKey,
       aliasForms,
       equip: mapEquipBuckets(ex.equipment ?? []),
-      muscles: mapMuscleFamily([...(ex.primaryMuscles ?? []), ...(ex.secondaryMuscles ?? [])]),
+      muscles,
     };
   });
 
@@ -476,10 +581,35 @@ function matchDataset(movekitExercises, legacyList, extractFields, meta) {
   const byLegacyId = {};
   const byMovekitSlug = {};
   const confidenceCounts = { exact: 0, alias: 0, close: 0 };
+  const exclusions = meta.exclusions ?? new Set();
+  const overrides = meta.overrides ?? {};
 
   for (const item of sortedLegacy) {
     const { id, name, equip, muscles } = extractFields(item);
     const legacyId = String(id);
+    const displayName = String(name).replace(/в°/g, "°");
+
+    if (exclusions.has(legacyId)) continue;
+
+    if (Object.hasOwn(overrides, legacyId)) {
+      const [targetSlug, conf] = overrides[legacyId];
+      const targetEx = mkBySlug.get(targetSlug);
+      if (targetEx) {
+        confidenceCounts[conf] += 1;
+        byLegacyId[legacyId] = {
+          movekitId: targetEx.id,
+          movekitSlug: targetEx.slug,
+          movekitName: targetEx.name,
+          legacyName: displayName,
+          confidence: conf,
+          matchReason: "curated-reviewed",
+        };
+        if (!byMovekitSlug[targetEx.slug]) byMovekitSlug[targetEx.slug] = [];
+        byMovekitSlug[targetEx.slug].push({ legacyId, legacyName: displayName, confidence: conf });
+      }
+      continue;
+    }
+
     const legNorm = normalizeText(name);
     const legToks = tokenize(name);
     const legSetKey = [...new Set(legToks)].sort().join(" ");
@@ -490,6 +620,12 @@ function matchDataset(movekitExercises, legacyList, extractFields, meta) {
 
     for (const m of mkIndex) {
       if (!equipCompatible(m.equip, legEquip)) continue;
+
+      const muscleOverlap =
+        legMuscles.size === 0 ||
+        m.muscles.size === 0 ||
+        [...legMuscles].some((x) => m.muscles.has(x));
+      if (!muscleOverlap) continue;
 
       if (m.canonNorm === legNorm || (legToks.length >= 2 && m.canonSetKey === legSetKey)) {
         best = {
@@ -503,6 +639,7 @@ function matchDataset(movekitExercises, legacyList, extractFields, meta) {
 
       for (const al of m.aliasForms) {
         if (al.norm === legNorm || (legToks.length >= 2 && al.setKey === legSetKey)) {
+          if (hasPostureConflict(legToks, m.canonToks)) continue;
           if (!best || best.score < 0.95) {
             best = {
               m,
@@ -515,26 +652,20 @@ function matchDataset(movekitExercises, legacyList, extractFields, meta) {
       }
       if (best && best.score >= 0.95) continue;
 
-      const muscleOverlap =
-        legMuscles.size === 0 ||
-        m.muscles.size === 0 ||
-        [...legMuscles].some((x) => m.muscles.has(x));
-      if (!muscleOverlap) continue;
-
       const candidates = [m.canonToks, ...m.aliasForms.map((a) => a.toks)];
       for (const candToks of candidates) {
-        if (hasCloseConflict(legToks, candToks)) continue;
+        if (hasCloseConflict(legToks, candToks) || hasCloseConflict(legToks, m.canonToks)) continue;
         const j = jaccard(legToks, candToks);
         const legCore = legToks.filter((t) => !EQUIP_WORDS.has(t));
         const candCore = candToks.filter((t) => !EQUIP_WORDS.has(t));
         const jCore = legCore.length >= 2 && candCore.length >= 2 ? jaccard(legCore, candCore) : 0;
         const score = Math.max(j, jCore >= 0.85 ? jCore * 0.9 : 0);
-        if (score >= 0.75 && (!best || score > best.score)) {
+        if (score >= 0.78 && (!best || score > best.score)) {
           best = {
             m,
             confidence: "close",
             score,
-            matchReason: j >= 0.75 ? "token-jaccard" : "core-name-equip-match",
+            matchReason: j >= 0.78 ? "token-jaccard" : "core-name-equip-match",
           };
         }
       }
@@ -546,7 +677,7 @@ function matchDataset(movekitExercises, legacyList, extractFields, meta) {
         movekitId: best.m.ex.id,
         movekitSlug: best.m.ex.slug,
         movekitName: best.m.ex.name,
-        legacyName: name,
+        legacyName: displayName,
         confidence: best.confidence,
         matchReason: best.matchReason,
       };
@@ -555,7 +686,7 @@ function matchDataset(movekitExercises, legacyList, extractFields, meta) {
       }
       byMovekitSlug[best.m.ex.slug].push({
         legacyId,
-        legacyName: name,
+        legacyName: displayName,
         confidence: best.confidence,
       });
     }
@@ -565,6 +696,9 @@ function matchDataset(movekitExercises, legacyList, extractFields, meta) {
     Object.entries(byMovekitSlug).sort((a, b) => a[0].localeCompare(b[0])),
   );
 
+  const matchedCount = Object.keys(byLegacyId).length;
+  const coveragePercent = legacyList.length > 0 ? Math.round((matchedCount / legacyList.length) * 1000) / 10 : 0;
+
   return {
     schemaVersion: "1.0",
     sourceDataset: meta.sourceDataset,
@@ -573,7 +707,8 @@ function matchDataset(movekitExercises, legacyList, extractFields, meta) {
     attribution: "MoveKit, https://movekit.com",
     sourceCount: legacyList.length,
     movekitCount: movekitExercises.length,
-    matchedLegacyIds: Object.keys(byLegacyId).length,
+    matchedLegacyIds: matchedCount,
+    coveragePercent,
     uniqueMovekitMatched: Object.keys(sortedByMovekitSlug).length,
     confidenceCounts,
     taxonomyMaps: meta.taxonomyMaps,
@@ -582,7 +717,13 @@ function matchDataset(movekitExercises, legacyList, extractFields, meta) {
   };
 }
 
-export function buildCrosswalkDocs({ exercises, yuhonasData, exerciseDbData }) {
+export function buildCrosswalkDocs({
+  exercises,
+  yuhonasData,
+  exerciseDbData,
+  yuhonasSourceUrl = YUHONAS_URL,
+  exerciseDbSourceUrl = EXERCISEDB_URL,
+}) {
   const freeExerciseDb = matchDataset(
     exercises,
     yuhonasData,
@@ -594,7 +735,7 @@ export function buildCrosswalkDocs({ exercises, yuhonasData, exerciseDbData }) {
     }),
     {
       sourceDataset: "yuhonas/free-exercise-db",
-      sourceUrl: YUHONAS_URL,
+      sourceUrl: yuhonasSourceUrl,
       taxonomyMaps: YUHONAS_TAXONOMY_MAPS,
     },
   );
@@ -609,38 +750,48 @@ export function buildCrosswalkDocs({ exercises, yuhonasData, exerciseDbData }) {
       muscles: [x.target, x.body_part, ...(x.secondary_muscles ?? [])].filter(Boolean),
     }),
     {
-      sourceDataset: "ExerciseDB (hasaneyldrm/exercises-dataset)",
-      sourceUrl: EXERCISEDB_URL,
+      sourceDataset: "ExerciseDB (hasaneyldrm/exercises-dataset legacy text archive)",
+      sourceUrl: exerciseDbSourceUrl,
       taxonomyMaps: EXERCISEDB_TAXONOMY_MAPS,
+      exclusions: EXERCISEDB_EXCLUSIONS,
+      overrides: EXERCISEDB_OVERRIDES,
     },
   );
 
   return { freeExerciseDb, exerciseDb };
 }
 
-async function loadJsonSource(localPath, url) {
+async function loadJsonSource(localPath, urls) {
+  const list = Array.isArray(urls) ? urls : [urls];
   if (localPath) {
-    return JSON.parse(await readFile(path.resolve(localPath), "utf8"));
+    return {
+      data: JSON.parse(await readFile(path.resolve(localPath), "utf8")),
+      sourceUrl: list[0],
+    };
   }
-  const response = await fetch(url, {
-    headers: { Accept: "application/json", "User-Agent": "movekit-exercise-database-crosswalk/1" },
-  });
-  if (!response.ok) {
-    throw new Error(`Failed to fetch ${url}: HTTP ${response.status}`);
+  let lastErr = null;
+  for (const url of list) {
+    const response = await fetch(url, {
+      headers: { Accept: "application/json", "User-Agent": "movekit-exercise-database-crosswalk/1" },
+    });
+    if (response.ok) return { data: await response.json(), sourceUrl: url };
+    lastErr = new Error(`Failed to fetch ${url}: HTTP ${response.status}`);
   }
-  return response.json();
+  throw lastErr;
 }
 
 export async function refreshCrosswalks({ exercises, yuhonasPath = null, exerciseDbPath = null }) {
-  const [yuhonasData, exerciseDbData] = await Promise.all([
+  const [yuhonasRes, exerciseDbRes] = await Promise.all([
     loadJsonSource(yuhonasPath, YUHONAS_URL),
-    loadJsonSource(exerciseDbPath, EXERCISEDB_URL),
+    loadJsonSource(exerciseDbPath, [EXERCISEDB_URL, EXERCISEDB_FALLBACK_URL]),
   ]);
 
   const { freeExerciseDb, exerciseDb } = buildCrosswalkDocs({
     exercises,
-    yuhonasData,
-    exerciseDbData,
+    yuhonasData: yuhonasRes.data,
+    exerciseDbData: exerciseDbRes.data,
+    yuhonasSourceUrl: yuhonasRes.sourceUrl,
+    exerciseDbSourceUrl: exerciseDbRes.sourceUrl,
   });
 
   await writeFile(

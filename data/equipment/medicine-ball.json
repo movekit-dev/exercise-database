@@ -248,7 +248,7 @@
       "met": 6.8,
       "mechanic": "compound",
       "forceType": "push",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "828",

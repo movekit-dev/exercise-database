@@ -761,7 +761,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "push",
-      "isUnilateral": true
+      "isUnilateral": false
     },
     {
       "id": "733",

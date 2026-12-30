@@ -1959,13 +1959,18 @@
             "// npm install movekit",
             'import { createExerciseMediaResolver } from "movekit";',
             "",
-            'const catalog = await fetch("' + catalog + '").then((r) => r.json());',
+            'const catalog: unknown = await fetch("' + catalog + '").then((r) => r.json());',
             "",
-            '// Dev/staging previews. Switch mode to "local" after `npx movekit import` to ship clean pack clips.',
+            "// Dev/staging previews from previews.movekit.com",
             'const media = createExerciseMediaResolver({ mode: "preview", catalog });',
-            'const slug = "barbell-bench-press";',
+            'const slug = "kettlebell-swing";',
             "const { videoUrl, posterUrl } = media.resolve(slug);",
-            "console.log({ slug, videoUrl, posterUrl });"
+            "console.log({ slug, videoUrl, posterUrl });",
+            "",
+            "// Production upgrade: run `npx movekit import --assets-dir public/movekit`",
+            '// import importedCatalog from "./movekit/catalog.json";',
+            '// const prodMedia = createExerciseMediaResolver({ mode: "local", catalog: importedCatalog, localBaseUrl: "/movekit" });',
+            '// if (prodMedia.has("kettlebell-swing")) console.log(prodMedia.resolve("kettlebell-swing"));'
           ].join("\n");
         }
         if (stack === "rn") {
@@ -2062,12 +2067,13 @@
             "import 'dart:convert';",
             "import 'package:http/http.dart' as http;",
             "",
-            "// Old " + src.name + " id -> MoveKit slug. Returns null when there is no match.",
-            "Future<String?> toMoveKitSlug(String legacyId) async {",
+            "// Old " + src.name + " id -> MoveKit match with confidence. Returns null when there is no match.",
+            "Future<Map<String, dynamic>?> toMoveKit(String legacyId) async {",
             "  final res = await http.get(Uri.parse('" + map + "'));",
             "  final cw = jsonDecode(res.body) as Map<String, dynamic>;",
-            "  final hit = (cw['byLegacyId'] as Map<String, dynamic>)[legacyId];",
-            "  return hit == null ? null : hit['movekitSlug'] as String;",
+            "  final hit = (cw['byLegacyId'] as Map<String, dynamic>)[legacyId] as Map<String, dynamic>?;",
+            "  if (hit == null) return null;",
+            "  return {'id': hit['movekitId'], 'slug': hit['movekitSlug'], 'confidence': hit['confidence']};",
             "}"
           ].join("\n");
         }
@@ -2114,14 +2120,17 @@
       function crosswalkSummary(cw) {
         const src = byId(SOURCES, state.source);
         const c = cw.confidenceCounts || {};
-        return nf(cw.matchedLegacyIds) + " of " + nf(cw.sourceCount) + " " + src.name + " ids have a MoveKit match (" +
+        const pct = typeof cw.coveragePercent === "number"
+          ? cw.coveragePercent.toFixed(1)
+          : ((cw.matchedLegacyIds / Math.max(1, cw.sourceCount)) * 100).toFixed(1);
+        return nf(cw.matchedLegacyIds) + " of " + nf(cw.sourceCount) + " " + src.name + " ids match (" + pct + "%: " +
           nf(c.exact || 0) + " exact, " + nf(c.alias || 0) + " by alias, " + nf(c.close || 0) + " close).";
       }
 
       function lookup(cw, raw) {
         const q = String(raw || "").trim();
         if (!q) return [];
-        const direct = cw.byLegacyId[q];
+        const direct = Object.hasOwn(cw.byLegacyId, q) ? cw.byLegacyId[q] : null;
         const rows = direct
           ? [[q, direct]]
           : Object.entries(cw.byLegacyId).filter(([id, v]) => {
@@ -2149,6 +2158,7 @@
         const agent = agentId || state.agent;
         const config = JSON.stringify({ mcpServers: { movekit: { type: "http", url: MCP_URL } } }, null, 2);
         if (agent === "claude") return "claude mcp add --transport http movekit " + MCP_URL;
+        if (agent === "codex") return "codex mcp add movekit --url " + MCP_URL;
         if (agent === "cursor") return "// .cursor/mcp.json\n" + config;
         return config;
       }
@@ -2162,7 +2172,7 @@
         const mcpStep = {
           claude: "2. Connect the keyless MoveKit MCP catalog with `claude mcp add --transport http movekit " + MCP_URL + "`, or read `" + catalogUrl + "`.",
           cursor: "2. Add the keyless MoveKit MCP catalog `" + MCP_URL + "` as an HTTP server named `movekit` in `.cursor/mcp.json`, or read `" + catalogUrl + "`.",
-          codex: "2. Add the keyless MoveKit MCP catalog `" + MCP_URL + "` as a remote HTTP MCP server named `movekit` in your Codex MCP config or ChatGPT connector settings, or read `" + catalogUrl + "`.",
+          codex: "2. Connect the keyless MoveKit MCP catalog with `codex mcp add movekit --url " + MCP_URL + "`, or read `" + catalogUrl + "`.",
           generic: "2. Query the keyless MoveKit MCP catalog at `" + MCP_URL + "` or read `" + catalogUrl + "`."
         };
         const dataLine = db
@@ -2197,21 +2207,30 @@
         return clean || "exercises";
       }
 
+      function quoteIdent(ident, d) {
+        if (d === "mysql") return "`" + ident + "`";
+        if (d === "mssql") return "[" + ident + "]";
+        return '"' + ident + '"';
+      }
+
       function sqlStr(val, d) {
         if (val === null || val === undefined) return "NULL";
         const escaped = String(val).replace(/'/g, "''");
         return d === "mssql" ? "N'" + escaped + "'" : "'" + escaped + "'";
       }
 
-      function buildSql(rowsLimit) {
+      function buildSql(rowsLimit, snap) {
+        const cfg = snap || state;
         const exercises = data.exercises || [];
-        const tbl = sanitizeIdent(state.tableName);
-        const d = state.dialect;
-        const derived = state.includeDerived;
-        const locPack = state.sqlLocale !== "en" ? data.localePacks.get(state.sqlLocale) : null;
+        const tblRaw = sanitizeIdent(cfg.tableName);
+        const d = cfg.dialect;
+        const tbl = quoteIdent(tblRaw, d);
+        const derived = cfg.includeDerived;
+        const locPack = cfg.sqlLocale !== "en" ? data.localePacks.get(cfg.sqlLocale) : null;
         const type = (pg, my, ms, lite) => (d === "postgres" ? pg : d === "mysql" ? my : d === "mssql" ? ms : lite);
         const json = type("JSONB NOT NULL", "JSON NOT NULL", "NVARCHAR(MAX) NOT NULL", "TEXT NOT NULL");
         const real = type("DOUBLE PRECISION NOT NULL", "DOUBLE NOT NULL", "FLOAT NOT NULL", "REAL NOT NULL");
+        const intNull = type("INTEGER", "INT", "INT", "INTEGER");
         const urlType = d === "mssql" ? "NVARCHAR(500) NOT NULL" : "TEXT NOT NULL";
 
         const cols = [
@@ -2222,6 +2241,7 @@
           ["primary_muscles_json", json],
           ["secondary_muscles_json", json],
           ["equipment_json", json],
+          ["implements_needed", intNull],
           ["movement_pattern_json", json],
           ["difficulty", type("TEXT NOT NULL", "VARCHAR(32) NOT NULL", "NVARCHAR(32) NOT NULL", "TEXT NOT NULL")],
           ["duration_seconds", real]
@@ -2246,8 +2266,10 @@
           "-- MoveKit Exercise Database (" + exercises.length + " exercises)",
           "-- Structured metadata licensed under CC BY 4.0 (MoveKit, https://movekit.com)",
           "-- Watermarked preview_url and poster_url are for dev and staging evaluation only.",
+          "-- Safe to re-run against the same schema (existing rows and foreign-key records are preserved).",
+          "-- If adding translated columns to an existing table, use a new table name or ALTER TABLE first.",
           "",
-          d === "mssql" ? "IF OBJECT_ID(N'" + tbl + "', N'U') IS NULL\nCREATE TABLE " + tbl + " (" : "CREATE TABLE IF NOT EXISTS " + tbl + " (",
+          d === "mssql" ? "IF OBJECT_ID(N'" + tblRaw + "', N'U') IS NULL\nCREATE TABLE " + tbl + " (" : "CREATE TABLE IF NOT EXISTS " + tbl + " (",
           cols.map(([c, t]) => "  " + c + " " + t).join(",\n"),
           ");",
           ""
@@ -2262,6 +2284,7 @@
             sqlStr(JSON.stringify(ex.primaryMuscles || []), d),
             sqlStr(JSON.stringify(ex.secondaryMuscles || []), d),
             sqlStr(JSON.stringify(ex.equipment || []), d),
+            ex.implementsNeeded === null || ex.implementsNeeded === undefined ? "NULL" : String(ex.implementsNeeded),
             sqlStr(JSON.stringify(ex.movementPattern || []), d),
             sqlStr(ex.difficulty, d),
             String(ex.durationSeconds ?? 0)
@@ -2279,7 +2302,10 @@
             vals.push(sqlStr(loc ? loc.name : ex.name, d), sqlStr(loc ? loc.description : "", d));
           }
           vals.push(sqlStr(ex.poster, d), sqlStr(ex.preview, d), sqlStr(ex.url, d));
-          return "INSERT INTO " + tbl + " (" + colNames + ") VALUES (" + vals.join(", ") + ");";
+          if (d === "sqlite") return "INSERT INTO " + tbl + " (" + colNames + ") VALUES (" + vals.join(", ") + ") ON CONFLICT(id) DO NOTHING;";
+          if (d === "postgres") return "INSERT INTO " + tbl + " (" + colNames + ") VALUES (" + vals.join(", ") + ") ON CONFLICT (id) DO NOTHING;";
+          if (d === "mysql") return "INSERT IGNORE INTO " + tbl + " (" + colNames + ") VALUES (" + vals.join(", ") + ");";
+          return "IF NOT EXISTS (SELECT 1 FROM " + tbl + " WHERE id = " + sqlStr(ex.id, d) + ") INSERT INTO " + tbl + " (" + colNames + ") VALUES (" + vals.join(", ") + ");";
         });
         const trailer = rowsLimit && exercises.length > rowsLimit
           ? "\n-- ... " + (exercises.length - rowsLimit) + " more rows are in the downloaded file and in Copy SQL"
@@ -2287,14 +2313,23 @@
         return header + inserts.join("\n") + trailer + "\n";
       }
 
-      // Full SQL, loading the exercise list and the language pack first if needed.
-      async function fullSql() {
+      // Full SQL, snapshotting settings before awaiting async fetches.
+      async function fullSql(snap) {
+        const cfg = snap || {
+          dialect: state.dialect,
+          tableName: state.tableName,
+          includeDerived: state.includeDerived,
+          sqlLocale: state.sqlLocale
+        };
         await loadExercises();
-        if (state.sqlLocale !== "en") await loadLocalePack(state.sqlLocale);
-        return buildSql(null);
+        if (cfg.sqlLocale !== "en") await loadLocalePack(cfg.sqlLocale);
+        return buildSql(null, cfg);
       }
 
-      const sqlFileName = () => "movekit-" + sanitizeIdent(state.tableName) + "-" + state.dialect + ".sql";
+      const sqlFileName = (snap) => {
+        const cfg = snap || state;
+        return "movekit-" + sanitizeIdent(cfg.tableName) + "-" + cfg.dialect + ".sql";
+      };
 
       /* ---------- Values a page can show or copy ---------- */
 
@@ -2545,7 +2580,10 @@
             return;
           }
           const dl = evt.target.closest('[data-download="sql"]');
-          if (dl) fullSql().then((sql) => download(sqlFileName(), sql, "application/sql")).catch(() => showToast("Could not load the exercise list.", true));
+          if (dl) {
+            const snap = { dialect: state.dialect, tableName: state.tableName, includeDerived: state.includeDerived, sqlLocale: state.sqlLocale };
+            fullSql(snap).then((sql) => download(sqlFileName(snap), sql, "application/sql")).catch(() => showToast("Could not load the exercise list.", true));
+          }
         });
         document.addEventListener("change", (evt) => {
           const t = evt.target;

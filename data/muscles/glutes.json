@@ -1484,7 +1484,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "53",
@@ -1727,7 +1727,7 @@
       "met": 6.5,
       "mechanic": "compound",
       "forceType": "push",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "58",
@@ -3326,7 +3326,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "147",
@@ -3594,7 +3594,7 @@
       "met": 7,
       "mechanic": "compound",
       "forceType": "hinge",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "285",
@@ -3633,9 +3633,9 @@
       "url": "https://movekit.com/exercises/hang-clean",
       "poster": "https://previews.movekit.com/exercises/hang-clean/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/hang-clean/video.mp4",
-      "met": 3,
+      "met": 6.3,
       "mechanic": "compound",
-      "forceType": "static",
+      "forceType": "hinge",
       "isUnilateral": false
     },
     {
@@ -3675,9 +3675,9 @@
       "url": "https://movekit.com/exercises/hang-power-clean",
       "poster": "https://previews.movekit.com/exercises/hang-power-clean/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/hang-power-clean/video.mp4",
-      "met": 3,
+      "met": 6.3,
       "mechanic": "compound",
-      "forceType": "static",
+      "forceType": "hinge",
       "isUnilateral": false
     },
     {
@@ -3717,9 +3717,9 @@
       "url": "https://movekit.com/exercises/hang-snatch",
       "poster": "https://previews.movekit.com/exercises/hang-snatch/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/hang-snatch/video.mp4",
-      "met": 3,
+      "met": 7,
       "mechanic": "compound",
-      "forceType": "static",
+      "forceType": "hinge",
       "isUnilateral": false
     },
     {
@@ -4932,7 +4932,7 @@
       "met": 5.8,
       "mechanic": "compound",
       "forceType": "hinge",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "822",
@@ -5137,7 +5137,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "push",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "336",
@@ -6237,7 +6237,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "838",
@@ -6278,7 +6278,7 @@
       "met": 3.8,
       "mechanic": "isolation",
       "forceType": "static",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "808",
@@ -7483,7 +7483,7 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "401",

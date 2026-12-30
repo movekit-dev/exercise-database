@@ -1084,7 +1084,7 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "459",
@@ -1248,7 +1248,7 @@
       "met": 5.8,
       "mechanic": "compound",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "119",
@@ -1720,7 +1720,7 @@
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "490",
@@ -1760,7 +1760,7 @@
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "167",
@@ -1918,9 +1918,9 @@
       "url": "https://movekit.com/exercises/l-sit-pull-up",
       "poster": "https://previews.movekit.com/exercises/l-sit-pull-up/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/l-sit-pull-up/video.mp4",
-      "met": 3.8,
+      "met": 5.8,
       "mechanic": "compound",
-      "forceType": "static",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {
@@ -3988,7 +3988,7 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "552",

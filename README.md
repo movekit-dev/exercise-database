@@ -28,37 +28,37 @@ Open JSON and CSV dataset of <!-- movekit:count -->849<!-- /movekit:count --> ex
   <tr>
     <td align="center" width="16.6%">
       <a href="https://movekit-dev.github.io/exercise-database/">
-        <img src="https://previews.movekit.com/exercises/barbell-bench-press/poster-thumb.webp" alt="Barbell Bench Press 3D evaluation preview" width="100%" /><br />
+        <img src="assets/previews/barbell-bench-press.webp" alt="Barbell Bench Press 3D evaluation preview" width="100%" /><br />
         <sub><b>Barbell Bench Press</b></sub>
       </a>
     </td>
     <td align="center" width="16.6%">
       <a href="https://movekit-dev.github.io/exercise-database/">
-        <img src="https://previews.movekit.com/exercises/barbell-squat/poster-thumb.webp" alt="Barbell Squat 3D evaluation preview" width="100%" /><br />
+        <img src="assets/previews/barbell-squat.webp" alt="Barbell Squat 3D evaluation preview" width="100%" /><br />
         <sub><b>Barbell Squat</b></sub>
       </a>
     </td>
     <td align="center" width="16.6%">
       <a href="https://movekit-dev.github.io/exercise-database/">
-        <img src="https://previews.movekit.com/exercises/barbell-deadlift/poster-thumb.webp" alt="Barbell Deadlift 3D evaluation preview" width="100%" /><br />
+        <img src="assets/previews/barbell-deadlift.webp" alt="Barbell Deadlift 3D evaluation preview" width="100%" /><br />
         <sub><b>Barbell Deadlift</b></sub>
       </a>
     </td>
     <td align="center" width="16.6%">
       <a href="https://movekit-dev.github.io/exercise-database/">
-        <img src="https://previews.movekit.com/exercises/pull-ups/poster-thumb.webp" alt="Pull Ups 3D evaluation preview" width="100%" /><br />
+        <img src="assets/previews/pull-ups.webp" alt="Pull Ups 3D evaluation preview" width="100%" /><br />
         <sub><b>Pull Ups</b></sub>
       </a>
     </td>
     <td align="center" width="16.6%">
       <a href="https://movekit-dev.github.io/exercise-database/">
-        <img src="https://previews.movekit.com/exercises/dumbbell-lateral-raise/poster-thumb.webp" alt="Dumbbell Lateral Raise 3D evaluation preview" width="100%" /><br />
+        <img src="assets/previews/dumbbell-lateral-raise.webp" alt="Dumbbell Lateral Raise 3D evaluation preview" width="100%" /><br />
         <sub><b>Dumbbell Lateral Raise</b></sub>
       </a>
     </td>
     <td align="center" width="16.6%">
       <a href="https://movekit-dev.github.io/exercise-database/">
-        <img src="https://previews.movekit.com/exercises/kettlebell-swing/poster-thumb.webp" alt="Kettlebell Swing 3D evaluation preview" width="100%" /><br />
+        <img src="assets/previews/kettlebell-swing.webp" alt="Kettlebell Swing 3D evaluation preview" width="100%" /><br />
         <sub><b>Kettlebell Swing</b></sub>
       </a>
     </td>
@@ -129,8 +129,8 @@ The maps cover a subset of each dataset. [Check your IDs and current coverage](h
 
 | ID map | Source IDs matched | Exact | Alias | Close |
 | --- | ---: | ---: | ---: | ---: |
-| [ExerciseDB](./data/crosswalk-exercisedb.json) | 340 (25.7%) | 114 | 64 | 162 |
-| [`free-exercise-db`](./data/crosswalk-free-exercise-db.json) | 281 (31.9%) | 128 | 73 | 80 |
+| [ExerciseDB](./data/crosswalk-exercisedb.json) | 227 (17.1%) | 126 | 76 | 25 |
+| [`free-exercise-db`](./data/crosswalk-free-exercise-db.json) | 243 (27.1%) | 133 | 77 | 33 |
 
 Unmatched IDs return `undefined` in the lookup below. Keep the original ID for those entries and review `close` matches before replacing any IDs.
 

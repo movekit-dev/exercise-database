@@ -43,7 +43,7 @@
       "met": 3.5,
       "mechanic": "isolation",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "60",
@@ -491,7 +491,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "232",
@@ -920,7 +920,7 @@
       "met": 4.2,
       "mechanic": "compound",
       "forceType": "push",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "71",
@@ -1574,7 +1574,7 @@
       "met": 3.5,
       "mechanic": "isolation",
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "710",
@@ -1860,7 +1860,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "243",
@@ -2561,7 +2561,7 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "382",
@@ -2596,7 +2596,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "385",

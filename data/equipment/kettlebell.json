@@ -168,7 +168,7 @@
       "met": 7,
       "mechanic": "compound",
       "forceType": "hinge",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "154",
@@ -658,7 +658,7 @@
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "489",
@@ -973,7 +973,7 @@
       "met": 5.5,
       "mechanic": "compound",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "166",

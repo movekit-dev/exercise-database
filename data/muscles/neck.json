@@ -267,7 +267,7 @@
       "met": 2.6,
       "mechanic": "isolation",
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     }
   ]
 }

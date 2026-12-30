@@ -12,6 +12,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FORBIDDEN_MEDIA_EXT = /\.(?:mp4|mov|webm|gif|webp|png|jpe?g|avif)$/i;
+const ALLOWED_README_PREVIEW_RE = /^assets\/previews\/[a-z0-9-]+\.webp$/;
 const REQUIRED_FIELDS = [
   "id",
   "slug",
@@ -90,7 +91,8 @@ function walk(dir) {
       walk(full);
       continue;
     }
-    if (FORBIDDEN_MEDIA_EXT.test(entry.name)) {
+    const normRel = rel.split(path.sep).join("/");
+    if (FORBIDDEN_MEDIA_EXT.test(entry.name) && !ALLOWED_README_PREVIEW_RE.test(normRel)) {
       fail(`Forbidden binary media file committed: ${rel}`);
     }
     if (
@@ -160,6 +162,24 @@ if (existsSync(path.join(ROOT, "index.html"))) {
   }
 }
 
+// Verify README animated previews (1 to 6 watermarked WebP files in assets/previews/)
+const previewsDir = path.join(ROOT, "assets/previews");
+if (existsSync(previewsDir)) {
+  const heroFiles = readdirSync(previewsDir).filter((f) => !f.startsWith("."));
+  if (heroFiles.length === 0 || heroFiles.length > 6) {
+    fail(`assets/previews/ must contain 1 to 6 README preview WebPs, found ${heroFiles.length}`);
+  }
+  const readmeRaw = existsSync(path.join(ROOT, "README.md"))
+    ? readFileSync(path.join(ROOT, "README.md"), "utf8")
+    : "";
+  const previewRefs = [...readmeRaw.matchAll(/assets\/previews\/([a-z0-9-]+\.webp)/gi)].map((m) => m[1]);
+  for (const ref of previewRefs) {
+    if (!existsSync(path.join(previewsDir, ref))) {
+      fail(`README.md references missing preview: assets/previews/${ref}`);
+    }
+  }
+}
+
 // 3. Validate exercises.json
 const db = JSON.parse(readFileSync(path.join(ROOT, "data/exercises.json"), "utf8"));
 if (!Array.isArray(db.exercises) || db.exercises.length < 500) {
@@ -173,6 +193,9 @@ const seenIds = new Set();
 for (const ex of db.exercises) {
   for (const field of REQUIRED_FIELDS) {
     if (!(field in ex)) fail(`Exercise ${ex.slug ?? ex.id} missing field "${field}"`);
+  }
+  if (![1, 2, null].includes(ex.implementsNeeded)) {
+    fail(`Invalid implementsNeeded on ${ex.slug}: ${ex.implementsNeeded}`);
   }
   if (typeof ex.met !== "number" || Number.isNaN(ex.met) || ex.met < 1 || ex.met > 15) {
     fail(`Invalid met on ${ex.slug}: ${ex.met}`);
@@ -488,5 +511,5 @@ if (problems.length > 0) {
   process.exit(1);
 }
 console.log(
-  `Validated movekit-dev/exercise-database: ${db.exercises.length} exercises, ${tax.muscles.length} muscles, ${tax.equipment.length} equipment slices, 2 crosswalks, ${EXPECTED_LOCALES.length} i18n locales, 0 media binaries, 0 em/en dashes, 0 CommonMark HTML block bugs, 0 unmarked counts.`,
+  `Validated movekit-dev/exercise-database: ${db.exercises.length} exercises, ${tax.muscles.length} muscles, ${tax.equipment.length} equipment slices, 2 crosswalks, ${EXPECTED_LOCALES.length} i18n locales, 0 unauthorized media binaries, 0 em/en dashes, 0 CommonMark HTML block bugs, 0 unmarked counts.`,
 );

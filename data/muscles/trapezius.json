@@ -842,9 +842,9 @@
       "url": "https://movekit.com/exercises/hang-clean",
       "poster": "https://previews.movekit.com/exercises/hang-clean/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/hang-clean/video.mp4",
-      "met": 3,
+      "met": 6.3,
       "mechanic": "compound",
-      "forceType": "static",
+      "forceType": "hinge",
       "isUnilateral": false
     },
     {
@@ -884,9 +884,9 @@
       "url": "https://movekit.com/exercises/hang-power-clean",
       "poster": "https://previews.movekit.com/exercises/hang-power-clean/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/hang-power-clean/video.mp4",
-      "met": 3,
+      "met": 6.3,
       "mechanic": "compound",
-      "forceType": "static",
+      "forceType": "hinge",
       "isUnilateral": false
     },
     {
@@ -926,9 +926,9 @@
       "url": "https://movekit.com/exercises/hang-snatch",
       "poster": "https://previews.movekit.com/exercises/hang-snatch/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/hang-snatch/video.mp4",
-      "met": 3,
+      "met": 7,
       "mechanic": "compound",
-      "forceType": "static",
+      "forceType": "hinge",
       "isUnilateral": false
     },
     {

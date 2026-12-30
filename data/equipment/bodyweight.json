@@ -124,7 +124,7 @@
       "met": 6.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "2",
@@ -847,7 +847,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "228",
@@ -1229,7 +1229,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "52",
@@ -1577,7 +1577,7 @@
       "met": 7.5,
       "mechanic": "compound",
       "forceType": "push",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "57",
@@ -1658,7 +1658,7 @@
       "met": 6.5,
       "mechanic": "compound",
       "forceType": "push",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "791",
@@ -2172,7 +2172,7 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "248",
@@ -2631,7 +2631,7 @@
       "met": 2.6,
       "mechanic": "isolation",
       "forceType": "push",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "605",
@@ -2826,7 +2826,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "820",
@@ -2946,7 +2946,7 @@
       "met": 3.5,
       "mechanic": "isolation",
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "147",
@@ -3416,7 +3416,7 @@
       "met": 5,
       "mechanic": "compound",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "738",
@@ -3572,7 +3572,7 @@
       "met": 6.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "610",
@@ -4244,9 +4244,9 @@
       "url": "https://movekit.com/exercises/l-sit-pull-up",
       "poster": "https://previews.movekit.com/exercises/l-sit-pull-up/poster-thumb.webp",
       "preview": "https://previews.movekit.com/exercises/l-sit-pull-up/video.mp4",
-      "met": 3.8,
+      "met": 5.8,
       "mechanic": "compound",
-      "forceType": "static",
+      "forceType": "pull",
       "isUnilateral": false
     },
     {
@@ -4328,7 +4328,7 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "495",
@@ -4367,7 +4367,7 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "750",
@@ -4636,7 +4636,7 @@
       "met": 6.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "797",
@@ -4677,7 +4677,7 @@
       "met": 5.8,
       "mechanic": "compound",
       "forceType": "hinge",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "753",
@@ -5355,7 +5355,7 @@
       "met": 3.8,
       "mechanic": "compound",
       "forceType": "static",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "800",
@@ -5396,7 +5396,7 @@
       "met": 3.8,
       "mechanic": "compound",
       "forceType": "static",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "620",
@@ -6020,7 +6020,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "push",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "514",
@@ -6986,7 +6986,7 @@
       "met": 2.6,
       "mechanic": "isolation",
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "762",
@@ -7024,7 +7024,7 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "765",
@@ -8119,7 +8119,7 @@
       "met": 3,
       "mechanic": "isolation",
       "forceType": "pull",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "547",
@@ -8197,7 +8197,7 @@
       "met": 3.8,
       "mechanic": "isolation",
       "forceType": "static",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "808",
@@ -8986,7 +8986,7 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "842",
@@ -9416,7 +9416,7 @@
       "met": 2.5,
       "mechanic": null,
       "forceType": "other",
-      "isUnilateral": false
+      "isUnilateral": true
     },
     {
       "id": "560",

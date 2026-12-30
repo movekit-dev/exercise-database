@@ -10,10 +10,12 @@ MoveKit Exercise Database - License Boundary Notice
    Licensed under the MIT License (see LICENSE-CODE).
 
 3. Excluded Media and Licensed Content (NOT under CC BY 4.0 or MIT)
-   This repository contains metadata ONLY. No video or poster binary files are
-   distributed here. MoveKit 3D exercise animation videos (.mp4), poster images
-   (.webp, .png, .jpg), preview thumbnails, promotional README preview images,
-   and commercial coaching instructions are excluded from CC BY 4.0 and MIT.
+   This repository contains metadata ONLY (plus up to 6 watermarked animated
+   README showcase previews in `assets/previews/`). No exercise video or full
+   poster libraries are distributed here. MoveKit 3D exercise animation videos
+   (.mp4), poster images (.webp, .png, .jpg), preview thumbnails, promotional
+   README preview images (`assets/previews/`), and commercial coaching
+   instructions are excluded from CC BY 4.0 and MIT.
 
    Preview URLs (`poster` and `preview` fields in the JSON/CSV) point to
    watermarked previews hosted on https://previews.movekit.com for local

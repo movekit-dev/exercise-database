@@ -1181,28 +1181,27 @@
 
     .play-btn {
       position: absolute;
-      top: 50%;
-      left: 50%;
+      bottom: 10px;
+      left: 10px;
       z-index: 3;
-      width: 44px;
-      height: 44px;
-      margin: -22px 0 0 -22px;
+      width: 34px;
+      height: 34px;
       display: grid;
       place-items: center;
       padding: 0;
-      border: 1px solid rgba(255, 255, 255, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.78);
       border-radius: 50%;
-      background: rgba(255, 255, 255, 0.74);
-      -webkit-backdrop-filter: blur(10px);
-      backdrop-filter: blur(10px);
-      box-shadow: 0 4px 14px rgba(11, 15, 20, 0.1);
+      background: rgba(255, 255, 255, 0.8);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 3px 10px rgba(11, 15, 20, 0.12);
       color: #0B0F14;
       cursor: pointer;
       transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
-    .play-btn .ico { width: 17px; height: 17px; margin-inline-start: 2px; }
-    [dir="rtl"] .play-btn .ico { margin-inline-start: -2px; }
+    .play-btn .ico { width: 14px; height: 14px; margin-left: 1.5px; }
+    .card:hover .card-media.is-playing .play-btn { opacity: 0.85; transform: none; }
 
     .card-media.is-loading .play-btn::after {
       content: "";
@@ -1518,7 +1517,7 @@
     .media-toggle {
       position: absolute;
       bottom: 10px;
-      inset-inline-start: 10px;
+      left: 10px;
       z-index: 3;
       width: 32px;
       height: 32px;
@@ -1623,13 +1622,13 @@
     :lang(ko) { word-break: keep-all; }
     :lang(ja), :lang(zh-CN) { line-break: strict; }
 
-    html:is(:lang(ar), :lang(hi), :lang(ja), :lang(ko), :lang(zh-CN)) :is(.card-title, .card-desc, .modal-title, .modal-desc, .modal-aliases, .chip, .tag, .tag-pill, .kv dd) {
+    html:is([data-locale="ar"], [data-locale="hi"], [data-locale="ja"], [data-locale="ko"], [data-locale="zh-CN"]) :is(.card-title, .card-desc, .modal-title, .modal-desc, .modal-aliases, .chip, .tag, .tag-pill, .kv dd) {
       letter-spacing: 0;
     }
 
-    html:is(:lang(ar), :lang(hi)) .card-title { line-height: 1.5; }
-    html:is(:lang(ar), :lang(hi)) .card-desc { line-height: 1.6; }
-    html:is(:lang(ar), :lang(hi)) .modal-title { line-height: 1.5; }
+    html:is([data-locale="ar"], [data-locale="hi"]) .card-title { line-height: 1.5; }
+    html:is([data-locale="ar"], [data-locale="hi"]) .card-desc { line-height: 1.6; }
+    html:is([data-locale="ar"], [data-locale="hi"]) .modal-title { line-height: 1.5; }
 
     @media (min-width: 640px) {
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -2216,7 +2215,7 @@
       const activeVideos = [];
       let modalEntry = null;
 
-      function createRevealVideo(container, ex, className) {
+      function createRevealVideo(container, ex, className, autoplay = true) {
         const video = document.createElement("video");
         video.className = className;
         video.poster = ex.poster;
@@ -2271,14 +2270,16 @@
         video.addEventListener("canplay", onFrameReady);
         video.addEventListener("error", () => container.classList.remove("is-loading"));
 
-        container.classList.add("is-loading");
         container.appendChild(video);
         video.src = ex.preview;
-        const started = video.play();
-        if (started && typeof started.catch === "function") {
-          started.catch(() => {
-            if (!entry.revealed) container.classList.remove("is-loading");
-          });
+        if (autoplay) {
+          container.classList.add("is-loading");
+          const started = video.play();
+          if (started && typeof started.catch === "function") {
+            started.catch(() => {
+              if (!entry.revealed) container.classList.remove("is-loading");
+            });
+          }
         }
         return entry;
       }
@@ -2452,21 +2453,27 @@
           met: ex.met,
           mechanic: ex.mechanic,
           forceType: ex.forceType,
-          isUnilateral: ex.isUnilateral
+          isUnilateral: ex.isUnilateral,
+          attribution: "Exercise data by MoveKit (https://movekit.com), CC BY 4.0"
         };
       }
 
       function toSdkSnippet(ex) {
         return [
+          "// Prototype with dev/staging previews (npm install movekit)",
           'import { createExerciseMediaResolver } from "movekit";',
           "",
           'const res = await fetch("https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.json");',
-          "const catalog = await res.json();",
-          "",
-          '// Switch mode to "local" after importing a MoveKit pack with `npx movekit import`',
+          "const catalog: unknown = await res.json();",
           'const media = createExerciseMediaResolver({ mode: "preview", catalog });',
           'const { videoUrl, posterUrl } = media.resolve("' + ex.slug + '");',
-          "console.log(videoUrl, posterUrl);"
+          "console.log(videoUrl, posterUrl);",
+          "",
+          "// Production upgrade: run `npx movekit import --assets-dir public/movekit`",
+          '// import importedCatalog from "./movekit/catalog.json";',
+          '// const prodMedia = createExerciseMediaResolver({ mode: "local", catalog: importedCatalog, localBaseUrl: "/movekit" });',
+          '// const target = prodMedia.has("' + ex.slug + '") ? "' + ex.slug + '" : "kettlebell-swing";',
+          "// if (prodMedia.has(target)) console.log(prodMedia.resolve(target));"
         ].join("\n");
       }
 
@@ -2544,6 +2551,7 @@
           btn.dataset.value = item.name;
           btn.setAttribute("aria-pressed", String(state[group].has(item.name)));
           const label = document.createElement("span");
+          label.lang = state.locale;
           label.textContent = translate(item.name);
           const count = document.createElement("span");
           count.className = "chip-count";
@@ -2830,17 +2838,13 @@
           if (entry && entry.viaHover) unmountVideo(entry);
         });
 
-        // Play button: toggles the inline preview. A hover-started preview behaves like the card and opens details.
+        // Play button: always toggles the inline preview (matches its Play/Stop aria-label)
         playBtn.addEventListener("click", (evt) => {
           evt.stopPropagation();
           clearTimeout(hoverTimer);
           const entry = findEntry(media);
           if (entry && !entry.closing) {
-            if (entry.viaHover) {
-              openModal(ex);
-            } else {
-              unmountVideo(entry);
-            }
+            unmountVideo(entry);
             return;
           }
           mountCardVideo(media, ex, false);
@@ -2918,8 +2922,12 @@
         modalEntry = null;
 
         const loc = getLocalizedExercise(ex);
+        const pack = getLocalePack();
+        const isRtl = Boolean(pack && pack.rtl);
         const localized = state.locale !== "en" && loc.name !== ex.name;
         el.modalTitle.textContent = loc.name;
+        el.modalTitle.lang = state.locale;
+        el.modalTitle.dir = isRtl ? "rtl" : "ltr";
         el.modalSub.textContent = (localized ? ex.name + " · " : "") + "#" + ex.id + " · " + ex.slug;
 
         const sources = {
@@ -2961,14 +2969,16 @@
           '  <p class="modal-note">Watermarked 480p evaluation preview from <code>previews.movekit.com</code>. <a href="' + PACKS_URL + '" target="_blank" rel="noopener">Get clean unwatermarked H.264 MP4s</a>.</p>',
           "</div>",
           '<div class="modal-col">',
-          '  <p class="modal-desc">' + escapeHtml(loc.description) + "</p>",
-          '  <div class="card-chips">' + chips + "</div>",
-          '  <p class="modal-aliases"><strong>Aliases:</strong> ' + escapeHtml((ex.aliases || []).join(", ") || "None") + "</p>",
+          '  <p class="modal-desc" lang="' + escapeHtml(state.locale) + '" dir="' + (isRtl ? "rtl" : "ltr") + '">' + escapeHtml(loc.description) + "</p>",
+          '  <div class="card-chips" lang="' + escapeHtml(state.locale) + '" dir="' + (isRtl ? "rtl" : "ltr") + '">' + chips + "</div>",
+          '  <p class="modal-aliases"><strong>Aliases:</strong> <bdi lang="' + escapeHtml(state.locale) + '" dir="' + (isRtl ? "rtl" : "ltr") + '">' + escapeHtml((ex.aliases || []).join(", ") || "None") + "</bdi></p>",
           (ex.packs || []).length > 0
             ? '  <p class="modal-packs"><strong>Included in:</strong> ' + escapeHtml(ex.packs.join(", ")) + "</p>"
             : "",
           '  <div class="modal-cta">',
-          '    <a class="btn btn-primary" href="' + escapeHtml(ex.url + UTM_QUERY) + '" target="_blank" rel="noopener">View on MoveKit</a>',
+          /^https:\/\/movekit\.com\/exercises\//.test(String(ex.url || ""))
+            ? '    <a class="btn btn-primary" href="' + escapeHtml(ex.url + UTM_QUERY) + '" target="_blank" rel="noopener">View on MoveKit</a>'
+            : "",
           '    <a class="btn" href="' + PACKS_URL + '" target="_blank" rel="noopener">Get Clean Packs</a>',
           "  </div>",
           "</div>",
@@ -2976,7 +2986,7 @@
           kv
             .map(
               ([label, value, mono]) =>
-                '<div class="kv"><dt>' + escapeHtml(label) + "</dt><dd" + (mono ? ' class="is-mono" dir="ltr"' : "") + ">" + escapeHtml(value) + "</dd></div>"
+                '<div class="kv"><dt>' + escapeHtml(label) + "</dt><dd" + (mono ? ' class="is-mono" dir="ltr"' : ' lang="' + escapeHtml(state.locale) + '"') + ">" + escapeHtml(value) + "</dd></div>"
             )
             .join(""),
           "</dl>",
@@ -2996,7 +3006,7 @@
         // Same zero-black-flash pattern as the cards: poster below, video fades in on a decoded frame
         const frame = el.modalBody.querySelector(".modal-media");
         const toggle = frame.querySelector(".media-toggle");
-        const entry = createRevealVideo(frame, ex, "modal-video");
+        const entry = createRevealVideo(frame, ex, "modal-video", !reduceMotion.matches);
         modalEntry = entry;
 
         const syncToggle = () => {
@@ -3004,6 +3014,7 @@
           toggle.classList.toggle("is-paused", paused);
           toggle.setAttribute("aria-label", paused ? "Play preview" : "Pause preview");
         };
+        syncToggle();
         entry.video.addEventListener("play", syncToggle);
         entry.video.addEventListener("pause", syncToggle);
         frame.addEventListener("click", () => {
@@ -3165,8 +3176,12 @@
         }
         state.locale = nextLocale;
         const pack = getLocalePack();
-        root.lang = nextLocale;
-        root.dir = pack && pack.rtl ? "rtl" : "ltr";
+        const isRtl = Boolean(pack && pack.rtl);
+        root.lang = "en";
+        root.dir = "ltr";
+        root.dataset.locale = nextLocale;
+        el.grid.lang = nextLocale;
+        el.grid.dir = isRtl ? "rtl" : "ltr";
         buildFilterChips();
         applyFilters();
       });
