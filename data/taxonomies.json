@@ -1,5 +1,5 @@
 {
-  "count": 849,
+  "count": 850,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -17,7 +17,7 @@
     {
       "name": "Back",
       "slug": "back",
-      "count": 113,
+      "count": 114,
       "path": "data/muscles/back.json"
     },
     {
@@ -41,7 +41,7 @@
     {
       "name": "Core",
       "slug": "core",
-      "count": 106,
+      "count": 107,
       "path": "data/muscles/core.json"
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Triceps",
       "slug": "triceps",
-      "count": 47,
+      "count": 48,
       "path": "data/muscles/triceps.json"
     }
   ],
@@ -145,7 +145,7 @@
     {
       "name": "Bodyweight",
       "slug": "bodyweight",
-      "count": 257,
+      "count": 258,
       "path": "data/equipment/bodyweight.json"
     },
     {
@@ -217,7 +217,7 @@
     {
       "name": "Pole",
       "slug": "pole",
-      "count": 6,
+      "count": 7,
       "path": "data/equipment/pole.json"
     },
     {
@@ -292,13 +292,13 @@
     },
     {
       "name": "intermediate",
-      "count": 304
+      "count": 305
     }
   ],
   "patterns": [
     {
       "name": "Cardio",
-      "count": 50
+      "count": 51
     },
     {
       "name": "Carry",
@@ -334,7 +334,7 @@
     },
     {
       "name": "Pull",
-      "count": 142
+      "count": 143
     },
     {
       "name": "Push",

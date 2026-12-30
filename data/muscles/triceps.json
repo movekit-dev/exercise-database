@@ -1,7 +1,7 @@
 {
   "muscle": "Triceps",
   "slug": "triceps",
-  "count": 47,
+  "count": 48,
   "source": "https://movekit.com/catalog.json",
   "license": {
     "name": "CC BY 4.0",
@@ -539,6 +539,52 @@
       "mechanic": "isolation",
       "forceType": "push",
       "isUnilateral": true
+    },
+    {
+      "id": "850",
+      "slug": "cross-country-ski-double-poling",
+      "name": "Cross-Country Ski Double Poling",
+      "aliases": [
+        "Double Poling",
+        "XC Ski Double Poling",
+        "Nordic Ski Double Poling",
+        "Classic Ski Double Pole"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pole"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.08,
+      "packs": [
+        "Complete Pack",
+        "Gym Pack",
+        "Home Pack",
+        "Starter Pack"
+      ],
+      "url": "https://movekit.com/exercises/cross-country-ski-double-poling",
+      "poster": "https://previews.movekit.com/exercises/cross-country-ski-double-poling/poster-thumb.webp",
+      "preview": "https://previews.movekit.com/exercises/cross-country-ski-double-poling/video.mp4",
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false
     },
     {
       "id": "87",
