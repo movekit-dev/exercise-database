@@ -1,0 +1,478 @@
+[
+  {
+    "slug": "kneeling-ab-wheel-rollout",
+    "name": "Kneeling Ab Wheel Rollout",
+    "aliases": [
+      "Ab Wheel Rollout",
+      "Kneeling Ab Roller Rollout"
+    ],
+    "primaryMuscles": [
+      "Core"
+    ],
+    "secondaryMuscles": [
+      "Back",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Ab Wheel"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Core"
+    ],
+    "difficulty": "intermediate",
+    "compareWith": [
+      "654"
+    ],
+    "distinction": "The knees stay grounded while a wheel rolls along the floor. The suspension rollout uses overhead straps.",
+    "recipe": "exercises/ab-wheel-rollout.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=ab-wheel-rollout",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=ab-wheel-rollout"
+  },
+  {
+    "slug": "kneeling-machine-assisted-dip",
+    "name": "Kneeling Machine-Assisted Dip",
+    "aliases": [
+      "Knee Pad Assisted Dip",
+      "Assisted Dip Machine"
+    ],
+    "primaryMuscles": [
+      "Triceps"
+    ],
+    "secondaryMuscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Machine",
+      "Bodyweight"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Push"
+    ],
+    "difficulty": "beginner",
+    "compareWith": [
+      "182",
+      "195"
+    ],
+    "distinction": "The hands stay fixed as the knee pad travels with the body. The seated dip press moves the handles. Parallel bar dips lack knee support.",
+    "recipe": "exercises/assisted-dip.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=assisted-dip",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=assisted-dip"
+  },
+  {
+    "slug": "band-pull-apart",
+    "name": "Band Pull-Apart",
+    "aliases": [
+      "Resistance Band Pull Apart"
+    ],
+    "primaryMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "equipment": [
+      "Band"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Pull"
+    ],
+    "difficulty": "beginner",
+    "compareWith": [
+      "6"
+    ],
+    "distinction": "The hands stretch a free band across the chest with nearly straight elbows. The high face pull bends the elbows against an anchor.",
+    "recipe": "exercises/band-pull-apart.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=band-pull-apart",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=band-pull-apart"
+  },
+  {
+    "slug": "kettlebell-goblet-carry",
+    "name": "Kettlebell Goblet Carry",
+    "aliases": [
+      "Goblet Carry",
+      "Two-Hand Kettlebell Chest Carry"
+    ],
+    "primaryMuscles": [
+      "Core"
+    ],
+    "secondaryMuscles": [
+      "Forearms",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "implementsNeeded": 1,
+    "movementPattern": [
+      "Carry"
+    ],
+    "difficulty": "beginner",
+    "compareWith": [
+      "159",
+      "491"
+    ],
+    "distinction": "Both hands hold one bell at the chest through an in-place gait cycle. The other carries load one or both sides.",
+    "recipe": "exercises/goblet-carry.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=goblet-carry",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=goblet-carry"
+  },
+  {
+    "slug": "single-arm-kettlebell-clean",
+    "name": "Single-Arm Kettlebell Clean",
+    "aliases": [
+      "Single Kettlebell Clean"
+    ],
+    "primaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "implementsNeeded": 1,
+    "movementPattern": [
+      "Hinge"
+    ],
+    "difficulty": "intermediate",
+    "compareWith": [
+      "455",
+      "174"
+    ],
+    "distinction": "One bell finishes in the front rack. The double clean and press continues overhead and the swing omits the rack.",
+    "recipe": "exercises/kettlebell-clean.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=kettlebell-clean",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=kettlebell-clean"
+  },
+  {
+    "slug": "conventional-kettlebell-deadlift",
+    "name": "Conventional Kettlebell Deadlift",
+    "aliases": [
+      "Standard Stance Kettlebell Deadlift",
+      "Two-Hand Conventional Kettlebell Deadlift"
+    ],
+    "primaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "implementsNeeded": 1,
+    "movementPattern": [
+      "Hinge"
+    ],
+    "difficulty": "beginner",
+    "compareWith": [
+      "173",
+      "166"
+    ],
+    "distinction": "Both hands lift one bell from the floor in a conventional stance. The sumo stance is wider and the Romanian variation starts upright.",
+    "recipe": "exercises/kettlebell-deadlift.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=kettlebell-deadlift",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=kettlebell-deadlift"
+  },
+  {
+    "slug": "contralateral-single-dumbbell-single-leg-romanian-deadlift",
+    "name": "Contralateral Single-Dumbbell Single-Leg Romanian Deadlift",
+    "aliases": [
+      "Opposite-Hand Single-Leg Dumbbell RDL"
+    ],
+    "primaryMuscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbell"
+    ],
+    "implementsNeeded": 1,
+    "movementPattern": [
+      "Hinge"
+    ],
+    "difficulty": "intermediate",
+    "compareWith": [
+      "357",
+      "199",
+      "93"
+    ],
+    "distinction": "One dumbbell hangs below the hand opposite the planted foot. Compare the two-dumbbell version, the unloaded hinge and the diagonal reach across the shin.",
+    "recipe": "exercises/single-leg-romanian-deadlift.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=single-leg-romanian-deadlift",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=single-leg-romanian-deadlift"
+  },
+  {
+    "slug": "bodyweight-split-squat",
+    "name": "Bodyweight Split Squat",
+    "aliases": [
+      "Unloaded Split Squat",
+      "Stationary Bodyweight Split Squat"
+    ],
+    "primaryMuscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Lunge"
+    ],
+    "difficulty": "beginner",
+    "compareWith": [
+      "379",
+      "37",
+      "58"
+    ],
+    "distinction": "Both feet stay on the floor during repeated descents and rises. The other versions hold still, add a barbell or elevate the rear foot.",
+    "recipe": "exercises/split-squat.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=split-squat",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=split-squat"
+  },
+  {
+    "slug": "band-resisted-neck-retraction",
+    "name": "Band-Resisted Neck Retraction",
+    "aliases": [
+      "Banded Chin Tuck"
+    ],
+    "primaryMuscles": [
+      "Neck"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "Band"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Mobility"
+    ],
+    "difficulty": "beginner",
+    "compareWith": [
+      "520"
+    ],
+    "distinction": "A band behind the head provides resistance while standing. The seated chin tuck is unloaded.",
+    "recipe": "integrations/studio/recipes/studio-band-resisted-neck-retraction.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=studio-band-resisted-neck-retraction",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=studio-band-resisted-neck-retraction"
+  },
+  {
+    "slug": "barbell-reverse-wrist-curl",
+    "name": "Barbell Reverse Wrist Curl",
+    "aliases": [
+      "Palms-Down Barbell Wrist Curl",
+      "Barbell Wrist Extension"
+    ],
+    "primaryMuscles": [
+      "Forearms"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "Barbell",
+      "Chair"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Isolation"
+    ],
+    "difficulty": "beginner",
+    "compareWith": [
+      "43",
+      "143"
+    ],
+    "distinction": "The wrists extend with palms down on a shared barbell. The regular curl flexes the wrists and the extension uses dumbbells.",
+    "recipe": "integrations/studio/recipes/studio-barbell-reverse-wrist-curl.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=studio-barbell-reverse-wrist-curl",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=studio-barbell-reverse-wrist-curl"
+  },
+  {
+    "slug": "single-arm-cable-shrug",
+    "name": "Single-Arm Cable Shrug",
+    "aliases": [
+      "Cable Isolateral Shrug",
+      "One-Arm Low Cable Shrug"
+    ],
+    "primaryMuscles": [
+      "Trapezius"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "Cable Machine"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Isolation"
+    ],
+    "difficulty": "beginner",
+    "compareWith": [
+      "60"
+    ],
+    "distinction": "One shoulder raises a single low cable handle with the torso upright. The 30-degree cable shrug uses an angled stance.",
+    "recipe": "integrations/studio/recipes/studio-cable-isolateral-shrug.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=studio-cable-isolateral-shrug",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=studio-cable-isolateral-shrug"
+  },
+  {
+    "slug": "cable-reverse-wrist-curl",
+    "name": "Cable Reverse Wrist Curl",
+    "aliases": [
+      "Palms-Down Cable Wrist Curl",
+      "Cable Wrist Extension"
+    ],
+    "primaryMuscles": [
+      "Forearms"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "Cable Machine",
+      "Chair"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Isolation"
+    ],
+    "difficulty": "beginner",
+    "compareWith": [
+      "243",
+      "143"
+    ],
+    "distinction": "Seated, with palms down, the wrists extend against a low cable. The regular cable curl is wrist flexion and the dumbbell version has no pulley.",
+    "recipe": "integrations/studio/recipes/studio-cable-reverse-wrist-curl.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=studio-cable-reverse-wrist-curl",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=studio-cable-reverse-wrist-curl"
+  },
+  {
+    "slug": "standing-lever-hip-flexion",
+    "name": "Standing Lever Hip Flexion",
+    "aliases": [
+      "Lever Hip Flexion",
+      "Standing Machine Hip Flexion"
+    ],
+    "primaryMuscles": [
+      "Hip Flexors"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Machine"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Isolation"
+    ],
+    "difficulty": "intermediate",
+    "compareWith": [
+      "281"
+    ],
+    "distinction": "One thigh drives a lever pad forward and up while the hands brace on a rail. The machine kickback extends the hip in the opposite direction.",
+    "recipe": "integrations/studio/recipes/studio-lever-hip-flexion.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=studio-lever-hip-flexion",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=studio-lever-hip-flexion"
+  },
+  {
+    "slug": "seated-lever-machine-shrug",
+    "name": "Seated Lever Machine Shrug",
+    "aliases": [
+      "Lever Seated Shrug",
+      "Seated Machine Shrug"
+    ],
+    "primaryMuscles": [
+      "Trapezius"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "Machine"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Isolation"
+    ],
+    "difficulty": "beginner",
+    "compareWith": [
+      "125",
+      "629"
+    ],
+    "distinction": "Both shoulders lift lever handles from a seated position. Compare free dumbbells and standing under calf-machine pads.",
+    "recipe": "integrations/studio/recipes/studio-lever-seated-shrug.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=studio-lever-seated-shrug",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=studio-lever-seated-shrug"
+  },
+  {
+    "slug": "supine-chin-tuck-hold",
+    "name": "Supine Chin Tuck Hold",
+    "aliases": [
+      "Lying Neck Retraction Isometric",
+      "Supine Isometric Neck Retraction"
+    ],
+    "primaryMuscles": [
+      "Neck"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Mobility"
+    ],
+    "difficulty": "beginner",
+    "compareWith": [
+      "520",
+      "319"
+    ],
+    "distinction": "The back of the head stays supported throughout the hold. The seated tuck changes posture and the neck curl lifts the head.",
+    "recipe": "integrations/studio/recipes/studio-lying-neck-retraction-isometric.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=studio-lying-neck-retraction-isometric",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=studio-lying-neck-retraction-isometric"
+  },
+  {
+    "slug": "suspension-strap-inverted-shrug",
+    "name": "Suspension Strap Inverted Shrug",
+    "aliases": [
+      "Suspended Inverted Shrug",
+      "Straight-Arm Suspension Scapular Row"
+    ],
+    "primaryMuscles": [
+      "Trapezius"
+    ],
+    "secondaryMuscles": [
+      "Back"
+    ],
+    "equipment": [
+      "Suspension Straps",
+      "Bodyweight"
+    ],
+    "implementsNeeded": null,
+    "movementPattern": [
+      "Pull"
+    ],
+    "difficulty": "intermediate",
+    "compareWith": [
+      "652",
+      "518",
+      "523"
+    ],
+    "distinction": "The shoulder blades move a reclined body with fixed grips, straight elbows and planted feet. Compare the bent-arm row, vertical hang and seated retraction.",
+    "recipe": "integrations/studio/recipes/studio-suspended-inverted-shrug.json",
+    "eml": "https://agrim.github.io/exercise-markup-language/?id=studio-suspended-inverted-shrug",
+    "model": "https://agrim.github.io/3d-human-exercise-model/?id=studio-suspended-inverted-shrug"
+  }
+]
